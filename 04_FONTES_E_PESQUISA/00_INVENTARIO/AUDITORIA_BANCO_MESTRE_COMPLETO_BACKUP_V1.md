@@ -36,3 +36,8 @@ O estudo histórico separado também foi identificado no ZIP:
 - SHA-256: `6cac1017ad9ebdd5f3bc0d85a41725dd827a72b38ba48c9e181e0ae704f393e8`
 
 Ele deve ser preservado integralmente antes de produzir os três modelos oficiais de estudo. Nesta etapa não foi alterado nem resumido.
+## Revalidação de integridade do backup
+
+Em 18/12/2026, o manifesto SHA-256 interno do ZIP foi revalidado contra os bytes dos arquivos armazenados: 45 de 45 arquivos conferidos, sem divergências. O pacote tem 810.666 bytes e SHA-256 `12af4271e3285bc425707eb7e912d9ef491fd10a9e4d3d6a32e22a5307583125`. O Banco Mestre central tem 300.526 bytes e SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`.
+
+A conferência valida a integridade interna do backup, não a equivalência dos arquivos no GitHub. A comparação origem-destino permanece pendente. O procedimento e os limites estão registrados em `RELATORIO_REVALIDACAO_INTEGRIDADE_BACKUP_V1.md`.
