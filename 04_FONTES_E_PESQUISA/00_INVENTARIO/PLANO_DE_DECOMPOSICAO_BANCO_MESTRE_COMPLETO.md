@@ -100,3 +100,10 @@ A decisão da Issue #36 foi implementada e mesclada na PR #37 em 18/12/2026. Por
 A matriz `MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md` reúne a situação das seções 1–16 e dos anexos SRC-001 a SRC-010, com distinção entre representação, conferência, reconciliação, pendência e restrição.
 
 A decisão conceitual sobre identidade/versionamento foi resolvida pela Issue #36 e PR #37; não deve ser tratada como pendência de decisão. A implementação técnica e a comparação/transposição integral da fonte permanecem pendentes. A matriz não substitui este plano nem a fonte histórica.
+## 10. Etapa executada — revalidação do backup
+
+O backup V1.0 está disponível para inspeção. O manifesto interno foi conferido contra os objetos do ZIP: 45/45 hashes correspondentes, sem divergências. O pacote tem 810.666 bytes e SHA-256 `12af4271e3285bc425707eb7e912d9ef491fd10a9e4d3d6a32e22a5307583125`; o Banco Mestre central tem 300.526 bytes e SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`.
+
+Relatório: `RELATORIO_REVALIDACAO_INTEGRIDADE_BACKUP_V1.md`.
+
+A etapa seguinte deixa de ser localizar a fonte: será comparar origem e destino por grupos lógicos, registrando diferenças sem corrigi-las silenciosamente. Priorizar Salmos 23 e 91 e documentos normativos. SRC-006 continua em fluxo restrito.
