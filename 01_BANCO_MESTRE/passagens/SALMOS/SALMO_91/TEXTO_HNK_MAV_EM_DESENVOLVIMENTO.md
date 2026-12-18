@@ -38,10 +38,14 @@ Mil cairão ao seu lado, e dez mil à sua direita, mas você permanecerá fora d
 
 Você verá com os próprios olhos o que acontece com aqueles que praticam o mal.
 
+### Versículo 9
+
+Pois você declara: “O Senhor é meu refúgio” e faz do Altíssimo a sua morada.
+
 ## Controle editorial
 
-- Os versículos 1, 2, 3, 4, 5, 6, 7 e 8 foram aprovados individualmente.
-- Os versículos 9 a 16 permanecem pendentes de análise e aprovação.
+- Os versículos 1, 2, 3, 4, 5, 6, 7, 8 e 9 foram aprovados individualmente.
+- Os versículos 10 a 16 permanecem pendentes de análise e aprovação.
 - Esta versão em desenvolvimento não substitui nem altera a fonte histórica.
 - A redação deverá ser avaliada no contexto integral do salmo antes da consolidação final.
 - A linguagem deve priorizar português brasileiro cotidiano e natural, sem perder fidelidade ao texto original, força das imagens e conteúdo teológico.
