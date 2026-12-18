@@ -8,14 +8,8 @@ Este arquivo complementa `Documento_Mestre_Estudos_Biblicos_HNK_v1.0_TRANSCRICAO
 
 A imagem do esconderijo deve permanecer. Ela comunica abrigo, proteção e permanência. Não deve ser substituída por uma expressão vaga como apenas “estar perto de Deus”.
 
-### Quadro — Exemplo de integração de Salmo 91:1
+### Remissão — Tabela 6: exemplo de integração de Salmo 91:1
 
-| Dimensão | Conteúdo da fonte |
-|---|---|
-| Bíblia HNK | A passagem apresenta a confiança em Deus por meio das imagens de habitar no esconderijo e descansar sob a sombra do Todo-Poderoso. |
-| Psicologia | Pode-se refletir sobre a busca humana por segurança, a experiência do medo e as formas pelas quais a pessoa tenta lidar com o sofrimento. |
-| Neurociência | Pode-se explicar, sem determinismo, como estresse e sensação de ameaça influenciam atenção, tomada de decisão e impulsividade. |
-| Dependência química | Discutir a diferença entre buscar alívio imediato por meio da substância e desenvolver respostas de enfrentamento com apoio terapêutico e continuidade do tratamento. |
-| Narcóticos Anônimos | Relacionar confiança à disposição de buscar ajuda, praticar princípios de recuperação e não enfrentar o processo de forma isolada. |
+A Tabela 6 do DOCX original ocorre uma única vez, na seção 6, e está transposta no apêndice “Tabelas e quadros preservados da fonte” da transcrição principal. Este arquivo complementar não reproduz novamente a tabela, para evitar duplicação documental. A ocorrência única no DOCX contém as dimensões Bíblia HNK, Psicologia, Neurociência, Dependência química e Narcóticos Anônimos.
 
-**Nota:** o conteúdo deste complemento foi extraído dos quadros do DOCX original. Não altera nem atualiza o status editorial do Documento Mestre 1.0.
+**Nota de proveniência:** esta remissão substitui apenas a cópia duplicada da tabela neste arquivo complementar. A tabela permanece preservada na transcrição principal. Não altera nem atualiza o status editorial do Documento Mestre 1.0.
