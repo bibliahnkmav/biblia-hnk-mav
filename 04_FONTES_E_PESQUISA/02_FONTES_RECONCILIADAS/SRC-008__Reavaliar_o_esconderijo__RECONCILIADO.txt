@@ -1,0 +1,103 @@
+Concordo com sua observação. E acredito que identificamos um ponto muito importante para a metodologia editorial do Projeto Espiritualidade: **na tentativa de facilitar a compreensão, podemos acabar eliminando justamente a imagem que carrega a profundidade do texto bíblico.**
+
+Vamos reavaliar com cuidado.
+
+## 1. O que perdemos ao substituir "esconderijo" por "vive perto"?
+
+A expressão original:
+
+> Aquele que habita no esconderijo do Altíssimo...
+
+Contém pelo menos três elementos importantes:
+
+- **Esconderijo:** representa um lugar de proteção, abrigo e segurança, onde alguém encontra refúgio.
+- **Habitar:** significa estabelecer morada, permanecer, não apenas visitar ou se aproximar ocasionalmente.
+- **Altíssimo:** identifica Deus em sua soberania e grandeza.
+
+Quando substituímos por:
+
+> Quem vive perto do Altíssimo...
+
+Perdemos parte dessa construção.
+
+Viver perto de alguém não significa necessariamente estar abrigado nessa pessoa. A proximidade não transmite, por si só, a ideia de refúgio, permanência e proteção que encontramos na expressão original.
+
+Portanto, sua percepção está correta: **a simplificação acabou diminuindo a riqueza da imagem bíblica.**
+
+## 2. Como podemos corrigir sem perder a acessibilidade?
+
+Minha proposta é preservar a expressão original e acrescentar uma explicação cotidiana que ajude o leitor a compreender sua dimensão.
+
+Vamos comparar:
+
+<box border radius="lg" gap={3} padding={3}>
+  **Versão 1 — Original**
+
+  "Aquele que habita no esconderijo do Altíssimo..."
+
+  <divider color="subtle"/>
+  **Versão 2 — Simplificação que perde significado**
+
+  "Quem vive perto do Altíssimo..."
+
+  <badge color="danger">Não recomendada</badge>
+  <text color="secondary" size="sm">A ideia de abrigo e refúgio desaparece.</text>
+  <divider color="subtle"/>
+  **Versão 3 — Extensão explicativa**
+
+  "Aquele que habita no esconderijo do Altíssimo, fazendo da presença de Deus sua morada e seu lugar de refúgio..."
+
+  <badge color="success">Recomendada</badge>
+  <text color="secondary" size="sm">Preserva a imagem original e amplia sua compreensão.</text>
+</box>
+
+## 3. Minha proposta para o Salmo 91:1
+
+Eu trabalharia assim:
+
+**Texto adaptado:**
+
+"Aquele que habita no esconderijo do Altíssimo, fazendo da presença de Deus sua morada e seu lugar de refúgio, encontra descanso sob a sombra do Todo-Poderoso."
+
+Observe que mantivemos:
+
+- O esconderijo como imagem de abrigo.
+- O habitar como permanência.
+- A presença de Deus como compreensão cotidiana da imagem.
+- A sombra do Todo-Poderoso como imagem de proteção e descanso.
+
+Não estamos substituindo uma imagem bíblica por outra. Estamos ajudando o leitor a compreender a primeira.
+
+## 4. Uma atualização importante para o PDD
+
+Eu faria um aperfeiçoamento na regra que estabelecemos anteriormente.
+
+**REGRA DA PRESERVAÇÃO DA IMAGEM BÍBLICA E EXTENSÃO EXPLICATIVA**
+
+Sempre que uma expressão bíblica apresentar metáforas, imagens espirituais ou construções de significado profundo, sua imagem original deverá ser preservada sempre que possível.
+
+A linguagem cotidiana poderá ser acrescentada como extensão explicativa, desde que:
+
+1. Não elimine palavras ou imagens essenciais do texto original.
+2. Não reduza conceitos profundos a ideias superficiais.
+3. Explique o significado sem substituir a expressão bíblica.
+4. Não acrescente interpretações doutrinárias sem fundamento textual.
+5. Mantenha a beleza, a força e a identidade da mensagem original.
+
+---
+
+## 5. Um princípio que considero fundamental
+
+Quero propor uma distinção que deverá orientar nossas próximas revisões:
+
+<box background="surface" radius="lg" padding={3} gap={2}>
+  **Não simplificar eliminando. Simplificar explicando.**
+
+  A expressão bíblica deve continuar sendo a base do texto. A linguagem cotidiana deve funcionar como uma ponte entre a profundidade das Escrituras e a compreensão do leitor.
+</box>
+
+**Minha recomendação:** não devemos aprovar definitivamente a versão anterior do Salmo 91:1. A nova proposta é mais fiel à imagem original.
+
+E gostaria de estabelecer um cuidado adicional para o projeto: nem toda expressão profunda precisa ser acompanhada de uma explicação. Algumas palavras bíblicas são tão importantes que precisam permanecer exatamente no texto, mesmo quando exigem um pouco mais de reflexão do leitor.
+
+Isso nos ajudará a evitar que o Projeto Espiritualidade se transforme em uma paráfrase excessivamente livre das Escrituras.
