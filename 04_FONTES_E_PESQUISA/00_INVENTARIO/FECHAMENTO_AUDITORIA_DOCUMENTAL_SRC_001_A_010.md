@@ -77,3 +77,8 @@ Entregáveis planejados para uma PR consolidada:
 - Reconciliar uma transcrição não altera o status editorial da fonte.
 - Nenhum texto bíblico ou estudo é aprovado por ter sido migrado, auditado ou mesclado.
 - A fonte histórica não deve ser reescrita para refletir decisões posteriores; decisões posteriores devem ser registradas em documentos controlados próprios.
+## 7. Referência à matriz consolidada
+
+A matriz `MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md` reúne a cobertura das seções 1–16 e dos anexos SRC-001 a SRC-010. Ela complementa este fechamento sem alterar os estados documentais aqui registrados.
+
+A matriz não declara migração integral dos 300.526 bytes. SRC-006 permanece restrita e não é reproduzida. Os estados “preservada”, “conferida” e “reconciliada” continuam distintos de aprovação teológica ou editorial.
