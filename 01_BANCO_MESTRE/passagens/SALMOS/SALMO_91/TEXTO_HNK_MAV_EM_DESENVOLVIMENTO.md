@@ -26,10 +26,14 @@ Ele cobrirá você com Suas penas, e debaixo de Suas asas você encontrará abri
 
 Você não terá medo do terror que vem durante a noite, nem da flecha que voa durante o dia.
 
+### Versículo 6
+
+Você não terá medo da peste que avança na escuridão, nem da destruição que devasta ao meio-dia.
+
 ## Controle editorial
 
 - Os versículos 1, 2, 3, 4 e 5 foram aprovados individualmente.
-- Os versículos seguintes permanecem pendentes de análise e aprovação.
+- Os versículos 7 a 16 permanecem pendentes de análise e aprovação.
 - Esta versão em desenvolvimento não substitui nem altera a fonte histórica.
 - A redação deverá ser avaliada no contexto integral do salmo antes da consolidação final.
 - A linguagem deve priorizar português brasileiro cotidiano e natural, sem perder fidelidade ao texto original, força das imagens e conteúdo teológico.
