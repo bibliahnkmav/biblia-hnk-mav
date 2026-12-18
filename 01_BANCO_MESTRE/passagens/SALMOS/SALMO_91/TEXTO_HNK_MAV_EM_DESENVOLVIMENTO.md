@@ -42,11 +42,22 @@ Você verá com os próprios olhos o que acontece com aqueles que praticam o mal
 
 Pois você declara: “O Senhor é meu refúgio” e faz do Altíssimo a sua morada.
 
+### Versículo 10
+
+Nenhum mal acontecerá a você, e nenhuma praga se aproximará da sua morada.
+
+## Extensão explicativa aprovada — versículo 10
+
+> Quem faz do Altíssimo sua morada encontra Nele proteção: nenhum mal terá a palavra final sobre sua vida, e nenhuma praga se aproximará da sua morada.
+
+**Natureza editorial:** esta extensão é uma explicação teológica complementar, não parte da tradução literal do versículo. A expressão “nenhum mal terá a palavra final sobre sua vida” esclarece que a proteção divina não deve ser entendida como promessa de ausência absoluta de sofrimento ou adversidade, mas como afirmação de que o mal não determina o desfecho final da vida de quem encontra no Altíssimo sua morada. A explicação deve permanecer claramente distinguida do texto bíblico.
+
 ## Controle editorial
 
-- Os versículos 1, 2, 3, 4, 5, 6, 7, 8 e 9 foram aprovados individualmente.
-- Os versículos 10 a 16 permanecem pendentes de análise e aprovação.
+- Os versículos 1 a 10 foram aprovados individualmente.
+- Os versículos 11 a 16 permanecem pendentes de análise e aprovação.
 - Esta versão em desenvolvimento não substitui nem altera a fonte histórica.
 - A redação deverá ser avaliada no contexto integral do salmo antes da consolidação final.
 - A linguagem deve priorizar português brasileiro cotidiano e natural, sem perder fidelidade ao texto original, força das imagens e conteúdo teológico.
 - Pronomes pessoais referentes a Deus devem ser grafados com inicial maiúscula, conforme a convenção editorial HNK-MAV.
+- Extensões explicativas devem ser identificadas como tais e não podem ser confundidas com tradução literal ou com palavras presentes no texto-fonte.
