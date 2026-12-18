@@ -95,3 +95,12 @@ Esses elementos não estão descritos nas seções 6 a 10 comparadas neste relat
 ## 6. Limites
 
 Este relatório não modifica o esquema conceitual, o README ou a política de status. Não cria novos estados, não aprova identificadores e não declara implementado o Banco Mestre. A fonte histórica permanece preservada como evidência de origem.
+## 7. Atualização após Issue #36 e PR #37
+
+A pendência descrita na seção 2 e nas conclusões deste relatório foi resolvida conceitualmente pela decisão aprovada na Issue #36 e formalizada na PR #37, mesclada em 18/12/2026. A regra vigente separa `content_id` permanente, `version` editorial, `status` por versão e `legacy_id`; também separa `content_type` de `study_model`, cujos valores oficiais são `TEOLOGICO_ESPIRITUAL`, `TERAPEUTICO_DEVOCIONAL` e `FOCADO_ESPIRITUALIDADE`.
+
+Assim, as conclusões históricas sobre a divergência de convenções e sobre a necessidade de decidir a relação entre TE/TD/FE e tipos documentais devem ser lidas como registro do estado anterior à decisão. Não são pendências atuais de decisão conceitual. TE, TD e FE identificam modelos de estudo, não novos valores de `content_type`.
+
+A PR #37 não implementou banco técnico, não migrou registros nem renomeou em massa identificadores históricos. A implementação e a validação operacional permanecem pendentes. A PR #38 atualizou o status e o plano de governança, sem alterar esse limite.
+
+A matriz consolidada `MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md` reúne a leitura atual das seções 1–16 e dos anexos SRC-001 a SRC-010.

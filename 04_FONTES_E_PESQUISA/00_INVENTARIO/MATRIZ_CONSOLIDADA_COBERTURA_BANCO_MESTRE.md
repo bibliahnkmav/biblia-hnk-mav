@@ -1,0 +1,97 @@
+---
+id: AUD-BM-COBERTURA-001
+tipo: matriz-consolidada-de-cobertura-documental
+fonte: "BANCO_MESTRE_COMPLETO_INICIAL.md — backup HNK-MAV-BACKUP-DATABASE-V1.0"
+status: "auditoria de cobertura; não certifica migração integral nem aprova conteúdo"
+data: 2026-12-18
+---
+
+# Matriz consolidada de cobertura do Banco Mestre
+
+## 1. Objetivo e escopo
+
+Esta matriz reúne os resultados documentados das auditorias das seções 1–16 e dos anexos SRC-001 a SRC-010 do arquivo histórico `BANCO_MESTRE_COMPLETO_INICIAL.md`. Seu objetivo é indicar onde cada unidade está representada no repositório, qual é a natureza do material, o que foi efetivamente conferido e qual trabalho ainda é necessário.
+
+**Fonte histórica identificada:** `HNK-MAV-REPOSITORIO-INICIAL/01_BANCO_MESTRE/BANCO_MESTRE_COMPLETO_INICIAL.md`, no backup `HNK-MAV-BACKUP-DATABASE-V1.0.zip`; 300.526 bytes; SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`.
+
+O hash identifica o arquivo no backup. Os relatórios que fundamentam esta matriz registram comparação documental e localização de conteúdo, mas **não demonstram que todos os 300.526 bytes tenham sido comparados e transpostos integralmente**. Esta matriz, portanto, não é certificado de migração completa.
+
+## 2. Critérios de leitura
+
+- **Representado:** existe documento atual relacionado ao assunto ou fonte histórica preservada.
+- **Conferido:** houve cotejo específico dentro do escopo indicado; não ampliar a conclusão além desse escopo.
+- **Reconciliado:** diferenças pontuais foram corrigidas em cópia derivada, sem sobrescrever a fonte histórica.
+- **Pendente:** falta verificação ou decisão delimitada.
+- **Restrito:** publicação integral não autorizada nesta etapa.
+- **Natureza:** identifica se o material é diretriz, proposta, registro histórico, estudo, manuscrito, especificação conceitual ou outra unidade.
+- Nenhum desses estados equivale, por si só, a aprovação teológica, editorial, clínica ou científica.
+
+## 3. Matriz das seções 1–16
+
+| Unidade da fonte | Natureza do conteúdo | Situação documental e destino localizado | Lacuna real / limite da conferência | Ação recomendada |
+|---|---|---|---|---|
+| 1. Finalidade e autoridade | Diretriz de finalidade, autoridade e integridade do Banco Mestre | Representação conceitual em `01_BANCO_MESTRE/README.md`, Plano Mestre e princípios editoriais. | Não há indicação de omissão material na comparação registrada; não houve transposição integral da seção como unidade autônoma. | Manter os documentos controlados existentes; não duplicar a declaração de autoridade. |
+| 2. Princípios editoriais centrais | Diretrizes editoriais | Representados em `00_GOVERNANCA/PRINCIPIOS_EDITORIAIS_CONSOLIDADOS.md` e `00_GOVERNANCA/PLANO_MESTRE/PLANO_MESTRE_HNK_MAV.md`. | Cobertura conceitual identificada; isso não substitui a confirmação de vigência do PDD controlado nem a revisão de cada aplicação editorial. | Preservar a hierarquia documental e relacionar princípios derivados ao documento normativo aplicável. |
+| 3. Hierarquia metodológica | Diretriz metodológica dos estudos | Plano Mestre registra Bíblia HNK-MAV como fundamento, abordagem terapêutico-espiritual complementar, NA quando pertinente e os três modelos oficiais de estudo. | A formulação atual é posterior e mais desenvolvida que a fonte histórica; não se deve copiar a formulação antiga como norma paralela. | Manter a versão atual controlada e preservar a fonte antiga como histórico. |
+| 4. Arquitetura de conteúdo | Taxonomia editorial e níveis de publicação | Tipos TB, NE, CB, ATE, EA, MP, GUIA e REF documentados no Plano Mestre e em documentos relacionados. A PR #37 formalizou a distinção entre `content_type` e `study_model`. | A taxonomia editorial não equivale à implementação de armazenamento nem resolve todos os requisitos do sistema consumidor. | Manter arquitetura editorial separada do esquema técnico; validar requisitos de consumo em etapa própria. |
+| 5. Documentos normativos e status | Governança e inventário de documentos | `00_GOVERNANCA/STATUS_DOS_DOCUMENTOS.md` e `00_GOVERNANCA/POLITICA_DE_STATUS_E_VERSOES.md`. | A vigência/aprovação formal do PDD consolidado e do Documento Mestre 2.0 requer evidência específica; Manual de Publicação permanece pendente de extração/formalização e confirmação. | Reconciliar cada documento com sua fonte e decisão autorizadora; não inferir aprovação por presença no repositório ou merge. |
+| 6. Registro principal da passagem | Especificação conceitual de dados | Campos conceituais representados em `05_BANCO_MESTRE/MODELO_DE_DADOS/ESQUEMA_CONCEITUAL_DO_BANCO_MESTRE.md`. | Cobertura conceitual encontrada na auditoria comparativa; não há implementação técnica demonstrada. | Preservar o esquema conceitual e validar requisitos antes de escolher tecnologia. |
+| 7. Registro individual de conteúdo | Especificação conceitual de dados | Campos de conteúdo representados no mesmo esquema conceitual; tipos editoriais descritos na documentação do modelo. | Cobertura conceitual encontrada; não comprova cadastro/migração de cada item nem preenchimento completo dos metadados. | Definir e testar registros-piloto após validação do modelo e dos requisitos. |
+| 8. Identificadores | Proposta histórica de identificação e versionamento | Decisão da Issue #36 formalizada na PR #37: `content_id` permanente, `version` independente, `status` por versão, `legacy_id` e `study_model` separado de `content_type`. | A semântica conceitual foi resolvida; implementação técnica, migração de identificadores e validação operacional continuam pendentes. | Não manter a antiga decisão como pendência; preservar códigos históricos e aplicar o modelo somente em implementação controlada. |
+| 9. Estados editoriais | Vocabulário de status e regras de aprovação/publicação | O esquema conceitual e a Política de Status e Versões registram os oito estados históricos e a distinção entre aprovação e publicação. | Cobertura conceitual identificada; status real de cada documento/conteúdo depende de evidência individual. | Aplicar a política por item e versão, sem inferir status global. |
+| 10. Histórico e rastreabilidade | Regras de versionamento e trilha de decisão | Esquema conceitual e política atual representam histórico de versões, autoria, motivo, aprovação e decisão autorizadora. | Cobertura conceitual não comprova preenchimento operacional de todos os registros. | Exigir trilha de auditoria nos novos registros e migrações. |
+| 11. Regras de fonte e evidência | Diretriz metodológica e de pesquisa | Princípios editoriais consolidados e Plano Mestre distinguem texto bíblico, interpretação, aplicação, hipótese, evidência e opinião; estabelecem exigências de fontes. | A referência geral do projeto não substitui citações específicas para afirmações de cada estudo. | Registrar fontes e evidências por item, com referência verificável e escopo da afirmação. |
+| 12. Projeto-piloto: Salmo 91 | Texto bíblico, estudo histórico, manuscrito e decisões | Materiais e nota de status em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/`; SRC-001 migrada na PR #18; outras fontes SRC relacionadas preservadas em seus caminhos. | Migração documental não conclui auditoria verso a verso, revisão textual, separação entre texto e estudo nem avaliação de afirmações de proteção. | Realizar auditoria bíblico-teológica e editorial separada, com cotejo das fontes e registro das decisões. |
+| 13. Salmo 23 | Texto bíblico, histórico editorial e estudo-base | Texto histórico e nota de status em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/`; estudo-base histórico migrado na PR #16. | Auditoria comparativa verso a verso e confirmação da redação histórica aprovada permanecem pendentes; a transcrição do estudo-base não foi validada byte a byte contra a origem. | Reconciliar fontes e evidências de aprovação antes de produzir ou atualizar os três modelos oficiais. |
+| 14. Estrutura recomendada do repositório | Proposta arquitetural histórica | A estrutura efetiva está documentada na árvore atual do GitHub e nos documentos de governança. | A árvore antiga não corresponde integralmente à estrutura adotada e está superada como instrução operacional. | Preservar a proposta como histórico; seguir a arquitetura atual, sem recriar diretórios antigos. |
+| 15. Regras para GitHub | Proposta de governança e publicação | Plano Mestre e políticas atuais documentam repositório público, versionamento, Issues, PRs, Releases e backups. | A recomendação histórica de repositório privado foi superada pela decisão posterior de repositório público; direitos e privacidade continuam aplicáveis. | Manter a decisão atual e revisar licenças/privacidade antes de publicar fontes de terceiros ou materiais sensíveis. |
+| 16. Pendências da primeira consolidação | Lista histórica de tarefas | Situação reavaliada nos relatórios de auditoria, no Plano Mestre e em `STATUS_DOS_DOCUMENTOS.md`. | A lista original é fotografia histórica. Identificadores/versionamento já foram decididos; PDD, Documento Mestre 2.0, Manual, Salmos 91/23 e implementação técnica conservam pendências específicas. | Não copiar a lista antiga como backlog atual; acompanhar cada pendência no documento ou Issue competente. |
+
+## 4. Matriz dos anexos SRC-001 a SRC-010
+
+| Fonte | Natureza | Representação e estado documental | Lacuna real / limite | Ação recomendada |
+|---|---|---|---|---|
+| SRC-001 | Estudo histórico do Salmo 91 | Transcrição Markdown própria em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/`; migrada na PR #18. | Revisão bíblico-teológica e editorial não decorre da migração. A auditoria de cobertura da fonte-mãe não certifica equivalência integral do anexo. | Cotejar conteúdo e estrutura com a unidade incorporada na fonte-mãe; depois revisar o estudo em etapa editorial própria. |
+| SRC-002 | Planejamento de reunião e mensagem de até 20 minutos | TXT preservado em `04_FONTES_E_PESQUISA/02_FONTES_ORIGINAIS/SRC-002__Branch_ESTUDOS_BIBLICOS_COM_NOVA_VERSAO.txt`; equivalência byte a byte com original indicada como confirmada na PR #23. | É fonte histórica de planejamento, não norma que autorize reduzir o estudo matriz. | Manter como histórico e relacionar ao modelo Focado para Espiritualidade quando pertinente. |
+| SRC-003 | Documento Mestre de Estudos Bíblicos v1.0 e quadros | Transcrição e complemento em `04_FONTES_E_PESQUISA/01_FONTES_ORIGINAIS/`; cotejada e reconciliada nas PRs #5, #24, #28, #32, #33 e #34. | A Tabela 6 do DOCX ocorre uma vez; duplicação entre Markdown foi corrigida; síntese editorial foi identificada. Atualização para os três modelos e público geral permanece trabalho futuro. | Preservar versão 1.0 e quadros como histórico; confirmar separadamente status e escopo de versões posteriores. |
+| SRC-004 | Proposta histórica de integração Bíblia, NA e abordagem terapêutica | TXT preservado em `04_FONTES_E_PESQUISA/02_FONTES_ORIGINAIS/SRC-004__ESTUDOS_BIBLICOS_COM_NOVA_VERSAO.txt`; equivalência byte a byte indicada como confirmada na PR #23. | Proposta histórica não substitui a hierarquia metodológica posterior do projeto. | Manter como fonte histórica, sem promovê-la a norma vigente. |
+| SRC-005 | Proposta de palestra e manuscrito do Salmo 91 | TXT original e cópia reconciliada em `04_FONTES_E_PESQUISA/02_FONTES_ORIGINAIS/`; reconciliações pontuais nas PRs #12, #23, #26, #27, #29 e #30. | Duas referências FileCite históricas foram restauradas, mas seus destinos não foram certificados como funcionais; não há certificação integral caractere a caractere. Formulações exigem revisão bíblica, terapêutica e editorial. | Preservar original e derivado; verificar referências e revisar o conteúdo antes de uso oficial. |
+| SRC-006 | Histórico extenso de conversas e decisões em DOCX | Preservada no backup controlado; inspeção estrutural registrou 474.333 bytes, 2.391 parágrafos não vazios e 18 tabelas. | **Restrita.** Não houve revisão contextual suficiente de privacidade, dados pessoais, conteúdo de terceiros ou direitos. Os números estruturais não autorizam publicação. | Não reproduzir nem publicar integralmente. Fazer revisão controlada; extrair apenas decisões necessárias, com anonimização, proveniência e validação de status. |
+| SRC-007 | PDD atualizado de 15/12/2026 | Transcrição Markdown em `04_FONTES_E_PESQUISA/01_FONTES_ORIGINAIS/PDD_Projeto_Espiritualidade_Versao_Atualizada_TRANSCRICAO.md`; 12 seções conferidas, sem omissões substantivas identificadas no escopo das PRs #5, #24, #28, #32 e #34. | Reorganização de formatação não equivale a identidade de layout. A vigência normativa atual depende da governança e de decisões posteriores. | Preservar transcrição e status histórico; confirmar formalmente a versão normativa vigente antes de tratá-la como PDD consolidado atual. |
+| SRC-008 | Discussão histórica sobre a imagem do esconderijo | TXT original e cópia reconciliada em `04_FONTES_E_PESQUISA/02_FONTES_ORIGINAIS/SRC-008__Reavaliar_o_esconderijo.txt`; frase introdutória restaurada. | Reconciliação pontual, não certificação integral caractere a caractere; discussão não aprova isoladamente uma redação bíblica. | Preservar como evidência do princípio editorial; avaliar propostas à luz do texto-fonte e do PDD vigente. |
+| SRC-009 | Discussão sobre compreensão e linguagem acessível | TXT preservado; equivalência integral indicada como confirmada, exceto LF final adicional no GitHub (PR #31). | Proposta histórica não é texto bíblico aprovado. | Preservar como histórico e relacionar a decisões editoriais posteriores quando aplicável. |
+| SRC-010 | Discussão sobre familiaridade bíblica e acessibilidade | TXT preservado; equivalência integral indicada como confirmada, exceto LF final adicional no GitHub (PR #31). | Proposta histórica não é regra vigente por si só. | Preservar como histórico e avaliar qualquer regra derivada à luz dos documentos controlados. |
+
+## 5. Lacunas consolidadas e próximos trabalhos
+
+1. **Comparação efetiva da fonte-mãe:** obter acesso controlado ao arquivo integral de 300.526 bytes e comparar cada unidade lógica com os destinos atuais, registrando critérios, diferenças e resultados. Até lá, não declarar migração integral.
+2. **SRC-001 e Salmo 91:** cotejar a cobertura da fonte e executar revisão bíblico-teológica/editorial verso a verso.
+3. **Salmo 23:** reconciliar redação histórica, fontes e evidências de aprovação; auditar verso a verso antes de atualizar os estudos.
+4. **Documentos normativos:** confirmar formalmente vigência e aprovação do PDD consolidado e do Documento Mestre 2.0; extrair, formalizar e confirmar o Manual de Publicação. Não inferir aprovação a partir de migração, registro histórico ou merge.
+5. **SRC-006:** manter restrita até revisão contextual de privacidade, dados pessoais, conteúdo de terceiros e direitos. Esta matriz não reproduz seu conteúdo.
+6. **Implementação técnica:** a semântica conceitual de identidade/versionamento foi resolvida pela Issue #36 e PR #37; implementação, tecnologia, validação de requisitos e migração de registros são trabalhos separados.
+7. **Referências e rastreabilidade:** verificar destinos das referências históricas pendentes e manter fontes específicas vinculadas a cada conteúdo.
+
+## 6. Decisões posteriores que afetam a leitura histórica
+
+- **Issue #36 / PR #37:** formalizaram `content_id` permanente, `version` independente, `status` por versão, `legacy_id` e `study_model` separado de `content_type`. A decisão conceitual está resolvida; não significa banco técnico implementado.
+- **PR #38:** atualizou o status documental e o Plano Mestre após a PR #37. Não aprovou PDD, Documento Mestre 2.0, Manual de Publicação ou conteúdos bíblicos.
+- Decisões posteriores não reescrevem retroativamente as fontes históricas; atualizam a governança e a interpretação do estado atual.
+
+## 7. Limites e salvaguardas
+
+- Esta matriz consolida relatórios anteriores; não substitui os arquivos-fonte nem os documentos controlados.
+- O hash e o tamanho identificam a fonte no backup, mas não provam que os arquivos derivados no GitHub sejam idênticos.
+- Não se declara que todos os 300.526 bytes foram comparados ou transpostos.
+- SRC-006 permanece restrita e não é reproduzida nesta matriz.
+- Nenhuma migração, auditoria documental, PR ou merge equivale a aprovação teológica, editorial, clínica ou científica.
+- Diferenças entre fonte histórica e decisões posteriores devem permanecer rastreáveis; não fazer harmonização silenciosa.
+
+## 8. Relatórios de referência
+
+- `AUDITORIA_COMPARATIVA_SECOES_RESTANTES_BANCO_MESTRE.md` — seções 1–5 e 11–16.
+- `AUDITORIA_COMPARATIVA_MODELO_DADOS_BANCO_MESTRE.md` — seções 6–10.
+- `AUDITORIA_COBERTURA_ANEXOS_SRC_002_A_010.md` — localização e status SRC-002 a SRC-010.
+- `FECHAMENTO_AUDITORIA_DOCUMENTAL_SRC_001_A_010.md` — estado documental SRC-001 a SRC-010.
+- `AUDITORIA_BANCO_MESTRE_COMPLETO_BACKUP_V1.md` — identificação e natureza heterogênea da fonte.
+- `PLANO_DE_DECOMPOSICAO_BANCO_MESTRE_COMPLETO.md` — plano operacional de migração.

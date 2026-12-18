@@ -135,3 +135,12 @@ Esta auditoria não aprova o PDD, o Documento Mestre, o Manual de Publicação, 
 ## 7. Atualização de estado após a PR #37
 
 A pendência conceitual registrada nesta auditoria foi resolvida pela decisão da Issue #36 e sua implementação documental na PR #37, mesclada em 18/12/2026. Este adendo atualiza a leitura das seções 4 e 8 sem reescrever a fonte histórica nem alterar retroativamente o resultado observado na data da auditoria. Permanecem pendentes a implementação técnica, a migração controlada de identificadores quando aplicável e a validação dos requisitos de consumo.
+## 8. Atualização de consistência após PRs #37 e #38
+
+Este relatório cobre as seções 1–5 e 11–16. A referência do adendo anterior às “seções 4 e 8” era imprecisa: a seção 8 (identificadores) é tratada no relatório comparativo do modelo de dados, que cobre as seções 6–10. Neste relatório, a atualização relevante é a leitura da seção 4 e das pendências da seção 16.
+
+A decisão conceitual de identidade e versionamento foi formalizada na PR #37. Portanto, a linha da seção 16 que registrava a definição do esquema/identificadores como pendente deve ser entendida como fotografia histórica, não como pendência atual de decisão. Permanecem pendentes a implementação técnica, a validação dos requisitos de consumo e a migração controlada de registros quando aplicável.
+
+A PR #38 atualizou o Plano Mestre e o quadro de status dos documentos; não aprovou o PDD consolidado, o Documento Mestre 2.0, o Manual de Publicação ou os conteúdos dos Salmos.
+
+A matriz `MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md` consolida a situação atual das seções 1–16 e das fontes SRC-001 a SRC-010. A auditoria continua sendo documental: não certifica comparação/transposição integral dos 300.526 bytes da fonte-mãe.
