@@ -1,0 +1,304 @@
+Entendi. O que vamos produzir não será apenas um estudo bíblico com perguntas e tópicos. Será uma **palestra expositiva, com linguagem de pregação**, preparada para ser apresentada em voz alta por alguém que tenha domínio do material ou por outro acolhido que precise assumir a condução.
+
+Isso exige uma diferença importante entre os dois materiais:
+
+- **Bíblia HNK:** fica nas mãos de cada ouvinte. É o texto de leitura pessoal, para acompanhar a passagem, localizar os versículos e levar a mensagem consigo.
+- **Estudo do palestrante:** será um roteiro completo de pregação, com introdução, explicação dos versículos, transições, exemplos ligados à recuperação, aplicações e conclusão. Não dependerá de o apresentador improvisar ou conhecer previamente o assunto.
+
+Vou respeitar também o limite de **até 20 minutos para a mensagem**, dentro da reunião de 50 minutos. O texto terá voz de pregador, mas será escrito com palavras acessíveis, para que outro acolhido consiga estudá-lo e transmiti-lo com segurança.
+
+# Estudo 01 — Salmo 91
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="xl" color="default">O ESCONDERIJO: ONDE ENCONTRAR SEGURANÇA QUANDO A VIDA NOS AMEAÇA?</title>
+  <row wrap="wrap" gap={2}>
+    <badge color="success">Primeiro estudo HNK</badge>
+    <badge>Pregação expositiva</badge>
+    <badge>Até 20 minutos</badge>
+  </row>
+  **Passagem:** Salmo 91:1–16
+
+  **Mensagem central:** A verdadeira segurança começa quando fazemos de Deus nosso lugar de confiança e aprendemos a caminhar com Ele, sem negar os perigos da vida nem enfrentar as dificuldades sozinhos.
+
+  **Objetivo:** Levar os ouvintes a compreender que a confiança em Deus não significa ausência de problemas, mas uma relação de fé que fortalece a caminhada, inclusive durante a recuperação.
+</box>
+
+## 1. Orientação para quem vai apresentar
+
+O palestrante deve pedir que todos abram a Bíblia HNK no Salmo 91. Os ouvintes acompanharão a leitura na própria Bíblia. O apresentador utilizará o texto abaixo como roteiro de pregação e explicação.
+
+**Distribuição sugerida do tempo:**
+
+| Parte | Tempo |
+|---|---:|
+| Introdução | 2 min |
+| Exposição do Salmo | 7 min |
+| Relação com a recuperação | 5 min |
+| Aplicação à vida | 4 min |
+| Conclusão e oração | 2 min |
+
+## 2. Manuscrito da palestra — texto para ser apresentado
+
+<WritingBlock id="73184" variant="document"># O ESCONDERIJO: ONDE ENCONTRAR SEGURANÇA QUANDO A VIDA NOS AMEAÇA?
+
+**Texto bíblico: Salmo 91:1–16**
+
+## INTRODUÇÃO — TODOS PRECISAMOS DE UM LUGAR SEGURO
+
+Hoje vamos conversar sobre uma necessidade que todos nós temos: encontrar segurança.
+
+Todos nós, em algum momento da vida, procuramos um lugar onde pudéssemos descansar, fugir dos problemas e encontrar proteção.
+
+Quando uma pessoa enfrenta dificuldades, sofrimentos, perdas ou medos, ela procura alguma coisa que lhe dê alívio. O problema é que nem tudo aquilo que oferece alívio realmente oferece segurança.
+
+Na dependência química, muitos de nós conhecemos essa diferença.
+
+Em algum momento, a substância pode ter parecido uma saída. Talvez tenha oferecido a sensação de esquecer os problemas, diminuir a ansiedade, fugir da tristeza ou suportar uma realidade difícil.
+
+Mas aquele alívio era passageiro. Aquilo que parecia um esconderijo acabou se tornando uma prisão.
+
+É nesse contexto que vamos compreender o Salmo 91.
+
+Este salmo apresenta uma imagem muito bonita: o esconderijo do Altíssimo. Ele nos ensina sobre confiança, proteção e descanso na presença de Deus.
+
+Mas precisamos compreender corretamente sua mensagem. O salmo não está dizendo que uma pessoa que tem fé nunca enfrentará dificuldades. Ele está nos ensinando que Deus é digno de nossa confiança mesmo quando enfrentamos situações difíceis.
+
+Vamos acompanhar essa mensagem.
+
+## 1. HABITAR NO ESCONDERIJO DO ALTÍSSIMO — VERSÍCULOS 1 E 2
+
+Vamos olhar para os dois primeiros versículos.
+
+O salmo começa falando daquele que habita no esconderijo do Altíssimo e encontra descanso debaixo da sombra do Todo-Poderoso.
+
+Observe uma palavra importante: **habita**.
+
+Habitar não significa fazer uma visita rápida. Significa permanecer, fazer daquele lugar sua morada.
+
+O texto não está falando de alguém que procura Deus somente quando aparece um problema. Está apresentando uma vida de confiança e relacionamento com Deus.
+
+E o que significa esconderijo?
+
+É uma imagem de abrigo, um lugar onde encontramos proteção. O salmista está dizendo que Deus é o lugar seguro daquele que confia Nele.
+
+No segundo versículo, o salmista declara que o Senhor é seu abrigo, sua fortaleza e seu Deus, em quem deposita sua confiança.
+
+Perceba que ele não fala apenas sobre conhecer Deus. Ele declara sua confiança pessoal.
+
+Existe uma diferença entre saber que Deus pode ajudar e aprender a confiar Nele.
+
+Na recuperação, também precisamos compreender essa diferença.
+
+Não basta conhecer palavras sobre mudança. Precisamos começar a construir uma maneira diferente de viver.
+
+A recuperação exige continuidade. Exige honestidade, disposição para receber ajuda, responsabilidade pelas escolhas e compromisso com o tratamento.
+
+Nos princípios de Narcóticos Anônimos, encontramos a importância de reconhecer que não precisamos enfrentar a dependência isoladamente e de buscar ajuda para construir uma nova maneira de viver.
+
+Assim como o salmista fala de habitar no esconderijo, podemos refletir sobre a importância de permanecer em um caminho de recuperação.
+
+Não podemos procurar ajuda somente quando estamos prestes a perder o controle. Precisamos aprender a valorizar a ajuda também nos dias comuns.
+
+**A primeira mensagem deste salmo é esta: Deus não deve ser apenas nossa procura nos momentos de desespero; Ele deve ser o fundamento da nossa caminhada.**
+
+## 2. AS ARMADILHAS E OS PERIGOS — VERSÍCULOS 3 A 8
+
+Agora vamos acompanhar os versículos 3 a 8.
+
+O salmista fala sobre armadilhas escondidas, doenças, perigos da noite, flechas durante o dia e situações de grande ameaça.
+
+Ele utiliza imagens fortes para mostrar que existem perigos que conseguimos enxergar e outros que aparecem escondidos.
+
+Na recuperação, isso nos faz pensar nos gatilhos.
+
+Nem sempre o risco de uma recaída aparece de maneira evidente.
+
+Às vezes, começa com uma lembrança. Outras vezes, com uma frustração, uma discussão, uma sensação de rejeição, uma tristeza ou uma situação que desperta vontade de usar.
+
+Também pode começar com pensamentos que parecem inofensivos:
+
+"Eu já estou bem."
+
+"Agora consigo controlar."
+
+"Uma vez não vai fazer diferença."
+
+"Não preciso mais de ajuda."
+
+Esses pensamentos precisam ser reconhecidos com seriedade.
+
+A neurociência nos ajuda a compreender que a dependência envolve processos de aprendizagem, memória, recompensa e motivação. Determinadas situações podem despertar desejos intensos e respostas automáticas associadas ao uso.
+
+Isso não significa que a pessoa esteja condenada a repetir o passado. Significa que precisa aprender a reconhecer seus sinais de risco e utilizar estratégias de recuperação.
+
+Por isso, pedir ajuda antes de uma situação se agravar é uma atitude de responsabilidade, não de fraqueza.
+
+O salmo também fala sobre a fidelidade de Deus como escudo e proteção.
+
+O escudo é uma imagem de defesa. Ele nos lembra que não precisamos caminhar sem proteção espiritual.
+
+Mas precisamos tomar cuidado com uma interpretação equivocada.
+
+Quando o salmo fala de perigos e de proteção, não devemos concluir que uma pessoa de fé nunca ficará doente, nunca sofrerá ou nunca enfrentará uma crise.
+
+A Bíblia não deve ser utilizada para culpar alguém que esteja passando por sofrimento.
+
+A mensagem é de confiança em Deus, e não de uma promessa de que todos os problemas serão impedidos.
+
+**Na recuperação, reconhecer o perigo faz parte de permanecer no caminho. Não precisamos fingir que somos fortes o tempo todo. Precisamos ter coragem para reconhecer quando precisamos de ajuda.**
+
+## 3. DEUS É NOSSO ABRIGO, MAS NÃO DEVEMOS CAMINHAR SOZINHOS — VERSÍCULOS 9 A 13
+
+Nos versículos 9 a 13, o salmo continua apresentando imagens de proteção.
+
+Ele fala sobre fazer do Senhor nosso abrigo, sobre os anjos que cuidam dos caminhos e sobre enfrentar imagens de animais perigosos.
+
+São figuras poéticas que comunicam a confiança do salmista no cuidado de Deus.
+
+Existe algo importante aqui: o texto fala de caminhos.
+
+A vida é uma caminhada. E a recuperação também.
+
+Ninguém muda toda a sua história de uma só vez. A transformação acontece por meio de decisões, atitudes e compromissos que precisam ser renovados.
+
+Na dependência química, é importante compreender que não basta desejar uma vida diferente. Precisamos construir condições para vivê-la.
+
+Isso envolve participar do tratamento, respeitar as orientações da equipe, reconhecer situações de risco, procurar apoio e desenvolver novas formas de lidar com as dificuldades.
+
+Na psicologia, podemos compreender que nossas emoções e nossos pensamentos influenciam nossas decisões.
+
+Quando uma pessoa está muito angustiada, com raiva ou sob pressão, pode ter mais dificuldade para avaliar as consequências de suas escolhas.
+
+Por isso, aprender a identificar emoções, reconhecer gatilhos e pedir ajuda antes de agir impulsivamente faz parte do processo de recuperação.
+
+E aqui encontramos uma conexão importante com a caminhada de Narcóticos Anônimos: a recuperação não precisa ser vivida no isolamento. A ajuda mútua, a honestidade e a disposição para seguir princípios de recuperação podem fortalecer o caminho.
+
+Deus é nosso abrigo espiritual. E também precisamos reconhecer as pessoas e os recursos de cuidado que podem nos ajudar durante a caminhada.
+
+Não existe contradição entre confiar em Deus e aceitar ajuda profissional.
+
+A oração não substitui o tratamento. A fé não elimina a necessidade de responsabilidade. E reconhecer nossas dificuldades não significa abandonar a esperança.
+
+**Quem encontra abrigo em Deus não precisa fingir que consegue enfrentar tudo sozinho.**
+
+## 4. A RESPOSTA DE DEUS — VERSÍCULOS 14 A 16
+
+Agora chegamos à parte final do salmo.
+
+Nos versículos 14 a 16, o texto apresenta a resposta do próprio Senhor.
+
+Deus fala sobre aquele que se apega a Ele com amor, conhece Seu nome e O chama nos momentos difíceis.
+
+E existe uma expressão muito importante nessa parte: Deus diz que estará com essa pessoa nos momentos difíceis.
+
+Observe que o texto não diz que ela nunca passará por momentos difíceis.
+
+Ele afirma que Deus estará presente nesses momentos.
+
+Essa compreensão é muito importante para nossa vida.
+
+Às vezes, pensamos que ter fé significa nunca sentir medo, nunca ficar triste ou nunca enfrentar uma luta interior.
+
+Mas sentir dificuldades não significa que perdemos nossa fé.
+
+Uma pessoa pode confiar em Deus e ainda precisar de tratamento. Pode orar e ainda precisar conversar com a equipe. Pode desejar mudar e ainda precisar de apoio para enfrentar seus pensamentos e comportamentos.
+
+A presença de Deus não deve ser usada para negar nossa realidade. Ela deve fortalecer nossa caminhada diante dela.
+
+Na recuperação, também precisamos aprender a pedir ajuda quando os momentos difíceis chegam.
+
+Não precisamos esperar uma crise para conversar. Não precisamos esconder uma vontade de usar. Não precisamos fingir que está tudo bem quando não está.
+
+A honestidade pode abrir caminho para o cuidado.
+
+O salmo termina falando de vida longa e salvação. É uma mensagem de esperança e confiança na ação de Deus.
+
+Mas não devemos transformar essas palavras em uma garantia de que nunca enfrentaremos sofrimento ou de que nossa recuperação estará livre de dificuldades.
+
+A esperança bíblica não é uma promessa de uma vida sem lutas. É um convite para confiar em Deus e continuar caminhando.
+
+## CONCLUSÃO — QUAL É O SEU ESCONDERIJO?
+
+Hoje aprendemos que o Salmo 91 apresenta Deus como nosso esconderijo, nosso abrigo e nossa fortaleza.
+
+Também aprendemos que existem perigos visíveis e escondidos, que precisamos reconhecer nossas fragilidades e que não devemos enfrentar as dificuldades isoladamente.
+
+Na dependência química, precisamos abandonar os falsos esconderijos.
+
+A substância pode ter parecido um abrigo, mas não era um lugar seguro.
+
+A recuperação nos chama a construir uma nova maneira de viver, com honestidade, responsabilidade, apoio, tratamento e fé.
+
+Por isso, quero deixar uma pergunta para nossa reflexão:
+
+**Quando a vida fica difícil, onde você procura abrigo?**
+
+Não é necessário responder em voz alta. Mas cada um pode pensar sobre essa pergunta.
+
+Que possamos aprender a fazer de Deus nosso lugar de confiança e, ao mesmo tempo, ter humildade para aceitar a ajuda necessária durante nossa caminhada.
+
+Que a nossa fé não seja apenas uma palavra que pronunciamos, mas uma confiança que se transforma em atitudes.
+
+Porque encontrar abrigo em Deus não significa fugir da vida. Significa aprender a enfrentá-la com fé, responsabilidade e esperança.
+
+**Amém.**
+
+## ORAÇÃO FINAL
+
+Senhor nosso Deus,
+
+Obrigado porque a Tua Palavra nos ensina que podemos encontrar em Ti abrigo, proteção e descanso.
+
+Ajuda-nos a abandonar os caminhos que nos fazem mal e a reconhecer os perigos que podem nos afastar da recuperação.
+
+Dá-nos coragem para sermos honestos, humildade para pedir ajuda e força para continuar caminhando.
+
+Cuida de cada pessoa que enfrenta momentos difíceis. Fortalece aqueles que estão lutando contra a dependência e ajuda-nos a valorizar o tratamento, o apoio e as oportunidades de mudança.
+
+Que a nossa confiança em Ti se transforme em atitudes verdadeiras todos os dias.
+
+Em nome de Jesus. Amém.</WritingBlock>
+
+## 3. Apoio ao palestrante — o que precisa ficar claro
+
+Este quadro é para preparar quem vai apresentar. Não precisa ser lido integralmente durante a palestra.
+
+| Base | Ensinamento principal |
+|---|---|
+| Bíblia HNK | Deus é apresentado como esconderijo, abrigo, fortaleza e presença nos momentos difíceis. |
+| Narcóticos Anônimos | A recuperação envolve honestidade, ajuda, responsabilidade e uma nova maneira de viver. |
+| Psicologia | Reconhecer emoções e pensamentos ajuda a compreender escolhas e comportamentos. |
+| Neurociência | Gatilhos, memória, recompensa e fissura podem influenciar o comportamento; reconhecer esses processos ajuda na prevenção de recaídas. |
+| Terapia da dependência | Identificar riscos, pedir ajuda e seguir o plano de cuidado são atitudes importantes. |
+
+**Três ideias que o palestrante não pode deixar de transmitir:**
+
+1. O esconderijo representa confiança e permanência em Deus, não uma visita ocasional quando tudo dá errado.
+2. A proteção divina no salmo não deve ser ensinada como garantia de que o cristão nunca ficará doente, sofrerá ou enfrentará dificuldades.
+3. Na recuperação, confiar em Deus é compatível com aceitar tratamento, apoio profissional e ajuda de outras pessoas.
+
+## 4. Perguntas para reflexão — caso haja tempo
+
+- Qual foi o falso esconderijo que já pareceu oferecer segurança, mas acabou trazendo sofrimento?
+- Quais situações podem funcionar como armadilhas ou gatilhos durante a recuperação?
+- O que significa, na prática, não enfrentar as dificuldades sozinho?
+- Que atitude concreta podemos tomar para permanecer no caminho da recuperação?
+
+Não é necessário que todos respondam. Ninguém deve ser pressionado a revelar experiências pessoais.
+
+---
+
+## 5. Minha avaliação editorial
+
+O formato acima já estabelece uma direção diferente dos estudos bíblicos convencionais: o apresentador recebe um texto que pode efetivamente pregar, enquanto os ouvintes acompanham a Bíblia HNK. A explicação terapêutica entra dentro da mensagem, sem tomar o lugar da exposição bíblica.
+
+O Documento Mestre estabelece justamente essa separação entre o texto bíblico, a recuperação e a compreensão terapêutica, além de exigir aplicações responsáveis e linguagem acessível.
+
+**Uma decisão editorial importante para os próximos estudos:** manter dois níveis de material:
+
+- **Material do ouvinte:** Bíblia HNK, para leitura e acompanhamento pessoal.
+- **Material do palestrante:** manuscrito expositivo completo, com explicações, transições, aplicações e orientações de apresentação.
+
+Assim, o estudo não depende de um palestrante específico. Outro acolhido poderá preparar-se lendo o manuscrito e transmitir a mensagem com começo, desenvolvimento e conclusão.
+
+Minha sugestão é que este seja o nosso modelo-base para o Salmo 91 e para as próximas palestras HNK.
