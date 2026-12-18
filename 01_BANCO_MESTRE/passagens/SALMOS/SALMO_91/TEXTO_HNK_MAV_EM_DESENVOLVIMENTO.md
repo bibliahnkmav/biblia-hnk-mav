@@ -32,7 +32,7 @@ Você não terá medo da peste que avança na escuridão, nem da destruição qu
 
 ## Controle editorial
 
-- Os versículos 1, 2, 3, 4 e 5 foram aprovados individualmente.
+- Os versículos 1, 2, 3, 4, 5 e 6 foram aprovados individualmente.
 - Os versículos 7 a 16 permanecem pendentes de análise e aprovação.
 - Esta versão em desenvolvimento não substitui nem altera a fonte histórica.
 - A redação deverá ser avaliada no contexto integral do salmo antes da consolidação final.
