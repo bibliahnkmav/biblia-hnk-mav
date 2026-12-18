@@ -19,11 +19,12 @@ A fonte lógica central deve manter vínculos com as fontes de origem. Conteúdo
 3. Preservar imagens e expressões bíblicas relevantes; não trocar uma imagem por interpretação simplificada que perca seus elementos.
 4. Manter familiaridade com a linguagem das Escrituras e, ao mesmo tempo, garantir compreensão imediata.
 5. Atualizar construções antigas com responsabilidade, sem descaracterizar a identidade bíblica.
-6. Explicar palavras e imagens quando necessário, sem acrescentar explicações desnecessárias.
-7. A versão simplificada, quando existir, deve ser extensão explicativa da versão fiel/profunda, nunca substituta que altere ou empobreça seu sentido.
-8. O estudo complementa o texto bíblico; não redefine seu significado por conveniência terapêutica, psicológica ou devocional.
-9. Evitar duplicação: cada nível de conteúdo acrescenta algo novo.
-10. A mesma versão aprovada alimenta impressão e aplicativo; a apresentação pode variar, mas o conteúdo aprovado não.
+6. **Linguagem cotidiana:** priorizar construções naturais do português brasileiro contemporâneo, efetivamente usadas no dia a dia. Evitar formas arcaicas ou excessivamente formais (por exemplo, “Tu és”) quando houver alternativa atual fiel ao texto original. A reverência deve decorrer do conteúdo e do contexto, não da manutenção artificial de formas antigas.
+7. Explicar palavras e imagens quando necessário, sem acrescentar explicações desnecessárias.
+8. A versão simplificada, quando existir, deve ser extensão explicativa da versão fiel/profunda, nunca substituta que altere ou empobreça seu sentido.
+9. O estudo complementa o texto bíblico; não redefine seu significado por conveniência terapêutica, psicológica ou devocional.
+10. Evitar duplicação: cada nível de conteúdo acrescenta algo novo.
+11. A mesma versão aprovada alimenta impressão e aplicativo; a apresentação pode variar, mas o conteúdo aprovado não.
 
 ## 3. Hierarquia metodológica
 
