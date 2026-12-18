@@ -23,9 +23,10 @@ Revisar especialmente os versículos 3, 7 e 10, conforme apontado no histórico,
 - **Salmo 91:4 — aprovado:** “Ele cobrirá você com Suas penas, e debaixo de Suas asas você encontrará abrigo. Sua fidelidade será seu escudo e sua proteção.” A redação preserva as imagens da ave que abriga e protege, bem como a fidelidade divina apresentada como escudo e defesa.
 - **Salmo 91:5 — aprovado:** “Você não terá medo do terror que vem durante a noite, nem da flecha que voa durante o dia.” A redação preserva o contraste entre o terror noturno e a flecha diurna, mantendo a força de “terror” e a imagem concreta da flecha que voa.
 - **Salmo 91:6 — aprovado:** “Você não terá medo da peste que avança na escuridão, nem da destruição que devasta ao meio-dia.” A redação preserva a distinção entre a peste associada à escuridão e a força devastadora que assola ao meio-dia, mantendo as imagens e a referência temporal do hebraico.
+- **Salmo 91:7 — aprovado:** “Mil cairão ao seu lado, e dez mil à sua direita, mas você permanecerá fora do alcance.” A redação mantém a imagem dos milhares que caem ao redor e expressa, em português natural, a ideia de que a ameaça não alcançará a pessoa. “Fora do alcance” é uma formulação interpretativa de apoio à compreensão, não uma tradução palavra por palavra da expressão hebraica.
 - **Regra de linguagem aprovada:** priorizar português brasileiro cotidiano e natural; evitar formas arcaicas ou excessivamente formais, como “Tu és”, quando houver construção atual fiel ao original.
 - **Convenção de grafia aprovada:** pronomes pessoais referentes a Deus devem ser escritos com inicial maiúscula (por exemplo, Ele, Dele, Nele, Seu e Sua), respeitando a construção gramatical.
-- As aprovações são específicas aos versículos 1, 2, 3, 4, 5 e 6. Não aprovam o Salmo 91 integral, os estudos TE/TD/FE nem a publicação final.
+- As aprovações são específicas aos versículos 1, 2, 3, 4, 5, 6 e 7. Não aprovam o Salmo 91 integral, os estudos TE/TD/FE nem a publicação final.
 
 ## Organização futura no Banco Mestre
 - Texto bíblico HNK-MAV: a confirmar por versículo.
