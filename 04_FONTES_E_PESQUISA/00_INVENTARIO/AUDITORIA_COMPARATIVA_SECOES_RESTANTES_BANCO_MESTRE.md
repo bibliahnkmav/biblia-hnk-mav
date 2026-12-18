@@ -46,9 +46,9 @@ O hash identifica a fonte no backup, não este relatório. A comparação foi fe
 
 **Cobertura encontrada:** princípios consolidados e Plano Mestre documentam tipos de conteúdo (TB, NE, CB, ATE, EA, MP, GUIA e REF) e níveis de publicação.
 
-**Ponto a formalizar:** a arquitetura editorial dos conteúdos não deve ser confundida com o esquema técnico de armazenamento. A decisão sobre IDs e versionamento permanece dependente de deliberação específica, registrada na auditoria comparativa anterior.
+**Atualização posterior:** a distinção entre arquitetura editorial e esquema de armazenamento foi mantida. A decisão da Issue #36 foi implementada na PR #37, mesclada em 18/12/2026: identidade permanente (`content_id`), versão editorial independente (`version`), status por versão, preservação de `legacy_id` e separação entre `content_type` e `study_model`.
 
-**Conclusão:** cobertura conceitual encontrada; formalização técnica ainda pendente.
+**Conclusão atualizada:** a pendência conceitual sobre identidade e versionamento foi resolvida documentalmente. A implementação de banco técnico e a validação dos requisitos de consumo permanecem fora do escopo dessa decisão.
 
 ### Seção 5 — Documentos normativos e status de controle
 
@@ -130,3 +130,8 @@ A lista da fonte é uma fotografia de 18/12/2026 e não deve ser copiada como li
 ## 5. Limite de aprovação
 
 Esta auditoria não aprova o PDD, o Documento Mestre, o Manual de Publicação, o esquema técnico, os textos bíblicos ou os estudos. Ela apenas compara o registro histórico com o estado documental encontrado no repositório e aponta cobertura, divergências e pendências.
+
+
+## 7. Atualização de estado após a PR #37
+
+A pendência conceitual registrada nesta auditoria foi resolvida pela decisão da Issue #36 e sua implementação documental na PR #37, mesclada em 18/12/2026. Este adendo atualiza a leitura das seções 4 e 8 sem reescrever a fonte histórica nem alterar retroativamente o resultado observado na data da auditoria. Permanecem pendentes a implementação técnica, a migração controlada de identificadores quando aplicável e a validação dos requisitos de consumo.
