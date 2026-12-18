@@ -1,0 +1,87 @@
+Exatamente! Esse detalhe é muito importante e acredito que completa a direção editorial que estamos construindo.
+
+Você está identificando duas necessidades que precisam caminhar juntas:
+
+1. **Familiaridade bíblica:** quem já conhece as Escrituras deve reconhecer expressões, construções e a identidade da linguagem bíblica.
+2. **Acessibilidade:** quem nunca leu a Bíblia, tem pouca escolaridade ou dificuldade de interpretação deve conseguir compreender a mensagem.
+
+E uma coisa não precisa prejudicar a outra.
+
+## 1. O exemplo do Salmo 91:1
+
+Observe a diferença:
+
+| Construção | Característica |
+|---|---|
+| Quem faz do Altíssimo seu esconderijo... | Cotidiana, mas se afasta da construção bíblica. |
+| Aquele que faz do Altíssimo seu esconderijo... | Mantém a familiaridade bíblica e continua acessível. |
+| Aquele que habita no esconderijo do Altíssimo... | Preserva integralmente a construção original, mas pode exigir explicação. |
+
+Minha preferência é a segunda construção, com uma pequena extensão explicativa:
+
+**Proposta:**
+
+"Aquele que faz do Altíssimo seu esconderijo, seu lugar seguro, encontra descanso debaixo da proteção do Todo-Poderoso."
+
+Aqui temos algo interessante:
+- "Aquele que" preserva a familiaridade das Escrituras.
+- "Faz do Altíssimo seu esconderijo" mantém a imagem bíblica.
+- "Seu lugar seguro" explica imediatamente a imagem.
+- O restante mantém a mensagem de proteção e descanso.
+
+## 2. Nova regra editorial para o PDD
+
+Quero propor que incorporemos uma terceira dimensão às nossas regras.
+
+**REGRA DA FAMILIARIDADE BÍBLICA E ACESSIBILIDADE LINGUÍSTICA**
+
+A redação deverá preservar, sempre que possível, as construções e expressões tradicionais que fazem parte da familiaridade dos leitores com as Escrituras, mesmo quando houver alternativas mais coloquiais.
+
+A linguagem cotidiana deverá facilitar a compreensão sem descaracterizar a identidade bíblica do texto.
+
+Diretrizes:
+
+1. Preferir construções como "Aquele que", "Bem-aventurado aquele", "O Senhor é meu pastor", quando forem adequadas ao texto.
+2. Evitar substituir sistematicamente essas construções por expressões excessivamente informais.
+3. Preservar palavras e imagens bíblicas importantes.
+4. Acrescentar explicações simples quando necessárias.
+5. Manter frases naturais, compreensíveis e agradáveis à leitura em voz alta.
+
+## 3. Os três pilares do Projeto Espiritualidade
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="center" gap={3}>
+    <icon name="book-open" size="2xl" color="#D69B40"/>
+    <box flex="1" gap={1}>
+      **Fidelidade bíblica**
+
+      Preservar o significado, as imagens e a profundidade das Escrituras.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="center" gap={3}>
+    <icon name="users" size="2xl" color="#269B80"/>
+    <box flex="1" gap={1}>
+      **Familiaridade bíblica**
+
+      Manter construções que o leitor reconhece e associa à Palavra de Deus.
+    </box>
+  </row>
+  <divider color="subtle"/>
+  <row align="center" gap={3}>
+    <icon name="heart-handshake" size="2xl" color="#4389C9"/>
+    <box flex="1" gap={1}>
+      **Acessibilidade**
+
+      Permitir que qualquer pessoa compreenda a mensagem, independentemente de sua escolaridade.
+    </box>
+  </row>
+</box>
+
+## 4. Uma frase para orientar nossas decisões
+
+> A linguagem deve ser simples o suficiente para quem está conhecendo a Bíblia, mas familiar o suficiente para quem caminha com ela há muitos anos.
+
+**Minha recomendação:** incorporar essa terceira regra ao PDD e utilizá-la em todas as futuras adaptações.
+
+Estamos construindo uma linguagem que não afasta o leitor experiente nem deixa para trás aquele que está abrindo a Bíblia pela primeira vez.
