@@ -95,3 +95,8 @@ Este arquivo é um mapa de trabalho derivado da estrutura da fonte. Não contém
 ## 8. Atualização após PR #37
 
 A decisão da Issue #36 foi implementada e mesclada na PR #37 em 18/12/2026. Portanto, a formalização conceitual de `content_id`, `version`, `status`, `legacy_id` e `study_model` não deve mais constar como pendência de decisão. A implementação técnica do banco, a migração integral da fonte e a validação dos registros individuais continuam pendentes e devem ser avaliadas separadamente.
+## 9. Referência à matriz consolidada de cobertura
+
+A matriz `MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md` reúne a situação das seções 1–16 e dos anexos SRC-001 a SRC-010, com distinção entre representação, conferência, reconciliação, pendência e restrição.
+
+A decisão conceitual sobre identidade/versionamento foi resolvida pela Issue #36 e PR #37; não deve ser tratada como pendência de decisão. A implementação técnica e a comparação/transposição integral da fonte permanecem pendentes. A matriz não substitui este plano nem a fonte histórica.
