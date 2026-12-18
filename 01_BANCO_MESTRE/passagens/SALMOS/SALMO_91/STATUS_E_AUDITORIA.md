@@ -2,7 +2,7 @@
 
 **Fonte principal preservada:** `02_FONTES_ORIGINAIS/SRC-001__BIBLIA HNK MAV - ESTUDO - Salmo 91.docx`.
 
-**Status editorial geral:** material-base existente; revisão e auditoria versículo por versículo pendentes antes de publicação definitiva. Não marcar o texto integral como aprovado sem conferência do registro de aprovação de cada versículo.
+**Status editorial geral:** os versículos 1 a 16 receberam aprovação editorial individual. O texto integral foi consolidado e publicado no arquivo canônico `TEXTO_HNK_MAV_APROVADO.md`, no Banco Mestre. A consolidação registra a redação aprovada de cada versículo; não equivale à conclusão ou aprovação dos estudos TE, TD e FE.
 
 ## Aprendizados editoriais consolidados
 - Preservar as imagens de esconderijo, habitar, sombra, asas, escudo, fortaleza, armadilhas e caminhos.
@@ -43,10 +43,10 @@ Revisar especialmente os versículos 3, 7 e 10, conforme apontado no histórico,
 - **Princípio teológico — aprovado:** “A proteção de Deus não é a promessa de uma vida sem tempestades, mas a segurança de que a tempestade não terá a palavra final.” A imagem da tempestade é uma ilustração pastoral; não é tradução do versículo. A diretriz deve orientar especialmente os estudos Teológico-Espiritual e Terapêutico-Devocional, preservando a distinção entre exegese, interpretação e aplicação.
 - **Regra de linguagem aprovada:** priorizar português brasileiro cotidiano e natural; evitar formas arcaicas ou excessivamente formais, como “Tu és”, quando houver construção atual fiel ao original.
 - **Convenção de grafia aprovada:** pronomes pessoais referentes a Deus devem ser escritos com inicial maiúscula (por exemplo, Ele, Dele, Nele, Seu e Sua), respeitando a construção gramatical.
-- As aprovações são específicas aos versículos 1 a 16. Não aprovam o Salmo 91 integral, os estudos TE/TD/FE nem a publicação final.
+- As aprovações individuais dos versículos 1 a 16 fundamentam a consolidação do texto integral no arquivo canônico `TEXTO_HNK_MAV_APROVADO.md`. Essa publicação não significa que os estudos TE/TD/FE estejam concluídos ou aprovados.
 
 ## Organização futura no Banco Mestre
-- Texto bíblico HNK-MAV: a confirmar por versículo.
+- Texto bíblico HNK-MAV: consolidado em `TEXTO_HNK_MAV_APROVADO.md`, com aprovação individual registrada para os 16 versículos.
 - Comentários de rodapé: a desenvolver.
 - Estudo Teológico-Espiritual: material-base a auditar e reorganizar.
 - Estudo Terapêutico-Devocional: a desenvolver a partir da matriz validada.
