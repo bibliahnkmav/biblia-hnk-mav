@@ -15,6 +15,13 @@
 ## Auditoria obrigatória antes de publicar
 Revisar especialmente os versículos 3, 7 e 10, conforme apontado no histórico, sem enfraquecer a força do texto nem criar contradição entre texto e comentário. Verificar cada promessa à luz do contexto, gênero literário e conjunto das Escrituras.
 
+## Decisões editoriais registradas — desenvolvimento da nova versão
+
+- **Salmo 91:1 — aprovado:** “Aquele que habita no esconderijo do Altíssimo permanece debaixo da sombra do Todo-Poderoso.” A redação preserva as imagens de esconderijo e sombra e comunica permanência.
+- **Salmo 91:2 — aprovado:** “Direi ao Senhor: O Senhor é o meu Deus, meu abrigo e minha fortaleza. É nele que deposito minha confiança.” A redação usa linguagem contemporânea, preserva as imagens de abrigo e fortaleza e expressa a confiança pessoal.
+- **Regra de linguagem aprovada:** priorizar português brasileiro cotidiano e natural; evitar formas arcaicas ou excessivamente formais, como “Tu és”, quando houver construção atual fiel ao original.
+- As aprovações são específicas aos versículos 1 e 2. Não aprovam o Salmo 91 integral, os estudos TE/TD/FE nem a publicação final.
+
 ## Organização futura no Banco Mestre
 - Texto bíblico HNK-MAV: a confirmar por versículo.
 - Comentários de rodapé: a desenvolver.
