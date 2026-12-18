@@ -58,7 +58,7 @@ As três bases dialogam entre si, mas não se confundem. A integração deve par
 
 ## 6. Exemplo de integração — Salmo 91:1
 
-O exemplo do documento relaciona a imagem bíblica do esconderijo e da sombra à busca humana por segurança, à influência do estresse e da sensação de ameaça, ao desenvolvimento de respostas de enfrentamento com apoio terapêutico e à disposição de buscar ajuda e praticar princípios de recuperação. Essas relações são apresentadas como contribuições temáticas, não como afirmações do próprio versículo.
+**Síntese editorial da Tabela 6 — texto acrescentado na transcrição; não consta literalmente no DOCX:** O exemplo relaciona a imagem bíblica do esconderijo e da sombra à busca humana por segurança, à influência do estresse e da sensação de ameaça, ao desenvolvimento de respostas de enfrentamento com apoio terapêutico e à disposição de buscar ajuda e praticar princípios de recuperação. Essas relações são apresentadas como contribuições temáticas, não como afirmações do próprio versículo.
 
 ## 7. Estrutura padrão de cada estudo
 
