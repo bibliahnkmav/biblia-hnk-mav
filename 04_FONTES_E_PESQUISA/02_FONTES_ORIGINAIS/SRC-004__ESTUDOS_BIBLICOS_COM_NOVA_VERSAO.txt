@@ -1,0 +1,60 @@
+Agora entendi perfeitamente. E sua observação muda bastante a proposta do estudo. Eu havia interpretado “terapia holística” de maneira muito genérica, como práticas de relaxamento, respiração e autoajuda. Não é essa a abordagem que você deseja.
+
+O que você pretende é construir um estudo que una a espiritualidade bíblica com o conhecimento científico e terapêutico utilizado no tratamento da dependência química.
+
+**Vamos corrigir a metodologia dos nossos estudos.**
+
+## As três bases do Estudo HNK
+
+<box border radius="lg" padding={3} gap={3}>
+  **1. Bíblia HNK — Fundamento espiritual**
+
+  - Compreensão profunda do texto bíblico.
+  - Reflexão sobre fé, confiança, esperança, transformação e relacionamento com Deus.
+  - Aplicação dos ensinamentos à vida cotidiana e à recuperação.
+
+  <divider color="subtle"/>
+  **2. Narcóticos Anônimos — Fundamento da recuperação**
+
+  - Princípios dos Doze Passos.
+  - Reconhecimento da impotência diante da dependência.
+  - Rendição, honestidade, humildade e responsabilidade.
+  - Apoio mútuo, prevenção de recaídas e mudança de comportamento.
+  - Desenvolvimento de uma nova maneira de viver.
+
+  <divider color="subtle"/>
+  **3. Abordagem terapêutica multidisciplinar — Fundamentação científica**
+
+  - **Psicologia:** emoções, pensamentos, comportamentos, medos e mecanismos de defesa.
+  - **Psicanálise:** conflitos internos, história de vida, sofrimento psíquico e padrões inconscientes.
+  - **Neurociência:** funcionamento cerebral, sistema de recompensa, fissura (craving), impulsividade e dependência.
+  - **Psicopedagogia:** aprendizagem, compreensão, memória, atenção e desenvolvimento de novas habilidades.
+  - **Terapia da dependência química:** gatilhos, prevenção de recaídas, reconhecimento de padrões, responsabilidade e construção de estratégias de recuperação.
+  - **Terapias e intervenções psicológicas:** autoestima, vínculos, comportamento, regulação emocional e enfrentamento de situações difíceis.
+</box>
+
+## Como isso transforma o estudo do Salmo 91?
+
+Por exemplo, o versículo 1 fala sobre habitar no esconderijo do Altíssimo.
+
+Não vamos apenas explicar que Deus é nosso abrigo. Vamos aprofundar o significado dessa imagem e relacioná-la à recuperação:
+
+- **Bíblia:** o esconderijo representa abrigo, permanência, confiança e proteção em Deus.
+- **Psicologia:** podemos refletir sobre a necessidade humana de segurança emocional e sobre como a pessoa lida com o medo.
+- **Neurociência:** podemos explicar como o estresse e a sensação de ameaça influenciam o comportamento, a impulsividade e a vulnerabilidade aos gatilhos.
+- **Dependência química:** podemos discutir a diferença entre buscar alívio imediato por meio da substância e desenvolver formas saudáveis de enfrentar o sofrimento.
+- **NA:** podemos relacionar a confiança com a importância de não tentar enfrentar a recuperação isoladamente e de aceitar ajuda.
+
+Assim, o participante não apenas lê o Salmo: ele compreende a mensagem, reconhece aspectos da própria história e consegue relacionar o aprendizado com sua recuperação.
+
+## Uma regra fundamental para os nossos estudos
+
+Quero propor que adotemos este princípio:
+
+**A Bíblia oferece o fundamento espiritual; as ciências humanas e da saúde ajudam a compreender o ser humano; e os princípios de NA ajudam a relacionar esse conhecimento à prática da recuperação.**
+
+Não devemos apresentar interpretações bíblicas como diagnósticos científicos, nem utilizar conceitos terapêuticos para alterar o significado das Escrituras. Cada área contribui dentro de sua finalidade.
+
+Também não vamos transformar o estudo em uma aula acadêmica. A linguagem continuará acessível aos acolhidos, mas o conteúdo terá profundidade técnica e fundamentação.
+
+**Minha proposta é estabelecer esse modelo como padrão oficial dos estudos da Bíblia HNK – Ministério Amor e Verdade.** O Salmo 91 será nosso primeiro estudo desenvolvido com essa metodologia.
