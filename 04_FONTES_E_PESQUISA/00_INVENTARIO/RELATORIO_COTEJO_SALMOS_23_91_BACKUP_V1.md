@@ -9,7 +9,9 @@
 - Fonte no backup: `06_CONTEUDO_HNK_MAV/SALMOS/SALMO_23/TEXTO_HNK_MAV_APROVADO.md`.
 - Destino no repositório: `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/TEXTO_HNK_MAV_APROVADO_HISTORICO.md`.
 - O arquivo de destino está presente e mantém o mesmo tamanho registrado na origem (2.668 bytes).
-- **Limite da verificação:** o SHA-1 do blob Git não é diretamente comparável ao SHA-256 calculado sobre o arquivo original. Portanto, este relatório não declara equivalência binária com base apenas nesses identificadores. A confirmação criptográfica deve usar o conteúdo bruto do destino e calcular SHA-256 sob o mesmo procedimento aplicado à origem.
+- SHA-256 do conteúdo bruto da origem no backup: `8b8558582043b4cb982a8a5d2e9e6779e786100e882c730986885f3b2cfc2611`.
+- SHA-256 do conteúdo bruto do destino no GitHub: `8b8558582043b4cb982a8a5d2e9e6779e786100e882c730986885f3b2cfc2611`.
+- **Resultado:** igualdade binária confirmada, com 2.668 bytes em ambos os arquivos. O SHA-1 do blob Git (`feb9e6e287ad0dd9280b8d3ac54de7fa82742c23`) é um identificador distinto e não foi usado como substituto do SHA-256.
 - O nome e a nota de status preservam a qualificação histórica de aprovado; esta auditoria não amplia essa aprovação a novas versões ou estudos.
 
 ### 1.2 Estudo-base histórico
@@ -29,7 +31,7 @@ A nota `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/NOTA_DE_STATUS_DA_CONSOLIDACAO
 ### 2.1 Fonte DOCX e extração textual
 - DOCX original no backup: `02_FONTES_ORIGINAIS/SRC-001__BIBLIA HNK MAV - ESTUDO - Salmo 91.docx`.
 - Tamanho: 34.512 bytes.
-- SHA-256: `aa5a3b688bca129404742ebcad60e311fa9c2043367ee9ad9ad0de38626b3d88`.
+- SHA-256: `aa5a3b688bca129404742ebcad60e311fa9c2043367ee9ad0de38626b3d88`.
 - Extração TXT no backup: `03_HISTORICO_E_DECISOES/SRC-001__conteudo_extraido.txt`.
 - Tamanho: 13.522 bytes.
 - SHA-256: `af7bf5ea7544b5c1144048e245ce09052b94f53b20ce83486860225d206bf0cd`.
@@ -53,7 +55,7 @@ O material histórico tem enquadramento voltado à recuperação. Suas conexões
 ## 3. Conclusões consolidadas
 
 1. O backup V1.0 contém as fontes históricas identificadas para os dois salmos.
-2. O texto histórico do Salmo 23 e seu estudo-base estão presentes no repositório, mas a confirmação criptográfica de igualdade binária do texto bíblico exige cálculo SHA-256 do conteúdo bruto do destino; o SHA-1 do blob Git não substitui esse cálculo.
+2. O texto histórico do Salmo 23 está presente no repositório e sua igualdade binária com a origem foi confirmada por SHA-256 do conteúdo bruto (2.668 bytes em cada arquivo). O estudo-base permanece presente, com diferença de um byte compatível com quebra de linha final.
 3. O estudo-base do Salmo 23 apresenta diferença de um byte compatível com quebra de linha final; não foi identificada, nesta verificação, evidência de alteração substantiva.
 4. Para o Salmo 91, DOCX e TXT de origem têm correspondência textual após normalização de espaços e quebras de linha. A transcrição Markdown preserva a proveniência e explicita corretamente os limites da extração.
 5. Nenhum dos resultados desta auditoria aprova automaticamente texto, comentário ou estudo. O Salmo 91 permanece em revisão verso a verso; os estudos dos dois salmos ainda exigem organização e revisão conforme os três modelos oficiais.
@@ -61,7 +63,7 @@ O material histórico tem enquadramento voltado à recuperação. Suas conexões
 
 ## 4. Próximas etapas recomendadas
 
-- Calcular SHA-256 do conteúdo bruto do texto histórico do Salmo 23 no GitHub e comparar com o hash do backup, para fechar a verificação criptográfica sob o mesmo método.
+- Verificação criptográfica do texto histórico do Salmo 23: concluída; origem e destino são idênticos byte a byte.
 - Realizar auditoria bíblico-teológica verso a verso do Salmo 91, preservando o texto histórico e registrando propostas separadamente.
 - Auditar e reorganizar os estudos dos Salmos 23 e 91 segundo a sequência: Teológico-Espiritual como fundamento; Terapêutico-Devocional; Focado para Espiritualidade.
 - Manter separados status documental, status editorial e aprovação teológica.
