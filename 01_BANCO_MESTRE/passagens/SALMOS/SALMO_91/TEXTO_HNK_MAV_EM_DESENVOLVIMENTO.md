@@ -14,10 +14,15 @@ Aquele que habita no esconderijo do Altíssimo permanece debaixo da sombra do To
 
 Direi ao Senhor: O Senhor é o meu Deus, meu abrigo e minha fortaleza. É nele que deposito minha confiança.
 
+### Versículo 3
+
+Pois Ele livrará você da armadilha do caçador e da doença devastadora.
+
 ## Controle editorial
 
-- Os versículos 1 e 2 foram aprovados individualmente.
+- Os versículos 1, 2 e 3 foram aprovados individualmente.
 - Os versículos seguintes permanecem pendentes de análise e aprovação.
 - Esta versão em desenvolvimento não substitui nem altera a fonte histórica.
 - A redação deverá ser avaliada no contexto integral do salmo antes da consolidação final.
 - A linguagem deve priorizar português brasileiro cotidiano e natural, sem perder fidelidade ao texto original, força das imagens e conteúdo teológico.
+- Pronomes pessoais referentes a Deus devem ser grafados com inicial maiúscula, conforme a convenção editorial HNK-MAV.
