@@ -1,5 +1,7 @@
 # SALMO 91 — REGISTRO DE CONTEÚDO E STATUS
 
+**Auditoria do estudo histórico:** [AUDITORIA_E_RECUPERACAO_DO_ESTUDO_HISTORICO.md](AUDITORIA_E_RECUPERACAO_DO_ESTUDO_HISTORICO.md) — inventário, classificação do conteúdo aproveitável, ressalvas e sequência para os modelos TE/TD/FE.
+
 **Fonte principal preservada:** `02_FONTES_ORIGINAIS/SRC-001__BIBLIA HNK MAV - ESTUDO - Salmo 91.docx`.
 
 **Status editorial geral:** os versículos 1 a 16 receberam aprovação editorial individual. O texto integral foi consolidado e publicado no arquivo canônico `TEXTO_HNK_MAV_APROVADO.md`, no Banco Mestre. A consolidação registra a redação aprovada de cada versículo; não equivale à conclusão ou aprovação dos estudos TE, TD e FE.
