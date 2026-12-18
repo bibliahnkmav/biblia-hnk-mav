@@ -1,0 +1,81 @@
+Agora compreendi melhor o público que queremos alcançar. E isso muda um aspecto importante da nossa metodologia.
+
+O Projeto Espiritualidade não deve ser escrito pensando apenas em pessoas que já possuem familiaridade com a Bíblia, boa capacidade de interpretação ou vocabulário amplo.
+
+Precisamos considerar pessoas em recuperação da dependência química, pessoas com pouca escolaridade, adultos com dificuldades de leitura, crianças e adolescentes.
+
+Isso exige um cuidado especial: **a pessoa não deve precisar interromper a leitura para tentar descobrir o significado de uma palavra.**
+
+## 1. Vamos reavaliar as palavras
+
+Veja como podemos trabalhar o Salmo 91:1:
+
+| Expressão | Possível dificuldade |
+|---|---|
+| Esconderijo | Pode ser entendido apenas como um lugar secreto onde alguém se esconde. |
+| Habita | Pode não fazer parte do vocabulário cotidiano. |
+| Refúgio | Pode ser desconhecido para leitores com pouca escolaridade. |
+| Morada | É mais conhecido, mas também pode exigir interpretação. |
+
+Não significa que essas palavras devam ser proibidas. Significa que precisamos avaliar se o leitor consegue compreender a mensagem sem ajuda.
+
+## 2. Minha nova proposta para o versículo
+
+Quero apresentar três possibilidades:
+
+**Opção A — Preservação com explicação**
+
+"Aquele que habita no esconderijo do Altíssimo, encontrando em Deus um lugar seguro para viver, encontra descanso sob a sombra do Todo-Poderoso."
+
+**Opção B — Linguagem cotidiana**
+
+"Quem faz do Altíssimo seu lugar seguro e permanece junto Dele encontra descanso e proteção sob a sombra do Todo-Poderoso."
+
+**Opção C — Linguagem simples com imagem preservada**
+
+"Quem faz do Altíssimo seu esconderijo, seu lugar seguro, encontra descanso debaixo da proteção do Todo-Poderoso."
+
+<badge color="success">Minha preferência: opção C</badge>
+
+Por quê?
+
+- Mantém a palavra esconderijo.
+- Explica imediatamente o que ela significa: lugar seguro.
+- Não utiliza a palavra refúgio.
+- Mantém a ideia de permanência.
+- Facilita a compreensão já na primeira leitura.
+
+## 3. Uma regra ainda mais importante para o PDD
+
+Proponho acrescentar uma exigência editorial:
+
+**REGRA DA COMPREENSÃO IMEDIATA**
+
+A redação deverá utilizar palavras e construções familiares ao público com pouca escolaridade, sem comprometer a profundidade espiritual e o significado bíblico.
+
+Sempre que uma palavra importante puder gerar dificuldade de compreensão, devemos:
+
+1. Preservá-la quando carregar uma imagem ou significado essencial.
+2. Explicá-la imediatamente com palavras conhecidas.
+3. Evitar palavras difíceis quando houver equivalentes cotidianos que preservem o sentido.
+4. Preferir frases curtas, diretas e naturais.
+5. Avaliar se uma criança ou uma pessoa com pouca escolaridade consegue compreender a mensagem na primeira leitura.
+
+## 4. O princípio que quero estabelecer para todo o projeto
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="xl" color="default">Profundidade bíblica. Linguagem acessível. Compreensão imediata.</title>
+  Não escreveremos para demonstrar conhecimento bíblico. Escreveremos para que pessoas de diferentes níveis de escolaridade consigam compreender, sentir e refletir sobre a mensagem de Deus.
+</box>
+
+## 5. Uma decisão editorial que considero necessária
+
+Quero propor que adotemos um teste em todas as revisões:
+
+**O teste da primeira leitura:** se uma pessoa com dificuldade de leitura precisar perguntar o significado de uma palavra ou reler várias vezes para compreender uma frase, devemos reavaliar a construção.
+
+Isso não significa retirar toda palavra profunda. Significa nunca deixar o leitor sozinho diante de uma expressão que podemos explicar com simplicidade.
+
+**Minha posição:** a opção C é o melhor caminho para continuarmos o Salmo 91:1.
+
+E considero que encontramos uma direção muito valiosa: queremos uma Bíblia cuja linguagem acolha tanto quem já conhece profundamente as Escrituras quanto quem está tendo seu primeiro contato com elas.
