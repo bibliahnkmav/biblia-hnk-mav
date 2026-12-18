@@ -79,13 +79,19 @@ A fonte incorpora transcrições de SRC-001 a SRC-010. Cada anexo deve permanece
 ## 6. Sequência de execução
 
 1. Comparar as seções 1–16 com os arquivos existentes e registrar lacunas.
-2. Decompor o modelo de dados e a arquitetura, evitando duplicar documentos mesclados.
+2. Registrar como resolvida a decisão conceitual de identidade/versionamento (Issue #36 e PR #37); verificar se há conteúdo histórico complementar ainda não representado, sem duplicar documentos mesclados.
 3. Auditar a seção 5 contra o inventário e os status controlados atuais.
 4. Auditar separadamente as seções 12 e 13 contra os diretórios de Salmo 91 e Salmo 23.
-5. Comparar anexos SRC-001 a SRC-010 com os arquivos individuais preservados.
-6. Tratar SRC-006 em fluxo separado, condicionado à revisão de privacidade.
-7. Encerrar com relatório de cobertura: migrado, já representado, pendente, divergente e bloqueado.
+5. Atualizar a matriz de status documental após confronto com evidências de aprovação e decisões posteriores; a PR #37 resolve a semântica conceitual do modelo de dados, não sua implementação técnica.
+6. Comparar anexos SRC-001 a SRC-010 com os arquivos individuais preservados.
+7. Tratar SRC-006 em fluxo separado, condicionado à revisão de privacidade.
+8. Encerrar com relatório de cobertura: migrado, já representado, pendente, divergente e bloqueado.
 
 ## 7. Limites
 
 Este arquivo é um mapa de trabalho derivado da estrutura da fonte. Não contém a transcrição integral dos 300.526 bytes do Banco Mestre e não substitui essa fonte. Não altera o status de aprovação de qualquer texto bíblico, estudo, decisão ou documento normativo.
+
+
+## 8. Atualização após PR #37
+
+A decisão da Issue #36 foi implementada e mesclada na PR #37 em 18/12/2026. Portanto, a formalização conceitual de `content_id`, `version`, `status`, `legacy_id` e `study_model` não deve mais constar como pendência de decisão. A implementação técnica do banco, a migração integral da fonte e a validação dos registros individuais continuam pendentes e devem ser avaliadas separadamente.
