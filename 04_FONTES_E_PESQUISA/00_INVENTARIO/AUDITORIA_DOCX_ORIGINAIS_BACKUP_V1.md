@@ -1,44 +1,74 @@
-# Auditoria dos documentos DOCX originais — Backup V1.0
+# Auditoria das fontes DOCX originais — Backup V1.0
 
-**Data da auditoria:** 18/12/2026  
+**Data da revisão:** 18/12/2026  
 **Fonte de conferência:** `HNK-MAV-BACKUP-DATABASE-V1.0.zip`  
-**Finalidade:** registrar proveniência, integridade identificada e estado de preservação dos documentos Word originais.
+**Finalidade:** registrar proveniência, conteúdo textual recuperável e situação de migração das fontes DOCX, em conformidade com a decisão de Markdown como formato canônico.
 
-## 1. Inventário dos DOCX
+## 1. Inventário de proveniência
 
-| SRC | Documento | Tamanho no ZIP (bytes) | SHA-256 |
+| SRC | Documento de origem | Tamanho no ZIP (bytes) | SHA-256 do arquivo de origem |
 |---|---|---:|---|
-| SRC-001 | BIBLIA HNK MAV - ESTUDO - Salmo 91.docx | 34.512 | `aa5a3b688bca129404742ebcad60e311fa9c2043367ee9ad0da0de38626b3d88` |
+| SRC-001 | BIBLIA HNK MAV - ESTUDO - Salmo 91.docx | 34.512 | `aa5a3b688bca129404742ebcad60e311fa9c2043367ee9ad9ad0de38626b3d88` |
 | SRC-003 | Documento_Mestre_Estudos_Biblicos_HNK.docx | 44.397 | `c2459612c8860bc69df56bb8e86ef295a140b7fe0c0df2699b9254c03464982c` |
 | SRC-006 | HISTORICO CHAT - BIBLIA DE ESTUDO HNK-MAV.docx | 474.333 | `ba5b66f830e330e08c2bcb81e08ad7b505eb114a445609ddd412f130411cc6af` |
 | SRC-007 | PDD_Projeto_Espiritualidade_Versao_Atualizada.docx | 40.248 | `eec68d5429f07abb8c4616a653100cd9a2ab3bd12ed38cc8beb5b240a3f820ba` |
 
-Os hashes acima foram calculados diretamente sobre os bytes dos quatro arquivos extraídos do ZIP. O ZIP possui manifesto SHA-256 próprio, cuja auditoria anterior confirmou 45 de 45 entradas.
+Os tamanhos e hashes identificam os arquivos originais dentro do backup. A integridade do ZIP em relação ao seu manifesto foi verificada anteriormente (45 de 45 entradas). Esses dados não representam hash das transcrições Markdown.
 
-## 2. Estado de preservação no repositório
+## 2. Regra de armazenamento vigente
 
-- **SRC-001:** transcrição textual extraída existe no backup; a presença do DOCX binário na `main` ainda não foi confirmada.
-- **SRC-003:** transcrição e materiais derivados foram preservados em PR anterior; o DOCX binário original ainda não foi confirmado na `main`.
-- **SRC-006:** transcrição textual extraída existe no backup; por seu tamanho e natureza de histórico de conversas, requer migração controlada e revisão de dados pessoais/sensíveis antes de publicação. O DOCX binário original ainda não foi confirmado na `main`.
-- **SRC-007:** transcrição textual e documento PDD derivado foram preservados em PR anterior; o DOCX binário original ainda não foi confirmado na `main`.
+A decisão registrada em `DEC-2026-12-18-002-MARKDOWN-COMO-FORMATO-CANONICO.md` estabelece Markdown como formato canônico de armazenamento, revisão, versionamento e publicação do conteúdo textual.
 
-**Importante:** esta auditoria não declara que os binários DOCX estejam armazenados no GitHub. Registra os hashes e a necessidade de preservar os originais. A transcrição em Markdown/TXT não substitui o documento Word original.
+Consequentemente:
+- Não é requisito manter os arquivos DOCX binários no repositório.
+- O conteúdo relevante deve ser transferido para Markdown, preservando estrutura, conteúdo, proveniência e status.
+- A conversão pura não autoriza resumir, corrigir, atualizar, harmonizar ou reescrever o conteúdo.
+- A transcrição Markdown não deve ser descrita como cópia byte a byte do DOCX.
+- A preservação do arquivo original no backup e seu hash de origem devem continuar documentados.
 
-## 3. Próximos passos de preservação
+## 3. Situação das fontes
 
-1. Incorporar os quatro DOCX binários em armazenamento Git adequado, mantendo os bytes originais e conferindo o SHA-256 após a recuperação do GitHub.
-2. Se o tamanho ou a política de armazenamento recomendar Git LFS ou armazenamento de objetos, documentar a solução e manter links/identificadores permanentes no repositório.
-3. Preservar as transcrições como derivados, com relação explícita ao SRC de origem.
-4. Revisar SRC-006 antes de publicação integral, identificando dados pessoais, informações sensíveis e conteúdo de terceiros. Não remover conteúdo do original; se necessário, publicar uma cópia de acesso com tratamento documentado e restringir a circulação do original.
-5. Atualizar o manifesto de proveniência somente após confirmar a preservação binária e os hashes no destino.
+| SRC | Conteúdo recuperável | Situação de migração textual | Cuidados e próxima ação |
+|---|---|---|---|
+| SRC-001 | Estudo do Salmo 91; há extração TXT no backup | Extração examinada nesta auditoria; migração Markdown dedicada ainda não confirmada | Pode avançar para transcrição fiel, preservando como fonte histórica e sem declarar aprovação atual |
+| SRC-003 | Documento Mestre de Estudos Bíblicos; transcrição e materiais derivados foram preservados em PR anterior | Conteúdo textual já representado no repositório em Markdown | Manter a versão histórica e distinguir sua aprovação original da vigência de uma futura versão consolidada |
+| SRC-006 | Histórico extenso de conversas e decisões; há extração TXT no backup | Migração integral não autorizada nem confirmada | Revisão de privacidade, conteúdo de terceiros, dados pessoais/sensíveis e classificação editorial antes de qualquer publicação integral |
+| SRC-007 | PDD atualizado; transcrição e materiais derivados foram preservados em PR anterior | Conteúdo textual já representado no repositório em Markdown | Preservar a versão histórica e controlar alterações por nova versão, sem apagar decisões anteriores |
 
-## 4. Limites desta auditoria
+## 4. Observações específicas da inspeção textual
 
-- Integridade do ZIP em relação ao manifesto não prova, por si só, que os arquivos DOCX já foram publicados no repositório.
-- Hashes identificam os bytes de origem, não aprovação editorial.
-- Transcrições podem perder elementos de formatação, comentários, imagens, tabelas, metadados e estrutura do DOCX.
-- Nenhum documento é considerado normativo ou editorialmente aprovado apenas por estar inventariado ou preservado.
+### SRC-001 — Estudo do Salmo 91
 
-## 5. Decisão de preservação recomendada
+A extração TXT contém o texto HNK do Salmo 91 e um estudo expositivo com introdução, desenvolvimento por blocos de versículos e oração final. O material dialoga com o contexto de recuperação e apresenta uma ressalva importante: confiar em Deus não significa afirmar que a pessoa nunca enfrentará dificuldades, medo ou sofrimento.
 
-Manter os quatro DOCX como fontes originais imutáveis. Qualquer atualização editorial deve ocorrer em um novo arquivo derivado, com versão, data, responsável e vínculo ao SRC de origem.
+A inspeção automatizada inicial não identificou padrões de e-mail, telefone ou CPF na extração TXT. Isso é apenas uma triagem técnica, não uma garantia absoluta de ausência de dados pessoais ou de conteúdo de terceiros. A fonte permanece histórica e requer comparação com as decisões editoriais posteriores antes de qualquer uso como texto vigente.
+
+### SRC-006 — Histórico de conversas
+
+A extração TXT é extensa e reúne conteúdos de naturezas diferentes, incluindo:
+- diretrizes editoriais e propostas de padrão;
+- discussões sobre os Salmos 23 e 91;
+- versões e minutas de documentos;
+- decisões metodológicas e instruções de trabalho;
+- mensagens de conversa e registros de contexto.
+
+A triagem automatizada não identificou padrões de e-mail, telefone ou CPF, mas não substitui leitura contextual. Antes de publicar qualquer transcrição integral, é necessário revisar nomes, histórias pessoais, referências identificáveis, dados sensíveis, conteúdo de terceiros, direitos autorais e trechos que possam ter sido fornecidos em contexto privado.
+
+A extração integral deve permanecer como fonte de trabalho não publicada até a conclusão dessa revisão. Podem ser produzidos documentos derivados com decisões e diretrizes pertinentes, desde que cada item seja rastreável à fonte e tenha seu status validado. Não converter automaticamente todo o histórico de conversa em norma vigente.
+
+## 5. Limites da auditoria
+
+- Os hashes desta página identificam os DOCX de origem no ZIP, não as transcrições no GitHub.
+- A inspeção de padrões não comprova ausência total de dados pessoais ou sensíveis.
+- A transcrição textual pode não reproduzir elementos não textuais do DOCX, como imagens, comentários, notas, tabelas complexas ou metadados.
+- A preservação ou migração de uma fonte não equivale a aprovação teológica, editorial ou normativa.
+- A publicação de materiais de terceiros depende de verificação de direitos e licenças.
+
+## 6. Próximas ações controladas
+
+1. Migrar SRC-001 para Markdown em arquivo próprio, preservando seu conteúdo e classificando-o como fonte histórica.
+2. Concluir a revisão de privacidade e classificação de SRC-006 antes de decidir quais trechos podem ser publicados.
+3. Quando houver extração derivada de SRC-006, registrar a relação entre cada documento derivado e a fonte, sem expor material privado desnecessário.
+4. Atualizar o inventário documental após cada migração confirmada.
+5. Não usar a existência de uma transcrição como evidência de aprovação ou de equivalência byte a byte com o DOCX original.
+
