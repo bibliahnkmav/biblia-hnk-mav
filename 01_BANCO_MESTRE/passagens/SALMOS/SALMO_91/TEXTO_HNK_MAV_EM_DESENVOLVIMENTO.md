@@ -54,6 +54,10 @@ Pois Ele dará ordens aos Seus anjos a seu respeito, para que protejam você em 
 
 Eles sustentarão você com as mãos, para que seu pé não bata contra uma pedra.
 
+### Versículo 13
+
+Você pisará sobre o leão e a cobra; vencerá a força que tenta intimidar você e o engano que procura destruir sua vida.
+
 ## Extensão explicativa aprovada — versículo 10
 
 > Quem faz do Altíssimo sua morada encontra Nele proteção: nenhum mal terá a palavra final sobre sua vida, e nenhuma praga se aproximará da sua morada.
@@ -62,8 +66,8 @@ Eles sustentarão você com as mãos, para que seu pé não bata contra uma pedr
 
 ## Controle editorial
 
-- Os versículos 1 a 12 foram aprovados individualmente.
-- Os versículos 13 a 16 permanecem pendentes de análise e aprovação.
+- Os versículos 1 a 13 foram aprovados individualmente.
+- Os versículos 14 a 16 permanecem pendentes de análise e aprovação.
 - Esta versão em desenvolvimento não substitui nem altera a fonte histórica.
 - A redação deverá ser avaliada no contexto integral do salmo antes da consolidação final.
 - A linguagem deve priorizar português brasileiro cotidiano e natural, sem perder fidelidade ao texto original, força das imagens e conteúdo teológico.
