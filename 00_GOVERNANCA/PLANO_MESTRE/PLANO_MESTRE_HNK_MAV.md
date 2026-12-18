@@ -76,8 +76,12 @@ O repositório público é a fonte oficial. O conteúdo deve ser legível direta
 - Registrar decisões históricas com data e evidência.
 - Auditar integralmente Salmo 91.
 - Recuperar e reconciliar a redação integral e o status editorial do Salmo 23.
-- Definir e validar o modelo técnico de dados.
+- Validar requisitos e eventual implementação técnica de armazenamento/consumo do Banco Mestre, mantendo distinto o esquema conceitual já formalizado.
 - Auditar licenças e permissões antes de publicar fontes originais de terceiros.
 
-## 12. Status desta versão
+## 12. Atualização de governança — decisão de identidade e versionamento
+
+A decisão aprovada na Issue #36 foi implementada e mesclada na PR #37 em 18/12/2026. O modelo conceitual distingue `content_id` permanente, `version` editorial, `status` por versão e `legacy_id`; também separa `content_type` de `study_model` e formaliza os valores `TEOLOGICO_ESPIRITUAL`, `TERAPEUTICO_DEVOCIONAL` e `FOCADO_ESPIRITUALIDADE`. A decisão não declara implementado um banco técnico, não renomeia conteúdos históricos e não altera status editoriais existentes.
+
+## 13. Status desta versão
 Este documento registra diretrizes já aprovadas na condução do projeto e organiza a base inicial. Ele não declara que todos os documentos derivados, textos bíblicos ou estudos estejam aprovados. Cada item mantém seu próprio status e evidência.
