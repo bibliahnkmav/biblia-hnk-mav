@@ -1,0 +1,79 @@
+# Fechamento da auditoria documental — estado das fontes SRC-001 a SRC-010
+
+**Data:** 18/12/2026  
+**Escopo:** consolidar o estado conhecido das fontes SRC-001 a SRC-010 após as PRs de preservação, auditoria e reconciliação documental.  
+**Natureza:** relatório de controle de migração; não é aprovação editorial, teológica ou clínica.
+
+## 1. Critérios de status
+
+- **Preservada:** fonte histórica ou transcrição está registrada no repositório.
+- **Conferida:** houve auditoria específica de conteúdo, estrutura ou integridade, dentro do escopo indicado.
+- **Reconciliada:** diferenças pontuais foram corrigidas em cópia derivada, sem sobrescrever o original.
+- **Pendente:** ainda falta uma verificação delimitada.
+- **Restrita:** publicação integral bloqueada até revisão de privacidade, direitos ou autorização.
+
+Esses estados não devem ser confundidos com aprovação editorial ou teológica.
+
+## 2. Matriz consolidada
+
+| Fonte | Conteúdo / representação | Estado documental atual | Limite ou próxima ação |
+|---|---|---|---|
+| SRC-001 | Estudo histórico do Salmo 91; transcrição Markdown própria em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/` | Preservada e migrada (PR #18) | Revisão bíblico-teológica e editorial permanece separada da migração. |
+| SRC-002 | Planejamento de reunião e mensagem de até 20 minutos; TXT preservado | Preservada; equivalência byte a byte com original confirmada (PR #23) | Manter como fonte histórica de planejamento. |
+| SRC-003 | Documento Mestre 1.0; transcrição e quadros em Markdown | Preservada, cotejada e reconciliada documentalmente (PRs #5, #24, #28, #32, #33 e #34) | Tabela 6 do DOCX ocorre uma vez; duplicação entre Markdown corrigida. Síntese editorial identificada. Atualização metodológica é trabalho editorial futuro. |
+| SRC-004 | Discussão sobre integração Bíblia, NA e abordagem terapêutica; TXT preservado | Preservada; equivalência byte a byte com original confirmada (PR #23) | Proposta histórica; aplicar hierarquia estratégica posterior do projeto. |
+| SRC-005 | Proposta de palestra e manuscrito do Salmo 91; TXT original preservado e cópia reconciliada | Preservada e reconciliada pontualmente (PRs #12, #23, #26, #27, #29 e #30) | Duas referências FileCite históricas foram restauradas; destinos ainda não certificados como funcionais. Não há certificação integral caractere a caractere. |
+| SRC-006 | Histórico de conversas e decisões em DOCX; 474.333 bytes no backup | Preservada no backup; publicação integral restrita | Inspeção estrutural do DOCX identificou 2.391 parágrafos não vazios e 18 tabelas. Ainda não houve revisão contextual de privacidade, dados pessoais, conteúdo de terceiros ou direitos. Não publicar a transcrição integral. |
+| SRC-007 | PDD atualizado de 15/12/2026; transcrição Markdown | Preservada e conferida textualmente no escopo das 12 seções (PRs #5, #24, #28, #32 e #34) | Conteúdo substantivo localizado, sem omissões substantivas identificadas. Reorganização de formatação não é identidade de layout. Vigência normativa atual depende da governança. |
+| SRC-008 | Discussão editorial sobre a imagem do esconderijo; TXT original e cópia reconciliada | Preservada e reconciliada pontualmente (PRs #10, #23, #26, #27 e #30) | Frase introdutória ausente foi restaurada. Não há certificação integral caractere a caractere. |
+| SRC-009 | Discussão sobre compreensão e linguagem; TXT preservado | Equivalência integral confirmada, exceto LF final adicional no GitHub (PR #31) | Diferença técnica final não altera o conteúdo. |
+| SRC-010 | Discussão sobre familiaridade bíblica; TXT preservado | Equivalência integral confirmada, exceto LF final adicional no GitHub (PR #31) | Diferença técnica final não altera o conteúdo. |
+
+## 3. SRC-006 — decisão de contenção
+
+O DOCX SRC-006 é um histórico extenso de conversas, não um documento normativo unitário. A inspeção estrutural encontrou 2.391 parágrafos não vazios e 18 tabelas. Esses números descrevem apenas a estrutura do arquivo.
+
+Não se declara que o documento esteja livre de dados pessoais, informações sensíveis, conteúdo de terceiros ou material protegido. Não foi concluída leitura contextual destinada a autorizar publicação. Por isso:
+
+1. manter o DOCX original no backup controlado;
+2. não publicar a transcrição integral nem reproduzir trechos pessoais em relatórios públicos;
+3. extrair somente decisões e diretrizes necessárias ao projeto, com referência de proveniência e validação de status;
+4. antes de qualquer publicação de excertos, revisar privacidade, dados pessoais, conteúdo de terceiros e direitos autorais;
+5. registrar em relatório próprio quais classes de conteúdo foram tratadas, sem expor os dados identificados.
+
+A decisão de restringir a publicação integral é uma medida preventiva, não uma conclusão de que todo o documento contenha dados sensíveis.
+
+## 4. Estado do Banco Mestre completo
+
+A fonte `BANCO_MESTRE_COMPLETO_INICIAL.md` permanece identificada por tamanho de 300.526 bytes e SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`.
+
+As auditorias das seções 1–16 e dos anexos mapearam cobertura e divergências, mas **não equivalem à migração integral dos 300.526 bytes**. Partes foram representadas em documentos separados, decisões e relatórios. O Banco Mestre continua sendo fonte histórica heterogênea; não deve ser promovido em bloco a norma vigente.
+
+A decomposição deve prosseguir por unidades lógicas, com indicação explícita de:
+- transposto integralmente;
+- já representado por documento controlado;
+- parcialmente representado;
+- divergente;
+- pendente;
+- restrito por privacidade/direitos.
+
+## 5. Próxima frente consolidada
+
+A próxima frente de trabalho recomendada é a **auditoria de cobertura e decomposição do Banco Mestre completo**, em uma única etapa de trabalho, não em pequenas PRs por seção.
+
+Entregáveis planejados para uma PR consolidada:
+1. matriz seção a seção 1–16 com o destino atual no repositório;
+2. matriz dos anexos SRC-001 a SRC-010, apontando para arquivos existentes e status desta auditoria;
+3. lista de lacunas reais, evitando duplicar conteúdo já migrado;
+4. distinção entre material histórico, normativo, proposta, estudo, manuscrito e decisão;
+5. registro explícito de que SRC-006 permanece restrita e não será reproduzida;
+6. relatório de encerramento da migração, sem declarar completa qualquer unidade que não tenha sido comparada com a fonte.
+
+## 6. Limites e salvaguardas
+
+- Hash comprova identidade de bytes apenas entre os objetos efetivamente comparados.
+- Auditoria estrutural não certifica equivalência textual.
+- Transcrição Markdown não preserva necessariamente paginação, estilos e elementos gráficos do DOCX.
+- Reconciliar uma transcrição não altera o status editorial da fonte.
+- Nenhum texto bíblico ou estudo é aprovado por ter sido migrado, auditado ou mesclado.
+- A fonte histórica não deve ser reescrita para refletir decisões posteriores; decisões posteriores devem ser registradas em documentos controlados próprios.
