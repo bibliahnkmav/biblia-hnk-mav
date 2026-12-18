@@ -22,9 +22,10 @@ Revisar especialmente os versículos 3, 7 e 10, conforme apontado no histórico,
 - **Salmo 91:3 — aprovado:** “Pois Ele livrará você da armadilha do caçador e da doença devastadora.” A redação preserva a terceira pessoa do original, emprega o futuro para expressar a ação prometida e mantém as imagens da armadilha e da enfermidade destrutiva.
 - **Salmo 91:4 — aprovado:** “Ele cobrirá você com Suas penas, e debaixo de Suas asas você encontrará abrigo. Sua fidelidade será seu escudo e sua proteção.” A redação preserva as imagens da ave que abriga e protege, bem como a fidelidade divina apresentada como escudo e defesa.
 - **Salmo 91:5 — aprovado:** “Você não terá medo do terror que vem durante a noite, nem da flecha que voa durante o dia.” A redação preserva o contraste entre o terror noturno e a flecha diurna, mantendo a força de “terror” e a imagem concreta da flecha que voa.
+- **Salmo 91:6 — aprovado:** “Você não terá medo da peste que avança na escuridão, nem da destruição que devasta ao meio-dia.” A redação preserva a distinção entre a peste associada à escuridão e a força devastadora que assola ao meio-dia, mantendo as imagens e a referência temporal do hebraico.
 - **Regra de linguagem aprovada:** priorizar português brasileiro cotidiano e natural; evitar formas arcaicas ou excessivamente formais, como “Tu és”, quando houver construção atual fiel ao original.
 - **Convenção de grafia aprovada:** pronomes pessoais referentes a Deus devem ser escritos com inicial maiúscula (por exemplo, Ele, Dele, Nele, Seu e Sua), respeitando a construção gramatical.
-- As aprovações são específicas aos versículos 1, 2, 3, 4 e 5. Não aprovam o Salmo 91 integral, os estudos TE/TD/FE nem a publicação final.
+- As aprovações são específicas aos versículos 1, 2, 3, 4, 5 e 6. Não aprovam o Salmo 91 integral, os estudos TE/TD/FE nem a publicação final.
 
 ## Organização futura no Banco Mestre
 - Texto bíblico HNK-MAV: a confirmar por versículo.
