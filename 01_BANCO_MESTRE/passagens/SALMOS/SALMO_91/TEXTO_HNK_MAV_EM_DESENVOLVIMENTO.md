@@ -18,9 +18,13 @@ Direi ao Senhor: O Senhor é o meu Deus, meu abrigo e minha fortaleza. É nele q
 
 Pois Ele livrará você da armadilha do caçador e da doença devastadora.
 
+### Versículo 4
+
+Ele cobrirá você com Suas penas, e debaixo de Suas asas você encontrará abrigo. Sua fidelidade será seu escudo e sua proteção.
+
 ## Controle editorial
 
-- Os versículos 1, 2 e 3 foram aprovados individualmente.
+- Os versículos 1, 2, 3 e 4 foram aprovados individualmente.
 - Os versículos seguintes permanecem pendentes de análise e aprovação.
 - Esta versão em desenvolvimento não substitui nem altera a fonte histórica.
 - A redação deverá ser avaliada no contexto integral do salmo antes da consolidação final.
