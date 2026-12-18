@@ -34,10 +34,14 @@ Você não terá medo da peste que avança na escuridão, nem da destruição qu
 
 Mil cairão ao seu lado, e dez mil à sua direita, mas você permanecerá fora do alcance.
 
+### Versículo 8
+
+Você verá com os próprios olhos o que acontece com aqueles que praticam o mal.
+
 ## Controle editorial
 
-- Os versículos 1, 2, 3, 4, 5, 6 e 7 foram aprovados individualmente.
-- Os versículos 8 a 16 permanecem pendentes de análise e aprovação.
+- Os versículos 1, 2, 3, 4, 5, 6, 7 e 8 foram aprovados individualmente.
+- Os versículos 9 a 16 permanecem pendentes de análise e aprovação.
 - Esta versão em desenvolvimento não substitui nem altera a fonte histórica.
 - A redação deverá ser avaliada no contexto integral do salmo antes da consolidação final.
 - A linguagem deve priorizar português brasileiro cotidiano e natural, sem perder fidelidade ao texto original, força das imagens e conteúdo teológico.
