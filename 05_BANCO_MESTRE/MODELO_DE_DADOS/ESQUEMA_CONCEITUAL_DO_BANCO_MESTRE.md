@@ -55,11 +55,11 @@ O campo `study_model` utiliza valores controlados e não substitui `content_type
 | `TERAPEUTICO_DEVOCIONAL` | TD | Estudo oficial para leitura individual, reflexão e aplicação espiritual |
 | `FOCADO_ESPIRITUALIDADE` | FE | Material enxuto de apoio ao pregador para palestras de até 20 minutos |
 
-O Teológico-Espiritual fundamenta os outros dois. A versão simplificada ou devocional complementa o fundamento bíblico, sem substituí-lo nem reduzir seu significado. Cada passagem bíblica incorporada à Bíblia de Estudos HNK-MAV deverá possuir os três modelos. A obrigatoriedade aplica-se ao conjunto de estudos da passagem; cada modelo é cadastrado como item próprio, com seu study_model, versão e status. A ausência de um dos modelos é pendência de produção, não opção editorial.
+O Teológico-Espiritual fundamenta os outros dois. A versão simplificada ou devocional complementa o fundamento bíblico, sem substituí-lo nem reduzir seu significado. Cada passagem bíblica incorporada à Bíblia de Estudos HNK-MAV deverá possuir os três modelos. A obrigatoriedade aplica-se ao conjunto de estudos da passagem; cada modelo é cadastrado como item próprio, com seu `study_model`, versão e status. A ausência de um dos modelos é pendência de produção, não opção editorial.
 
 ## 4. Completude dos modelos por passagem
 
-Para cada passagem bíblica incorporada à Bíblia de Estudos HNK-MAV, devem existir três registros de estudo relacionados à mesma passagem: um TE, um TD e um FE. O TE é desenvolvido e validado como matriz antes da finalização de TD e FE. Cada registro mantém identidade (content_id), versão e status próprios. A passagem só pode ser considerada completa quanto aos estudos quando os três modelos estiverem produzidos e seus status individuais estiverem registrados.
+Para cada passagem bíblica incorporada à Bíblia de Estudos HNK-MAV, devem existir três registros de estudo relacionados à mesma passagem: um TE, um TD e um FE. O TE é desenvolvido e validado como matriz antes da finalização de TD e FE. Cada registro mantém identidade (`content_id`), versão e status próprios. A passagem só pode ser considerada completa quanto aos estudos quando os três modelos estiverem produzidos e seus status individuais estiverem registrados.
 
 A regra não significa que um único registro de conteúdo contenha os três modelos; são três unidades editoriais distintas relacionadas à mesma passagem.
 
@@ -117,6 +117,6 @@ Este documento define conceitos e campos, não escolhe tecnologia de armazenamen
 
 Fonte-base: `01_BANCO_MESTRE/BANCO_MESTRE_COMPLETO_INICIAL.md`, seções 6 a 10, no backup V1.0. Arquivo-base: 300.526 bytes; SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`.
 
-Decisão complementar: Issue #36 — separação entre identidade permanente, versão editorial e modelo de estudo.
+Decisões complementares: Issue #36 — separação entre identidade permanente, versão editorial e modelo de estudo; DEC-2026-12-19-003 — obrigatoriedade dos modelos TE, TD e FE por passagem.
 
 Esta é uma extração organizada e atualizada por decisão posterior, não uma cópia integral do arquivo-base.
