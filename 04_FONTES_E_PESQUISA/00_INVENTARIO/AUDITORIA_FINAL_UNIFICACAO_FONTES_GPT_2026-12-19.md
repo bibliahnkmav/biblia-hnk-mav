@@ -158,3 +158,16 @@ O inventário atualizado está em:
 A árvore atual da branch `main`, verificada após a PR #66, contém 77 arquivos e 20 diretórios. Essa contagem descreve a árvore técnica atual, não a cobertura integral de todos os documentos e chats.
 
 **Status geral permanece: unificação parcial, não finalizada.**
+
+
+## 12. Atualização após PRs #68 e #69 — limites do SRC-006
+
+As PRs #68 e #69 foram mescladas em 19/12/2026 e atualizaram o inventário técnico com dois achados adicionais:
+
+- A triagem automatizada básica do DOCX SRC-006, do Markdown adicional e do Banco Mestre não encontrou padrões comuns de e-mail, CPF, telefone brasileiro ou endereço postal. Isso não certifica ausência de dados pessoais, relatos identificáveis ou material protegido por direitos autorais.
+- A inspeção estrutural do SRC-006 não encontrou marcadores consistentes de interlocutor nem segmentação de mensagens suficiente para atribuir automaticamente parágrafos ao usuário ou ao assistente.
+
+Consequentemente, não se deve extrair aprovações do SRC-006 apenas pela presença de palavras como “aprovado”, “proposta” ou “recomendação”. A extração de decisões deve produzir candidatos com localização e contexto, sujeitos a validação. O histórico bruto permanece fora do repositório público e fora do pacote final do GPT até revisão humana de privacidade, direitos e autoria.
+
+O inventário técnico atualizado permanece em:
+`04_FONTES_E_PESQUISA/00_INVENTARIO/INVENTARIO_TECNICO_COMPLEMENTAR_FONTES_2026-12-19.md`.
