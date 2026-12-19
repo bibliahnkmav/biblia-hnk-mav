@@ -2,6 +2,11 @@
 
 Todas as alterações relevantes do projeto serão registradas aqui.
 
+## [0.9.0] — 2026-12-19
+- Atualização da matriz consolidada de cobertura para apontar os novos relatórios de decomposição por linhas e cotejo da cópia derivada sem SRC-006.
+- Integração dos resultados do cotejo da fonte-mãe e da revalidação binária de seis fontes TXT no índice central de auditoria.
+- Preservação dos limites: destinos individuais ainda não integralmente cotejados; SRC-006 permanece restrito; nenhum status editorial foi alterado.
+
 ## [0.8.0] — 2026-12-19
 - Revalidação binária de seis fontes TXT: SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010.
 - Confirmação de igualdade de tamanho e SHA-256 entre os arquivos originais do ZIP recebido e as cópias individuais na branch main.
