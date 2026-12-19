@@ -7,7 +7,7 @@
 
 ## 1. Resultado executivo
 
-O cotejo confirmou uma omissão textual pontual em SRC-008. SRC-009 e SRC-010 preservam o conteúdo textual dos originais, com diferença apenas de quebra de linha final. SRC-005 continua pendente de cotejo textual integral: os hashes e tamanhos diferem, mas isso, isoladamente, não permite afirmar quais trechos mudaram.
+Na conferência inicial, SRC-008 apresentava uma frase omitida; SRC-005 apresentava duas referências FileCite omitidas; SRC-009 e SRC-010 tinham apenas uma quebra de linha final excedente. As cópias dos quatro arquivos foram depois restauradas ao conteúdo original do ZIP e verificadas byte a byte nas PRs #75 e #77. As referências FileCite do SRC-005 permanecem historicamente preservadas, mas seus destinos não foram revalidados como links funcionais.
 
 O Banco Mestre histórico integral foi localizado no pacote ZIP. Sua existência e seu conteúdo anexado ampliam a cobertura documental, mas não provam que todo o conteúdo esteja migrado para a árvore atual do repositório.
 
@@ -43,14 +43,13 @@ O Banco Mestre histórico integral foi localizado no pacote ZIP. Sua existência
 
 **Tratamento:** divergência de formatação, sem alteração textual identificada no cotejo realizado.
 
-### SRC-005 — pendente
+### SRC-005 — restaurado e conferido
 
 - Original no ZIP: 16.979 bytes; SHA-256: `fe5ccdf17c3faff4b9f9e18dfcb4698705e30fe2ed209f9ccf8446dd6f27be0f`.
-- Versão na `main`: 16.834 bytes; Git blob SHA: `887ee98fa54cfc2fe6c83729e53df3e8059ff10f`.
-- Os arquivos não são cópias binárias idênticas.
-- O conteúdo da versão atual foi consultado e identificado como manuscrito de palestra expositiva sobre o Salmo 91, mas o cotejo textual integral com o original ainda não foi concluído.
+- Cópia restaurada na `main` pela PR #77: Git blob SHA `9e2f6e266d91a7498f38f1b1fcd139818d0eb684`, idêntico ao Git blob do original.
+- Foram preservadas no parágrafo final as duas referências FileCite do original (`turn9file1`, linhas 103–118 e 245–269). Elas são parte do registro histórico, mas não foram revalidadas como destinos funcionais.
 
-**Tratamento:** manter o status PENDENTE. Não declarar equivalência, completude ou ausência de omissões até concluir a comparação textual.
+**Tratamento:** original e cópia na `main` agora são byte a byte idênticos. A revisão bíblica, terapêutica e editorial do manuscrito continua sendo uma atividade distinta e não foi realizada por esta auditoria.
 
 ## 3. Banco Mestre histórico
 
@@ -154,3 +153,25 @@ A alteração foi estritamente documental: reposição literal de conteúdo omit
 - A restauração foi proposta na PR #75; após o merge, a cópia na `main` passa a corresponder ao original preservado no ZIP.
 
 A correção resolve a divergência de cópia do SRC-008. Não transforma as propostas contidas na discussão em decisões editoriais aprovadas.
+
+
+## 12. SRC-005 — restauração literal das referências históricas
+
+A cópia do SRC-005 na `main` foi restaurada ao conteúdo do TXT original do ZIP. A operação repôs as duas referências FileCite que haviam sido omitidas no parágrafo final da seção “5. Minha avaliação editorial” e removeu a quebra de linha final excedente, preservando exatamente os bytes do original.
+
+- Original no ZIP: 16.979 bytes; SHA-256 `fe5ccdf17c3faff4b9f9e18dfcb4698705e30fe2ed209f9ccf8446dd6f27be0f`.
+- Git blob SHA do original: `9e2f6e266d91a7498f38f1b1fcd139818d0eb684`.
+- Git blob SHA da cópia restaurada: `9e2f6e266d91a7498f38f1b1fcd139818d0eb684`.
+- Resultado: identidade byte a byte confirmada.
+
+As referências foram preservadas por integridade histórica. Como apontam para `turn9file1`, não devem ser tratadas como links operacionais até que a origem seja recuperada e validada. A restauração não aprova o manuscrito nem valida suas afirmações bíblicas, terapêuticas ou científicas.
+
+## 13. SRC-009 e SRC-010 — remoção de LF final excedente
+
+O cotejo anterior havia identificado que o conteúdo textual de SRC-009 e SRC-010 era equivalente ao original, mas as cópias na `main` continham uma quebra de linha final adicional. Essa diferença foi corrigida sem alterar o texto.
+
+- **SRC-009:** 4.048 bytes; Git blob SHA da cópia restaurada e do original `a1d84b7306ce0472bf24e2899533df1e6ce318bf`.
+- **SRC-010:** 3.760 bytes; Git blob SHA da cópia restaurada e do original `34cfcb465d62af55e39f5c586229e17be5a873cc`.
+- Resultado para ambos: identidade byte a byte confirmada após remoção exclusiva do LF final excedente.
+
+As cópias na `main` agora correspondem aos respectivos originais do ZIP. As propostas contidas nesses arquivos continuam sendo propostas históricas, não decisões editoriais aprovadas por si mesmas.
