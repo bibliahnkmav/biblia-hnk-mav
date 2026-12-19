@@ -74,7 +74,7 @@ O repositório público é a fonte oficial. O conteúdo deve ser legível direta
 - Atualizar o Documento Mestre de Estudos, preservando a v1.0 histórica e ampliando o escopo para público geral e para a arquitetura obrigatória TE/TD/FE.
 - Extrair, revisar e formalizar o Manual de Publicação.
 - Registrar decisões históricas com data, responsável e evidência.
-- Desenvolver e validar o TE do Salmo 23; em seguida, produzir TD e FE derivados. Criar comentários de rodapé vinculados aos versículos.
+- Revisar, validar e aprovar a primeira minuta do TE do Salmo 23, atualmente em EM_REVISAO; após aprovação do TE, produzir TD e FE derivados. Criar comentários de rodapé vinculados aos versículos.
 - Desenvolver e validar o TE do Salmo 91, com atenção às questões registradas em STATUS_E_AUDITORIA.md; em seguida, produzir TD e FE derivados. Criar comentários de rodapé vinculados aos versículos.
 - Prosseguir com a auditoria comparativa de proveniência do Salmo 23, sem rebaixar ou alterar silenciosamente o status de aprovação já registrado.
 - Validar requisitos e eventual implementação técnica de armazenamento/consumo do Banco Mestre, mantendo distinto o esquema conceitual já formalizado.

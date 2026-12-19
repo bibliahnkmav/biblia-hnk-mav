@@ -25,3 +25,9 @@ Todas as alterações relevantes do projeto serão registradas aqui.
 - Inclusão de público geral, uso complementar e criterioso de NA e fontes terapêuticas, e distinção entre texto bíblico, interpretação e aplicação.
 
 - Ampliação da minuta do Manual de Publicação 1.0 para revisão, com arquitetura impressa/digital, comentários, estados editoriais, sincronização, direitos, acessibilidade e checklist de pré-publicação.
+
+
+## [0.4.0] — 2026-12-19
+- Inclusão da primeira minuta do Estudo Teológico-Espiritual do Salmo 23, em EM_REVISAO, baseada no texto canônico aprovado e em fontes hebraicas, gregas, siríacas e estudos acadêmicos consultados.
+- Registro explícito de que a minuta do TE ainda não está aprovada; TD e FE dependem de sua validação.
+- Atualização do status e do Plano Mestre sem alterar o texto bíblico canônico.
