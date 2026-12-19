@@ -123,3 +123,17 @@ Esse resultado reforça que o Banco Mestre histórico contém cópias de referê
 A consulta ao histórico GitHub do caminho SRC-008 retornou um único commit de inclusão do arquivo na `main` (commit `0fe5095cfe8d4bafb8f3fd3b6a90d3d52040ce53`, mensagem “sources: preserve original editorial discussion SRC-008__Reavaliar_o_esconderijo.txt”). Não foi identificado, nesse caminho, um commit posterior que tenha restaurado a frase ausente.
 
 Assim, a afirmação anterior da matriz de que a frase foi restaurada não é sustentada pelo conteúdo atual nem pelo histórico consultado desse arquivo. A proposta de correção da matriz integra esta mesma PR; o TXT SRC-008 não foi alterado.
+
+
+## 10. SRC-005 — divergência pontual identificada no cotejo do parágrafo final
+
+A comparação do TXT original preservado no ZIP com a cópia atual na `main` identificou a seguinte diferença no parágrafo final da seção “5. Minha avaliação editorial”:
+
+- **Original no ZIP:** o parágrafo que começa “O Documento Mestre estabelece justamente essa separação...” termina com duas referências FileCite: `<FileCite ref="turn9file1" line_range_start={103} line_range_end={118}/>` e `<FileCite ref="turn9file1" line_range_start={245} line_range_end={269}/>`.
+- **Cópia atual na main:** preserva o parágrafo, mas não contém essas duas referências.
+- **Tamanho:** original 16.979 bytes; cópia atual 16.834 bytes. A diferença de 145 bytes é compatível com a remoção das duas referências (146 caracteres UTF-8/ASCII) e a inclusão de uma quebra de linha final na cópia atual.
+- **Localização:** seção 5, parágrafo final, aproximadamente linha 295 do original.
+
+O restante do manuscrito permanece com o mesmo conteúdo substantivo na leitura comparativa realizada; esta constatação não equivale a certificação de equivalência binária. As referências remetem a um identificador histórico de arquivo (`turn9file1`) e não foram revalidadas como destinos funcionais. Portanto, não devem ser tratadas como citações operacionais até que sua origem seja recuperada e confirmada.
+
+**Tratamento:** registrar a omissão e preservar o original. Não reinserir automaticamente referências potencialmente não resolvíveis. A cópia atual continua sendo derivada e não deve ser chamada de original integral. Nenhuma alteração foi feita no conteúdo do SRC-005 nesta etapa.
