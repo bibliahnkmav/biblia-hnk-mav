@@ -118,3 +118,18 @@ Os relatórios abaixo foram adicionados após a matriz original e detalham o cot
 - RELATORIO_COTEJO_BINARIO_SRC002_SRC004_SRC005_SRC008_SRC010_2026-12-19.md — confirma igualdade binária entre o ZIP recebido e os destinos na main para SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010.
 
 Esses resultados não demonstram que todos os destinos individuais dos 300.526 bytes da fonte-mãe tenham sido cotejados, não aprovam conteúdo e não liberam SRC-006. A matriz permanece instrumento de cobertura, não certificado de migração integral.
+
+
+## 10. Cotejo de destinos individuais — etapa 3 (19/12/2026)
+
+O relatório `RELATORIO_COTEJO_DESTINOS_INDIVIDUAIS_BANCO_MESTRE_ETAPA_3_2026-12-19.md` registra a conferência de caminhos e status na árvore atual da `main`, com destinos próprios para as unidades centrais e anexos SRC-001 a SRC-005 e SRC-007 a SRC-010. SRC-006 permanece restrito.
+
+Achados relevantes:
+- As seções 1–11 estão representadas em governança e no esquema conceitual, mas isso não prova transposição literal de cada unidade nem implementação do Banco Mestre.
+- Salmos 23 e 91 possuem arquivos canônicos próprios e registros de status; os modelos TE/TD/FE não estão completos para essas passagens.
+- PDD 2.0, Documento Mestre 2.0 e Manual 1.0 permanecem minutas EM_REVISAO.
+- SRC-005 tem arquivo de origem restaurado byte a byte e cópia reconciliada não idêntica; esta última omite duas referências FileCite históricas.
+- SRC-008 tem cópia reconciliada cuja diferença observada é apenas uma quebra de linha final.
+- A presença de templates TE/TD/FE não equivale à produção dos estudos por passagem.
+
+A etapa confirma existência e função dos destinos, mas não coteja integralmente cada linha da fonte-mãe com todos os destinos e não encerra a unificação documental.
