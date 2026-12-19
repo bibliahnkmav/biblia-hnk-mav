@@ -54,17 +54,28 @@ Esses itens estão preservados dentro do ZIP disponível nesta sessão. A cópia
 
 ## 5. Limites de equivalência e integridade
 
-- Igualdade de hash confirma que os seis arquivos listados como correspondentes são cópias binárias idênticas às respectivas entradas SRC no ZIP.
+- Igualdade de hash confirma que os sete arquivos listados como correspondentes são cópias binárias idênticas às respectivas entradas SRC no ZIP.
 - Isso não certifica que cada fonte seja uma exportação completa da plataforma de origem.
 - A transcrição Markdown do histórico é um artefato separado do DOCX; não se deve presumir equivalência integral sem comparação estrutural e semântica.
 - O ZIP contém uma extração textual de SRC-006, mas ela não substitui o DOCX original e também requer revisão de privacidade, dados pessoais, direitos de terceiros e contexto.
 - O Banco Mestre foi identificado e seu hash confirmado, mas ainda precisa de revisão de conteúdo, classificação de status e plano de migração.
 - A compilação Salmos 23 e 91 foi classificada como derivado para impressão. Não substitui os arquivos canônicos individuais e seus status.
 
-## 6. Próximas ações documentais
+## 6. SRC-006 — comparação preliminar das duas representações
+
+Foram comparados o DOCX SRC-006, a extração TXT do ZIP e o arquivo Markdown adicional recebido nesta sessão.
+
+- O DOCX e a extração TXT do ZIP apresentam forte correspondência textual: a comparação por janelas de dez palavras encontrou 98,7% de similaridade Jaccard entre os conjuntos de trechos, considerando também o conteúdo das 18 tabelas do DOCX. Isso indica que a extração preserva grande parte do texto, mas não certifica identidade estrutural.
+- O DOCX contém 2.410 parágrafos não vazios e 18 tabelas; a extração TXT tem 208.676 caracteres e 30.319 palavras.
+- O Markdown adicional tem 268.252 bytes, 6.265 linhas e 37.663 palavras. Sua sobreposição por janelas de dez palavras com o texto extraído do DOCX foi de 29,4% (similaridade Jaccard). Portanto, **não é seguro tratá-lo como simples conversão fiel do DOCX**. Pode ser outro recorte, versão, organização ou registro derivado; sua relação exata precisa ser esclarecida.
+- Os arquivos DOCX e Markdown começam com o mesmo pedido de análise dos Salmos 23 e 91, mas isso, isoladamente, não demonstra que tenham o mesmo escopo ou cobertura.
+
+**Decisão de integridade:** preservar DOCX, extração TXT e Markdown como três artefatos distintos, com identificadores próprios e vínculos de origem ainda a esclarecer. Não mesclar, substituir ou descartar nenhum deles antes de uma comparação por blocos e de uma revisão contextual.
+
+## 7. Próximas ações documentais
 
 1. Revisar o Banco Mestre integral por seções, preservando seu original e identificando conteúdo aprovado, minuta, proposta, duplicação e material superado.
-2. Comparar a transcrição Markdown do SRC-006 com a extração TXT contida no ZIP e com o DOCX, registrando diferenças sem presumir equivalência.
+2. Esclarecer a origem, o escopo e a relação entre DOCX, TXT extraído e Markdown de SRC-006; registrar divergências e decisões sem presumir equivalência.
 3. Produzir versão saneada do histórico, com índice de decisões e trilha de proveniência; manter o original fora do repositório público até conclusão da revisão.
 4. Planejar a migração dos DOCX originais e dos SRC-005, SRC-009 e SRC-010 somente após definir política de publicação e preservar os hashes.
 5. Montar o pacote específico das Fontes do Projeto GPT com manifesto, índice, status e instruções de uso.
