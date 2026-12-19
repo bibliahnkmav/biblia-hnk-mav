@@ -2,7 +2,7 @@
 
 - **Passagem:** Salmo 23.
 - **Status do texto bíblico:** APROVADO — redação editorial consolidada no arquivo canônico TEXTO_HNK_MAV_APROVADO.md.
-- **Status dos estudos:** TE, TD e FE ainda pendentes de produção e aprovação.
+- **Status dos estudos:** primeira minuta do TE em EM_REVISAO, ainda sem aprovação; TD e FE pendentes de produção. Comentários vinculados também pendentes.
 - **Origem/proveniência:** seção 13 do Banco Mestre Central — HNK-MAV, backup V1.0, histórico editorial e arquivo canônico atual.
 
 A redação HNK-MAV do Salmo 23 está registrada como texto aprovado. A existência de auditoria comparativa de proveniência ainda pendente não suspende nem revoga essa aprovação documentada. Qualquer divergência encontrada na auditoria deverá ser registrada e submetida à avaliação editorial, sem substituição silenciosa do texto canônico.
@@ -18,8 +18,8 @@ A redação HNK-MAV do Salmo 23 está registrada como texto aprovado. A existên
 
 ## Próximas etapas
 
-1. Desenvolver o TE como estudo matriz, com fundamentação textual, linguística, histórica, literária e teológica.
-2. Após validação do TE, produzir o TD para leitura individual, reflexão e aplicação espiritual.
+1. Revisar e validar a minuta do TE, com conferência das fontes e das questões linguísticas pendentes; registrar aprovação formal antes de considerá-lo concluído.
+2. Após aprovação do TE, produzir o TD para leitura individual, reflexão e aplicação espiritual.
 3. Produzir o FE como material de apoio ao pregador para palestra de até 20 minutos.
 4. Desenvolver comentários de rodapé por versículo, vinculados aos trechos explicados.
 5. Prosseguir com a auditoria comparativa de proveniência e registrar eventuais divergências sem alterar silenciosamente o texto aprovado.
