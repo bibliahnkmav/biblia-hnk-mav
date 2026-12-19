@@ -26,8 +26,7 @@ Esta decisão esclarece a regra de completude e resolve a redação contraditór
 
 ## Impactos
 
-- Atualizar o esquema conceitual do Banco Mestre e seu README.
-- Alinhar o Plano Mestre e o quadro de status documental.
+- Esquema conceitual do Banco Mestre, README, Plano Mestre e quadro de status documental atualizados nesta revisão para refletir a decisão.
 - Para os Salmos 23 e 91, manter os textos bíblicos aprovados e registrar TE, TD e FE como etapas de produção pendentes.
 - Não considerar a aprovação do texto bíblico como aprovação automática dos estudos.
 
