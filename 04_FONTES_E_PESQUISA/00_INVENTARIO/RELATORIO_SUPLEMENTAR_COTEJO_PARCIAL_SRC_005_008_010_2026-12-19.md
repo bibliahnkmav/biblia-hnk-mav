@@ -137,3 +137,20 @@ A comparação do TXT original preservado no ZIP com a cópia atual na `main` id
 O restante do manuscrito permanece com o mesmo conteúdo substantivo na leitura comparativa realizada; esta constatação não equivale a certificação de equivalência binária. As referências remetem a um identificador histórico de arquivo (`turn9file1`) e não foram revalidadas como destinos funcionais. Portanto, não devem ser tratadas como citações operacionais até que sua origem seja recuperada e confirmada.
 
 **Tratamento:** registrar a omissão e preservar o original. Não reinserir automaticamente referências potencialmente não resolvíveis. A cópia atual continua sendo derivada e não deve ser chamada de original integral. Nenhuma alteração foi feita no conteúdo do SRC-005 nesta etapa.
+
+
+## 11. SRC-008 — restauração literal e verificação de identidade
+
+Após o registro da divergência, foi restaurada na cópia de trabalho a frase introdutória presente no TXT original do ZIP:
+
+> Quero propor uma distinção que deverá orientar nossas próximas revisões:
+
+A alteração foi estritamente documental: reposição literal de conteúdo omitido, sem reformular a frase, sem alterar qualquer proposta editorial e sem modificar texto bíblico.
+
+- Original no ZIP: 4.528 bytes; SHA-256 `698b60081da98dcdead648b85ad14edd809e0f5d582a5ff9101a209f91949b17`.
+- Git blob SHA do original: `93bb9b12f969f69772ea0230c347bcac474705b6`.
+- Git blob SHA da cópia restaurada: `93bb9b12f969f69772ea0230c347bcac474705b6`.
+- Resultado: identidade byte a byte confirmada pelo Git blob SHA.
+- A restauração foi proposta na PR #75; após o merge, a cópia na `main` passa a corresponder ao original preservado no ZIP.
+
+A correção resolve a divergência de cópia do SRC-008. Não transforma as propostas contidas na discussão em decisões editoriais aprovadas.
