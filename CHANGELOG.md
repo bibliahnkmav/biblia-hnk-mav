@@ -1,3 +1,8 @@
+## [1.1.0] — 2026-12-19
+- Inclusão do relatório de cotejo de destinos individuais do Banco Mestre derivado, com identificação de caminhos próprios, representações parciais, versões históricas e lacunas reais.
+- Registro das diferenças entre os arquivos de origem e reconciliados SRC-005 e SRC-008, sem tratar cópias derivadas como versões aprovadas.
+- Confirmação de que os templates TE/TD/FE existem, mas não equivalem a estudos concluídos por passagem; unificação documental permanece parcial.
+
 # Changelog
 
 Todas as alterações relevantes do projeto serão registradas aqui.
