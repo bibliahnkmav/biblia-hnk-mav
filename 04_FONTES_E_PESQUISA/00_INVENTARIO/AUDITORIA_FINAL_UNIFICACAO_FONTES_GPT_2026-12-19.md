@@ -45,12 +45,12 @@ A verificação dos Pull Requests 60 a 63 confirmou que todos estão mesclados e
 | SRC-002 | TXT de planejamento/reunião | TXT preservado em fontes originais | Verificar se o registro é integral em relação à conversa/plataforma de origem. |
 | SRC-003 | DOCX Documento Mestre v1.0 | Transcrição Markdown e quadros complementares | DOCX original não consta na árvore atual. |
 | SRC-004 | TXT de discussão sobre estudos e nova versão | TXT preservado em fontes originais | É registro específico, não arquivo integral de todos os chats. |
-| SRC-005 | TXT de estudos/manuscrito | Original TXT e cópia reconciliada | Reconciliação pontual documentada; não confundir com certificação integral do conjunto de conversas. |
+| SRC-005 | TXT de estudos/manuscrito | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Duas referências FileCite históricas foram preservadas, mas seus destinos `turn9file1` não foram revalidados; revisão editorial do manuscrito continua pendente. |
 | SRC-006 | Histórico de conversas em DOCX; também há uma transcrição Markdown fornecida nesta sessão | Sínteses e referências no Guia Mestre e relatórios; arquivo integral não consta na árvore atual | Restrito para publicação integral até revisão contextual de privacidade, dados pessoais, conteúdo de terceiros e direitos. A transcrição Markdown integral também não consta na árvore atual. |
 | SRC-007 | DOCX PDD atualizado de 15/12/2026 | Transcrição Markdown em fontes originais | DOCX original não consta na árvore atual. |
-| SRC-008 | TXT “Reavaliar o esconderijo” | Original e cópia reconciliada | Reconciliação pontual registrada. |
-| SRC-009 | TXT sobre compreensão/linguagem | TXT preservado | Conferência indicada no relatório; manter vínculo à origem. |
-| SRC-010 | TXT sobre familiaridade bíblica | TXT preservado | Conferência indicada no relatório; manter vínculo à origem. |
+| SRC-008 | TXT “Reavaliar o esconderijo” | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #75 | Frase introdutória restaurada literalmente; discussão permanece fonte histórica, não decisão editorial aprovada por si só. |
+| SRC-009 | TXT sobre compreensão/linguagem | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Proposta histórica; não é texto bíblico aprovado. |
+| SRC-010 | TXT sobre familiaridade bíblica | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Proposta histórica; não é regra vigente por si só. |
 
 Os estados de preservação, transcrição, reconciliação e aprovação são diferentes. Nenhuma migração documental aprova automaticamente conteúdo editorial ou teológico.
 
@@ -148,7 +148,7 @@ Em 19/12/2026, as PRs #65 e #66 foram mescladas na branch `main`. Elas acrescent
 Principais resultados adicionais:
 - sete uploads individuais foram confirmados como cópias byte a byte das respectivas entradas no ZIP;
 - SRC-002 e SRC-004 no repositório coincidem byte a byte com os originais do ZIP;
-- SRC-005, SRC-008, SRC-009 e SRC-010 existem na árvore `main`, mas suas versões no GitHub têm hashes diferentes dos originais do ZIP; precisam de cotejo e classificação, não de substituição automática;
+- Na fotografia registrada pela PR #66, SRC-005, SRC-008, SRC-009 e SRC-010 tinham hashes diferentes dos originais do ZIP. As PRs #75 e #77 posteriormente restauraram os quatro arquivos byte a byte aos respectivos originais;
 - o Banco Mestre histórico de 300.526 bytes foi localizado no ZIP e seu SHA-256 foi confirmado, mas o arquivo integral continua fora da árvore `main`;
 - DOCX SRC-006, extração TXT do ZIP e Markdown adicional foram preservados como artefatos distintos; não há base para tratá-los como conversões equivalentes.
 
@@ -171,3 +171,28 @@ Consequentemente, não se deve extrair aprovações do SRC-006 apenas pela prese
 
 O inventário técnico atualizado permanece em:
 `04_FONTES_E_PESQUISA/00_INVENTARIO/INVENTARIO_TECNICO_COMPLEMENTAR_FONTES_2026-12-19.md`.
+
+
+## 13. Atualização após PRs #71 a #77 — cotejo, SRC-006 e restauração dos originais
+
+Após a versão inicial desta auditoria, as seguintes PRs foram mescladas em `main`:
+
+| PR | Resultado registrado |
+|---|---|
+| #71 | Cotejo parcial de SRC-008/009/010 e reconciliação preliminar do Banco Mestre/SRC-006; manteve SRC-005 pendente naquele momento. |
+| #72 | Cotejo adicional do SRC-005 e mapa estrutural das 16 seções e 10 anexos do Banco Mestre histórico. |
+| #73 | Índice temático preliminar do SRC-006, sem atribuição de falas ou aprovação de decisões. |
+| #74 | Reconciliação preliminar dos temas SRC-006 com documentos atuais e seus status. |
+| #75 | Restauração literal do SRC-008; Git blob SHA passou a coincidir com o original do ZIP. |
+| #76 | Atualização dos inventários e do mapa do Banco Mestre após a restauração do SRC-008. |
+| #77 | Restauração byte a byte dos SRC-005, SRC-009 e SRC-010 e atualização dos relatórios de proveniência. |
+
+**Estado atualizado das cópias TXT:** SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010 estão byte a byte idênticos aos respectivos originais do ZIP, conforme Git blob SHA. Essa identidade preserva a fonte; não aprova o conteúdo editorial das propostas ou manuscritos.
+
+**Pendências que impedem o fechamento da unificação:**
+- SRC-006 e suas variantes continuam restritos, sem revisão humana contextual de privacidade/direitos e sem atribuição segura de autoria das falas.
+- O Banco Mestre integral de 300.526 bytes continua no backup controlado e não foi migrado integralmente para a `main`.
+- Os DOCX originais SRC-001, SRC-003 e SRC-007 continuam preservados no backup, enquanto as representações no repositório são transcrições/derivados; a relação integral e as diferenças estruturais precisam permanecer documentadas.
+- O pacote final das Fontes do Projeto GPT ainda não foi montado nem testado.
+
+**Conclusão:** unificação documental permanece parcial e não deve ser declarada concluída.
