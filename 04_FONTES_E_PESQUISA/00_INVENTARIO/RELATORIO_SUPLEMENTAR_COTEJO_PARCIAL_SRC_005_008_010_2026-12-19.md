@@ -103,7 +103,7 @@ A matriz `MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md` afirma que, para SRC-008
 
 Há, portanto, uma divergência entre o registro da matriz e o estado atual do arquivo. Não é possível concluir, apenas com os dados examinados nesta etapa, se a frase foi restaurada em uma versão intermediária e posteriormente removida, se a matriz se referia a outra cópia, ou se o arquivo atual foi atualizado sem que a matriz acompanhasse a mudança.
 
-**Ação necessária:** revisar o histórico de commits/PRs do arquivo SRC-008 e atualizar a matriz somente após identificar a sequência documental. Até essa reconciliação, prevalece a descrição limitada do cotejo direto deste relatório: a versão atualmente consultada na `main` não contém a frase presente no original do ZIP.
+**Ação executada nesta proposta:** a matriz foi corrigida para deixar de afirmar que a frase foi restaurada e para registrar a divergência da cópia atual. A alteração aguarda revisão e merge da PR #71. Até lá, prevalece a descrição limitada do cotejo direto deste relatório: a versão atualmente consultada na `main` não contém a frase presente no original do ZIP.
 
 
 ## 8. Cotejo das extrações SRC-005 e SRC-008 a SRC-010 dentro do Banco Mestre histórico
@@ -122,4 +122,4 @@ Esse resultado reforça que o Banco Mestre histórico contém cópias de referê
 
 A consulta ao histórico GitHub do caminho SRC-008 retornou um único commit de inclusão do arquivo na `main` (commit `0fe5095cfe8d4bafb8f3fd3b6a90d3d52040ce53`, mensagem “sources: preserve original editorial discussion SRC-008__Reavaliar_o_esconderijo.txt”). Não foi identificado, nesse caminho, um commit posterior que tenha restaurado a frase ausente.
 
-Assim, a afirmação anterior da matriz de que a frase foi restaurada não é sustentada pelo conteúdo atual nem pelo histórico consultado desse arquivo. A matriz precisa ser corrigida após revisão de sua fonte de elaboração; este relatório não altera a matriz nem o TXT original.
+Assim, a afirmação anterior da matriz de que a frase foi restaurada não é sustentada pelo conteúdo atual nem pelo histórico consultado desse arquivo. A proposta de correção da matriz integra esta mesma PR; o TXT SRC-008 não foi alterado.
