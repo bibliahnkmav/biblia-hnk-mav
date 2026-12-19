@@ -95,3 +95,12 @@ Este relatório não conclui a unificação. Permanecem pendentes:
 ## 6. Regra de interpretação
 
 Este relatório registra resultados técnicos de comparação. Não aprova propostas editoriais presentes nas fontes, não altera textos bíblicos e não transforma sugestões de chats em decisões oficiais. Toda decisão editorial continua subordinada ao registro formal de aprovação correspondente.
+
+
+## 7. Inconsistência com a matriz de cobertura anterior
+
+A matriz `MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md` afirma que, para SRC-008, a frase introdutória foi restaurada. Entretanto, o cotejo direto realizado neste relatório, entre o TXT original do ZIP e o arquivo atualmente presente na `main`, encontrou a ausência da frase “Quero propor uma distinção que deverá orientar nossas próximas revisões:”.
+
+Há, portanto, uma divergência entre o registro da matriz e o estado atual do arquivo. Não é possível concluir, apenas com os dados examinados nesta etapa, se a frase foi restaurada em uma versão intermediária e posteriormente removida, se a matriz se referia a outra cópia, ou se o arquivo atual foi atualizado sem que a matriz acompanhasse a mudança.
+
+**Ação necessária:** revisar o histórico de commits/PRs do arquivo SRC-008 e atualizar a matriz somente após identificar a sequência documental. Até essa reconciliação, prevalece a descrição limitada do cotejo direto deste relatório: a versão atualmente consultada na `main` não contém a frase presente no original do ZIP.
