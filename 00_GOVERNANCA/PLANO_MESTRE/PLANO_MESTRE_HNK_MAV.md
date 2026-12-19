@@ -70,13 +70,15 @@ Só registrar como consultada uma fonte efetivamente examinada. Afirmações cie
 O repositório público é a fonte oficial. O conteúdo deve ser legível diretamente no GitHub e clonável. Usar Issues para demandas e decisões, branches para trabalho, Pull Requests para revisão e Releases para marcos publicados. Manter backups independentes do GitHub.
 
 ## 11. Pendências de consolidação
-- Consolidar e confirmar a aprovação formal do PDD 2.0.
-- Consolidar o Documento Mestre 2.0, distinguindo-o do documento 1.0 e das minutas.
-- Formalizar o Manual de Publicação.
-- Registrar decisões históricas com data e evidência.
-- Auditar integralmente Salmo 91.
-- Recuperar e reconciliar a redação integral e o status editorial do Salmo 23.
+- Consolidar o PDD em nova versão controlada, integrando decisões posteriores e preservando o PDD de 15/12/2026; não tratar a minuta PDD 2.0 como norma vigente antes de aprovação formal.
+- Atualizar o Documento Mestre de Estudos, preservando a v1.0 histórica e ampliando o escopo para público geral e para a arquitetura obrigatória TE/TD/FE.
+- Extrair, revisar e formalizar o Manual de Publicação.
+- Registrar decisões históricas com data, responsável e evidência.
+- Desenvolver e validar o TE do Salmo 23; em seguida, produzir TD e FE derivados. Criar comentários de rodapé vinculados aos versículos.
+- Desenvolver e validar o TE do Salmo 91, com atenção às questões registradas em STATUS_E_AUDITORIA.md; em seguida, produzir TD e FE derivados. Criar comentários de rodapé vinculados aos versículos.
+- Prosseguir com a auditoria comparativa de proveniência do Salmo 23, sem rebaixar ou alterar silenciosamente o status de aprovação já registrado.
 - Validar requisitos e eventual implementação técnica de armazenamento/consumo do Banco Mestre, mantendo distinto o esquema conceitual já formalizado.
+- Completar a decomposição/migração do Banco Mestre histórico sem declarar migração integral antes da comparação.
 - Auditar licenças e permissões antes de publicar fontes originais de terceiros.
 
 ## 12. Atualização de governança — decisão de identidade e versionamento
@@ -85,3 +87,12 @@ A decisão aprovada na Issue #36 foi implementada e mesclada na PR #37 em 18/12/
 
 ## 13. Status desta versão
 Este documento registra diretrizes já aprovadas na condução do projeto e organiza a base inicial. Ele não declara que todos os documentos derivados, textos bíblicos ou estudos estejam aprovados. Cada item mantém seu próprio status e evidência.
+
+
+## 14. Atualização de governança — aprovação do Guia Mestre e completude dos estudos
+
+Em 19/12/2026, o responsável pelo projeto confirmou a aprovação do Guia Mestre GPT e Histórico HNK-MAV, cuja PR #60 já havia sido mesclada na branch principal. A aprovação editorial foi registrada na versão 1.0.1 do Guia.
+
+Na mesma atualização, foi corrigida a regra de completude do Banco Mestre: cada passagem bíblica deverá possuir três modelos distintos — TE, TD e FE. O TE fundamenta TD e FE. A obrigatoriedade é por passagem, com registros individuais e status próprios; a falta de um modelo é pendência de produção.
+
+Os textos dos Salmos 23 e 91 permanecem aprovados conforme seus arquivos canônicos e evidências específicas. Essa aprovação não significa que os estudos TE, TD e FE estejam concluídos. Nenhuma redação canônica foi alterada nesta atualização.
