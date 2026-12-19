@@ -51,4 +51,11 @@ Nenhum metadado transforma automaticamente um rascunho em aprovado. O estado e a
 
 ## Proveniência da decisão
 
-A separação entre identidade e versão, e a distinção entre tipo editorial e modelo de estudo, foram aprovadas na Issue #36. Esta atualização documenta a decisão; não altera retroativamente o status de conteúdos existentes.
+A separação entre identidade e versão, e a distinção entre tipo editorial e modelo de estudo, foram aprovadas na Issue #36. Esta atualização documenta a decisão; não altera retroativamente o status de conteúdos existentes. A obrigatoriedade dos três modelos por passagem foi registrada na DEC-2026-12-19-003.
+
+
+## Completude obrigatória por passagem
+
+Cada passagem bíblica da Bíblia de Estudos HNK-MAV deverá possuir os três modelos: TE, TD e FE. O TE é a matriz e fundamenta os dois derivados. A passagem não deve ser marcada como completa no eixo de estudos enquanto qualquer um dos três modelos estiver ausente.
+
+Cada modelo será um registro de conteúdo independente, relacionado à mesma passagem e com identidade, versão, status, autoria, fontes e aprovação próprios. A obrigatoriedade é da coleção de estudos por passagem, não de cada item individual conter os três modelos.

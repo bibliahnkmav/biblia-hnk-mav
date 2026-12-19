@@ -8,3 +8,10 @@ Todas as alterações relevantes do projeto serão registradas aqui.
 - Abertura da Issue #1 para implantação da estrutura e migração.
 - Inclusão inicial de governança, política de status/versões, backup e modelos de contribuição.
 - Conteúdos bíblicos e estudos ainda não migrados nesta etapa; seus estados serão auditados antes da publicação.
+
+
+## [0.2.0] — 2026-12-19
+- Registro da aprovação editorial do Guia Mestre GPT e Histórico HNK-MAV após o merge da PR #60; versão 1.0.1 do Guia.
+- Correção do esquema conceitual e do README do Banco Mestre para explicitar a obrigatoriedade dos três modelos TE, TD e FE por passagem bíblica.
+- Atualização do status documental dos Salmos 23 e 91, distinguindo texto bíblico aprovado dos estudos ainda pendentes.
+- Atualização do Plano Mestre e das notas de status para alinhar as próximas etapas sem alterar os textos bíblicos canônicos.
