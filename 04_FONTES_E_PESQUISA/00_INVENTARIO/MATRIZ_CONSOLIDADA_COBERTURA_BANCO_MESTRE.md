@@ -149,3 +149,10 @@ Achados:
 - SRC-006 permanece fora do escopo e restrito.
 
 Esta etapa não inicia estudos, não altera textos canônicos e não promove minutas a documentos aprovados.
+
+
+## 12. Decomposição das unidades históricas do Salmo 91 — etapa 5 (19/12/2026)
+
+O relatório `MATRIZ_DECOMPOSICAO_UNIDADES_HISTORICAS_SALMO_91_SRC001_SRC005_ETAPA_5_2026-12-19.md` decompõe SRC-001 e SRC-005 em unidades: texto bíblico histórico, meditação, introdução, exposições por blocos, conclusão, oração, orientação ao palestrante, apoio, perguntas e avaliação editorial.
+
+A decomposição distingue a arquitetura histórica de dois materiais (Bíblia do ouvinte e estudo do palestrante) dos três modelos atuais TE/TD/FE. SRC-001 e SRC-005 permanecem fontes históricas, não equivalentes entre si nem estudos aprovados. O TE deverá fundamentar a futura seleção e revisão de conteúdo para TD e FE. Nenhum estudo foi iniciado ou aprovado nesta etapa.
