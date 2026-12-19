@@ -23,7 +23,7 @@ Entretanto, a presença de sínteses, transcrições e matrizes não equivale à
 
 ## 2. Situação verificada no GitHub
 
-Na verificação da branch `main`, foram encontrados 75 arquivos. Os principais documentos de orientação são:
+Na primeira verificação da branch `main`, antes das PRs #65 e #66, foram encontrados 75 arquivos. Após as atualizações de inventário dessas duas PRs, a árvore passou a conter 77 arquivos. Os principais documentos de orientação são:
 
 - `00_GOVERNANCA/GUIA_MESTRE_GPT_E_HISTORICO_HNK_MAV.md`
 - `00_GOVERNANCA/PLANO_MESTRE/PLANO_MESTRE_HNK_MAV.md`
@@ -99,7 +99,7 @@ Não se deve declarar que o arquivo integral está disponível no GPT apenas por
 | #60 | Guia Mestre GPT e histórico | Mesclada em main |
 | #61 | Governança, status e regra TE/TD/FE | Mesclada em main |
 | #62 | Minutas PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 | Mesclada em main; as três minutas permanecem EM_REVISAO |
-| #63 | Primeira minuta TE do Salmo 23 | Mesclada em main; arquivo permanece EM_REVISAO |
+| #63 | Primeira minuta TE do Salmo 23 | Mesclada em main; arquivo permanece EM_REVISAO |\n| #64 | Auditoria da cobertura real das fontes para GitHub e GPT | Mesclada em main; confirma unificação parcial |\n| #65 | Inventário técnico complementar e reconciliação de hashes | Mesclada em main; adiciona hashes e comparação preliminar SRC-006 |\n| #66 | Correção da matriz de hashes SRC-005, SRC-008, SRC-009 e SRC-010 | Mesclada em main; registra que os arquivos existem na main, mas quatro versões não são byte a byte idênticas aos originais do ZIP |
 
 O merge de PR não converte minutas em documentos aprovados. Durante a unificação, não produzir nem ampliar estudos bíblicos.
 
@@ -139,3 +139,22 @@ A unificação só poderá ser declarada concluída quando:
 O Guia Mestre é a principal síntese de continuidade já aprovada, mas não contém todos os registros integrais dos chats e documentos. O repositório possui cobertura documental significativa, porém ainda há originais binários, a fonte integral do Banco Mestre e o histórico SRC-006 fora da árvore atual. A etapa final deverá preservar proveniência, resolver privacidade e direitos, e produzir um pacote específico para as Fontes do Projeto GPT.
 
 Nenhum estudo bíblico foi iniciado ou ampliado por esta auditoria.
+
+
+## 11. Atualização após PRs #65 e #66 — inventário técnico
+
+Em 19/12/2026, as PRs #65 e #66 foram mescladas na branch `main`. Elas acrescentaram o inventário técnico complementar e a correção de comparação dos hashes SRC.
+
+Principais resultados adicionais:
+- sete uploads individuais foram confirmados como cópias byte a byte das respectivas entradas no ZIP;
+- SRC-002 e SRC-004 no repositório coincidem byte a byte com os originais do ZIP;
+- SRC-005, SRC-008, SRC-009 e SRC-010 existem na árvore `main`, mas suas versões no GitHub têm hashes diferentes dos originais do ZIP; precisam de cotejo e classificação, não de substituição automática;
+- o Banco Mestre histórico de 300.526 bytes foi localizado no ZIP e seu SHA-256 foi confirmado, mas o arquivo integral continua fora da árvore `main`;
+- DOCX SRC-006, extração TXT do ZIP e Markdown adicional foram preservados como artefatos distintos; não há base para tratá-los como conversões equivalentes.
+
+O inventário atualizado está em:
+`04_FONTES_E_PESQUISA/00_INVENTARIO/INVENTARIO_TECNICO_COMPLEMENTAR_FONTES_2026-12-19.md`.
+
+A árvore atual da branch `main`, verificada após a PR #66, contém 77 arquivos e 20 diretórios. Essa contagem descreve a árvore técnica atual, não a cobertura integral de todos os documentos e chats.
+
+**Status geral permanece: unificação parcial, não finalizada.**
