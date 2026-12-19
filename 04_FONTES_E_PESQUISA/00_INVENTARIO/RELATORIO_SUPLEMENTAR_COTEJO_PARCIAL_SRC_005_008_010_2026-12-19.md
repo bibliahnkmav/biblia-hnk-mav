@@ -116,3 +116,10 @@ Além da comparação direta com os TXT originais do ZIP, foram comparadas as se
 - **SRC-010:** o conteúdo extraído do Banco Mestre coincide com o original após a retirada do enquadramento de seção e dos espaços externos.
 
 Esse resultado reforça que o Banco Mestre histórico contém cópias de referência úteis para a reconciliação das fontes. Não substitui o cotejo do arquivo atual SRC-005 na `main`, nem demonstra que a cópia do Banco Mestre tenha sido migrada para o repositório atual. A fonte histórica integral permanece preservada no backup e deve continuar vinculada ao seu hash e à sua proveniência.
+
+
+## 9. Histórico Git do arquivo SRC-008
+
+A consulta ao histórico GitHub do caminho SRC-008 retornou um único commit de inclusão do arquivo na `main` (commit `0fe5095cfe8d4bafb8f3fd3b6a90d3d52040ce53`, mensagem “sources: preserve original editorial discussion SRC-008__Reavaliar_o_esconderijo.txt”). Não foi identificado, nesse caminho, um commit posterior que tenha restaurado a frase ausente.
+
+Assim, a afirmação anterior da matriz de que a frase foi restaurada não é sustentada pelo conteúdo atual nem pelo histórico consultado desse arquivo. A matriz precisa ser corrigida após revisão de sua fonte de elaboração; este relatório não altera a matriz nem o TXT original.
