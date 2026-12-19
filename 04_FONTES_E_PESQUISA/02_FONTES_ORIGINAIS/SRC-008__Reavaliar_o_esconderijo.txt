@@ -88,6 +88,8 @@ A linguagem cotidiana poderá ser acrescentada como extensão explicativa, desde
 
 ## 5. Um princípio que considero fundamental
 
+Quero propor uma distinção que deverá orientar nossas próximas revisões:
+
 <box background="surface" radius="lg" padding={3} gap={2}>
   **Não simplificar eliminando. Simplificar explicando.**
 
