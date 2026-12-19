@@ -1,18 +1,33 @@
 # Status dos documentos normativos
 
-| Documento | Fonte conhecida | Status de origem | Status consolidado no projeto |
+**Atualizado em:** 19/12/2026  
+**Fonte oficial:** repositório GitHub do projeto, bibliahnkmav/biblia-hnk-mav.
+
+| Documento/conteúdo | Fonte conhecida | Status de origem | Status consolidado no projeto |
 |---|---|---|---|
-| PDD editorial | PDD atualizado, 15/12/2026 | Declara diretrizes aprovadas | Base normativa editorial preservada; integrar as decisões posteriores e publicar versão consolidada após revisão |
-| Documento Mestre de Estudos | Versão 1.0, 17/12/2026 | Declara aprovação metodológica | Versão 1.0 preservada como histórico aprovado em seu escopo; requer atualização para público geral e arquitetura dos três modelos |
-| Manual de Publicação | Conteúdo identificado no histórico do projeto | Aprovação formal não confirmada | PENDENTE DE EXTRAÇÃO E FORMALIZAÇÃO |
-| Plano Mestre | Diretrizes consolidadas nesta conversa | Aprovado como direção de trabalho | Versão inicial em consolidação no repositório |
-| Banco Mestre | Fonte histórica integral e estrutura operacional do repositório | Não declarar conteúdo integral aprovado | Em consolidação; identidade, versionamento editorial e modelos de estudo formalizados na PR #37; implementação técnica e migração integral continuam pendentes |
-| Salmo 91 | Estudo e decisões históricas disponíveis | Há redações e propostas em diferentes estados | Revisão integral necessária; não declarar texto integral aprovado |
-| Salmo 23 | Decisões e histórico com sinais contraditórios de status | Redação final não reconciliada | Pendente de recuperação e confirmação documental |
+| PDD editorial | PDD atualizado, 15/12/2026 | Declara diretrizes aprovadas | Base normativa editorial histórica preservada. Consolidar decisões posteriores em nova versão controlada; a minuta PDD 2.0 não é norma vigente até aprovação formal. |
+| Documento Mestre de Estudos | Versão 1.0, 17/12/2026 | Declara aprovação metodológica | v1.0 preservada como histórico aprovado em seu escopo. Atualização para público geral e arquitetura obrigatória TE/TD/FE permanece pendente. |
+| Manual de Publicação | Conteúdo identificado no histórico do projeto | Aprovação formal não confirmada | PENDENTE DE EXTRAÇÃO, REVISÃO E FORMALIZAÇÃO. |
+| Plano Mestre | Plano Mestre HNK-MAV v0.1.0 | Base de governança em consolidação | Direção estratégica vigente como documento de trabalho; não aprova automaticamente normas específicas nem conteúdos individuais. |
+| Banco Mestre — modelo conceitual | Issue #36, PR #37 e documentação em 05_BANCO_MESTRE/MODELO_DE_DADOS | Decisão conceitual aprovada | Identidade, versionamento, content_type e study_model formalizados. A regra obrigatória TE/TD/FE por passagem é explicitada nesta atualização. Implementação técnica e migração integral continuam pendentes. |
+| Salmo 23 — texto bíblico | TEXTO_HNK_MAV_APROVADO.md e histórico editorial | Redação editorial aprovada | TEXTO APROVADO E CONSOLIDADO. Auditoria comparativa de proveniência pode continuar sem suspender a aprovação registrada. Estudos TE, TD e FE e comentários vinculados permanecem pendentes. |
+| Salmo 91 — texto bíblico | TEXTO_HNK_MAV_APROVADO.md e STATUS_E_AUDITORIA.md | Aprovação editorial individual dos vv. 1–16 | TEXTO INTEGRAL CONSOLIDADO; vv. 1–16 com aprovação individual registrada. Estudos TE, TD e FE e comentários vinculados permanecem pendentes. |
+| Guia Mestre GPT e Histórico HNK-MAV | PR #60 e aprovação do responsável em 19/12/2026 | Consolidado e mesclado | APROVADO como documento de orientação e continuidade, versão 1.0.1. Não substitui arquivos canônicos nem normas específicas. |
 
-## Atualização após a decisão da Issue #36 e a PR #37
+## Atualização após Issue #36 e PR #37
 
-A PR #37 foi mesclada em 18/12/2026. A documentação do modelo de dados agora formaliza `content_id` permanente, `version` independente, `status` por versão, `legacy_id` para identificadores históricos e o campo `study_model` separado de `content_type`, com os três valores oficiais. Isso resolve a pendência conceitual de identidade e versionamento apontada nas auditorias anteriores. Não significa que um banco de dados técnico tenha sido implementado, que toda a fonte histórica de 300.526 bytes tenha sido migrada ou que conteúdos tenham sido aprovados.
+A PR #37 foi mesclada em 18/12/2026. A documentação formaliza content_id permanente, version independente, status por versão, legacy_id para identificadores históricos e study_model separado de content_type, com três valores oficiais. Isso resolve a pendência conceitual de identidade e versionamento. Não significa que um banco de dados técnico tenha sido implementado, que toda a fonte histórica de 300.526 bytes tenha sido migrada ou que conteúdos tenham sido aprovados.
 
-## Regra
-Este quadro não revoga aprovações históricas documentadas. Distingue a aprovação de uma versão em seu escopo original da sua vigência como norma atual. Qualquer consolidação deve preservar a versão anterior e explicar as mudanças.
+## Regra obrigatória dos modelos de estudo
+
+Cada passagem bíblica incorporada à Bíblia de Estudos HNK-MAV deverá possuir os três modelos oficiais:
+
+1. **TE — Teológico-Espiritual:** estudo matriz e fundamento textual, linguístico, histórico, literário e teológico.
+2. **TD — Terapêutico-Devocional:** estudo oficial de leitura individual, reflexão e aplicação espiritual, derivado do TE.
+3. **FE — Focado para Espiritualidade:** material de apoio ao pregador para palestras de até 20 minutos, derivado do TE.
+
+O TE fundamenta TD e FE. A obrigatoriedade diz respeito ao conjunto de estudos de cada passagem; não significa que todo registro individual de conteúdo precise conter os três modelos simultaneamente. Cada modelo é um item próprio, identificado por seu study_model, versão e status. A ausência de um modelo deve ser registrada como pendência de produção, não como opção editorial.
+
+## Regra de aprovação e proveniência
+
+Este quadro não revoga aprovações históricas documentadas. Distingue a aprovação de uma versão em seu escopo original da sua vigência como norma atual. A aprovação do texto bíblico não equivale à aprovação dos estudos TE, TD e FE. Merge técnico, migração e auditoria documental também não equivalem, por si sós, à aprovação editorial, teológica ou clínica.
