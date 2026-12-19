@@ -5,8 +5,8 @@
 
 | Documento/conteúdo | Fonte conhecida | Status de origem | Status consolidado no projeto |
 |---|---|---|---|
-| PDD editorial | PDD atualizado, 15/12/2026 | Declara diretrizes aprovadas | Base normativa editorial histórica preservada. Consolidar decisões posteriores em nova versão controlada; a minuta PDD 2.0 não é norma vigente até aprovação formal. |
-| Documento Mestre de Estudos | Versão 1.0, 17/12/2026 | Declara aprovação metodológica | v1.0 preservada como histórico aprovado em seu escopo. Atualização para público geral e arquitetura obrigatória TE/TD/FE permanece pendente. |
+| PDD editorial | PDD atualizado, 15/12/2026; minuta PDD 2.0 revisada em 19/12/2026 | PDD de 15/12/2026 preservado como fonte histórica aprovada; versão 2.0 ainda não aprovada | PDD 2.0 em EM_REVISAO. A minuta consolida princípios e decisões posteriores, mas não substitui o PDD histórico até aprovação formal. |
+| Documento Mestre de Estudos | Versão 1.0, 17/12/2026; minuta 2.0 revisada em 19/12/2026 | v1.0 preservada como versão histórica aprovada em seu escopo | Documento Mestre 2.0 em EM_REVISAO. Consolida público geral, TE/TD/FE obrigatórios por passagem e salvaguardas científicas, clínicas e de NA; aguarda aprovação formal. |
 | Manual de Publicação | Conteúdo identificado no histórico do projeto | Aprovação formal não confirmada | PENDENTE DE EXTRAÇÃO, REVISÃO E FORMALIZAÇÃO. |
 | Plano Mestre | Plano Mestre HNK-MAV v0.1.0 | Base de governança em consolidação | Direção estratégica vigente como documento de trabalho; não aprova automaticamente normas específicas nem conteúdos individuais. |
 | Banco Mestre — modelo conceitual | Issue #36, PR #37 e documentação em 05_BANCO_MESTRE/MODELO_DE_DADOS | Decisão conceitual aprovada | Identidade, versionamento, content_type e study_model formalizados. A regra obrigatória TE/TD/FE por passagem é explicitada nesta atualização. Implementação técnica e migração integral continuam pendentes. |
