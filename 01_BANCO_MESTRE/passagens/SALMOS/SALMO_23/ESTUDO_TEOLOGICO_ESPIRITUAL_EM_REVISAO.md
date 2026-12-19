@@ -44,7 +44,7 @@ Referência: https://greekdoc.com/DOCUMENTS/lxx/ps22.html
 
 ### 2.3. Peshitta siríaca
 
-A Peshitta preserva o salmo em siríaco, também com seis versículos na apresentação digital consultada. O texto siríaco utiliza, entre outras expressões, termos relacionados a conduzir, restaurar, verdade, conforto, bondade e misericórdias. No versículo 6, a tradição siríaca apresenta dois termos para a bondade/favor e as misericórdias divinas, o que é relevante para a amplitude da linguagem final do salmo.
+A Peshitta preserva o salmo em siríaco, também com seis versículos na apresentação digital consultada. O texto siríaco utiliza, entre outras expressões, termos relacionados a conduzir, restaurar, verdade, conforto, bondade e misericórdias. No versículo 6, a transcrição apresenta ܛܰܝܒܽܘܬܳܟ (ṭaybūṯāk) e ܪ̈ܰܚܡܰܝܟ (raḥmayk), termos associados ao favor/bondade e às misericórdias/compaixões. Isso é relevante para a amplitude da linguagem final do salmo, mas a nuance exata deve ser conferida em léxicos e edição siríaca identificada.
 
 O texto digital consultado é um testemunho de comparação; a edição e a tradição manuscrita precisam ser identificadas com maior precisão antes de afirmações críticas sobre variantes ou prioridade textual.
 
