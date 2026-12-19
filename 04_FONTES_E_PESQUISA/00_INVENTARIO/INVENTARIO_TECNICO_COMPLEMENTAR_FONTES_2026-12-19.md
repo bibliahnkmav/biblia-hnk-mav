@@ -144,3 +144,12 @@ Os três DOCX recebidos foram comparados byte a byte com as respectivas entradas
 | SRC-007 | 69 parágrafos não vazios; 0 tabelas | 69/69 parágrafos localizados no TXT extraído; correspondência integral após normalização de espaços | Transcrição Markdown reorganiza a formatação; não certifica layout nem vigência normativa atual. |
 
 O cotejo textual normalizado não é identidade binária entre DOCX e TXT, nem certificação de paginação, estilos, cabeçalhos/rodapés ou caixas de texto. A identidade binária confirmada refere-se ao DOCX recebido e ao DOCX correspondente no ZIP.
+
+
+## 12. Banco Mestre histórico — SRC-006 incorporado e bloqueio de publicação integral
+
+A verificação de 19/12/2026 confirmou que a seção SRC-006 do `BANCO_MESTRE_COMPLETO_INICIAL.md` contém literalmente o TXT extraído integral do SRC-006 (217.534 bytes; SHA-256 `3e3beaa45d61b03124fc96054888a51f4b5fb129b2c7dd696af12c4fe7fc19d7`). A seção está nas linhas 1.162–6.294 do Banco Mestre (5.133 linhas).
+
+Consequência: a restrição de publicação do SRC-006 estende-se ao Banco Mestre integral. O arquivo de 300.526 bytes, SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`, não deve ser publicado na `main` nem carregado nas Fontes GPT enquanto mantiver o anexo incorporado.
+
+Foi feita uma triagem automatizada superficial do conteúdo restante, sem ocorrência dos padrões comuns de e-mail, CPF, telefone brasileiro ou CEP. Isso não substitui revisão humana de privacidade, nomes próprios, narrativas identificáveis, direitos de terceiros e citações. A alternativa recomendada é uma cópia derivada sem SRC-006, ainda sujeita a revisão e não publicada nesta etapa. Ver `RELATORIO_RESTRICAO_BANCO_MESTRE_SRC006_2026-12-19.md`.
