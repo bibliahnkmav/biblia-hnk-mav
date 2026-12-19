@@ -1,3 +1,8 @@
+## [1.2.0] — 2026-12-19
+- Inclusão da auditoria de lacunas de conteúdo não migrado, distinguindo fontes históricas preservadas de registros editoriais próprios ainda ausentes.
+- Identificação do manuscrito e dos materiais de apoio SRC-005 como fonte histórica para possível FE do Salmo 91, sem aprovação automática.
+- Confirmação das pendências TE/TD/FE e comentários dos Salmos 23 e 91, e das exigências de fundamentação para afirmações científicas e referências a NA.
+
 ## [1.1.0] — 2026-12-19
 - Inclusão do relatório de cotejo de destinos individuais do Banco Mestre derivado, com identificação de caminhos próprios, representações parciais, versões históricas e lacunas reais.
 - Registro das diferenças entre os arquivos de origem e reconciliados SRC-005 e SRC-008, sem tratar cópias derivadas como versões aprovadas.
