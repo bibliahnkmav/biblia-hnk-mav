@@ -2,6 +2,11 @@
 
 Todas as alterações relevantes do projeto serão registradas aqui.
 
+## [0.8.0] — 2026-12-19
+- Revalidação binária de seis fontes TXT: SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010.
+- Confirmação de igualdade de tamanho e SHA-256 entre os arquivos originais do ZIP recebido e as cópias individuais na branch main.
+- Registro de que a identidade binária preserva a fonte histórica, mas não equivale a aprovação editorial nem valida referências históricas.
+
 ## [0.7.0] — 2026-12-19
 - Inclusão da matriz complementar de decomposição por linhas da cópia derivada sem SRC-006.
 - Cotejo byte a byte da fonte-mãe no ZIP recebido com o prefixo e sufixo preservados na cópia derivada.
