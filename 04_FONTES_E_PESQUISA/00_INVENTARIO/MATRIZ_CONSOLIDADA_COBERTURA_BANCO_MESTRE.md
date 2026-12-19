@@ -107,3 +107,14 @@ O Banco Mestre central permanece com 300.526 bytes e SHA-256 `9e66615e2b88d2488a
 A auditoria específica confirmou que o anexo SRC-006 está incorporado literalmente no Banco Mestre histórico (linhas 1.162–6.294; 5.133 linhas). O TXT extraído integral do SRC-006, de 217.534 bytes, foi localizado como sequência literal dentro dessa seção. Portanto, a restrição de SRC-006 também se aplica ao arquivo Banco Mestre completo: não publicar nem carregar o original integral nas Fontes GPT.
 
 A migração deverá ocorrer por cópia derivada, com substituição integral da seção SRC-006 por aviso de restrição, preservação do original no backup e revisão humana das demais seções/anexos antes de qualquer publicação. Ver `RELATORIO_RESTRICAO_BANCO_MESTRE_SRC006_2026-12-19.md`.
+
+
+## 11. Complementos de decomposição e cotejo da cópia derivada
+
+Os relatórios abaixo foram adicionados após a matriz original e detalham o cotejo da cópia derivada sem SRC-006:
+
+- MATRIZ_DECOMPOSICAO_UNIDADE_A_UNIDADE_BANCO_MESTRE_DERIVADO_ETAPA_2_2026-12-19.md — intervalos de linhas, destinos localizados e ações para as seções 1–16 e anexos SRC preservados.
+- RELATORIO_COTEJO_FONTE_MAE_COPIA_DERIVADA_SEM_SRC006_2026-12-19.md — confirma igualdade byte a byte do prefixo e sufixo preservados e dos nove anexos SRC-001 a SRC-005 e SRC-007 a SRC-010 dentro da cópia derivada; confirma a substituição do segmento SRC-006 pelo marcador de restrição.
+- RELATORIO_COTEJO_BINARIO_SRC002_SRC004_SRC005_SRC008_SRC010_2026-12-19.md — confirma igualdade binária entre o ZIP recebido e os destinos na main para SRC-002, SRC-004, SRC-005, SRC-008, SRC-009 e SRC-010.
+
+Esses resultados não demonstram que todos os destinos individuais dos 300.526 bytes da fonte-mãe tenham sido cotejados, não aprovam conteúdo e não liberam SRC-006. A matriz permanece instrumento de cobertura, não certificado de migração integral.
