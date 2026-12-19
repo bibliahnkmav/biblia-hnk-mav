@@ -103,7 +103,7 @@ Após a primeira publicação deste inventário, foi feita uma conferência adic
 - SRC-002 e SRC-004 estão confirmados como cópias byte a byte dos respectivos arquivos do ZIP.
 - A seção 3 deste inventário indica que SRC-005, SRC-009 e SRC-010 não foram enviados individualmente fora do ZIP nesta sessão; isso não significa que estejam ausentes do GitHub. As cópias atuais dos três arquivos foram restauradas byte a byte aos originais do ZIP na PR #77.
 
-**Correção de status após a PR #77:** SRC-005, SRC-008, SRC-009 e SRC-010 estão presentes na árvore `main` e suas identidades binárias com os respectivos originais do ZIP foram confirmadas pelos Git blob SHA. A unificação documental geral permanece parcial por outras lacunas, incluindo SRC-006, a migração controlada do Banco Mestre e a reconciliação de DOCX/transcrições.
+**Correção de status após a PR #77:** SRC-005, SRC-008, SRC-009 e SRC-010 estão presentes na árvore `main` e suas identidades binárias com os respectivos originais do ZIP foram confirmadas pelos Git blob SHA. A unificação documental geral permanece parcial por outras lacunas, incluindo SRC-006, a migração controlada do Banco Mestre e a reconciliação de DOCX/transcrições. O cotejo adicional dos DOCX SRC-001, SRC-003 e SRC-007 está documentado em `RELATORIO_COTEJO_DOCX_SRC001_SRC003_SRC007_2026-12-19.md`.
 
 
 ## 9. SRC-006 — triagem técnica preliminar de privacidade
@@ -131,3 +131,16 @@ A inspeção estrutural também identificou limites para extrair decisões com s
 **Consequência metodológica:** não é seguro atribuir automaticamente cada parágrafo ao usuário ou ao assistente, nem considerar expressões como “aprovado”, “minha recomendação” ou “vamos adotar” como prova isolada de aprovação do usuário. Uma extração de decisões deverá ser apresentada como lista de candidatos, com citação do trecho e localização no arquivo, e submetida à validação contextual antes de entrar na governança.
 
 Até que essa validação seja feita, o Guia Mestre e as decisões formais registradas no GitHub continuam sendo as referências de continuidade; SRC-006 funciona como fonte histórica de consulta, não como autoridade automática de aprovação.
+
+
+## 11. Cotejo estrutural dos DOCX SRC-001, SRC-003 e SRC-007
+
+Os três DOCX recebidos foram comparados byte a byte com as respectivas entradas do ZIP. Os hashes SHA-256 e tamanhos constam na seção 2 deste inventário. Todos os três uploads são idênticos aos originais binários do backup.
+
+| SRC | Estrutura DOCX | Resultado do cotejo textual | Observação de transcrição |
+|---|---|---|---|
+| SRC-001 | 131 parágrafos; 130 não vazios; 0 tabelas | 130/130 parágrafos localizados no TXT extraído; correspondência integral após normalização de espaços | Transcrição Markdown é histórica; não certifica layout nem aprovação do manuscrito. |
+| SRC-003 | 104 parágrafos; 95 não vazios; 8 tabelas | 95/95 parágrafos localizados no TXT extraído; 40/45 células não vazias localizadas. As cinco células ausentes são os cinco quadros de uma célula. | A transcrição Markdown representa os cinco quadros como blocos identificados e as três tabelas de dados como tabelas Markdown. DOCX permanece fonte primária. |
+| SRC-007 | 69 parágrafos não vazios; 0 tabelas | 69/69 parágrafos localizados no TXT extraído; correspondência integral após normalização de espaços | Transcrição Markdown reorganiza a formatação; não certifica layout nem vigência normativa atual. |
+
+O cotejo textual normalizado não é identidade binária entre DOCX e TXT, nem certificação de paginação, estilos, cabeçalhos/rodapés ou caixas de texto. A identidade binária confirmada refere-se ao DOCX recebido e ao DOCX correspondente no ZIP.
