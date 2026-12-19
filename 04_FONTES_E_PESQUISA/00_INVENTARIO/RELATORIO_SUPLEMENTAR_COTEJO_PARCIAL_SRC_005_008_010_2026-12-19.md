@@ -1,0 +1,97 @@
+# RELATÓRIO SUPLEMENTAR — COTEJO PARCIAL DE FONTES SRC-005 E SRC-008 A SRC-010
+
+**Projeto:** Bíblia HNK-MAV — ESPIRITUALIDADE LAZARO  
+**Data:** 19/12/2026  
+**Status:** PARCIAL — não representa fechamento da auditoria nem conclusão da unificação.  
+**Escopo:** comparação das versões atuais da `main` com os originais preservados no pacote ZIP inicial, além de conferência estrutural do Banco Mestre histórico e do SRC-006.
+
+## 1. Resultado executivo
+
+O cotejo confirmou uma omissão textual pontual em SRC-008. SRC-009 e SRC-010 preservam o conteúdo textual dos originais, com diferença apenas de quebra de linha final. SRC-005 continua pendente de cotejo textual integral: os hashes e tamanhos diferem, mas isso, isoladamente, não permite afirmar quais trechos mudaram.
+
+O Banco Mestre histórico integral foi localizado no pacote ZIP. Sua existência e seu conteúdo anexado ampliam a cobertura documental, mas não provam que todo o conteúdo esteja migrado para a árvore atual do repositório.
+
+## 2. Cotejo das fontes
+
+### SRC-008 — diferença textual identificada
+
+- Original no ZIP: 4.528 bytes; SHA-256: `698b60081da98dcdead648b85ad14edd809e0f5d582a5ff9101a209f91949b17`.
+- Versão na `main`: 4.450 bytes; Git blob SHA: `71197e6531fbb346f8b1318d0ad83f29146656f0`.
+- Diferença textual localizada: a versão atual omite, na seção 5, a frase:
+
+> Quero propor uma distinção que deverá orientar nossas próximas revisões:
+
+- O cotejo por linhas não apontou outra diferença textual no conteúdo comparado.
+
+**Tratamento:** registrar a omissão como divergência documental. Não reinserir automaticamente a frase nem alterar o arquivo sem decisão editorial. A frase é parte do original e deve permanecer rastreável, mesmo que se decida que não precisa constar da cópia de trabalho.
+
+### SRC-009 — conteúdo equivalente após normalização
+
+- Original no ZIP: 4.048 bytes.
+- Versão na `main`: 4.049 bytes; Git blob SHA: `274398b0b2b0692b6ef2ad9d70e76e9914150319`.
+- Após normalização de espaços e quebras, o conteúdo textual é equivalente.
+- Diferença observada: a versão da `main` termina com uma quebra de linha adicional.
+
+**Tratamento:** divergência de formatação, sem alteração textual identificada no cotejo realizado.
+
+### SRC-010 — conteúdo equivalente após normalização
+
+- Original no ZIP: 3.760 bytes.
+- Versão na `main`: 3.761 bytes; Git blob SHA: `f3928d0eab4e8a8e506d46c1feac38337c5ca96e`.
+- Após normalização de espaços e quebras, o conteúdo textual é equivalente.
+- Diferença observada: a versão da `main` termina com uma quebra de linha adicional.
+
+**Tratamento:** divergência de formatação, sem alteração textual identificada no cotejo realizado.
+
+### SRC-005 — pendente
+
+- Original no ZIP: 16.979 bytes; SHA-256: `fe5ccdf17c3faff4b9f9e18dfcb4698705e30fe2ed209f9ccf8446dd6f27be0f`.
+- Versão na `main`: 16.834 bytes; Git blob SHA: `887ee98fa54cfc2fe6c83729e53df3e8059ff10f`.
+- Os arquivos não são cópias binárias idênticas.
+- O conteúdo da versão atual foi consultado e identificado como manuscrito de palestra expositiva sobre o Salmo 91, mas o cotejo textual integral com o original ainda não foi concluído.
+
+**Tratamento:** manter o status PENDENTE. Não declarar equivalência, completude ou ausência de omissões até concluir a comparação textual.
+
+## 3. Banco Mestre histórico
+
+Foi confirmado no pacote ZIP o arquivo:
+
+`BANCO_MESTRE_COMPLETO_INICIAL.md`
+
+- Tamanho: 300.526 bytes.
+- Extensão: 6.725 linhas.
+- SHA-256: `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`.
+- Contém 16 seções principais e anexos com extrações identificadas como SRC-001 a SRC-010.
+
+O Banco Mestre contém uma seção de extração do SRC-006, além de conteúdo normativo, arquitetural e histórico. A existência dessa seção não substitui a preservação e a verificação dos arquivos originais.
+
+**Conclusão:** o arquivo integral deve ser tratado como fonte histórica relevante e como objeto de migração controlada. Não deve ser confundido com o arquivo resumido/índice `BANCO_MESTRE_CENTRAL.md` que aparece na estrutura do repositório.
+
+## 4. Reconciliação preliminar do SRC-006
+
+Foram considerados três objetos distintos:
+
+1. DOCX histórico enviado: 474.333 bytes; SHA-256 `ba5b66f830e330e08c2bcb81e08ad7b505eb114a445609ddd412f130411cc6af`.
+2. Markdown histórico enviado: 268.252 bytes; SHA-256 `3150c469008d517ca98fdcdf4242410b558a9da80025ab28663bcf12995f7655`.
+3. Extração SRC-006 incorporada ao Banco Mestre histórico.
+
+A extração SRC-006 dentro do Banco Mestre apresenta alta sobreposição com o texto extraído do DOCX (aproximadamente 96% de Jaccard em conjuntos de sequências de 10 palavras). A variante Markdown apresenta sobreposição menor e conteúdo/organização distintos. Essas medidas são indicadores de semelhança, não prova de identidade ou completude.
+
+O DOCX contém 2.602 parágrafos, dos quais 2.391 não vazios, e 18 tabelas. A estrutura não fornece marcadores consistentes de papéis de fala. Portanto, não se deve atribuir automaticamente frases ao usuário ou ao assistente, nem inferir aprovação editorial apenas pela presença de expressões como “aprovado”.
+
+**Tratamento:** manter DOCX, Markdown e extração do Banco Mestre como variantes documentais relacionadas, não como equivalentes. A publicação integral do histórico continua condicionada à revisão humana de privacidade, dados pessoais, direitos de terceiros, atribuição de falas e classificação de decisões vigentes, superadas, propostas ou pendentes.
+
+## 5. Limites e pendências
+
+Este relatório não conclui a unificação. Permanecem pendentes:
+
+1. Cotejo textual integral de SRC-005.
+2. Mapeamento de cobertura do Banco Mestre integral para os documentos atuais, preservando histórico e status.
+3. Reconciliação editorial do SRC-006, com índice temático e classificação de decisões candidatas sem presumir autoria ou aprovação.
+4. Revisão humana de privacidade e direitos antes de qualquer publicação integral de históricos ou fontes extensas.
+5. Conferência final de SRC-001 a SRC-010 e atualização do manifesto de proveniência.
+6. Preparação e teste do pacote específico para as Fontes do Projeto GPT.
+
+## 6. Regra de interpretação
+
+Este relatório registra resultados técnicos de comparação. Não aprova propostas editoriais presentes nas fontes, não altera textos bíblicos e não transforma sugestões de chats em decisões oficiais. Toda decisão editorial continua subordinada ao registro formal de aprovação correspondente.
