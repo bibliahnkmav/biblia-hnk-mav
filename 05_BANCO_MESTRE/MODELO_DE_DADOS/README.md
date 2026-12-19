@@ -51,7 +51,7 @@ Nenhum metadado transforma automaticamente um rascunho em aprovado. O estado e a
 
 ## Proveniência da decisão
 
-A separação entre identidade e versão, e a distinção entre tipo editorial e modelo de estudo, foram aprovadas na Issue #36. Esta atualização documenta a decisão; não altera retroativamente o status de conteúdos existentes.
+A separação entre identidade e versão, e a distinção entre tipo editorial e modelo de estudo, foram aprovadas na Issue #36. Esta atualização documenta a decisão; não altera retroativamente o status de conteúdos existentes. A obrigatoriedade dos três modelos por passagem foi registrada na DEC-2026-12-19-003.
 
 
 ## Completude obrigatória por passagem
