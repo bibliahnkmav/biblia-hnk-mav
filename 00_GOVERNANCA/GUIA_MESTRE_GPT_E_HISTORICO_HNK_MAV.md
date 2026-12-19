@@ -365,7 +365,7 @@ O material deve ser manuscrito apresentável, com linguagem oral natural, transi
 
 Os três modelos não devem duplicar integralmente uns aos outros. Cada um tem finalidade, público de uso e profundidade próprios.
 
-**Conflito documental identificado:** a versão atual do esquema conceitual do Banco Mestre afirma que não se deve presumir que toda passagem possua os três modelos. Essa redação conflita com o padrão do projeto e com a instrução editorial vigente de que cada texto bíblico deverá ter TE, TD e FE. Deve ser corrigida em revisão controlada do esquema, preservando seu histórico; não fazer a alteração silenciosamente.
+**Correção documental implementada:** a redação contraditória do esquema conceitual foi corrigida na revisão de 19/12/2026. A decisão formal DEC-2026-12-19-003 estabelece que cada passagem bíblica deverá possuir os três modelos TE, TD e FE, com registros individuais, versões e status próprios. A regra aplica-se ao conjunto de estudos de cada passagem; não exige que cada registro individual contenha os três modelos.
 
 ## 9. Integração bíblica, terapêutica e recuperação
 
@@ -954,6 +954,7 @@ Quando o responsável pedir atualização no repositório:
 - [Política de Status e Versões](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/00_GOVERNANCA/POLITICA_DE_STATUS_E_VERSOES.md)
 - [Decisão: GitHub como fonte oficial](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/00_GOVERNANCA/DECISOES/DEC-2026-12-18-001-GITHUB-COMO-FONTE-OFICIAL.md)
 - [Decisão: Markdown como formato canônico](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/00_GOVERNANCA/DECISOES/DEC-2026-12-18-002-MARKDOWN-COMO-FORMATO-CANONICO.md)
+- [Decisão: obrigatoriedade dos modelos TE, TD e FE por passagem](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/00_GOVERNANCA/DECISOES/DEC-2026-12-19-003-OBRIGATORIEDADE-TE-TD-FE-POR-PASSAGEM.md)
 - [Salmo 23 — Texto aprovado](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/TEXTO_HNK_MAV_APROVADO.md)
 - [Salmo 91 — Texto aprovado](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md)
 - [Salmo 91 — Status e auditoria](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/STATUS_E_AUDITORIA.md)
