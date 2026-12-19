@@ -41,13 +41,13 @@ A verificação dos Pull Requests 60 a 63 confirmou que todos estão mesclados e
 
 | Fonte | Material identificado | Situação no repositório | Lacuna ou ressalva |
 |---|---|---|---|
-| SRC-001 | DOCX do estudo histórico do Salmo 91 | Transcrição/migração Markdown no diretório do Salmo 91 | DOCX original não consta na árvore atual. |
+| SRC-001 | DOCX do estudo histórico do Salmo 91 no backup | Transcrição Markdown em `02_FONTES_ORIGINAIS/`; migração histórica no Banco Mestre | DOCX conferido byte a byte com ZIP; 130/130 parágrafos localizados no TXT extraído após normalização. DOCX não foi publicado individualmente na `main`. |
 | SRC-002 | TXT de planejamento/reunião | TXT preservado em fontes originais | Verificar se o registro é integral em relação à conversa/plataforma de origem. |
-| SRC-003 | DOCX Documento Mestre v1.0 | Transcrição Markdown e quadros complementares | DOCX original não consta na árvore atual. |
+| SRC-003 | DOCX Documento Mestre v1.0 no backup | Transcrição Markdown com quadros e tabelas | DOCX conferido byte a byte com ZIP; 8 tabelas identificadas. TXT omite cinco quadros de uma célula, representados na transcrição Markdown. DOCX não foi publicado individualmente na `main`. |
 | SRC-004 | TXT de discussão sobre estudos e nova versão | TXT preservado em fontes originais | É registro específico, não arquivo integral de todos os chats. |
 | SRC-005 | TXT de estudos/manuscrito | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Duas referências FileCite históricas foram preservadas, mas seus destinos `turn9file1` não foram revalidados; revisão editorial do manuscrito continua pendente. |
 | SRC-006 | Histórico de conversas em DOCX; também há uma transcrição Markdown fornecida nesta sessão | Sínteses e referências no Guia Mestre e relatórios; arquivo integral não consta na árvore atual | Restrito para publicação integral até revisão contextual de privacidade, dados pessoais, conteúdo de terceiros e direitos. A transcrição Markdown integral também não consta na árvore atual. |
-| SRC-007 | DOCX PDD atualizado de 15/12/2026 | Transcrição Markdown em fontes originais | DOCX original não consta na árvore atual. |
+| SRC-007 | DOCX PDD atualizado de 15/12/2026 no backup | Transcrição Markdown em fontes originais | DOCX conferido byte a byte com ZIP; 69/69 parágrafos localizados no TXT extraído após normalização. DOCX não foi publicado individualmente na `main`. |
 | SRC-008 | TXT “Reavaliar o esconderijo” | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #75 | Frase introdutória restaurada literalmente; discussão permanece fonte histórica, não decisão editorial aprovada por si só. |
 | SRC-009 | TXT sobre compreensão/linguagem | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Proposta histórica; não é texto bíblico aprovado. |
 | SRC-010 | TXT sobre familiaridade bíblica | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Proposta histórica; não é regra vigente por si só. |
@@ -196,3 +196,10 @@ Após a versão inicial desta auditoria, as seguintes PRs foram mescladas em `ma
 - O pacote final das Fontes do Projeto GPT ainda não foi montado nem testado.
 
 **Conclusão:** unificação documental permanece parcial e não deve ser declarada concluída.
+
+
+## 14. Cotejo estrutural dos DOCX SRC-001, SRC-003 e SRC-007
+
+A verificação detalhada está em `RELATORIO_COTEJO_DOCX_SRC001_SRC003_SRC007_2026-12-19.md`. Os três DOCX recebidos foram confirmados byte a byte idênticos aos originais no ZIP. SRC-001 e SRC-007 apresentam correspondência textual integral com seus TXT extraídos após normalização de espaços. SRC-003 tem 8 tabelas; a extração TXT omite cinco quadros de uma célula, mas a transcrição Markdown os representa e mantém as três tabelas de dados. Os DOCX originais permanecem no backup e não foram adicionados individualmente à `main`.
+
+Esta etapa fecha a conferência documental desses três DOCX no escopo textual e estrutural descrito, mas não encerra a unificação geral: SRC-006 continua restrito, o Banco Mestre integral ainda não foi migrado e o pacote Fontes GPT não foi produzido.
