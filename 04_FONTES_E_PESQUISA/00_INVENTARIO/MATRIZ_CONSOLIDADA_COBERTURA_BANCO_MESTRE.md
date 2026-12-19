@@ -133,3 +133,19 @@ Achados relevantes:
 - A presença de templates TE/TD/FE não equivale à produção dos estudos por passagem.
 
 A etapa confirma existência e função dos destinos, mas não coteja integralmente cada linha da fonte-mãe com todos os destinos e não encerra a unificação documental.
+
+
+## 11. Auditoria de lacunas de conteúdo não migrado — etapa 4 (19/12/2026)
+
+O relatório `RELATORIO_AUDITORIA_LACUNAS_CONTEUDO_NAO_MIGRADO_ETAPA_4_2026-12-19.md` identifica a lacuna principal entre preservação de fontes e migração para registros editoriais próprios.
+
+Achados:
+- SRC-001 e SRC-005 preservam materiais históricos de exposição/pregação do Salmo 91, mas não foi localizado FE atual individual produzido, revisado e aprovado.
+- O material SRC-005 inclui orientação ao palestrante, distribuição de tempo, manuscrito completo, apoio ao palestrante, perguntas e oração. É fonte histórica, não FE aprovado.
+- Salmo 91: TE, TD e FE continuam pendentes; comentários por versículo também não foram localizados como conjunto concluído.
+- Salmo 23: TE está EM_REVISAO; TD, FE e comentários vinculados permanecem pendentes.
+- SRC-002, SRC-004 e SRC-008 a SRC-010 têm princípios representados em documentos atuais ou minutas, sem necessidade de duplicar conversas como normas paralelas.
+- Afirmações científicas/terapêuticas e atribuições a NA exigem fundamentação antes de qualquer reutilização.
+- SRC-006 permanece fora do escopo e restrito.
+
+Esta etapa não inicia estudos, não altera textos canônicos e não promove minutas a documentos aprovados.
