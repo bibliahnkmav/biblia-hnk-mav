@@ -85,25 +85,25 @@ Foram comparados o DOCX SRC-006, a extração TXT do ZIP e o arquivo Markdown ad
 
 ## 8. ADENDO DE CONFERÊNCIA — comparação dos SRC TXT com a árvore `main`
 
-Após a primeira publicação deste inventário, foi feita uma conferência adicional da árvore recursiva do GitHub. Ela revelou uma distinção que precisava ficar explícita: alguns arquivos SRC-005, SRC-008, SRC-009 e SRC-010 **já existem no repositório**, mas os arquivos armazenados no GitHub não são cópias byte a byte dos originais do ZIP. O fato de o nome SRC coincidir não prova identidade.
+Após a primeira publicação deste inventário, foi feita uma conferência adicional da árvore recursiva do GitHub. Ela revelou uma distinção que precisava ficar explícita: alguns arquivos SRC-005, SRC-009 e SRC-010 **já existem no repositório**, mas as cópias do GitHub não são cópias byte a byte dos originais do ZIP. O SRC-008 foi restaurado e passou a corresponder exatamente ao original na PR #75. O fato de o nome SRC coincidir não prova identidade.
 
 | SRC | Situação na `main` | Bytes no GitHub | Git blob SHA no GitHub | Git blob SHA do original ZIP | Resultado |
 |---|---|---:|---|---|---|
 | SRC-002 | `02_FONTES_ORIGINAIS/SRC-002__Branch_ESTUDOS_BIBLICOS_COM_NOVA_VERSAO.txt` | 1.912 | `2a1647f777798b427fadb016c728d4bdf747e141` | `2a1647f777798b427fadb016c728d4bdf747e141` | Idêntico |
 | SRC-004 | `02_FONTES_ORIGINAIS/SRC-004__ESTUDOS_BIBLICOS_COM_NOVA_VERSAO.txt` | 4.068 | `8b567b789fc86da9fe067604e55abcee9d1889ab` | `8b567b789fc86da9fe067604e55abcee9d1889ab` | Idêntico |
 | SRC-005 | `02_FONTES_ORIGINAIS/SRC-005__ESTUDOS_BIBLICOS_COM_NOVA_VERSAO_2.txt` | 16.834 | `887ee98fa54cfc2fe6c83729e53df3e8059ff10f` | `9e2f6e266d91a7498f38f1b1fcd139818d0eb684` | Não idêntico |
-| SRC-008 | `02_FONTES_ORIGINAIS/SRC-008__Reavaliar_o_esconderijo.txt` | 4.450 | `71197e6531fbb346f8b1318d0ad83f29146656f0` | `93bb9b12f969f69772ea0230c347bcac474705b6` | Não idêntico |
+| SRC-008 | `02_FONTES_ORIGINAIS/SRC-008__Reavaliar_o_esconderijo.txt` | 4.528 | `93bb9b12f969f69772ea0230c347bcac474705b6` | `93bb9b12f969f69772ea0230c347bcac474705b6` | Idêntico após restauração na PR #75 |
 | SRC-009 | `02_FONTES_ORIGINAIS/SRC-009__Reavaliar_o_esconderijo_2.txt` | 4.049 | `274398b0b2b0692b6ef2ad9d70e76e9914150319` | `a1d84b7306ce0472bf24e2899533df1e6ce318bf` | Não idêntico |
 | SRC-010 | `02_FONTES_ORIGINAIS/SRC-010__Reavaliar_o_esconderijo_3.txt` | 3.761 | `f3928d0eab4e8a8e506d46c1feac38337c5ca96e` | `34cfcb465d62af55e39f5c586229e17be5a873cc` | Não idêntico |
 
 **Observações:**
 - Os hashes Git blob foram calculados sobre os bytes originais do ZIP e comparados com os SHA dos blobs presentes na árvore `main`. Igualdade confirma identidade binária; diferença confirma que o conteúdo não é idêntico.
-- O SRC-005, SRC-008, SRC-009 e SRC-010 do repositório devem ser tratados como cópias derivadas, normalizadas ou alteradas até que um cotejo linha a linha determine a natureza exata das diferenças. Não substituir silenciosamente nem chamar de original exato.
+- O SRC-005, SRC-009 e SRC-010 do repositório devem ser tratados como cópias derivadas, normalizadas ou alteradas até que o cotejo textual esteja concluído. O SRC-008 foi restaurado byte a byte conforme o original do ZIP na PR #75. Não substituir silenciosamente nem chamar de original exato.
 - O SRC-005 e SRC-008 também possuem versões reconciliadas em `02_FONTES_RECONCILIADAS`. Essas versões são artefatos adicionais, não substitutos dos originais.
 - SRC-002 e SRC-004 estão confirmados como cópias byte a byte dos respectivos arquivos do ZIP.
 - A seção 3 deste inventário indica que SRC-005, SRC-009 e SRC-010 não foram enviados individualmente fora do ZIP nesta sessão; isso não significa que estejam ausentes do GitHub. A situação correta é: estão no ZIP e também existem versões no repositório, mas com hashes diferentes.
 
-**Correção de status:** SRC-005, SRC-008, SRC-009 e SRC-010 estão presentes na árvore `main`, porém sua equivalência binária com o ZIP não está confirmada. A unificação permanece parcial até que as diferenças sejam cotejadas e classificadas.
+**Correção de status após a PR #75:** SRC-008 está presente na árvore `main` e sua identidade binária com o original do ZIP foi confirmada pelo Git blob SHA. SRC-005, SRC-009 e SRC-010 continuam com hashes diferentes dos originais; a unificação permanece parcial até que suas diferenças sejam cotejadas e classificadas.
 
 
 ## 9. SRC-006 — triagem técnica preliminar de privacidade
