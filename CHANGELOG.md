@@ -23,3 +23,5 @@ Todas as alterações relevantes do projeto serão registradas aqui.
 - Documento Mestre 2.0 permanece em EM_REVISAO; preservado o Documento Mestre 1.0 como versão histórica aprovada em seu escopo.
 - Explicitação da regra de três modelos TE, TD e FE obrigatórios por passagem, com o TE como matriz.
 - Inclusão de público geral, uso complementar e criterioso de NA e fontes terapêuticas, e distinção entre texto bíblico, interpretação e aplicação.
+
+- Ampliação da minuta do Manual de Publicação 1.0 para revisão, com arquitetura impressa/digital, comentários, estados editoriais, sincronização, direitos, acessibilidade e checklist de pré-publicação.
