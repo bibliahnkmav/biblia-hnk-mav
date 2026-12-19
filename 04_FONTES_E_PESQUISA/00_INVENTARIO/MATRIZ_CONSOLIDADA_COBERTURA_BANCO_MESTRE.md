@@ -100,3 +100,10 @@ O hash identifica o arquivo no backup. Os relatórios que fundamentam esta matri
 O arquivo `HNK-MAV-BACKUP-DATABASE-V1.0.zip` foi revalidado em 18/12/2026. O manifesto SHA-256 interno lista 45 arquivos; os 45 foram encontrados no ZIP e seus hashes conferem, sem divergências. O ZIP tem 810.666 bytes e SHA-256 `12af4271e3285bc425707eb7e912d9ef491fd10a9e4d3d6a32e22a5307583125`.
 
 O Banco Mestre central permanece com 300.526 bytes e SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`. Esta verificação comprova a integridade do backup em relação ao seu manifesto, mas não compara integralmente os 45 arquivos com os destinos atuais do GitHub e não certifica migração integral. Ver `RELATORIO_REVALIDACAO_INTEGRIDADE_BACKUP_V1.md`.
+
+
+## 5. Restrição transversal do arquivo-fonte
+
+A auditoria específica confirmou que o anexo SRC-006 está incorporado literalmente no Banco Mestre histórico (linhas 1.162–6.294; 5.133 linhas). O TXT extraído integral do SRC-006, de 217.534 bytes, foi localizado como sequência literal dentro dessa seção. Portanto, a restrição de SRC-006 também se aplica ao arquivo Banco Mestre completo: não publicar nem carregar o original integral nas Fontes GPT.
+
+A migração deverá ocorrer por cópia derivada, com substituição integral da seção SRC-006 por aviso de restrição, preservação do original no backup e revisão humana das demais seções/anexos antes de qualquer publicação. Ver `RELATORIO_RESTRICAO_BANCO_MESTRE_SRC006_2026-12-19.md`.
