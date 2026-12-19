@@ -15,3 +15,13 @@ Todas as alterações relevantes do projeto serão registradas aqui.
 - Correção do esquema conceitual e do README do Banco Mestre para explicitar a obrigatoriedade dos três modelos TE, TD e FE por passagem bíblica.
 - Atualização do status documental dos Salmos 23 e 91, distinguindo texto bíblico aprovado dos estudos ainda pendentes.
 - Atualização do Plano Mestre e das notas de status para alinhar as próximas etapas sem alterar os textos bíblicos canônicos.
+
+
+## [0.3.0] — 2026-12-19
+- Revisão das minutas PDD 2.0 e Documento Mestre 2.0 à luz dos documentos-fonte enviados, do Guia Mestre aprovado e das decisões de governança.
+- PDD 2.0 permanece em EM_REVISAO; preservado o PDD de 15/12/2026 como fonte histórica aprovada.
+- Documento Mestre 2.0 permanece em EM_REVISAO; preservado o Documento Mestre 1.0 como versão histórica aprovada em seu escopo.
+- Explicitação da regra de três modelos TE, TD e FE obrigatórios por passagem, com o TE como matriz.
+- Inclusão de público geral, uso complementar e criterioso de NA e fontes terapêuticas, e distinção entre texto bíblico, interpretação e aplicação.
+
+- Ampliação da minuta do Manual de Publicação 1.0 para revisão, com arquitetura impressa/digital, comentários, estados editoriais, sincronização, direitos, acessibilidade e checklist de pré-publicação.
