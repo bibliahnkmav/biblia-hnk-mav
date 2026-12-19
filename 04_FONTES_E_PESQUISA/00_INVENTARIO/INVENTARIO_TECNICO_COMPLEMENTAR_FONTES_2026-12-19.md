@@ -101,7 +101,7 @@ Após a primeira publicação deste inventário, foi feita uma conferência adic
 - SRC-005, SRC-008, SRC-009 e SRC-010 agora correspondem byte a byte aos respectivos originais do ZIP, após restauração literal do SRC-005 e SRC-008 e remoção do LF final excedente de SRC-009 e SRC-010 na PR #77. As referências FileCite do SRC-005 permanecem referências históricas não revalidadas como links funcionais.
 - O SRC-005 e SRC-008 também possuem versões reconciliadas em `02_FONTES_RECONCILIADAS`. Essas versões são artefatos adicionais, não substitutos dos originais.
 - SRC-002 e SRC-004 estão confirmados como cópias byte a byte dos respectivos arquivos do ZIP.
-- A seção 3 deste inventário indica que SRC-005, SRC-009 e SRC-010 não foram enviados individualmente fora do ZIP nesta sessão; isso não significa que estejam ausentes do GitHub. A situação correta é: estão no ZIP e também existem versões no repositório, mas com hashes diferentes.
+- A seção 3 deste inventário indica que SRC-005, SRC-009 e SRC-010 não foram enviados individualmente fora do ZIP nesta sessão; isso não significa que estejam ausentes do GitHub. As cópias atuais dos três arquivos foram restauradas byte a byte aos originais do ZIP na PR #77.
 
 **Correção de status após a PR #77:** SRC-005, SRC-008, SRC-009 e SRC-010 estão presentes na árvore `main` e suas identidades binárias com os respectivos originais do ZIP foram confirmadas pelos Git blob SHA. A unificação documental geral permanece parcial por outras lacunas, incluindo SRC-006, a migração controlada do Banco Mestre e a reconciliação de DOCX/transcrições.
 
