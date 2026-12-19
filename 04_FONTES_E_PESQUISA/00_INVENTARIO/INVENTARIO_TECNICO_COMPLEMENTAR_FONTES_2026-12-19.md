@@ -66,7 +66,7 @@ Esses itens estão preservados dentro do ZIP disponível nesta sessão. A cópia
 Foram comparados o DOCX SRC-006, a extração TXT do ZIP e o arquivo Markdown adicional recebido nesta sessão.
 
 - O DOCX e a extração TXT do ZIP apresentam forte correspondência textual: a comparação por janelas de dez palavras encontrou 98,7% de similaridade Jaccard entre os conjuntos de trechos, considerando também o conteúdo das 18 tabelas do DOCX. Isso indica que a extração preserva grande parte do texto, mas não certifica identidade estrutural.
-- O DOCX contém 2.410 parágrafos não vazios e 18 tabelas; a extração TXT tem 208.676 caracteres e 30.319 palavras.
+- O DOCX contém 2.391 parágrafos não vazios e 18 tabelas; a extração TXT tem 208.676 caracteres e 30.319 palavras.
 - O Markdown adicional tem 268.252 bytes, 6.265 linhas e 37.663 palavras. Sua sobreposição por janelas de dez palavras com o texto extraído do DOCX foi de 29,4% (similaridade Jaccard). Portanto, **não é seguro tratá-lo como simples conversão fiel do DOCX**. Pode ser outro recorte, versão, organização ou registro derivado; sua relação exata precisa ser esclarecida.
 - Os arquivos DOCX e Markdown começam com o mesmo pedido de análise dos Salmos 23 e 91, mas isso, isoladamente, não demonstra que tenham o mesmo escopo ou cobertura.
 
@@ -104,3 +104,16 @@ Após a primeira publicação deste inventário, foi feita uma conferência adic
 - A seção 3 deste inventário indica que SRC-005, SRC-009 e SRC-010 não foram enviados individualmente fora do ZIP nesta sessão; isso não significa que estejam ausentes do GitHub. A situação correta é: estão no ZIP e também existem versões no repositório, mas com hashes diferentes.
 
 **Correção de status:** SRC-005, SRC-008, SRC-009 e SRC-010 estão presentes na árvore `main`, porém sua equivalência binária com o ZIP não está confirmada. A unificação permanece parcial até que as diferenças sejam cotejadas e classificadas.
+
+
+## 9. SRC-006 — triagem técnica preliminar de privacidade
+
+Foi executada uma triagem automatizada básica sobre o texto extraído do DOCX SRC-006, o Markdown adicional e o Banco Mestre histórico. Não foram encontrados padrões típicos de:
+- endereços de e-mail;
+- números de CPF;
+- números de telefone brasileiros;
+- endereços postais iniciados por Rua, Avenida, Travessa ou Alameda.
+
+**Limite importante:** a ausência desses padrões não é uma certificação de ausência de dados pessoais ou sensíveis. A busca automatizada não identifica com segurança nomes de pessoas, relatos identificáveis, dados de saúde, informações contextuais que permitam reidentificação, conteúdo de terceiros ou trechos protegidos por direitos autorais.
+
+**Decisão de publicação:** SRC-006 continua restrito e não deve ser publicado integralmente nem carregado como fonte bruta do GPT até a revisão humana contextual e a verificação de direitos. A triagem é apenas um primeiro filtro técnico, não uma autorização de publicação.
