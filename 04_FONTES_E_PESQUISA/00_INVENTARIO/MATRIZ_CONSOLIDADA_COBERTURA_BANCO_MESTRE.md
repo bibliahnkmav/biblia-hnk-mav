@@ -3,7 +3,7 @@ id: AUD-BM-COBERTURA-001
 tipo: matriz-consolidada-de-cobertura-documental
 fonte: "BANCO_MESTRE_COMPLETO_INICIAL.md — backup HNK-MAV-BACKUP-DATABASE-V1.0"
 status: "auditoria de cobertura; não certifica migração integral nem aprova conteúdo"
-data: 2026-12-18
+data: 2026-12-19
 ---
 
 # Matriz consolidada de cobertura do Banco Mestre
@@ -102,7 +102,7 @@ O arquivo `HNK-MAV-BACKUP-DATABASE-V1.0.zip` foi revalidado em 18/12/2026. O man
 O Banco Mestre central permanece com 300.526 bytes e SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`. Esta verificação comprova a integridade do backup em relação ao seu manifesto, mas não compara integralmente os 45 arquivos com os destinos atuais do GitHub e não certifica migração integral. Ver `RELATORIO_REVALIDACAO_INTEGRIDADE_BACKUP_V1.md`.
 
 
-## 5. Restrição transversal do arquivo-fonte
+## 10. Restrição transversal do arquivo-fonte
 
 A auditoria específica confirmou que o anexo SRC-006 está incorporado literalmente no Banco Mestre histórico (linhas 1.162–6.294; 5.133 linhas). O TXT extraído integral do SRC-006, de 217.534 bytes, foi localizado como sequência literal dentro dessa seção. Portanto, a restrição de SRC-006 também se aplica ao arquivo Banco Mestre completo: não publicar nem carregar o original integral nas Fontes GPT.
 
