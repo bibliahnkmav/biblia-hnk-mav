@@ -1,3 +1,8 @@
+## [1.3.0] — 2026-12-19
+- Inclusão da matriz de decomposição das unidades históricas SRC-001 e SRC-005 do Salmo 91, com classificação e destinos atuais/pendentes.
+- Distinção entre arquitetura histórica de material do ouvinte/palestrante e modelos atuais TE/TD/FE.
+- Registro de que manuscritos, perguntas, orações e orientações históricas permanecem fontes, não conteúdos aprovados ou estudos concluídos.
+
 ## [1.2.0] — 2026-12-19
 - Inclusão da auditoria de lacunas de conteúdo não migrado, distinguindo fontes históricas preservadas de registros editoriais próprios ainda ausentes.
 - Identificação do manuscrito e dos materiais de apoio SRC-005 como fonte histórica para possível FE do Salmo 91, sem aprovação automática.
