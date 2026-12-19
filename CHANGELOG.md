@@ -2,36 +2,17 @@
 
 Todas as alterações relevantes do projeto serão registradas aqui.
 
-## [0.1.0] — 2026-12-18
-- Inicialização do repositório público como fonte oficial do projeto.
-- Registro da diretriz de conteúdo independente de aplicativo.
-- Abertura da Issue #1 para implantação da estrutura e migração.
-- Inclusão inicial de governança, política de status/versões, backup e modelos de contribuição.
-- Conteúdos bíblicos e estudos ainda não migrados nesta etapa; seus estados serão auditados antes da publicação.
+## [0.7.0] — 2026-12-19
+- Inclusão da matriz complementar de decomposição por linhas da cópia derivada sem SRC-006.
+- Cotejo byte a byte da fonte-mãe no ZIP recebido com o prefixo e sufixo preservados na cópia derivada.
+- Confirmação de igualdade byte a byte dos anexos SRC-001 a SRC-005 e SRC-007 a SRC-010 entre a fonte-mãe e a cópia derivada.
+- Registro explícito de que a retirada do SRC-006 não libera seu conteúdo e de que o cotejo dos destinos individuais no GitHub continua pendente.
 
-
-## [0.2.0] — 2026-12-19
-- Registro da aprovação editorial do Guia Mestre GPT e Histórico HNK-MAV após o merge da PR #60; versão 1.0.1 do Guia.
-- Correção do esquema conceitual e do README do Banco Mestre para explicitar a obrigatoriedade dos três modelos TE, TD e FE por passagem bíblica.
-- Atualização do status documental dos Salmos 23 e 91, distinguindo texto bíblico aprovado dos estudos ainda pendentes.
-- Atualização do Plano Mestre e das notas de status para alinhar as próximas etapas sem alterar os textos bíblicos canônicos.
-
-
-## [0.3.0] — 2026-12-19
-- Revisão das minutas PDD 2.0 e Documento Mestre 2.0 à luz dos documentos-fonte enviados, do Guia Mestre aprovado e das decisões de governança.
-- PDD 2.0 permanece em EM_REVISAO; preservado o PDD de 15/12/2026 como fonte histórica aprovada.
-- Documento Mestre 2.0 permanece em EM_REVISAO; preservado o Documento Mestre 1.0 como versão histórica aprovada em seu escopo.
-- Explicitação da regra de três modelos TE, TD e FE obrigatórios por passagem, com o TE como matriz.
-- Inclusão de público geral, uso complementar e criterioso de NA e fontes terapêuticas, e distinção entre texto bíblico, interpretação e aplicação.
-
-- Ampliação da minuta do Manual de Publicação 1.0 para revisão, com arquitetura impressa/digital, comentários, estados editoriais, sincronização, direitos, acessibilidade e checklist de pré-publicação.
-
-
-## [0.4.0] — 2026-12-19
-- Inclusão da primeira minuta do Estudo Teológico-Espiritual do Salmo 23, em EM_REVISAO, baseada no texto canônico aprovado e em fontes hebraicas, gregas, siríacas e estudos acadêmicos consultados.
-- Registro explícito de que a minuta do TE ainda não está aprovada; TD e FE dependem de sua validação.
-- Atualização do status e do Plano Mestre sem alterar o texto bíblico canônico.
-
+## [0.6.0] — 2026-12-19
+- Conclusão do cotejo estrutural dos DOCX SRC-001, SRC-003 e SRC-007, com confirmação dos hashes binários contra o backup e registro das diferenças de extração/tabelas.
+- Confirmação de que o Banco Mestre histórico incorpora literalmente o conteúdo integral do SRC-006; bloqueio da publicação e ingestão do arquivo completo.
+- Atualização da matriz de cobertura, inventários, status documental e auditorias para exigir migração derivada sem SRC-006 e revisão humana do conteúdo restante.
+- Mantidos os originais binários no backup controlado; nenhuma alteração nos textos bíblicos canônicos ou nos status de aprovação editorial.
 
 ## [0.5.0] — 2026-12-19
 - Registro do cotejo parcial SRC-005 a SRC-010 e correção das divergências documentais identificadas.
@@ -40,9 +21,28 @@ Todas as alterações relevantes do projeto serão registradas aqui.
 - Criação de índice temático e reconciliação preliminar do SRC-006, mantendo o histórico e suas variantes restritos.
 - Atualização dos inventários e auditorias para distinguir identidade binária, aprovação editorial, minutas em revisão e pendências de privacidade/migração.
 
+## [0.4.0] — 2026-12-19
+- Inclusão da primeira minuta do Estudo Teológico-Espiritual do Salmo 23, em EM_REVISAO, baseada no texto canônico aprovado e em fontes hebraicas, gregas, siríacas e estudos acadêmicos consultados.
+- Registro explícito de que a minuta do TE ainda não está aprovada; TD e FE dependem de sua validação.
+- Atualização do status e do Plano Mestre sem alterar o texto bíblico canônico.
 
-## [0.6.0] — 2026-12-19
-- Conclusão do cotejo estrutural dos DOCX SRC-001, SRC-003 e SRC-007, com confirmação dos hashes binários contra o backup e registro das diferenças de extração/tabelas.
-- Confirmação de que o Banco Mestre histórico incorpora literalmente o conteúdo integral do SRC-006; bloqueio da publicação e ingestão do arquivo completo.
-- Atualização da matriz de cobertura, inventários, status documental e auditorias para exigir migração derivada sem SRC-006 e revisão humana do conteúdo restante.
-- Mantidos os originais binários no backup controlado; nenhuma alteração nos textos bíblicos canônicos ou nos status de aprovação editorial.
+## [0.3.0] — 2026-12-19
+- Revisão das minutas PDD 2.0 e Documento Mestre 2.0 à luz dos documentos-fonte enviados, do Guia Mestre aprovado e das decisões de governança.
+- PDD 2.0 permanece em EM_REVISAO; preservado o PDD de 15/12/2026 como fonte histórica aprovada.
+- Documento Mestre 2.0 permanece em EM_REVISAO; preservado o Documento Mestre 1.0 como versão histórica aprovada em seu escopo.
+- Explicitação da regra de três modelos TE, TD e FE obrigatórios por passagem, com o TE como matriz.
+- Inclusão de público geral, uso complementar e criterioso de NA e fontes terapêuticas, e distinção entre texto bíblico, interpretação e aplicação.
+- Ampliação da minuta do Manual de Publicação 1.0 para revisão, com arquitetura impressa/digital, comentários, estados editoriais, sincronização, direitos, acessibilidade e checklist de pré-publicação.
+
+## [0.2.0] — 2026-12-19
+- Registro da aprovação editorial do Guia Mestre GPT e Histórico HNK-MAV após o merge da PR #60; versão 1.0.1 do Guia.
+- Correção do esquema conceitual e do README do Banco Mestre para explicitar a obrigatoriedade dos três modelos TE, TD e FE por passagem bíblica.
+- Atualização do status documental dos Salmos 23 e 91, distinguindo texto bíblico aprovado dos estudos ainda pendentes.
+- Atualização do Plano Mestre e das notas de status para alinhar as próximas etapas sem alterar os textos bíblicos canônicos.
+
+## [0.1.0] — 2026-12-18
+- Inicialização do repositório público como fonte oficial do projeto.
+- Registro da diretriz de conteúdo independente de aplicativo.
+- Abertura da Issue #1 para implantação da estrutura e migração.
+- Inclusão inicial de governança, política de status/versões, backup e modelos de contribuição.
+- Conteúdos bíblicos e estudos ainda não migrados nesta etapa; seus estados serão auditados antes da publicação.
