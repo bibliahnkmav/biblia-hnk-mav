@@ -292,7 +292,7 @@ Não é necessário que todos respondam. Ninguém deve ser pressionado a revelar
 
 O formato acima já estabelece uma direção diferente dos estudos bíblicos convencionais: o apresentador recebe um texto que pode efetivamente pregar, enquanto os ouvintes acompanham a Bíblia HNK. A explicação terapêutica entra dentro da mensagem, sem tomar o lugar da exposição bíblica.
 
-O Documento Mestre estabelece justamente essa separação entre o texto bíblico, a recuperação e a compreensão terapêutica, além de exigir aplicações responsáveis e linguagem acessível.
+O Documento Mestre estabelece justamente essa separação entre o texto bíblico, a recuperação e a compreensão terapêutica, além de exigir aplicações responsáveis e linguagem acessível. <FileCite ref="turn9file1" line_range_start={103} line_range_end={118}/> <FileCite ref="turn9file1" line_range_start={245} line_range_end={269}/>
 
 **Uma decisão editorial importante para os próximos estudos:** manter dois níveis de material:
 
