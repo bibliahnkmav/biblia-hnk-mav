@@ -16,6 +16,8 @@
 
 O original permanece preservado no backup. Este relatório não reproduz o Banco Mestre integral e não autoriza sua publicação pública ou upload integral às Fontes GPT.
 
+**Restrição adicional confirmada em 19/12/2026:** a seção SRC-006 (linhas 1.162–6.294) contém literalmente o TXT extraído integral do SRC-006, de 217.534 bytes. Portanto, a restrição de SRC-006 também bloqueia a publicação do Banco Mestre completo. Ver `RELATORIO_RESTRICAO_BANCO_MESTRE_SRC006_2026-12-19.md`.
+
 ## 2. Mapa estrutural das seções principais
 
 As faixas abaixo são linhas do arquivo histórico de 6.725 linhas, numeradas a partir de 1.
@@ -60,7 +62,7 @@ As faixas são linhas do Banco Mestre histórico, incluindo o cabeçalho de cada
 
 1. O Banco Mestre histórico é simultaneamente um documento de governança/modelo e um contêiner de transcrições SRC-001 a SRC-010. Migrar apenas suas seções 1–16 não migra automaticamente os anexos.
 2. Os anexos são extrações textuais para consulta; o próprio arquivo orienta consultar os originais em caso de divergência de conteúdo, tabelas ou formatação.
-3. A seção SRC-006 ocupa a maior parte do arquivo e não pode ser considerada liberada apenas por estar dentro do Banco Mestre. A restrição do histórico também se aplica à extração incorporada.
+3. A seção SRC-006 ocupa a maior parte do arquivo e contém literalmente o TXT extraído integral dessa fonte (217.534 bytes). A restrição do histórico aplica-se ao anexo incorporado e bloqueia a publicação do Banco Mestre completo.
 4. O Banco Mestre inicial contém formulações que foram alteradas ou superadas por decisões posteriores. A migração deve preservar seu caráter histórico e não converter seu texto integral em norma vigente.
 5. O Banco Mestre não deve ser copiado integralmente para o repositório público ou para as Fontes GPT antes de revisão humana de privacidade, direitos e classificação de status.
 
@@ -77,3 +79,10 @@ As faixas são linhas do Banco Mestre histórico, incluindo o cabeçalho de cada
 ## 6. Conclusão
 
 O Banco Mestre histórico foi identificado, validado por hash e mapeado estruturalmente. Sua estrutura está suficientemente inventariada para orientar a migração, mas **a migração integral não foi executada nem certificada**. O arquivo original permanece preservado no backup; não foi publicado integralmente na `main` nem liberado para as Fontes GPT. A unificação documental continua em andamento.
+
+
+## 7. Restrição de publicação confirmada por incorporação do SRC-006
+
+A auditoria específica de 19/12/2026 confirmou que o texto integral do SRC-006 extraído (217.534 bytes; SHA-256 `3e3beaa45d61b03124fc96054888a51f4b5fb129b2c7dd696af12c4fe7fc19d7`) está literalmente incorporado na seção SRC-006 do Banco Mestre. Assim, o arquivo integral não pode ser publicado nem carregado nas Fontes GPT enquanto mantiver esse conteúdo.
+
+A alternativa é preparar uma cópia derivada que substitua toda a seção SRC-006 por nota de restrição, preservando o original no backup. Essa cópia ainda exigirá revisão humana do conteúdo restante e não foi publicada nesta etapa. Ver `RELATORIO_RESTRICAO_BANCO_MESTRE_SRC006_2026-12-19.md`.
