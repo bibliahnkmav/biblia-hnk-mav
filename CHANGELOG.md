@@ -31,3 +31,11 @@ Todas as alterações relevantes do projeto serão registradas aqui.
 - Inclusão da primeira minuta do Estudo Teológico-Espiritual do Salmo 23, em EM_REVISAO, baseada no texto canônico aprovado e em fontes hebraicas, gregas, siríacas e estudos acadêmicos consultados.
 - Registro explícito de que a minuta do TE ainda não está aprovada; TD e FE dependem de sua validação.
 - Atualização do status e do Plano Mestre sem alterar o texto bíblico canônico.
+
+
+## [0.5.0] — 2026-12-19
+- Registro do cotejo parcial SRC-005 a SRC-010 e correção das divergências documentais identificadas.
+- Restauração byte a byte das cópias SRC-005, SRC-008, SRC-009 e SRC-010 aos originais do ZIP, com preservação de referências históricas não revalidadas como links funcionais.
+- Mapeamento estrutural do Banco Mestre histórico (16 seções e anexos SRC-001 a SRC-010), sem publicação do arquivo integral nem declaração de migração completa.
+- Criação de índice temático e reconciliação preliminar do SRC-006, mantendo o histórico e suas variantes restritos.
+- Atualização dos inventários e auditorias para distinguir identidade binária, aprovação editorial, minutas em revisão e pendências de privacidade/migração.
