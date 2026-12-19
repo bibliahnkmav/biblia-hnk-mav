@@ -117,3 +117,17 @@ Foi executada uma triagem automatizada básica sobre o texto extraído do DOCX S
 **Limite importante:** a ausência desses padrões não é uma certificação de ausência de dados pessoais ou sensíveis. A busca automatizada não identifica com segurança nomes de pessoas, relatos identificáveis, dados de saúde, informações contextuais que permitam reidentificação, conteúdo de terceiros ou trechos protegidos por direitos autorais.
 
 **Decisão de publicação:** SRC-006 continua restrito e não deve ser publicado integralmente nem carregado como fonte bruta do GPT até a revisão humana contextual e a verificação de direitos. A triagem é apenas um primeiro filtro técnico, não uma autorização de publicação.
+
+
+## 10. SRC-006 — estrutura documental e atribuição de autoria
+
+A inspeção estrutural também identificou limites para extrair decisões com segurança:
+
+- O DOCX contém 2.602 parágrafos no total, dos quais 2.391 não vazios, e 18 tabelas.
+- Os parágrafos do DOCX estão todos com estilo `Normal`; não há hierarquia de estilos de título que permita reconstruir automaticamente blocos de conversa.
+- Na amostra estrutural integral examinada, não foram localizados marcadores explícitos de fala como “Você disse”, “ChatGPT disse”, “Usuário:” ou “Assistente:”.
+- O Markdown adicional tem 6.265 linhas e não utiliza linhas de título Markdown iniciadas por `#` para delimitar as mensagens. Também não apresenta uma estrutura consistente de papéis de interlocutores.
+
+**Consequência metodológica:** não é seguro atribuir automaticamente cada parágrafo ao usuário ou ao assistente, nem considerar expressões como “aprovado”, “minha recomendação” ou “vamos adotar” como prova isolada de aprovação do usuário. Uma extração de decisões deverá ser apresentada como lista de candidatos, com citação do trecho e localização no arquivo, e submetida à validação contextual antes de entrar na governança.
+
+Até que essa validação seja feita, o Guia Mestre e as decisões formais registradas no GitHub continuam sendo as referências de continuidade; SRC-006 funciona como fonte histórica de consulta, não como autoridade automática de aprovação.
