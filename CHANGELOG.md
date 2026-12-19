@@ -39,3 +39,10 @@ Todas as alterações relevantes do projeto serão registradas aqui.
 - Mapeamento estrutural do Banco Mestre histórico (16 seções e anexos SRC-001 a SRC-010), sem publicação do arquivo integral nem declaração de migração completa.
 - Criação de índice temático e reconciliação preliminar do SRC-006, mantendo o histórico e suas variantes restritos.
 - Atualização dos inventários e auditorias para distinguir identidade binária, aprovação editorial, minutas em revisão e pendências de privacidade/migração.
+
+
+## [0.6.0] — 2026-12-19
+- Conclusão do cotejo estrutural dos DOCX SRC-001, SRC-003 e SRC-007, com confirmação dos hashes binários contra o backup e registro das diferenças de extração/tabelas.
+- Confirmação de que o Banco Mestre histórico incorpora literalmente o conteúdo integral do SRC-006; bloqueio da publicação e ingestão do arquivo completo.
+- Atualização da matriz de cobertura, inventários, status documental e auditorias para exigir migração derivada sem SRC-006 e revisão humana do conteúdo restante.
+- Mantidos os originais binários no backup controlado; nenhuma alteração nos textos bíblicos canônicos ou nos status de aprovação editorial.
