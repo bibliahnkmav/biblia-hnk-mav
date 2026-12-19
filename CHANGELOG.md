@@ -2,6 +2,12 @@
 
 Todas as alterações relevantes do projeto serão registradas aqui.
 
+## [1.0.0] — 2026-12-19
+- Inclusão de relatório de reconciliação contextual entre PDD histórico, Documento Mestre v1.0, Guia Mestre aprovado, textos canônicos dos Salmos 23 e 91 e fonte histórica SRC-001.
+- Distinção explícita entre as três bases de integração do Documento Mestre v1.0 e os três modelos atuais TE, TD e FE.
+- Registro da situação dos textos canônicos e dos estudos pendentes, sem alterar redações bíblicas ou status editoriais.
+- Registro de que a unificação documental e o cotejo de destinos permanecem parciais.
+
 ## [0.9.0] — 2026-12-19
 - Atualização da matriz consolidada de cobertura para apontar os novos relatórios de decomposição por linhas e cotejo da cópia derivada sem SRC-006.
 - Integração dos resultados do cotejo da fonte-mãe e da revalidação binária de seis fontes TXT no índice central de auditoria.
