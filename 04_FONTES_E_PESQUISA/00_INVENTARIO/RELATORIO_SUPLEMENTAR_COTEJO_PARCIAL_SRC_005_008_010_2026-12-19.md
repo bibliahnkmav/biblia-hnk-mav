@@ -104,3 +104,15 @@ A matriz `MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md` afirma que, para SRC-008
 Há, portanto, uma divergência entre o registro da matriz e o estado atual do arquivo. Não é possível concluir, apenas com os dados examinados nesta etapa, se a frase foi restaurada em uma versão intermediária e posteriormente removida, se a matriz se referia a outra cópia, ou se o arquivo atual foi atualizado sem que a matriz acompanhasse a mudança.
 
 **Ação necessária:** revisar o histórico de commits/PRs do arquivo SRC-008 e atualizar a matriz somente após identificar a sequência documental. Até essa reconciliação, prevalece a descrição limitada do cotejo direto deste relatório: a versão atualmente consultada na `main` não contém a frase presente no original do ZIP.
+
+
+## 8. Cotejo das extrações SRC-005 e SRC-008 a SRC-010 dentro do Banco Mestre histórico
+
+Além da comparação direta com os TXT originais do ZIP, foram comparadas as seções correspondentes incorporadas aos anexos do Banco Mestre histórico:
+
+- **SRC-005:** a extração do Banco Mestre preserva o texto do original; a diferença localizada é a inclusão de linhas em branco e do delimitador `---` ao final da seção.
+- **SRC-008:** a extração do Banco Mestre preserva a frase introdutória que está ausente do arquivo atual na `main`; a diferença final é apenas a inclusão de linhas em branco e do delimitador `---`.
+- **SRC-009:** a extração do Banco Mestre preserva o texto do original; a diferença final é apenas a inclusão de linhas em branco e do delimitador `---`.
+- **SRC-010:** o conteúdo extraído do Banco Mestre coincide com o original após a retirada do enquadramento de seção e dos espaços externos.
+
+Esse resultado reforça que o Banco Mestre histórico contém cópias de referência úteis para a reconciliação das fontes. Não substitui o cotejo do arquivo atual SRC-005 na `main`, nem demonstra que a cópia do Banco Mestre tenha sido migrada para o repositório atual. A fonte histórica integral permanece preservada no backup e deve continuar vinculada ao seu hash e à sua proveniência.
