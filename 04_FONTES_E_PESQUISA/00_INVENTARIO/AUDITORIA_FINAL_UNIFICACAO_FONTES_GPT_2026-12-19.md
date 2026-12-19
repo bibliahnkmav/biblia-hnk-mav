@@ -1,0 +1,141 @@
+# Auditoria de unificação das fontes do Projeto HNK-MAV para GitHub e GPT
+
+**Data:** 19/12/2026  
+**Escopo:** arquivos efetivamente disponíveis nesta etapa, árvore da branch `main`, inventário SRC-001 a SRC-010, backup inicial e documentos de governança.  
+**Status:** AUDITORIA DE COBERTURA — unificação ainda NÃO concluída.  
+**Importante:** este documento não inicia nem aprova estudos bíblicos. O foco é exclusivamente a integridade, a proveniência e a organização das fontes do projeto.
+
+## 1. Conclusão executiva
+
+A consolidação documental existente é valiosa, mas não contém todos os arquivos-fonte originais nem todos os registros integrais de conversas e documentos.
+
+O repositório já contém:
+- Guia Mestre GPT e Histórico HNK-MAV, versão 1.0.1, aprovado como documento de orientação e continuidade;
+- transcrições Markdown de documentos normativos históricos;
+- fontes TXT SRC-002, SRC-004, SRC-005 e SRC-008 a SRC-010;
+- materiais migrados do Salmo 23 e do Salmo 91;
+- inventários, auditorias, matriz de cobertura, manifesto de proveniência e decisões;
+- minutas PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0, todas em EM_REVISAO.
+
+Entretanto, a presença de sínteses, transcrições e matrizes não equivale à incorporação integral de todos os originais. O próprio manifesto de proveniência registra que os DOCX originais e o Banco Mestre completo não foram adicionados ao GitHub. A matriz de cobertura declara expressamente que não certifica migração integral dos 300.526 bytes do Banco Mestre.
+
+**Portanto, não se deve afirmar que o repositório já contém todos os registros integrais de todos os chats e documentos.**
+
+## 2. Situação verificada no GitHub
+
+Na verificação da branch `main`, foram encontrados 75 arquivos. Os principais documentos de orientação são:
+
+- `00_GOVERNANCA/GUIA_MESTRE_GPT_E_HISTORICO_HNK_MAV.md`
+- `00_GOVERNANCA/PLANO_MESTRE/PLANO_MESTRE_HNK_MAV.md`
+- `00_GOVERNANCA/PRINCIPIOS_EDITORIAIS_CONSOLIDADOS.md`
+- `00_GOVERNANCA/STATUS_DOS_DOCUMENTOS.md`
+- `00_GOVERNANCA/POLITICA_DE_STATUS_E_VERSOES.md`
+- `00_GOVERNANCA/POLITICA_DE_BACKUP_E_CONTINUIDADE.md`
+- `04_FONTES_E_PESQUISA/00_INVENTARIO/FECHAMENTO_AUDITORIA_DOCUMENTAL_SRC_001_A_010.md`
+- `04_FONTES_E_PESQUISA/00_INVENTARIO/MANIFESTO_PROVENIENCIA_BACKUP_V1.md`
+- `04_FONTES_E_PESQUISA/00_INVENTARIO/MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md`
+
+A verificação dos Pull Requests 60 a 63 confirmou que todos estão mesclados em `main`. Isso é status técnico do GitHub; não significa que todas as minutas ou conteúdos tenham aprovação editorial. Em particular, o arquivo de TE do Salmo 23 introduzido pela PR #63 permanece marcado EM_REVISAO. Nenhum novo estudo deve ser iniciado durante a etapa de unificação de fontes.
+
+## 3. Matriz de cobertura das fontes SRC
+
+| Fonte | Material identificado | Situação no repositório | Lacuna ou ressalva |
+|---|---|---|---|
+| SRC-001 | DOCX do estudo histórico do Salmo 91 | Transcrição/migração Markdown no diretório do Salmo 91 | DOCX original não consta na árvore atual. |
+| SRC-002 | TXT de planejamento/reunião | TXT preservado em fontes originais | Verificar se o registro é integral em relação à conversa/plataforma de origem. |
+| SRC-003 | DOCX Documento Mestre v1.0 | Transcrição Markdown e quadros complementares | DOCX original não consta na árvore atual. |
+| SRC-004 | TXT de discussão sobre estudos e nova versão | TXT preservado em fontes originais | É registro específico, não arquivo integral de todos os chats. |
+| SRC-005 | TXT de estudos/manuscrito | Original TXT e cópia reconciliada | Reconciliação pontual documentada; não confundir com certificação integral do conjunto de conversas. |
+| SRC-006 | Histórico de conversas em DOCX; também há uma transcrição Markdown fornecida nesta sessão | Sínteses e referências no Guia Mestre e relatórios; arquivo integral não consta na árvore atual | Restrito para publicação integral até revisão contextual de privacidade, dados pessoais, conteúdo de terceiros e direitos. A transcrição Markdown integral também não consta na árvore atual. |
+| SRC-007 | DOCX PDD atualizado de 15/12/2026 | Transcrição Markdown em fontes originais | DOCX original não consta na árvore atual. |
+| SRC-008 | TXT “Reavaliar o esconderijo” | Original e cópia reconciliada | Reconciliação pontual registrada. |
+| SRC-009 | TXT sobre compreensão/linguagem | TXT preservado | Conferência indicada no relatório; manter vínculo à origem. |
+| SRC-010 | TXT sobre familiaridade bíblica | TXT preservado | Conferência indicada no relatório; manter vínculo à origem. |
+
+Os estados de preservação, transcrição, reconciliação e aprovação são diferentes. Nenhuma migração documental aprova automaticamente conteúdo editorial ou teológico.
+
+## 4. Arquivos fornecidos nesta sessão que não foram localizados na árvore atual
+
+Os seguintes itens foram encontrados entre os arquivos disponibilizados nesta sessão, mas não foram localizados como arquivos próprios na árvore atual do repositório:
+
+1. `HISTORICO CHAT - BIBLIA DE ESTUDO HNK-MAV.docx` — 474.333 bytes; 2.391 parágrafos não vazios e 18 tabelas.
+2. `HISTORICO CHAT - BIBLIA DE ESTUDO HNK-MAV.md` — transcrição Markdown com 6.266 linhas; não está na árvore atual.
+3. `PDD_Projeto_Espiritualidade_Versao_Atualizada.docx` — original binário; existe transcrição Markdown, mas não o DOCX na árvore.
+4. `Documento_Mestre_Estudos_Biblicos_HNK.docx` — original binário; existe transcrição Markdown e quadros complementares, mas não o DOCX na árvore.
+5. `BIBLIA HNK MAV - ESTUDO - Salmo 91.docx` — original binário; existe material Markdown migrado, mas não o DOCX na árvore.
+6. `SALMO 23 E 91 - VERSÃO HNK-MAV.docx` — compilação de impressão; não localizada na árvore. Deve ser classificada como derivado de impressão, não como fonte canônica.
+7. `HNK-MAV-REPOSITORIO-INICIAL.zip` — arquivo de backup com fontes originais, transcrições extraídas, documentos de governança e o Banco Mestre histórico. O ZIP em si não consta na árvore atual.
+
+A transcrição Markdown do histórico de conversas fornecida nesta sessão tem 258.885 caracteres e 6.266 linhas. O DOCX tem 474.333 bytes. Esses são dois artefatos de formatos distintos; não devem ser tratados como cópias byte a byte nem como prova de que todos os chats do projeto/conta foram exportados.
+
+## 5. Banco Mestre histórico — lacuna crítica
+
+O backup contém `BANCO_MESTRE_COMPLETO_INICIAL.md`, com 300.526 bytes e SHA-256:
+
+`9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`
+
+Esse arquivo integral não foi localizado na árvore atual do GitHub. A matriz consolidada de cobertura descreve onde seções e anexos estão representados, mas declara que não prova a migração de todos os 300.526 bytes.
+
+A etapa de unificação deve, portanto, decidir como preservar e disponibilizar esse arquivo histórico. Se houver material de terceiros ou dados sensíveis, deve ser feita revisão antes da publicação no repositório público. Uma transcrição integral não deve ser substituída por uma síntese sem que a diferença seja declarada.
+
+## 6. SRC-006 — histórico de conversas e uso no GPT
+
+O histórico SRC-006 é a fonte de maior risco e maior importância para a continuidade. O Guia Mestre já resume decisões e regras extraídas dele, mas não é uma reprodução integral nem um índice completo de cada mensagem.
+
+Antes de disponibilizar esse histórico em repositório público ou nas fontes do GPT:
+1. revisar privacidade, dados pessoais, nomes, contatos, informações sensíveis e conteúdo de terceiros;
+2. verificar direitos autorais e permissões de reprodução;
+3. separar mensagens do usuário, respostas do GPT, propostas, decisões e aprovações;
+4. identificar decisões ainda vigentes, decisões superadas e decisões sem aprovação;
+5. gerar uma versão saneada e pesquisável, preservando o original em backup controlado;
+6. manter referências à origem e registrar o que foi omitido ou anonimizado.
+
+Não se deve declarar que o arquivo integral está disponível no GPT apenas porque o Guia Mestre resume parte de seu conteúdo.
+
+## 7. Pull Requests verificadas
+
+| PR | Tema | Situação verificada |
+|---|---|---|
+| #60 | Guia Mestre GPT e histórico | Mesclada em main |
+| #61 | Governança, status e regra TE/TD/FE | Mesclada em main |
+| #62 | Minutas PDD 2.0, Documento Mestre 2.0 e Manual de Publicação 1.0 | Mesclada em main; as três minutas permanecem EM_REVISAO |
+| #63 | Primeira minuta TE do Salmo 23 | Mesclada em main; arquivo permanece EM_REVISAO |
+
+O merge de PR não converte minutas em documentos aprovados. Durante a unificação, não produzir nem ampliar estudos bíblicos.
+
+## 8. Proposta de estrutura final das Fontes do Projeto GPT
+
+Após concluir as verificações e as decisões de privacidade, preparar um pacote de fontes em arquivos Markdown separados, com um índice de leitura:
+
+1. **00_LEIA_PRIMEIRO_HNK_MAV.md** — identidade, objetivo, hierarquia, regras de uso das fontes e instruções ao GPT.
+2. **01_GUIA_MESTRE_E_DECISOES.md** — síntese governada, decisões aprovadas, decisões superadas e limites de interpretação.
+3. **02_NORMAS_EDITORIAIS_E_METODOLOGIA.md** — PDD vigente e seu status, Documento Mestre e regra TE/TD/FE, sem apresentar minutas como aprovadas.
+4. **03_TEXTOS_CANONICOS_E_STATUS.md** — referências aos arquivos canônicos e respectivos status; não duplicar versões sem controle.
+5. **04_FONTES_E_HISTORICO_SANEADO.md** — índice SRC-001 a SRC-010 e decisões extraídas do histórico após revisão.
+6. **05_STATUS_PENDENCIAS_E_CONTINUIDADE.md** — o que foi concluído, o que está pendente, o que não pode ser presumido.
+7. **MANIFESTO_FONTES_GPT.md** — versão, data, hash, origem, status e finalidade de cada arquivo do pacote.
+
+O pacote GPT deve priorizar fontes estáveis e aprovadas. Minutas em revisão podem ser incluídas somente com aviso explícito e sem autoridade normativa. O histórico bruto SRC-006 não deve ser incluído antes da revisão de privacidade e direitos.
+
+## 9. Critérios para declarar a unificação concluída
+
+A unificação só poderá ser declarada concluída quando:
+
+- [ ] Todos os arquivos-fonte fornecidos e disponíveis tiverem identificador, hash, origem e status.
+- [ ] Os DOCX originais relevantes estiverem preservados no local adequado, ou sua ausência estiver justificada e registrada.
+- [ ] O Banco Mestre histórico integral estiver preservado e sua relação com as transcrições e seções migradas estiver documentada.
+- [ ] SRC-006 tiver revisão de privacidade/direitos e decisão explícita entre arquivo integral restrito e versão saneada.
+- [ ] SRC-001 a SRC-010 tiverem cobertura conferida, sem confundir reconciliação pontual com equivalência integral.
+- [ ] Decisões de chat estiverem separadas em aprovadas, propostas, superadas e pendentes.
+- [ ] Houver índice único e manifesto do pacote de fontes do GPT.
+- [ ] O pacote tiver sido testado para leitura, limites de tamanho e ausência de contradições de status.
+- [ ] Os arquivos finais estiverem na branch principal, com caminhos permanentes e instruções de download.
+- [ ] O usuário tiver recebido a lista exata dos arquivos a carregar nas Fontes do Projeto GPT.
+
+## 10. Conclusão
+
+**Estado atual: unificação parcial, não finalizada.**
+
+O Guia Mestre é a principal síntese de continuidade já aprovada, mas não contém todos os registros integrais dos chats e documentos. O repositório possui cobertura documental significativa, porém ainda há originais binários, a fonte integral do Banco Mestre e o histórico SRC-006 fora da árvore atual. A etapa final deverá preservar proveniência, resolver privacidade e direitos, e produzir um pacote específico para as Fontes do Projeto GPT.
+
+Nenhum estudo bíblico foi iniciado ou ampliado por esta auditoria.
