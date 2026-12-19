@@ -18,13 +18,13 @@ Esses estados não devem ser confundidos com aprovação editorial ou teológica
 
 | Fonte | Conteúdo / representação | Estado documental atual | Limite ou próxima ação |
 |---|---|---|---|
-| SRC-001 | Estudo histórico do Salmo 91; transcrição Markdown própria em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/` | Preservada e migrada (PR #18) | Revisão bíblico-teológica e editorial permanece separada da migração. |
+| SRC-001 | Estudo histórico do Salmo 91; DOCX original no backup e transcrição Markdown no repositório | DOCX conferido byte a byte com ZIP; 130/130 parágrafos correspondem ao TXT extraído após normalização | Fonte histórica; migração não aprova o manuscrito nem substitui revisão bíblico-teológica/editorial. |
 | SRC-002 | Planejamento de reunião e mensagem de até 20 minutos; TXT preservado | Preservada; equivalência byte a byte com original confirmada (PR #23) | Manter como fonte histórica de planejamento. |
-| SRC-003 | Documento Mestre 1.0; transcrição e quadros em Markdown | Preservada, cotejada e reconciliada documentalmente (PRs #5, #24, #28, #32, #33 e #34) | Tabela 6 do DOCX ocorre uma vez; duplicação entre Markdown corrigida. Síntese editorial identificada. Atualização metodológica é trabalho editorial futuro. |
+| SRC-003 | Documento Mestre 1.0; DOCX original no backup e transcrição Markdown no repositório | DOCX conferido byte a byte com ZIP; 95/95 parágrafos localizados no TXT. Oito tabelas do DOCX: cinco quadros de uma célula representados como blocos e três tabelas de dados em Markdown. | TXT extraído omite os cinco quadros de uma célula; DOCX permanece fonte primária. Versão 1.0 histórica; atualização metodológica é trabalho editorial futuro. |
 | SRC-004 | Discussão sobre integração Bíblia, NA e abordagem terapêutica; TXT preservado | Preservada; equivalência byte a byte com original confirmada (PR #23) | Proposta histórica; aplicar hierarquia estratégica posterior do projeto. |
 | SRC-005 | Proposta de palestra e manuscrito do Salmo 91; TXT original preservado e cópia reconciliada | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Duas referências FileCite históricas foram preservadas como parte do original; destinos `turn9file1` não foram revalidados como links funcionais. A revisão bíblica, terapêutica e editorial do manuscrito continua pendente. |
 | SRC-006 | Histórico de conversas e decisões em DOCX; 474.333 bytes no backup | Preservada no backup; publicação integral restrita | Inspeção estrutural do DOCX identificou 2.391 parágrafos não vazios e 18 tabelas. Ainda não houve revisão contextual de privacidade, dados pessoais, conteúdo de terceiros ou direitos. Não publicar a transcrição integral. |
-| SRC-007 | PDD atualizado de 15/12/2026; transcrição Markdown | Preservada e conferida textualmente no escopo das 12 seções (PRs #5, #24, #28, #32 e #34) | Conteúdo substantivo localizado, sem omissões substantivas identificadas. Reorganização de formatação não é identidade de layout. Vigência normativa atual depende da governança. |
+| SRC-007 | PDD atualizado de 15/12/2026; DOCX original no backup e transcrição Markdown | DOCX conferido byte a byte com ZIP; 69/69 parágrafos localizados no TXT extraído após normalização | Fonte histórica aprovada em seu escopo; transcrição não reproduz layout. Vigência normativa atual depende da governança. |
 | SRC-008 | Discussão editorial sobre a imagem do esconderijo; TXT original e cópia | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #75 | A frase introdutória foi restaurada literalmente. As propostas da discussão continuam sendo fonte histórica, não aprovação de redação bíblica. |
 | SRC-009 | Discussão sobre compreensão e linguagem; TXT preservado | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Proposta histórica; não é texto bíblico aprovado. |
 | SRC-010 | Discussão sobre familiaridade bíblica; TXT preservado | Cópia na `main` idêntica byte a byte ao original do ZIP após PR #77 | Proposta histórica; não é regra vigente por si só. |
@@ -94,3 +94,15 @@ Em 19/12/2026, as PRs #75 e #77 restauraram as cópias na `main` para que corres
 - **SRC-010:** removido apenas o LF final excedente; Git blob SHA `34cfcb465d62af55e39f5c586229e17be5a873cc`.
 
 A identidade de bytes não significa aprovação editorial. As referências `turn9file1` do SRC-005 foram preservadas por fidelidade histórica, mas seus destinos não foram revalidados como links funcionais. SRC-006 permanece restrito; a migração do Banco Mestre e a reconciliação dos DOCX/transcrições continuam pendentes.
+
+
+## 9. Cotejo dos DOCX SRC-001, SRC-003 e SRC-007
+
+A conferência estrutural e textual foi concluída e registrada no relatório `RELATORIO_COTEJO_DOCX_SRC001_SRC003_SRC007_2026-12-19.md`.
+
+- Os três DOCX recebidos são binariamente idênticos às respectivas entradas do ZIP, conforme SHA-256.
+- SRC-001: 130 parágrafos não vazios, todos localizados no TXT extraído após normalização; não há tabelas.
+- SRC-003: 95 parágrafos não vazios, todos localizados no TXT extraído; o DOCX contém 8 tabelas. A extração TXT omite os cinco quadros de uma célula, que estão representados na transcrição Markdown; as três tabelas de dados também foram transpostas.
+- SRC-007: 69 parágrafos não vazios, todos localizados no TXT extraído após normalização; não há tabelas.
+
+O cotejo confirma preservação textual no escopo descrito, não identidade de layout nem aprovação editorial/normativa. Os DOCX originais continuam preservados no backup e não foram publicados individualmente na `main` nesta etapa.
