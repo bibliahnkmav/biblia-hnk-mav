@@ -203,3 +203,10 @@ Após a versão inicial desta auditoria, as seguintes PRs foram mescladas em `ma
 A verificação detalhada está em `RELATORIO_COTEJO_DOCX_SRC001_SRC003_SRC007_2026-12-19.md`. Os três DOCX recebidos foram confirmados byte a byte idênticos aos originais no ZIP. SRC-001 e SRC-007 apresentam correspondência textual integral com seus TXT extraídos após normalização de espaços. SRC-003 tem 8 tabelas; a extração TXT omite cinco quadros de uma célula, mas a transcrição Markdown os representa e mantém as três tabelas de dados. Os DOCX originais permanecem no backup e não foram adicionados individualmente à `main`.
 
 Esta etapa fecha a conferência documental desses três DOCX no escopo textual e estrutural descrito, mas não encerra a unificação geral: SRC-006 continua restrito, o Banco Mestre integral ainda não foi migrado e o pacote Fontes GPT não foi produzido.
+
+
+## 15. Restrição do Banco Mestre integral por SRC-006 incorporado
+
+A auditoria de 19/12/2026 confirmou que a seção SRC-006 do Banco Mestre histórico contém literalmente o TXT extraído integral dessa fonte (217.534 bytes). Assim, o Banco Mestre de 300.526 bytes não pode ser publicado integralmente nem carregado nas Fontes GPT enquanto mantiver a seção restrita. O original permanece no backup controlado; a alternativa é uma cópia derivada sem SRC-006, sujeita a revisão humana das demais seções e anexos. Ver `RELATORIO_RESTRICAO_BANCO_MESTRE_SRC006_2026-12-19.md`.
+
+**Status atualizado:** a migração do Banco Mestre integral está bloqueada por risco de exposição do SRC-006. A cópia derivada ainda não foi produzida/publicada; a unificação permanece parcial.
