@@ -10,13 +10,15 @@
 
 3. Ele renova minhas forças, me ajuda a recuperar o ânimo e me guia pelo caminho certo por amor do Seu nome, pois é fiel ao Seu caráter e às Suas promessas.
 
-4. Mesmo que eu ande pelo vale da sombra da morte, enfrentando momentos de profunda escuridão, medo e sofrimento, não terei medo, pois Tu estás comigo. Tua vara me protege dos perigos, e Teu cajado me guia e me dá segurança durante o caminho.
+4. Mesmo que eu ande pelo vale da sombra da morte, enfrentando momentos de profunda escuridão, medo e sofrimento, não terei medo, pois o Senhor está comigo. Então digo ao Senhor: “Sua vara me protege dos perigos, e Seu cajado me guia e me dá segurança durante o caminho.”
 
 5. O Senhor prepara uma mesa para mim, mesmo diante dos meus inimigos. Ele unge minha cabeça com óleo, demonstrando Seu cuidado e Sua honra por mim, e meu cálice transborda.
 
-6. Certamente, Tua bondade e Tua misericórdia — Tua compaixão por mim, mesmo quando falho e não mereço — me acompanharão todos os dias da minha vida. Viverei na casa do Senhor, desfrutando de Sua presença, em comunhão com Ele e permanecendo sob Seu cuidado por toda a minha vida.
+6. Certamente, a bondade e a misericórdia do Senhor — Sua compaixão por mim, mesmo quando falho e não mereço — me acompanharão todos os dias da minha vida. Viverei na casa do Senhor, desfrutando de Sua presença, em comunhão com Ele e permanecendo sob Seu cuidado por toda a minha vida.
 
 ## Decisões editoriais registradas
+- Nos casos em que o texto bíblico muda significativamente da referência a Deus em terceira pessoa para a fala dirigida a Ele, explicitar a transição com uma introdução contextual (por exemplo, “Então digo ao Senhor”), sem apagar a mudança de interlocução presente no texto-fonte. A expressão introdutória é recurso editorial HNK-MAV, não tradução literal quando não houver equivalente explícito no original.
+- Na redação contemporânea, evitar formas de tratamento como “Tu”, “Tua” e “Teu” quando puderem ser substituídas sem perda do sentido; preservar, porém, a oração dirigida a Deus quando essa interlocução estiver presente no texto bíblico.
 - Preservar a imagem do Pastor, campos verdes e águas tranquilas.
 - Preservar “por amor do Seu nome”; a conexão com identidade, caráter e autoridade é explicação teológica, e a imagem do selo real deve ser apresentada apenas como ilustração, não como menção literal do hebraico.
 - Preservar “vale da sombra da morte”, “vara” e “cajado”; explicar suas dimensões sem reduzi-las a metáforas psicológicas.
