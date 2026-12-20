@@ -137,3 +137,10 @@ Foi realizada uma primeira classificação contextual das ocorrências dos quatr
 - [Matriz contextual piloto — Gênesis: נֶפֶשׁ, רוּחַ, לֵב e לֵבָב](MATRIZ_CONTEXTUAL_PILOTO_GENESIS_NEFESH_RUACH_LEV_LEVAV.md)
 
 **Status:** análise contextual preliminar de Gênesis; não equivale à auditoria crítica de todas as ocorrências do corpus hebraico.
+
+## Matrizes contextuais por lote
+
+- **Gênesis — matriz contextual piloto:** [MATRIZ_CONTEXTUAL_PILOTO_GENESIS_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_PILOTO_GENESIS_NEFESH_RUACH_LEV_LEVAV.md). Extração OSHB/WLC v2.2; classificação contextual preliminar.
+- **Torá — Êxodo a Deuteronômio:** [MATRIZ_CONTEXTUAL_TORA_EXODO_A_DEUTERONOMIO_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_TORA_EXODO_A_DEUTERONOMIO_NEFESH_RUACH_LEV_LEVAV.md). Lote concluído em nível de extração de referências/contagens; classificação contextual preliminar; conferência crítica e lexicográfica pendente.
+
+**Totais do lote Êxodo–Deuteronômio (OSHB/WLC v2.2):** H5315 (*nephesh*), 162 tokens em 138 versículos; H7307 (*ruach*), 27 tokens em 24 versículos; H3820 (*lev*), 54 tokens em 49 versículos; H3824 (*levav*), 52 tokens em 48 versículos. Estes números são específicos dos quatro livros e não substituem a varredura abrangente do corpus.
