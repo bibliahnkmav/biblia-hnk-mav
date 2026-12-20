@@ -152,3 +152,7 @@ Foi realizada uma primeira classificação contextual das ocorrências dos quatr
 - **Livros poéticos e de sabedoria — Jó a Cântico dos Cânticos:** [MATRIZ_CONTEXTUAL_LIVROS_POETICOS_SABEDORIA_JO_A_CANTICO_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_LIVROS_POETICOS_SABEDORIA_JO_A_CANTICO_NEFESH_RUACH_LEV_LEVAV.md). OSHB/WLC v2.2; extração de referências concluída; trilhas contextuais preliminares; conferência crítica pendente.
 
 **Totais do lote Jó–Cântico:** H5315 (*nephesh*), 250 tokens em 242 versículos; H7307 (*ruach*), 115 tokens em 110 versículos; H3820 (*lev*), 257 tokens em 245 versículos; H3824 (*levav*), 47 tokens em 45 versículos. Contagens restritas aos cinco livros.
+
+- **Livros proféticos — Isaías a Malaquias:** [MATRIZ_CONTEXTUAL_LIVROS_PROFETICOS_ISAIAS_A_MALAQUIAS_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_LIVROS_PROFETICOS_ISAIAS_A_MALAQUIAS_NEFESH_RUACH_LEV_LEVAV.md). OSHB/WLC v2.2; extração automatizada concluída; trilhas contextuais preliminares; auditoria crítica pendente.
+
+**Totais do lote profético:** H5315 (*nephesh*), 158 tokens em 141 versículos; H7307 (*ruach*), 158 tokens em 141 versículos; H3820 (*lev*), 154 tokens em 133 versículos; H3824 (*levav*), 51 tokens em 48 versículos. Daniel foi pesquisado somente pelos identificadores hebraicos; a porção aramaica permanece fora desta matriz.
