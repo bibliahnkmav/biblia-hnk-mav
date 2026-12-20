@@ -128,3 +128,12 @@ A varredura automatizada dos 39 livros do corpus OSHB/WLC v2.2 localizou tokens 
 - A base OSHB/WLC não equivale a colação direta de BHS/BHQ com aparato crítico.
 
 A atualização não altera a classificação teológica dos termos nem inicia o TE oficial.
+
+
+## Matriz contextual piloto — Gênesis
+
+Foi realizada uma primeira classificação contextual das ocorrências dos quatro lemas em Gênesis, com registro das formas, morfologia disponibilizada pelo corpus, referências e limites interpretativos:
+
+- [Matriz contextual piloto — Gênesis: נֶפֶשׁ, רוּחַ, לֵב e לֵבָב](MATRIZ_CONTEXTUAL_PILOTO_GENESIS_NEFESH_RUACH_LEV_LEVAV.md)
+
+**Status:** análise contextual preliminar de Gênesis; não equivale à auditoria crítica de todas as ocorrências do corpus hebraico.
