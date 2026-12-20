@@ -42,7 +42,7 @@ As referências abaixo são candidatas para triagem. A presença de um lema não
 | Lema | Transliteração | Campo semântico inicial | Referências candidatas | Cautela |
 |---|---|---|---|---|
 | ψυχή | psychḗ | vida, pessoa, ser, “alma”, princípio de vida conforme contexto | Mt 10:28; 16:25–26; Mc 8:35–37; Jo 10:11; At 2:41; Rm 11:3; 1Pe 1:9,22 | Não fixar uma equivalência única com נֶפֶשׁ nem pressupor que sempre indique uma parte separável do corpo. |
-| πνεῦμα | pneûma | vento, sopro, espírito humano, Espírito de Deus, disposição | Mt  spirit?; Jo 3:5–8; 4:24; Rm 8:1–16; 1Co 2:10–16; 1Co 5:5; 1Ts 5:23; Tg 2:26 | Identificar referente e função em cada ocorrência; maiúsculas nas traduções são decisão editorial, não distinção presente nos manuscritos antigos. |
+| πνεῦμα | pneûma | vento, sopro, espírito humano, Espírito de Deus, disposição | Gn 1:2; Nm 27:18; Jz 3:10; Sl 51:11; Ez 36:26–27; Jo 3:5–8; 4:24; Rm 8:1–16; 1Co 2:10–16; 1Co 5:5; 1Ts 5:23; Tg 2:26 | Identificar referente e função em cada ocorrência; maiúsculas nas traduções são decisão editorial, não distinção presente nos manuscritos antigos. |
 | καρδία | kardía | coração, centro interior de pensamento, intenção, desejo e decisão | Mt 5:8,28; 6:21; 12:34; 15:18–19; Mc 7:21; Lc 6:45; Rm 10:9–10; Ef 1:18; Hb 4:12 | Não reduzir a sentimentos; considerar usos cognitivos, volitivos, morais e relacionais. |
 | νοῦς | noûs | mente, entendimento, capacidade de perceber/julgar, orientação mental | Rm 7:23–25; 12:2; 1Co 2:16; 14:14–15; Ef 4:17,23; Fp 4:7; Cl 2:18; 2Ts 2:2; Tt 1:15 | Distinguir mente, entendimento, disposição e orientação moral; não presumir correspondência exata com לֵב. |
 | σῶμα | sôma | corpo, pessoa em sua corporeidade, corpo comunitário/metafórico | Mt 6:22–23; Rm 6:6,12; 8:10–13; 12:1; 1Co 6:13–20; 12:12–27; 15:35–54; Fp 3:21 | O corpo não é tratado uniformemente como mau; observar criação, mortalidade, ética, comunidade e ressurreição. |
@@ -55,7 +55,7 @@ As referências abaixo são candidatas para triagem. A presença de um lema não
 | ἁγιάζω / ἁγιασμός | hagiázō / hagiasmós | santificar, consagrar, santificação | Jo 17:17–19; At 20:32; Rm 6:19,22; 1Co 1:2; 6:11; 1Ts 4:3–7; 5:23; Hb 10:10,14; 12:14 | Distinguir consagração, posição, processo e consumação pelo contexto; não impor uma sequência sistemática a cada ocorrência. |
 | σύμμορφος / συμμορφόω | sýmmorphos / symmorphóō | conformado, tomar forma semelhante | Rm 8:29; Fp 3:10,21 | Examinar a conformidade com Cristo no sofrimento, caráter e glorificação; não reduzir o campo a aparência externa. |
 
-**Correção editorial pendente antes da consolidação:** a linha de πνεῦμα contém um marcador de rascunho indevido (“Mt spirit?”) e deve ser substituída por referências verificadas; a forma transliterada de ἀνακαίνωσις deve ser normalizada para *anakainōsis*. Esses pontos são registrados abertamente para não apresentar o quadro como revisão final.
+**Nota de revisão:** a transliteração de ἀνακαίνωσις deve ser padronizada como *anakainōsis*. As referências continuam candidatas e exigem conferência individual.
 
 ## 4. Expansão temática — passagens a triar
 
@@ -71,7 +71,7 @@ As referências abaixo são candidatas para triagem. A presença de um lema não
 - Dt 6:4–9; 10:12–16; 30:1–10 — amar a Deus, circuncisão do coração e retorno.
 - 1Sm 16:7; 1Rs 8:38–39 — Deus conhece o coração.
 - Sl 19:7–14; 26:2; 51:6,10,17; 90:12; 139:23–24.
-- Pv 4:20–27; 16:2; 20:9,27; 21:2; 心 23:7 — caminhos, motivos e interioridade.
+- Pv 4:20–27; 16:2; 20:9,27; 21:2; Pv 23:7 — caminhos, motivos e interioridade.
 - Jr 17:5–10; 20:12 — coração e exame divino.
 - Mt 5–7; 12:33–37; 15:10–20; Mc 7:14–23 — intenção, palavras e origem moral da conduta.
 - Lc 6:43–45; 8:4–15; 12:22–34 — coração, palavra, ansiedade e tesouro.
