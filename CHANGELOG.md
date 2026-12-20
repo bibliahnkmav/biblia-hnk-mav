@@ -1,3 +1,7 @@
+## [1.4.0] — 2026-12-19
+- Inclusão da matriz de decomposição do estudo-base histórico do Salmo 23, com cotejo contra a minuta TE, distinção entre material expositivo e aplicações para TD/FE e identificação de lacuna de exposição independente do v. 6 na fonte histórica.
+- Registro de que alegações terapêuticas e conexões com NA exigem validação e não integram automaticamente a exegese; nenhum texto bíblico ou status editorial foi alterado.
+
 ## [1.3.0] — 2026-12-19
 - Inclusão da matriz de decomposição das unidades históricas SRC-001 e SRC-005 do Salmo 91, com classificação e destinos atuais/pendentes.
 - Distinção entre arquitetura histórica de material do ouvinte/palestrante e modelos atuais TE/TD/FE.
