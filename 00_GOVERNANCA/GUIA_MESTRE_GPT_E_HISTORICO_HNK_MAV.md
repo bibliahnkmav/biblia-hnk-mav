@@ -980,3 +980,22 @@ O responsável pelo projeto esclareceu que **nenhum TE oficial foi iniciado para
 - [Fechamento da auditoria documental SRC-001 a SRC-010](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/04_FONTES_E_PESQUISA/00_INVENTARIO/FECHAMENTO_AUDITORIA_DOCUMENTAL_SRC_001_A_010.md)
 
 **Fim do Guia Mestre — Bíblia HNK-MAV.**
+
+
+---
+
+## Decisão 2026-12-20 — segmentação do FE por público e contexto
+
+A DEC-2026-12-20-005, aprovada pelo responsável, estabelece duas modalidades de pregação:
+
+- **FE oficial:** versão do TD voltada à pregação para o público geral, com teor devocional-profético-pastoral. “Profético” designa proclamação e exortação fundamentadas nas Escrituras, não previsão ou revelação particular.
+- **FE-NA:** modalidade própria para pregação em clínicas e ambientes de recuperação, integrando linguagem e princípios de NA/12 Passos quando pertinentes e conferidos em literatura oficial.
+
+O TE aprovado continua sendo o fundamento teológico de ambos. O FE oficial deriva diretamente do TD aprovado. O FE-NA tem desenvolvimento contextual próprio, fundamentado no TE e podendo dialogar com o TD.
+
+Ao citar ou interpretar a Bíblia, preservar a referência a Deus conforme o texto. “Poder Superior” pode ser utilizado no diálogo com a linguagem de NA, sem substituir mecanicamente “Deus” no texto bíblico nem afirmar equivalência universal. As duas modalidades têm templates, registros e aprovações próprios e limite de 20 minutos. A decisão não inicia automaticamente estudos.
+
+Arquivo normativo: `00_GOVERNANCA/DECISOES/DEC-2026-12-20-005-SEGMENTACAO-FE-FE-NA-POR-PUBLICO-E-CONTEXTO.md`.
+
+### Atualização do histórico — versão 1.0.3
+- 20/12/2026: inclusão da DEC-2026-12-20-005 e distinção operacional entre FE oficial e FE-NA.

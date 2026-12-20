@@ -46,3 +46,10 @@ O estudo existente do Salmo 91 foi produzido no formato antigo. É fonte histór
 | Salmo 91 | APROVADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO |
 
 A DEC-2026-12-19-003 mantém a obrigatoriedade dos três modelos por passagem. A especificação operacional detalhada, templates e checklist estão preparados em pacote próprio, com status EM_REVISAO até aprovação formal.
+
+
+## Atualização — DEC-2026-12-20-005 (20/12/2026)
+
+A decisão DEC-2026-12-20-005 foi aprovada e estabelece duas modalidades de pregação: FE oficial, derivado do TD aprovado para o público geral com teor devocional-profético-pastoral; e FE-NA, modalidade própria para clínicas e contextos de recuperação, contextualizada com NA/12 Passos quando pertinente. O TE aprovado permanece fundamento obrigatório. Os dois materiais possuem templates, registros, status e aprovações independentes e duração máxima de 20 minutos. O uso de “Poder Superior” é contextual à linguagem de NA e não substitui mecanicamente “Deus” no texto bíblico.
+
+A decisão está APROVADA. A especificação operacional e o pacote GPT permanecem EM_REVISAO até validação integral específica; esta decisão não inicia estudos. O novo template FE-NA foi criado em `02_ESTUDOS/TEMPLATE_FE_NA.md`.

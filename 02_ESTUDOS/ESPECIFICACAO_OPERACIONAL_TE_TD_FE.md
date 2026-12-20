@@ -202,3 +202,19 @@ Sem esses elementos, o GPT deve dizer que o estudo oficial ainda não começou.
 ## 14. Histórico de correção
 
 Esta especificação registra a correção de estado comunicada pelo responsável em 20/12/2026: nenhum TE oficial foi iniciado para qualquer passagem. Qualquer registro anterior que descreva o material preliminar do Salmo 23 como “minuta TE em revisão” fica retificado. O conteúdo exploratório é preservado, mas não ocupa o lugar do TE oficial.
+
+
+---
+
+## Aditivo normativo — DEC-2026-12-20-005 (20/12/2026)
+
+A decisão aprovada DEC-2026-12-20-005 complementa a arquitetura descrita nesta especificação. Permanecem três modelos-base obrigatórios por passagem: TE, TD e FE. O FE possui duas modalidades de pregação, com registros e aprovações independentes:
+
+- **FE oficial:** versão do TD voltada à pregação para o público geral, com teor devocional-profético-pastoral. Deriva diretamente do TD aprovado e mantém vínculo com o TE aprovado. “Profético” significa proclamação/exortação fundamentada nas Escrituras, não previsão ou revelação particular.
+- **FE-NA:** modalidade contextual para pregação em clínicas e ambientes de recuperação. Deriva do TE aprovado e pode dialogar com o TD, mas tem desenvolvimento próprio. Integra terminologia e princípios de NA/12 Passos somente quando pertinentes e conferidos em literatura oficial.
+
+O FE oficial e o FE-NA têm content_id, versão, status, fontes, template e aprovação próprios. Ambos têm duração máxima de 20 minutos. A passagem não estará completa no eixo de pregação enquanto as modalidades previstas e aplicáveis não tiverem status registrado; FE-NA é uma modalidade adicional por contexto, não substitui o FE oficial.
+
+**Uso de “Deus” e “Poder Superior”:** preservar Deus ao citar e interpretar o texto bíblico. “Poder Superior” pode ser usado ao dialogar com a linguagem própria de NA, sem substituição mecânica no texto bíblico e sem afirmar equivalência universal entre os termos. Não atribuir a NA posições não verificadas em literatura oficial.
+
+A especificação e os templates permanecem com o status documental anterior (EM_REVISAO), salvo aprovação formal específica posterior. A aprovação da DEC-2026-12-20-005 aprova a segmentação conceitual e autoriza este aditivo, mas não converte automaticamente toda a especificação em norma integralmente aprovada.

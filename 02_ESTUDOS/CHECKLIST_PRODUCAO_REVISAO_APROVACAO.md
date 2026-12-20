@@ -56,3 +56,33 @@
 - [ ] Passagem declarada completa somente quando TE, TD e FE aprovados.
 - [ ] Merge técnico não confundido com aprovação editorial.
 - [ ] Apenas conteúdo APROVADO liberado para publicação.
+
+
+## E. FE oficial — público geral
+- [ ] TE aprovado e versão identificada.
+- [ ] TD aprovado e versão identificada; FE deriva diretamente dele.
+- [ ] Teor devocional-profético-pastoral, com proclamação e exortação fundamentadas nas Escrituras.
+- [ ] Público geral; não pressupõe dependência química ou participação em NA.
+- [ ] Não apresenta previsão ou revelação particular como conteúdo bíblico.
+- [ ] Aplicações coerentes com o TD e com os limites do TE.
+- [ ] Duração cronometrada e até 20 minutos.
+- [ ] Aprovação própria do FE registrada.
+
+## F. FE-NA — clínicas e contextos de recuperação
+- [ ] TE aprovado e versão identificada.
+- [ ] TD relacionado identificado quando utilizado.
+- [ ] Literatura oficial de NA efetivamente consultada, com edição e localização.
+- [ ] Relação entre passagem e princípios/Passos é pertinente, não forçada.
+- [ ] “Poder Superior” aparece no diálogo com a linguagem de NA, não como substituição mecânica de Deus no texto bíblico.
+- [ ] Bíblia, NA, contribuição terapêutica e aplicação do apresentador estão distinguidas.
+- [ ] Não fala em nome de NA nem se apresenta como reunião oficial.
+- [ ] Linguagem respeitosa, não estigmatizante e não coercitiva.
+- [ ] Não promete cura, não culpabiliza recaída e não substitui tratamento.
+- [ ] Duração cronometrada e até 20 minutos.
+- [ ] Aprovação própria do FE-NA registrada.
+
+## G. Revisão cruzada e publicação — complemento
+- [ ] FE oficial e FE-NA tratados como modalidades distintas, com registros próprios.
+- [ ] Texto canônico, TE, TD, FE e FE-NA (quando produzido) coerentes.
+- [ ] A aprovação de uma modalidade não foi usada como aprovação da outra.
+- [ ] Decisão DEC-2026-12-20-005 consultada.

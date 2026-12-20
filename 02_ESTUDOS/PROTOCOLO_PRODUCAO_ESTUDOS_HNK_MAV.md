@@ -28,7 +28,7 @@ Cada passagem terá três modelos-base obrigatórios e distintos:
 
 O **TE é o fundamento obrigatório** do TD e do FE. Os três modelos não são resumos uns dos outros e não devem repetir integralmente o mesmo conteúdo.
 
-A segmentação do FE por público ou contexto, inclusive eventual modalidade específica para ambientes de recuperação e uso da literatura de Narcóticos Anônimos (NA), depende de decisão própria. Este protocolo não aprova nem antecipa essa decisão; até sua aprovação e publicação, permanecem vigentes as normas já aprovadas.
+A segmentação do FE por público e contexto está definida pela DEC-2026-12-20-005: FE oficial para o público geral e FE-NA para clínicas e contextos de recuperação. Aplicar os templates e critérios próprios de cada modalidade. A decisão não altera o caráter obrigatório do TE, TD e FE por passagem nem inicia automaticamente estudos.
 
 ## 3. Princípios inegociáveis
 

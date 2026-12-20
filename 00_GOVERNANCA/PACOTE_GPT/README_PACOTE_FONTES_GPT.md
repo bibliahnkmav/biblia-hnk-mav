@@ -1,6 +1,6 @@
 # Pacote de fontes GPT — Bíblia de Estudos HNK-MAV
 
-**Versão do pacote:** 0.1.1  
+**Versão do pacote:** 0.1.2  
 **Data:** 20/12/2026  
 **Status:** EM_REVISAO — aguarda aprovação do responsável.  
 **Fonte oficial:** GitHub, branch main após merge da PR correspondente.
@@ -21,8 +21,9 @@ Ele reúne instruções operacionais, especificação detalhada TE/TD/FE, os tr�
 | 2 | 02_ESTUDOS/ESPECIFICACAO_OPERACIONAL_TE_TD_FE.md | Especificação detalhada dos três modelos e do fluxo. |
 | 3 | 02_ESTUDOS/TEMPLATE_TE.md | Estrutura do estudo matriz. |
 | 4 | 02_ESTUDOS/TEMPLATE_TD.md | Estrutura do estudo devocional. |
-| 5 | 02_ESTUDOS/TEMPLATE_FE.md | Estrutura da mensagem de até 20 minutos. |
-| 6 | 02_ESTUDOS/CHECKLIST_PRODUCAO_REVISAO_APROVACAO.md | Critérios de revisão e aprovação. |
+| 5 | 02_ESTUDOS/TEMPLATE_FE.md | Estrutura da pregação oficial para público geral, derivada do TD. |
+| 6 | 02_ESTUDOS/TEMPLATE_FE_NA.md | Estrutura da pregação contextualizada para clínicas e recuperação. |
+| 7 | 02_ESTUDOS/CHECKLIST_PRODUCAO_REVISAO_APROVACAO.md | Critérios de revisão e aprovação. |
 
 ## 3. Documentos de governança complementares
 
@@ -71,3 +72,10 @@ O estudo histórico do Salmo 91 pertence ao formato antigo. O material explorat�
 6. Somente então iniciar o primeiro TE oficial, conforme escolha do responsável.
 
 **Nota:** a publicação no GitHub não carrega automaticamente arquivos nas Fontes do GPT. O upload e a atualização das instruções do GPT precisam ser realizados pelo responsável na interface de configuração do GPT.
+
+
+## 7. Segmentação das modalidades de pregação — DEC-2026-12-20-005
+
+O FE oficial é a versão do TD voltada à pregação para o público geral, com teor devocional-profético-pastoral. O FE-NA é uma modalidade própria para clínicas e contextos de recuperação, com uso contextualizado da terminologia e dos princípios de NA/12 Passos quando pertinentes. Ambos têm limite de 20 minutos, TE aprovado como fundamento obrigatório e aprovação independente. O FE oficial deriva diretamente do TD aprovado; o FE-NA tem desenvolvimento contextual próprio e utiliza literatura oficial de NA efetivamente consultada. Preservar “Deus” no texto e na interpretação bíblica; “Poder Superior” é usado no diálogo com a linguagem de NA, sem substituição mecânica.
+
+**Atenção:** o pacote continua EM_REVISAO até aprovação integral. A aprovação da DEC-2026-12-20-005 não aprova automaticamente todos os templates e a especificação operacional, nem inicia estudos.
