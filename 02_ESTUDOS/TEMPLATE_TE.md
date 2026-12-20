@@ -2,7 +2,7 @@
 content_id: PASS-XXX-TE-001
 study_model: TE
 version: 0.1.0
-status: RASCUNHO
+status: TEMPLATE
 passage_id: PASS-XXX
 passage_reference:
 title:
