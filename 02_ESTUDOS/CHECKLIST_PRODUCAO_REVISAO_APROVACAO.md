@@ -21,7 +21,8 @@
 - [ ] Síntese teológica fundamentada.
 - [ ] O que o texto afirma e não afirma.
 - [ ] Interpretação, hipótese e aplicação separadas.
-- [ ] Fontes e mapa de afirmações completos.
+- [ ] Fontes e mapa de afirmações completos, com edição, ano, idioma, localização, data de consulta, contribuição e direitos/licença.
+- [ ] Peshitta siríaca, AMP, *Quem se Importa Comigo?* e Vida do Pai somente registrados quando efetivamente consultados; materiais complementares não substituem fontes exegéticas.
 - [ ] Pendências registradas.
 - [ ] Texto bíblico aprovado não foi alterado.
 - [ ] Revisão e aprovação formal registradas.

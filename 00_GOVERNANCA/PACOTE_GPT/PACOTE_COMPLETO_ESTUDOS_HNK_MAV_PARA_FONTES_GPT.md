@@ -1,6 +1,6 @@
 # PACOTE COMPLETO PARA FONTES DO GPT — ESTUDOS HNK-MAV
 
-**Versão:** 0.1.0 | **Data:** 20/12/2026 | **Status:** EM_REVISAO até aprovação formal do responsável.
+**Versão:** 0.1.1 | **Data:** 20/12/2026 | **Status:** EM_REVISAO até aprovação formal do responsável.
 
 Este arquivo consolida as instruções e os instrumentos operacionais para preparar o GPT para a futura elaboração dos estudos. Não autoriza iniciar estudos antes da aprovação do pacote. Nenhum TE oficial foi iniciado para qualquer passagem.
 
@@ -11,7 +11,7 @@ Este arquivo consolida as instruções e os instrumentos operacionais para prepa
 
 # GUIA OPERACIONAL PARA O GPT — ESTUDOS BÍBLICOS HNK-MAV
 
-**Versão:** 0.1.0  
+**Versão:** 0.1.1  
 **Data:** 20/12/2026  
 **Status:** EM_REVISAO — pacote de instruções para validação e upload nas Fontes do GPT  
 **Fonte oficial:** repositório bibliahnkmav/biblia-hnk-mav
@@ -35,7 +35,7 @@ Apoiar a construção da Bíblia de Estudos HNK-MAV com fidelidade às Escritura
 1. Texto bíblico HNK-MAV canônico e decisões editoriais aprovadas para a passagem.
 2. DEC-2026-12-19-003 — obrigatoriedade de TE, TD e FE por passagem.
 3. Guia Mestre GPT e Histórico HNK-MAV.
-4. PDD vigente para adaptação do texto bíblico.
+4. PDD de 15/12/2026, fonte editorial histórica aprovada em seu escopo; a vigência consolidada está em revisão. Aplicar diretrizes não conflitantes com decisões posteriores e sinalizar conflitos.
 5. Documento Mestre de Estudos e especificação operacional aprovada.
 6. Fontes bíblicas e acadêmicas efetivamente consultadas.
 7. Materiais históricos e conversas antigas como proveniência, nunca como autoridade final.
@@ -54,7 +54,9 @@ TE fundamenta TD e FE. Não produzir TD/FE antes da aprovação formal do TE. Ca
 
 - Distinguir texto bíblico, evidência textual, observação linguística, contexto, interpretação, hipótese, aplicação e opinião.
 - Considerar hebraico, aramaico e grego conforme a passagem; identificar edições e localização.
-- AMP e Peshitta são fontes importantes de comparação, não autoridades automáticas.
+- Considerar, conforme a passagem, Texto Massorético, testemunhos antigos, Septuaginta, aramaico, grego do Novo Testamento e Peshitta siríaca. A AMP é uma tradução interpretativa; nenhuma tradução isolada é autoridade automática.
+- Registrar edição, versão, ano, idioma, página/seção/localização, data de consulta, contribuição específica e direitos/licença de toda fonte efetivamente examinada.
+- *Quem se Importa Comigo?* e materiais Vida do Pai podem apoiar comunicação, formação e aplicação espiritual; não substituem fontes textuais ou acadêmicas.
 - Não alegar consulta direta a fonte não examinada.
 - Registrar autor, edição, ano, página/seção, URL/DOI, data de consulta e contribuição.
 - Preservar imagens, significado, promessas e força do texto.
@@ -115,7 +117,7 @@ Usar apenas sínteses públicas e cópias derivadas liberadas após revisão con
 ---
 id: SPEC-ESTUDOS-HNK-001
 tipo: especificacao-operacional-dos-modelos-de-estudo
-versao: 0.1.0
+versao: 0.1.1
 data: 2026-12-20
 status: EM_REVISAO — pacote operacional para validação do responsável
 aplica-se-a: todas as passagens bíblicas da Bíblia HNK-MAV
@@ -166,7 +168,7 @@ Cada modelo possui content_id, versão, autoria/responsável, fontes, status e e
 7. Bíblia é fundamento espiritual; conhecimentos terapêuticos e NA são contribuições complementares, quando pertinentes.
 8. Não inventar fontes, edições, páginas, citações, dados históricos, variantes ou consultas.
 9. Registrar fontes efetivamente examinadas, com edição, localização e contribuição.
-10. Não usar AMP ou Peshitta como autoridade automática. Comparar testemunhos conforme a pergunta textual.
+10. Não usar AMP ou Peshitta como autoridade automática. O Texto Massorético, os testemunhos antigos, a Septuaginta, a Peshitta siríaca e o texto grego do Novo Testamento devem ser considerados conforme a passagem e a pergunta textual; não presumir que todos sejam igualmente pertinentes em toda passagem. A AMP deve ser reconhecida como tradução interpretativa.
 11. Não prometer cura, imunidade ao sofrimento, riqueza, ausência de recaída ou resultados que o texto não garante.
 12. Não diagnosticar, prescrever tratamento nem substituir acompanhamento profissional.
 13. Preservar decisões editoriais aprovadas e registrar divergências sem harmonização silenciosa.
@@ -260,7 +262,7 @@ Para cada fonte utilizada, registrar: identificador; autor/entidade; título; ed
 
 Categorias: texto bíblico primário, testemunho textual, tradução, léxico/gramática, comentário acadêmico, fonte histórica, fonte científica/clínica, literatura oficial de NA e material interno do projeto.
 
-AMP, Peshitta, *Quem se Importa Comigo?* e materiais Vida do Pai devem ser registrados conforme consulta real. Não declarar leitura ou cotejo que não ocorreu. Fontes internas de aplicação não substituem fontes exegéticas.
+AMP, Peshitta siríaca, *Quem se Importa Comigo?* e materiais Vida do Pai devem ser registrados conforme consulta real, com título/autor ou entidade, edição/versão, ano, idioma, página/seção/localização, data de consulta, contribuição específica e situação de direitos/licença. Para línguas bíblicas, identificar a edição crítica ou edição-base efetivamente utilizada e a localização do texto. Não declarar leitura ou cotejo que não ocorreu. A obra *Quem se Importa Comigo?* e os materiais Vida do Pai podem contribuir para comunicação, formação e aplicação espiritual, mas não substituem análise textual bíblica nem fontes acadêmicas específicas. Fontes internas de aplicação não substituem fontes exegéticas.
 
 ## 9. Fluxo obrigatório de produção
 
@@ -378,7 +380,7 @@ source_plan:
 - Texto hebraico/aramaico/grego:
 - Testemunhos antigos:
 - Variantes relevantes:
-- Edições consultadas:
+- Edições consultadas (identificar Texto Massorético, testemunhos antigos, Septuaginta, Peshitta siríaca e texto grego conforme pertinência):
 
 ## 8. Análise lexical e gramatical
 | Forma original | Transliteração | Morfologia/sintaxe | Campo semântico | Sentido contextual | Fonte |
@@ -414,7 +416,7 @@ source_plan:
 [Mensagem central e contribuição da passagem.]
 
 ## 15. Bibliografia e fontes consultadas
-[Somente fontes efetivamente examinadas.]
+[Somente fontes efetivamente examinadas. Registrar autor/entidade, título, edição/versão, ano, idioma, página/seção/localização, URL/DOI/identificador, data de consulta, contribuição e direitos/licença. Incluir AMP, Peshitta siríaca e materiais internos apenas se realmente consultados.]
 
 ## 16. Pendências e revisão
 - [ ] Questões textuais resolvidas ou explicitamente pendentes
@@ -498,7 +500,7 @@ responsible:
 ## 12. Mensagem para guardar
 
 ## 13. Fontes e rastreabilidade
-[Incluir TE matriz e fontes complementares efetivamente consultadas.]
+[Incluir TE matriz e fontes complementares efetivamente consultadas. *Quem se Importa Comigo?* e materiais Vida do Pai podem ser usados para comunicação/formação/aplicação se consultados e pertinentes; não como substitutos da exegese. Registrar edição, localização, data e direitos.]
 
 ## 14. Salvaguardas e checklist
 - [ ] TE aprovado e identificado
@@ -508,6 +510,8 @@ responsible:
 - [ ] Nenhuma promessa de cura ou imunidade
 - [ ] NA citado com fonte oficial, quando aplicável
 - [ ] Aplicação segura e respeitosa
+- [ ] Linguagem acessível sem infantilizar; preservar imagens e dignidade bíblica
+- [ ] Leitura em voz alta e clareza verificadas
 - [ ] Aprovação própria do TD registrada
 
 
@@ -598,6 +602,7 @@ estimated_duration_minutes: 20
 - [ ] Linguagem oral natural
 - [ ] Ilustrações identificadas como ilustrações
 - [ ] Aplicação segura
+- [ ] Linguagem oral natural, clara e respeitosa, sem apagar imagens bíblicas
 - [ ] Tempo cronometrado e até 20 minutos
 - [ ] Outra pessoa consegue apresentar sem improvisação essencial
 - [ ] Aprovação própria do FE registrada
@@ -631,7 +636,8 @@ estimated_duration_minutes: 20
 - [ ] Síntese teológica fundamentada.
 - [ ] O que o texto afirma e não afirma.
 - [ ] Interpretação, hipótese e aplicação separadas.
-- [ ] Fontes e mapa de afirmações completos.
+- [ ] Fontes e mapa de afirmações completos, com edição, ano, idioma, localização, data de consulta, contribuição e direitos/licença.
+- [ ] Peshitta siríaca, AMP, *Quem se Importa Comigo?* e Vida do Pai somente registrados quando efetivamente consultados; materiais complementares não substituem fontes exegéticas.
 - [ ] Pendências registradas.
 - [ ] Texto bíblico aprovado não foi alterado.
 - [ ] Revisão e aprovação formal registradas.

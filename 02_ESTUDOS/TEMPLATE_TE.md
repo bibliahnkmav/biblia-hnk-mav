@@ -53,7 +53,7 @@ source_plan:
 - Texto hebraico/aramaico/grego:
 - Testemunhos antigos:
 - Variantes relevantes:
-- Edições consultadas:
+- Edições consultadas (identificar Texto Massorético, testemunhos antigos, Septuaginta, Peshitta siríaca e texto grego conforme pertinência):
 
 ## 8. Análise lexical e gramatical
 | Forma original | Transliteração | Morfologia/sintaxe | Campo semântico | Sentido contextual | Fonte |
@@ -89,7 +89,7 @@ source_plan:
 [Mensagem central e contribuição da passagem.]
 
 ## 15. Bibliografia e fontes consultadas
-[Somente fontes efetivamente examinadas.]
+[Somente fontes efetivamente examinadas. Registrar autor/entidade, título, edição/versão, ano, idioma, página/seção/localização, URL/DOI/identificador, data de consulta, contribuição e direitos/licença. Incluir AMP, Peshitta siríaca e materiais internos apenas se realmente consultados.]
 
 ## 16. Pendências e revisão
 - [ ] Questões textuais resolvidas ou explicitamente pendentes

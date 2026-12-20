@@ -80,6 +80,7 @@ estimated_duration_minutes: 20
 - [ ] Linguagem oral natural
 - [ ] Ilustrações identificadas como ilustrações
 - [ ] Aplicação segura
+- [ ] Linguagem oral natural, clara e respeitosa, sem apagar imagens bíblicas
 - [ ] Tempo cronometrado e até 20 minutos
 - [ ] Outra pessoa consegue apresentar sem improvisação essencial
 - [ ] Aprovação própria do FE registrada

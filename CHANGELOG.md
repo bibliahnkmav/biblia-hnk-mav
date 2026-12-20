@@ -1,3 +1,10 @@
+## [1.7.1] — 2026-12-20
+- Revisão de qualidade do pacote operacional TE/TD/FE: reforço da hierarquia dos testemunhos bíblicos e do tratamento da Peshitta siríaca e da AMP.
+- Inclusão de requisitos explícitos de proveniência por edição/localização e direitos/licença para fontes efetivamente consultadas.
+- Registro do papel complementar de *Quem se Importa Comigo?* e materiais Vida do Pai, sem substituir fontes textuais ou acadêmicas.
+- Correção de precisão normativa: PDD de 15/12/2026 descrito como fonte histórica aprovada em seu escopo, com vigência consolidada ainda em revisão.
+- Atualização dos templates, checklist e pacote consolidado para a versão 0.1.1. Nenhum estudo oficial iniciado e nenhum texto bíblico alterado.
+
 ## [1.7.0] — 2026-12-20
 - Retificação formal: nenhum TE oficial foi iniciado para qualquer passagem; o estudo histórico do Salmo 91 pertence ao formato antigo.
 - Reclassificação do material exploratório do Salmo 23 como fonte histórica não oficial; removida a classificação anterior de “minuta TE em EM_REVISAO”.
