@@ -4,7 +4,7 @@
 **Fonte oficial:** repositório GitHub do projeto, bibliahnkmav/biblia-hnk-mav.
 
 | Documento/conteúdo | Fonte conhecida | Status de origem | Status consolidado no projeto |
-| Especificação operacional TE/TD/FE e pacote GPT | DEC-2026-12-19-003; templates e guia operacional criados em 20/12/2026 | Minuta operacional v0.1.0 | EM_REVISAO até aprovação formal do responsável; pacote consolidado e manifesto preparados para upload nas Fontes GPT. Não iniciar estudos antes da aprovação do pacote. |
+| Especificação operacional TE/TD/FE e pacote GPT | DEC-2026-12-19-003; templates e guia operacional criados em 20/12/2026 | Minuta operacional v0.1.1 | EM_REVISAO até aprovação formal do responsável; pacote consolidado v0.1.1, manifesto e relatório de revisão de qualidade preparados para upload nas Fontes GPT. Não iniciar estudos antes da aprovação do pacote. |
 |---|---|---|---|
 | PDD editorial | PDD atualizado, 15/12/2026; minuta PDD 2.0 revisada em 19/12/2026 | PDD de 15/12/2026 preservado como fonte histórica aprovada; versão 2.0 ainda não aprovada | PDD 2.0 em EM_REVISAO. A minuta consolida princípios e decisões posteriores, mas não substitui o PDD histórico até aprovação formal. |
 | Documento Mestre de Estudos | Versão 1.0, 17/12/2026; minuta 2.0 revisada em 19/12/2026 | v1.0 preservada como versão histórica aprovada em seu escopo | Documento Mestre 2.0 em EM_REVISAO. Consolida público geral, TE/TD/FE obrigatórios por passagem e salvaguardas científicas, clínicas e de NA; aguarda aprovação formal. |
