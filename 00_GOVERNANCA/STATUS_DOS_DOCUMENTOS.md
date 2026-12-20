@@ -1,6 +1,6 @@
 # Status dos documentos normativos
 
-**Atualizado em:** 19/12/2026  
+**Atualizado em:** 20/12/2026  
 **Fonte oficial:** repositório GitHub do projeto, bibliahnkmav/biblia-hnk-mav.
 
 | Documento/conteúdo | Fonte conhecida | Status de origem | Status consolidado no projeto |
@@ -11,8 +11,8 @@
 | Plano Mestre | Plano Mestre HNK-MAV v0.1.0 | Base de governança em consolidação | Direção estratégica vigente como documento de trabalho; não aprova automaticamente normas específicas nem conteúdos individuais. |
 | Banco Mestre — modelo conceitual | Issue #36, PR #37 e documentação em 05_BANCO_MESTRE/MODELO_DE_DADOS | Decisão conceitual aprovada | Identidade, versionamento, content_type e study_model formalizados. A regra obrigatória TE/TD/FE por passagem é explicitada nesta atualização. Implementação técnica e migração integral continuam pendentes. |
 | Banco Mestre histórico integral | `BANCO_MESTRE_COMPLETO_INICIAL.md` no backup ZIP; 300.526 bytes | Fonte histórica preservada no backup; contém o SRC-006 integral incorporado | Publicação integral bloqueada. Não migrar nem carregar nas Fontes GPT. Preparar cópia derivada sem SRC-006, com revisão humana do conteúdo restante. |
-| Salmo 23 — texto bíblico | TEXTO_HNK_MAV_APROVADO.md e histórico editorial | Redação editorial aprovada | TEXTO APROVADO E CONSOLIDADO. Auditoria comparativa de proveniência pode continuar sem suspender a aprovação registrada. TE do Salmo 23: primeira minuta em EM_REVISAO, ainda sem aprovação. TD e FE pendentes de produção. Comentários vinculados permanecem pendentes. |
-| Salmo 91 — texto bíblico | TEXTO_HNK_MAV_APROVADO.md e STATUS_E_AUDITORIA.md | Aprovação editorial individual dos vv. 1–16 | TEXTO INTEGRAL CONSOLIDADO; vv. 1–16 com aprovação individual registrada. Estudos TE, TD e FE e comentários vinculados permanecem pendentes. |
+| Salmo 23 — texto bíblico | TEXTO_HNK_MAV_APROVADO.md e histórico editorial | Redação editorial aprovada | TEXTO APROVADO E CONSOLIDADO. TE, TD e FE oficiais: NÃO_INICIADOS. O arquivo exploratório anterior foi reclassificado como material histórico não oficial; não existe minuta oficial de TE em revisão. Comentários vinculados permanecem pendentes. |
+| Salmo 91 — texto bíblico | TEXTO_HNK_MAV_APROVADO.md e STATUS_E_AUDITORIA.md | Aprovação editorial individual dos vv. 1–16 | TEXTO INTEGRAL CONSOLIDADO; vv. 1–16 com aprovação individual registrada. TE, TD e FE oficiais: NÃO_INICIADOS. O estudo e o manuscrito históricos pertencem ao formato antigo e são apenas fontes de pesquisa. Comentários vinculados permanecem pendentes. |
 | Guia Mestre GPT e Histórico HNK-MAV | PR #60 e aprovação do responsável em 19/12/2026 | Consolidado e mesclado | APROVADO como documento de orientação e continuidade, versão 1.0.1. Não substitui arquivos canônicos nem normas específicas. |
 
 ## Atualização após Issue #36 e PR #37
@@ -32,3 +32,16 @@ O TE fundamenta TD e FE. A obrigatoriedade diz respeito ao conjunto de estudos d
 ## Regra de aprovação e proveniência
 
 Este quadro não revoga aprovações históricas documentadas. Distingue a aprovação de uma versão em seu escopo original da sua vigência como norma atual. A aprovação do texto bíblico não equivale à aprovação dos estudos TE, TD e FE. Merge técnico, migração e auditoria documental também não equivalem, por si sós, à aprovação editorial, teológica ou clínica.
+
+## Retificação metodológica e estado inicial dos estudos — 20/12/2026
+
+O responsável esclareceu que nenhum Estudo Teológico-Espiritual oficial foi iniciado para qualquer passagem. Registros anteriores que classificavam o material exploratório do Salmo 23 como “primeira minuta do TE em EM_REVISAO” ficam retificados. O material foi reclassificado como levantamento exploratório não oficial e preservado em fontes históricas.
+
+O estudo existente do Salmo 91 foi produzido no formato antigo. É fonte histórica e não corresponde ao TE, TD ou FE da arquitetura atual.
+
+| Passagem | Texto bíblico | TE oficial | TD oficial | FE oficial |
+|---|---|---|---|---|
+| Salmo 23 | APROVADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO |
+| Salmo 91 | APROVADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO |
+
+A DEC-2026-12-19-003 mantém a obrigatoriedade dos três modelos por passagem. A especificação operacional detalhada, templates e checklist estão preparados em pacote próprio, com status EM_REVISAO até aprovação formal.
