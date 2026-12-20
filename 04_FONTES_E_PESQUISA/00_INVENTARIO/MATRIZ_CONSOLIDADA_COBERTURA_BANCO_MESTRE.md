@@ -163,3 +163,10 @@ A decomposição distingue a arquitetura histórica de dois materiais (Bíblia d
 O relatório `MATRIZ_DECOMPOSICAO_ESTUDO_BASE_HISTORICO_SALMO_23_ETAPA_6_2026-12-19.md` coteja o manuscrito histórico com o texto canônico, a minuta TE e os destinos futuros de TD/FE.
 
 Achados: o manuscrito é principalmente uma exposição oral e aplicação à recuperação; há correspondência temática com o TE nos vv. 1–5, mas não migração integral. Não foi identificada seção expositiva independente do v. 6 no manuscrito histórico, embora a minuta TE atual o trate. As conexões terapêuticas e com NA são aplicações contextuais, não exegese, e exigem validação antes de reaproveitamento. Perguntas e oração são candidatas a TD; orientações ao palestrante e estrutura oral podem informar o FE. Texto bíblico e status editorial não foram alterados.
+
+
+## 12. Auditoria das decisões editoriais históricas do Salmo 23 — etapa 7 (20/12/2026)
+
+O relatório `AUDITORIA_DECISOES_EDITORIAIS_HISTORICAS_SALMO_23_ETAPA_7_2026-12-20.md` coteja o texto historicamente aprovado, o texto canônico atual, a Nota de Status, a minuta TE e as diretrizes editoriais do PDD.
+
+Resultado: as decisões examinadas permanecem preservadas na redação canônica dos seis versículos. A minuta TE reconhece as decisões e documenta ressalvas linguísticas nos vv. 2, 3, 4 e 6. O PDD sustenta a preservação das imagens e a simplificação por explicação, mas os testes finais de primeira leitura e leitura em voz alta ainda não estão certificados. Texto canônico permanece APROVADO; TE permanece EM_REVISAO; TD e FE pendentes. Nenhum texto bíblico foi alterado.
