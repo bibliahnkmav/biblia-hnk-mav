@@ -7,6 +7,8 @@ data: 2026-12-20
 versao: 1.0.0
 ---
 
+> **ADENDO DE RETIFICAÇÃO — 20/12/2026:** o responsável esclareceu que nenhum TE oficial foi iniciado para qualquer passagem. Onde este relatório menciona “minuta TE” ou descreve o material exploratório do Salmo 23 como TE em revisão, leia-se **levantamento exploratório preliminar não oficial**, posteriormente reclassificado e preservado como fonte histórica. Esse material não é TE oficial, não está em revisão como modelo oficial e não fundamenta TD/FE. A análise abaixo permanece útil apenas como inventário das observações presentes nesse material; não constitui validação do TE. O estudo oficial deverá começar do zero após aprovação do pacote operacional.
+
 # Inventário de comentários, notas e observações históricas do Salmo 23 — etapa 8
 
 ## 1. Objetivo e limites
