@@ -940,11 +940,6 @@ O responsável pelo projeto esclareceu que **nenhum TE oficial foi iniciado para
 
 ### 1.0.2 — 20/12/2026
 
-- Correção do estado: nenhum TE oficial foi iniciado; estudo histórico do Salmo 91 no formato antigo; material exploratório do Salmo 23 reclassificado como não oficial.
-- Inclusão de referência ao pacote operacional TE/TD/FE e ao guia para Fontes GPT, ainda em revisão.
-
-### 1.0.2 — 20/12/2026
-
 - Retificação: nenhum TE oficial foi iniciado para qualquer passagem; o estudo histórico do Salmo 91 pertence ao formato antigo.
 - Reclassificação do material exploratório do Salmo 23 como fonte histórica não oficial, sem status de TE em revisão.
 - Inclusão do pacote operacional de especificação, templates, checklist e guia de uso para o GPT; os documentos detalhados permanecem em revisão até aprovação formal.
