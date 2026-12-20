@@ -7,6 +7,8 @@ data: 2026-12-20
 versao: 1.0.0
 ---
 
+> **ADENDO DE RETIFICAÇÃO — 20/12/2026:** referências deste relatório à “minuta TE” do Salmo 23 refletem a classificação documental anterior, agora corrigida pelo responsável do projeto. O material é levantamento exploratório preliminar não oficial, não constitui TE iniciado ou em revisão e não fundamenta TD/FE. Nenhum TE oficial foi iniciado para qualquer passagem. As observações linguísticas aqui mencionadas são registros históricos a reavaliar no futuro TE, não conteúdo de estudo oficial validado.
+
 # Auditoria das decisões editoriais históricas do Salmo 23 — etapa 7
 
 ## 1. Objetivo e limites
