@@ -40,6 +40,7 @@
 
 ## D. FE — mensagem até 20 minutos
 - [ ] TE aprovado e versão identificada.
+- [ ] TD aprovado e versão identificada; FE oficial deriva diretamente dele.
 - [ ] Mensagem central em uma frase.
 - [ ] Introdução, dois ou três pontos e conclusão.
 - [ ] Manuscrito oral utilizável por outro apresentador.
