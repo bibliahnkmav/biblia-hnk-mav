@@ -170,3 +170,17 @@ Achados: o manuscrito é principalmente uma exposição oral e aplicação à re
 O relatório `AUDITORIA_DECISOES_EDITORIAIS_HISTORICAS_SALMO_23_ETAPA_7_2026-12-20.md` coteja o texto historicamente aprovado, o texto canônico atual, a Nota de Status, a minuta TE e as diretrizes editoriais do PDD.
 
 Resultado: as decisões examinadas permanecem preservadas na redação canônica dos seis versículos. A minuta TE reconhece as decisões e documenta ressalvas linguísticas nos vv. 2, 3, 4 e 6. O PDD sustenta a preservação das imagens e a simplificação por explicação, mas os testes finais de primeira leitura e leitura em voz alta ainda não estão certificados. Texto canônico permanece APROVADO; TE permanece EM_REVISAO; TD e FE pendentes. Nenhum texto bíblico foi alterado.
+
+
+## 13. Inventário de comentários, notas e observações históricas do Salmo 23 — etapa 8 (20/12/2026)
+
+O relatório `AUDITORIA_COMENTARIOS_NOTAS_OBSERVACOES_SALMO_23_ETAPA_8_2026-12-20.md` inventaria os destinos públicos específicos consultados e distingue texto bíblico com extensões explicativas, minuta TE, manuscrito expositivo e comentários de rodapé.
+
+Achados:
+- O texto HNK-MAV aprovado já contém extensões explicativas nos vv. 1–6; elas fazem parte do texto canônico e não devem ser duplicadas automaticamente em comentários.
+- A minuta TE contém observações linguísticas e teológicas por versículo, mas permanece EM_REVISAO e não é comentário de rodapé.
+- O estudo-base histórico é manuscrito expositivo, com aplicações e recursos para apresentação; não equivale a comentários breves.
+- A Nota de Status confirma que comentários vinculados ao Salmo 23 permanecem pendentes.
+- Nos destinos públicos específicos consultados, não foi localizado arquivo autônomo de comentários por versículo com aprovação registrada.
+- O SRC-006 continua restrito. A etapa não publica seu conteúdo nem declara encerrada a busca de material histórico que dependa de revisão contextual.
+- Nenhum texto bíblico ou status editorial foi alterado; nenhum comentário foi aprovado.
