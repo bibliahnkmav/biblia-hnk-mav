@@ -674,3 +674,16 @@ estimated_duration_minutes: 20
 
 
 ---
+
+
+---
+
+# ADITIVO — DEC-2026-12-20-005: FE OFICIAL E FE-NA
+
+O pacote passa a reconhecer duas modalidades de pregação: FE oficial (versão do TD para público geral, devocional-profético-pastoral) e FE-NA (modalidade própria para clínicas e contextos de recuperação, contextualizada com NA e 12 Passos quando pertinente). O TE aprovado permanece fundamento obrigatório. O FE oficial deriva diretamente do TD aprovado; o FE-NA deriva do TE aprovado e pode dialogar com o TD, com desenvolvimento próprio.
+
+Preservar “Deus” na citação e interpretação bíblica. “Poder Superior” é utilizado ao dialogar com a terminologia de NA, sem substituição mecânica ou equivalência universal. Utilizar literatura oficial de NA efetivamente consultada; não falar em nome de NA nem forçar correspondências com os Passos.
+
+Novo template: `02_ESTUDOS/TEMPLATE_FE_NA.md`. O template `TEMPLATE_FE.md` passa a identificar expressamente o FE oficial. Os dois modelos têm aprovação e status independentes e limite de 20 minutos.
+
+**Status do pacote:** esta atualização documental não altera automaticamente o status EM_REVISAO do pacote nem autoriza início de estudos. O responsável deverá validar o pacote operacional integral em etapa própria.
