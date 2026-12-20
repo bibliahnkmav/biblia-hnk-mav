@@ -1,6 +1,6 @@
 # Pacote de fontes GPT — Bíblia de Estudos HNK-MAV
 
-**Versão do pacote:** 0.1.0  
+**Versão do pacote:** 0.1.1  
 **Data:** 20/12/2026  
 **Status:** EM_REVISAO — aguarda aprovação do responsável.  
 **Fonte oficial:** GitHub, branch main após merge da PR correspondente.
@@ -33,7 +33,7 @@ Recomenda-se manter também nas Fontes do GPT:
 - 04_FONTES_E_PESQUISA/01_FONTES_ORIGINAIS/PDD_Projeto_Espiritualidade_Versao_Atualizada_TRANSCRICAO.md
 - 04_FONTES_E_PESQUISA/01_FONTES_ORIGINAIS/Documento_Mestre_Estudos_Biblicos_HNK_v1.0_TRANSCRICAO.md
 
-PDD e Documento Mestre v1.0 são fontes históricas aprovadas em seus escopos originais. Não confundir o foco histórico em recuperação com o público geral atual nem as três bases de integração antigas com os três modelos TE/TD/FE.
+PDD de 15/12/2026 e Documento Mestre v1.0 são fontes históricas aprovadas em seus escopos originais; a vigência consolidada do PDD permanece em revisão. Aplicar diretrizes não conflitantes com decisões posteriores e sinalizar divergências. Não confundir o foco histórico em recuperação com o público geral atual nem as três bases de integração antigas com os três modelos TE/TD/FE.
 
 Para iniciar estudos de uma passagem, adicionar também o texto HNK-MAV canônico e a nota de status daquela passagem. Exemplos:
 - 01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/TEXTO_HNK_MAV_APROVADO.md
