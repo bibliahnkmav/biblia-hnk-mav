@@ -33,3 +33,9 @@ Esta diretriz orienta a interpretação e a comunicação pastoral das promessas
 6. Não alterar o texto canônico sem proposta justificada, revisão reforçada e aprovação explícita.
 
 **Proveniência:** Banco Mestre Central — HNK-MAV, arquivo de 300.526 bytes, SHA-256 9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f. Extração organizada da seção 12; consultar também SRC-001 e os registros de auditoria preservados no repositório.
+
+## Retificação de status dos estudos — 20/12/2026
+
+O estudo histórico existente do Salmo 91 foi produzido no formato antigo. Ele permanece fonte histórica de pesquisa e exposição, não é TE, TD ou FE oficial e não representa início de qualquer modelo atual.
+
+**Estado correto do Salmo 91:** texto bíblico APROVADO (vv. 1–16); TE NÃO_INICIADO; TD NÃO_INICIADO; FE NÃO_INICIADO. A produção oficial deverá seguir a especificação operacional TE/TD/FE após sua aprovação.
