@@ -1,0 +1,204 @@
+---
+id: SPEC-ESTUDOS-HNK-001
+tipo: especificacao-operacional-dos-modelos-de-estudo
+versao: 0.1.0
+data: 2026-12-20
+status: EM_REVISAO — pacote operacional para validação do responsável
+aplica-se-a: todas as passagens bíblicas da Bíblia HNK-MAV
+decisao-estrutural: DEC-2026-12-19-003
+---
+
+# Especificação operacional dos estudos bíblicos HNK-MAV — TE, TD e FE
+
+## 1. Finalidade e situação
+
+Este documento transforma a arquitetura aprovada na DEC-2026-12-19-003 em instruções operacionais, modelos de arquivo, critérios de pesquisa, revisão e aprovação. É um pacote de trabalho para uso no repositório e como fonte de conhecimento do GPT.
+
+**Status desta versão:** EM_REVISAO. A decisão de que os três modelos são obrigatórios por passagem já está aprovada. Esta especificação detalhada, seus templates e checklists dependem de validação editorial do responsável. Publicação técnica no GitHub não equivale a aprovação normativa.
+
+## 2. Correção de estado metodológico — regra obrigatória
+
+Na data desta versão, **nenhum Estudo Teológico-Espiritual (TE) oficial foi iniciado ou concluído para qualquer passagem bíblica**.
+
+- O estudo existente do Salmo 91 foi elaborado no formato antigo, anterior à arquitetura atual TE/TD/FE. É fonte histórica de pesquisa e exposição; não é TE oficial.
+- O material de pesquisa e exposição anteriormente nomeado como “Estudo Teológico-Espiritual” do Salmo 23 não constitui TE oficial. Foi reclassificado como levantamento exploratório preliminar, não oficial, e não pode ser tratado como primeira versão do TE.
+- Salmos 23 e 91 possuem textos bíblicos aprovados. A aprovação do texto não significa que os estudos tenham começado.
+- Para todas as passagens, o estado dos três modelos é **NÃO_INICIADO**, salvo registro posterior, individual e verificável de produção formal.
+
+É vedado ao GPT inferir que um TE começou porque existe um documento com esse título, uma auditoria, uma exposição histórica, um manuscrito de palestra ou material linguístico exploratório.
+
+## 3. Arquitetura obrigatória
+
+Cada passagem deverá possuir três registros editoriais distintos:
+
+| Modelo | Finalidade | Relação |
+|---|---|---|
+| TE — Teológico-Espiritual | Matriz exegética, textual, histórica, literária e teológica. | Fundamento dos demais. |
+| TD — Terapêutico-Devocional | Leitura individual, reflexão e aplicação espiritual responsável. | Deriva do TE validado. |
+| FE — Focado para Espiritualidade | Manuscrito de apoio ao pregador para mensagem de até 20 minutos. | Deriva do TE validado. |
+
+O TE fundamenta TD e FE. Um modelo não substitui outro. Os três não devem repetir integralmente o mesmo conteúdo.
+
+Cada modelo possui content_id, versão, autoria/responsável, fontes, status e evidência de aprovação próprios. A passagem só estará completa no eixo de estudos quando os três estiverem concluídos e com status devidamente registrado.
+
+## 4. Princípios comuns
+
+1. O texto bíblico HNK-MAV aprovado é a base; não o alterar durante a produção do estudo.
+2. Distinguir sempre: **texto bíblico**, **evidência textual**, **observação linguística**, **contexto**, **interpretação**, **síntese teológica**, **aplicação** e **opinião editorial**.
+3. Não apresentar hipótese como fato nem aplicação como sentido lexical do original.
+4. Preservar profundidade, imagens, promessas e força do texto.
+5. Usar português brasileiro natural, claro e acessível, sem infantilizar.
+6. O público é geral. Não presumir dependência química, participação em NA ou experiência religiosa específica.
+7. Bíblia é fundamento espiritual; conhecimentos terapêuticos e NA são contribuições complementares, quando pertinentes.
+8. Não inventar fontes, edições, páginas, citações, dados históricos, variantes ou consultas.
+9. Registrar fontes efetivamente examinadas, com edição, localização e contribuição.
+10. Não usar AMP ou Peshitta como autoridade automática. Comparar testemunhos conforme a pergunta textual.
+11. Não prometer cura, imunidade ao sofrimento, riqueza, ausência de recaída ou resultados que o texto não garante.
+12. Não diagnosticar, prescrever tratamento nem substituir acompanhamento profissional.
+13. Preservar decisões editoriais aprovadas e registrar divergências sem harmonização silenciosa.
+14. Arquivo existente, revisão por GPT ou merge de PR não equivalem a aprovação.
+
+## 5. TE — Teológico-Espiritual
+
+### 5.1. Função
+Estudo matriz e fundamento dos demais. Investiga o que a passagem comunica em seu contexto original e canônico, com profundidade textual, linguística, histórica, literária e teológica. Não é devocional ampliado nem palestra.
+
+### 5.2. Estrutura obrigatória
+1. **Identificação e metadados:** livro, passagem, título, content_id, versão, data, responsável, status, texto-base e proveniência.
+2. **Texto HNK-MAV aprovado:** transcrição exata do arquivo canônico ou referência inequívoca; não reescrever.
+3. **Delimitação:** unidade literária, limites e contexto imediato.
+4. **Contexto histórico e cultural:** cenário, instituições, práticas e dados sustentáveis; indicar incertezas.
+5. **Contexto literário:** gênero, estrutura, paralelismo, progressão, vozes, imagens e recursos.
+6. **Contexto canônico:** relações intertextuais; distinguir alusões prováveis, ecos possíveis e conexões temáticas.
+7. **Texto original e testemunhos:** hebraico, aramaico e/ou grego conforme a passagem; testemunhos antigos e variantes relevantes.
+8. **Análise lexical e gramatical:** forma original, transliteração, morfologia quando necessária, campo semântico, sintaxe, uso contextual e limites de equivalência. Evitar falácia etimológica.
+9. **Comparação de traduções:** AMP, Peshitta e versões pertinentes, com edição/localização identificadas e diferenças explicadas.
+10. **Exposição por versículo ou unidade:** observações textuais, explicação contextual, interpretação e questões em aberto.
+11. **Síntese teológica:** afirmações centrais e temas sustentados pela passagem.
+12. **O que o texto afirma e não afirma:** limites contra leituras excessivas, promessas indevidas e aplicações anacrônicas.
+13. **Aplicações possíveis:** somente depois da exegese e identificadas como aplicações contemporâneas.
+14. **Síntese conclusiva:** mensagem central e contribuição da passagem.
+15. **Registro de fontes:** bibliografia e mapa de afirmações/fontes.
+16. **Pendências:** questões linguísticas, textuais, históricas, teológicas, bibliográficas e de direitos.
+
+### 5.3. Critérios de qualidade
+- Cada afirmação técnica deve ser rastreável a uma fonte consultada.
+- Informar quando fonte primária ou edição não foi consultada diretamente.
+- Distinguir consenso acadêmico, posição frequente, hipótese e leitura minoritária.
+- Não preencher lacunas com especulação.
+- A síntese teológica não pode ultrapassar a evidência exegética.
+- O TE só fundamenta TD/FE depois de revisão e validação formal registradas.
+
+## 6. TD — Terapêutico-Devocional
+
+### 6.1. Função
+Estudo oficial para leitura individual, reflexão, oração e aplicação espiritual. Acessível e acolhedor, sem reduzir o texto bíblico a ferramenta terapêutica.
+
+### 6.2. Pré-requisito
+Não iniciar TD antes de existir TE validado para a mesma passagem. O TD deve apontar a versão exata do TE que fundamenta suas explicações.
+
+### 6.3. Estrutura obrigatória
+1. Identificação, título e referência bíblica.
+2. Texto HNK-MAV aprovado.
+3. Mensagem central em linguagem acessível.
+4. Explicação bíblica e das imagens, fiel ao TE.
+5. Reflexão espiritual e devocional.
+6. Relação possível com emoções, escolhas, vínculos, sofrimento, esperança e vida cotidiana, sem diagnóstico.
+7. Contribuição terapêutica somente quando pertinente, com fonte confiável e limites.
+8. Conexão com recuperação/NA apenas quando pertinente e conferida em literatura oficial.
+9. Aplicação pessoal realista.
+10. Perguntas para reflexão que não exijam exposição íntima.
+11. Exercício ou atitude prática possível, sem prescrição clínica.
+12. Oração, quando apropriada.
+13. Mensagem para guardar.
+14. Fontes essenciais e referência ao TE utilizado.
+
+Não diagnosticar, prometer cura, culpabilizar sofrimento ou recaída, recomendar interrupção de tratamento ou substituir orientação profissional. Não presumir que o leitor esteja em recuperação ou participe de NA.
+
+## 7. FE — Focado para Espiritualidade
+
+### 7.1. Função
+Manuscrito de apoio ao pregador, líder ou palestrante para mensagem de até **20 minutos**. Deve ser utilizável por outra pessoa sem depender de improviso ou domínio prévio de toda a pesquisa.
+
+### 7.2. Pré-requisito
+Não iniciar FE antes de existir TE validado. O FE deve apontar a versão do TE que fundamenta a mensagem.
+
+### 7.3. Estrutura obrigatória
+1. Título, passagem e tema.
+2. Objetivo da mensagem.
+3. Mensagem central em uma frase.
+4. Tempo estimado e distribuição por bloco.
+5. Introdução breve e natural.
+6. Dois ou três pontos expositivos ligados ao fluxo da passagem.
+7. Explicação bíblica suficiente para não transformar a palestra em opinião.
+8. Ilustração apenas quando esclarece o texto; identificá-la como ilustração.
+9. Aplicação prática, pastoral e segura.
+10. Conclusão que retome a mensagem central.
+11. Pergunta para reflexão ou convite responsável.
+12. Oração, quando apropriada.
+13. Orientações ao apresentador e fontes essenciais.
+
+O tempo total da mensagem não pode ultrapassar 20 minutos. A pesquisa e o TE não têm esse limite.
+
+## 8. Fontes e rastreabilidade
+
+Para cada fonte utilizada, registrar: identificador; autor/entidade; título; edição/versão e ano; idioma; página/seção/versículo/localização; URL/DOI/identificador; data de consulta; afirmação sustentada; limitações e direitos/licença.
+
+Categorias: texto bíblico primário, testemunho textual, tradução, léxico/gramática, comentário acadêmico, fonte histórica, fonte científica/clínica, literatura oficial de NA e material interno do projeto.
+
+AMP, Peshitta, *Quem se Importa Comigo?* e materiais Vida do Pai devem ser registrados conforme consulta real. Não declarar leitura ou cotejo que não ocorreu. Fontes internas de aplicação não substituem fontes exegéticas.
+
+## 9. Fluxo obrigatório de produção
+
+1. Identificar passagem, texto canônico, status, decisões editoriais e pendências.
+2. Definir perguntas exegéticas e plano de fontes.
+3. Desenvolver TE e registrar lacunas e incertezas.
+4. Revisar fontes, exegese, limites e fidelidade ao texto aprovado.
+5. Submeter TE à aprovação explícita; registrar versão e evidência.
+6. Somente após aprovação do TE, elaborar TD.
+7. Somente após aprovação do TE, elaborar FE e testar duração de até 20 minutos.
+8. Fazer revisão cruzada entre texto, TE, TD e FE.
+9. Registrar aprovação individual de cada modelo.
+10. Publicar somente itens APROVADOS; PUBLICADO requer edição/plataforma identificada.
+
+## 10. Estados e critérios de status
+
+| Status | Uso |
+|---|---|
+| NÃO_INICIADO | Não há produção formal do modelo. |
+| RASCUNHO | Estrutura ou conteúdo inicial em elaboração. |
+| EM_REVISAO | Existe versão identificada submetida a revisão. |
+| AGUARDANDO_APROVACAO | Revisão concluída e submetida ao responsável. |
+| APROVADO | Aprovação explícita registrada para aquela versão. |
+| PUBLICADO | Liberado em edição/plataforma identificada. |
+| EM_ATUALIZACAO | Conteúdo aprovado em revisão controlada. |
+| SUBSTITUIDO | Versão substituída, preservada para histórico. |
+| ARQUIVADO | Retirado do fluxo ativo, com motivo registrado. |
+
+Pesquisa preliminar, manuscrito antigo, auditoria ou template parcialmente preenchido não alteram NÃO_INICIADO para RASCUNHO de um modelo oficial sem declaração formal de início e identificação do registro.
+
+## 11. Situação inicial confirmada das passagens-piloto
+
+| Passagem | Texto bíblico | TE oficial | TD oficial | FE oficial | Material histórico |
+|---|---|---|---|---|---|
+| Salmo 23 | APROVADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO | Estudo-base histórico e levantamento exploratório preliminar não oficial. |
+| Salmo 91 | APROVADO (vv. 1–16) | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO | Estudo e manuscrito anteriores no formato antigo; fontes para pesquisa futura. |
+
+## 12. Critério de início de um estudo oficial
+
+Antes de declarar iniciado o TE de uma passagem, devem existir: texto canônico confirmado; registro editorial próprio com content_id; versão e status RASCUNHO ou EM_REVISAO; pergunta/objetivo de pesquisa; plano de fontes; template TE aplicado; proveniência do material histórico consultado; declaração de que o conteúdo não altera o texto bíblico aprovado.
+
+Sem esses elementos, o GPT deve dizer que o estudo oficial ainda não começou.
+
+## 13. Relação com documentos normativos
+
+- DEC-2026-12-19-003: autoridade para obrigatoriedade dos três modelos por passagem.
+- Guia Mestre GPT e Histórico HNK-MAV: orientação central de identidade, hierarquia e operação.
+- PDD de 15/12/2026: fonte editorial histórica aprovada para adaptação bíblica; minutas posteriores não devem ser tratadas como aprovadas.
+- Documento Mestre de Estudos v1.0: fonte histórica aprovada em seu escopo; não confundir suas três bases de integração com os três modelos TE/TD/FE.
+- Esta especificação operacional detalha os modelos, mas permanece EM_REVISAO até aprovação formal.
+- SRC-006 permanece restrito; não carregar o histórico integral nem o Banco Mestre integral que o incorpora nas Fontes GPT.
+
+## 14. Histórico de correção
+
+Esta especificação registra a correção de estado comunicada pelo responsável em 20/12/2026: nenhum TE oficial foi iniciado para qualquer passagem. Qualquer registro anterior que descreva o material preliminar do Salmo 23 como “minuta TE em revisão” fica retificado. O conteúdo exploratório é preservado, mas não ocupa o lugar do TE oficial.
