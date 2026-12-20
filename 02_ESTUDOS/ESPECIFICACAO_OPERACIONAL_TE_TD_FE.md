@@ -1,7 +1,7 @@
 ---
 id: SPEC-ESTUDOS-HNK-001
 tipo: especificacao-operacional-dos-modelos-de-estudo
-versao: 0.1.1
+versao: 0.1.2
 data: 2026-12-20
 status: EM_REVISAO — pacote operacional para validação do responsável
 aplica-se-a: todas as passagens bíblicas da Bíblia HNK-MAV
@@ -29,17 +29,19 @@ Na data desta versão, **nenhum Estudo Teológico-Espiritual (TE) oficial foi in
 
 ## 3. Arquitetura obrigatória
 
-Cada passagem deverá possuir três registros editoriais distintos:
+Cada passagem deverá possuir três modelos-base, com registros editoriais distintos:
 
-| Modelo | Finalidade | Relação |
+| Modelo | Finalidade | Relação normativa |
 |---|---|---|
-| TE — Teológico-Espiritual | Matriz exegética, textual, histórica, literária e teológica. | Fundamento dos demais. |
-| TD — Terapêutico-Devocional | Leitura individual, reflexão e aplicação espiritual responsável. | Deriva do TE validado. |
-| FE — Focado para Espiritualidade | Manuscrito de apoio ao pregador para mensagem de até 20 minutos. | Deriva do TE validado. |
+| TE — Teológico-Espiritual | Matriz exegética, textual, histórica, literária e teológica. | Fundamento dos modelos derivados; deve ser aprovado antes do início de TD, FE oficial ou FE-NA. |
+| TD — Terapêutico-Devocional | Leitura individual, reflexão e aplicação espiritual responsável. | Deriva diretamente do TE aprovado. |
+| FE — Focado para Espiritualidade (oficial) | Manuscrito devocional-profético-pastoral de apoio ao pregador para mensagem de até 20 minutos, destinado ao público geral. | Deriva diretamente do TD aprovado e mantém vínculo explícito com o TE aprovado. |
 
-O TE fundamenta TD e FE. Um modelo não substitui outro. Os três não devem repetir integralmente o mesmo conteúdo.
+A cadeia normativa dos modelos-base é **TE → TD → FE oficial**. A FE oficial não deriva diretamente da TE: sua matriz devocional imediata é a TD validada. A ligação com a TE deve permanecer explícita nos metadados e na proveniência da FE.
 
-Cada modelo possui content_id, versão, autoria/responsável, fontes, status e evidência de aprovação próprios. A passagem só estará completa no eixo de estudos quando os três estiverem concluídos e com status devidamente registrado.
+Além dos três modelos-base, poderá existir a modalidade contextual opcional **FE-NA**, destinada prioritariamente a clínicas e ambientes de recuperação. A FE-NA deriva da TE aprovada e pode dialogar com a TD, mas possui desenvolvimento, fontes, content_id, versão, status e aprovação próprios. Não constitui um quarto modelo-base e não substitui a FE oficial.
+
+Um modelo não substitui outro. Os registros não devem repetir integralmente o mesmo conteúdo. Cada modelo/modalidade possui content_id, versão, autoria/responsável, fontes, status e evidência de aprovação próprios. A passagem só estará completa no eixo dos três modelos-base quando TE, TD e FE oficial estiverem concluídos e aprovados; a FE-NA deve ter seu estado registrado separadamente quando aplicável.
 
 ## 4. Princípios comuns
 
@@ -120,8 +122,8 @@ Não diagnosticar, prometer cura, culpabilizar sofrimento ou recaída, recomenda
 ### 7.1. Função
 Manuscrito de apoio ao pregador, líder ou palestrante para mensagem de até **20 minutos**. Deve ser utilizável por outra pessoa sem depender de improviso ou domínio prévio de toda a pesquisa.
 
-### 7.2. Pré-requisito
-Não iniciar FE antes de existir TE validado. O FE deve apontar a versão do TE que fundamenta a mensagem.
+### 7.2. Pré-requisito da FE oficial
+Não iniciar a FE oficial antes de existirem TE e TD validados e aprovados para a mesma passagem. A FE oficial deve apontar a versão exata da TD da qual deriva e manter referência explícita à versão aprovada da TE. A dependência imediata é TD; a TE permanece como fundamento teológico de linhagem.
 
 ### 7.3. Estrutura obrigatória
 1. Título, passagem e tema.
@@ -140,6 +142,19 @@ Não iniciar FE antes de existir TE validado. O FE deve apontar a versão do TE 
 
 O tempo total da mensagem não pode ultrapassar 20 minutos. A pesquisa e o TE não têm esse limite.
 
+### 7.4. FE-NA — modalidade contextual opcional
+
+A FE-NA não substitui a FE oficial e não é obrigatória como quarto modelo-base. Quando o contexto de recuperação justificar sua produção, deverá possuir registro editorial independente e seguir estas regras:
+
+1. Pré-requisito: TE aprovado para a passagem; a TD pode ser consultada como diálogo devocional complementar, sem transformar a FE-NA em derivação obrigatória da FE oficial.
+2. Público prioritário: pessoas em clínicas de recuperação e ambientes relacionados, sem presumir diagnóstico, trajetória ou participação em NA.
+3. Princípios e terminologia de NA/12 Passos somente quando pertinentes e conferidos em literatura oficial efetivamente consultada.
+4. Preservar Deus ao citar e interpretar o texto bíblico. “Poder Superior” pode aparecer ao dialogar com a linguagem própria de NA, sem substituição mecânica nem equivalência teológica universal.
+5. Distinguir afirmações bíblicas, princípios de NA, contribuições terapêuticas e aplicações do apresentador.
+6. Não falar em nome de NA, não transformar a palestra em reunião oficial e não atribuir à irmandade posições não verificadas.
+7. Duração máxima de 20 minutos; não diagnosticar, prescrever ou prometer cura, nem substituir tratamento ou acompanhamento profissional.
+8. Manter content_id, versão, fontes, status, template e aprovação próprios.
+
 ## 8. Fontes e rastreabilidade
 
 Para cada fonte utilizada, registrar: identificador; autor/entidade; título; edição/versão e ano; idioma; página/seção/versículo/localização; URL/DOI/identificador; data de consulta; afirmação sustentada; limitações e direitos/licença.
@@ -156,10 +171,11 @@ AMP, Peshitta siríaca, *Quem se Importa Comigo?* e materiais Vida do Pai devem 
 4. Revisar fontes, exegese, limites e fidelidade ao texto aprovado.
 5. Submeter TE à aprovação explícita; registrar versão e evidência.
 6. Somente após aprovação do TE, elaborar TD.
-7. Somente após aprovação do TE, elaborar FE e testar duração de até 20 minutos.
-8. Fazer revisão cruzada entre texto, TE, TD e FE.
-9. Registrar aprovação individual de cada modelo.
-10. Publicar somente itens APROVADOS; PUBLICADO requer edição/plataforma identificada.
+7. Somente após aprovação da TD, elaborar a FE oficial, apontando a versão exata da TD e mantendo a linhagem explícita da TE; testar duração de até 20 minutos.
+8. Quando aplicável, elaborar FE-NA a partir da TE aprovada, com fontes oficiais de NA efetivamente consultadas; registrar eventual diálogo com TD e testar duração de até 20 minutos.
+9. Fazer revisão cruzada entre texto, TE, TD, FE oficial e, quando existente, FE-NA.
+10. Registrar aprovação individual de cada modelo e modalidade.
+11. Publicar somente itens APROVADOS; PUBLICADO requer edição/plataforma identificada.
 
 ## 10. Estados e critérios de status
 
@@ -179,10 +195,10 @@ Pesquisa preliminar, manuscrito antigo, auditoria ou template parcialmente preen
 
 ## 11. Situação inicial confirmada das passagens-piloto
 
-| Passagem | Texto bíblico | TE oficial | TD oficial | FE oficial | Material histórico |
-|---|---|---|---|---|---|
-| Salmo 23 | APROVADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO | Estudo-base histórico e levantamento exploratório preliminar não oficial. |
-| Salmo 91 | APROVADO (vv. 1–16) | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO | Estudo e manuscrito anteriores no formato antigo; fontes para pesquisa futura. |
+| Passagem | Texto bíblico | TE | TD | FE oficial | FE-NA | Material histórico |
+|---|---|---|---|---|---|---|
+| Salmo 23 | APROVADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO | Estudo-base histórico e levantamento exploratório preliminar não oficial. |
+| Salmo 91 | APROVADO (vv. 1–16) | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO | Estudo e manuscrito anteriores no formato antigo; fontes para pesquisa futura. |
 
 ## 12. Critério de início de um estudo oficial
 
@@ -218,3 +234,7 @@ O FE oficial e o FE-NA têm content_id, versão, status, fontes, template e apro
 **Uso de “Deus” e “Poder Superior”:** preservar Deus ao citar e interpretar o texto bíblico. “Poder Superior” pode ser usado ao dialogar com a linguagem própria de NA, sem substituição mecânica no texto bíblico e sem afirmar equivalência universal entre os termos. Não atribuir a NA posições não verificadas em literatura oficial.
 
 A especificação e os templates permanecem com o status documental anterior (EM_REVISAO), salvo aprovação formal específica posterior. A aprovação da DEC-2026-12-20-005 aprova a segmentação conceitual e autoriza este aditivo, mas não converte automaticamente toda a especificação em norma integralmente aprovada.
+
+## 15. Histórico da revisão operacional 0.1.2 — EM_REVISAO
+
+Em 20/12/2026, após revisão de consistência com a DEC-2026-12-20-005, foram propostas e incorporadas nesta minuta as seguintes correções: (a) cadeia TE → TD → FE oficial; (b) pré-requisito de TD aprovada para início da FE oficial; (c) FE-NA como modalidade contextual opcional, derivada da TE e com registro próprio; (d) atualização do fluxo de produção e da tabela de estado das passagens-piloto; (e) distinção entre aprovação dos modelos-base e aprovação da modalidade contextual. A versão permanece **EM_REVISAO** e aguarda validação editorial explícita do responsável. A revisão não inicia estudos, não altera textos bíblicos aprovados e não declara templates/checklists independentes como atualizados sem identificação e revisão de seus arquivos próprios.
