@@ -1,6 +1,6 @@
 # Índice lexical hebraico — A Graça Salvadora
 
-**Status:** PESQUISA PRELIMINAR — ÍNDICE INICIAL EM TRIAGEM  
+**Status:** PESQUISA PRELIMINAR — ÍNDICE INICIAL EM TRIAGEM; varredura automatizada abrangente dos quatro lemas centrais registrada, pendente de auditoria ocorrência por ocorrência  
 **Fontes de extração:** Lote 1 (blob 069f6cfae0f9449269faaf26eee89a9c677768df); Lote 2 (blob 41cd69857ca2f8896b6ded2ebd5fa33399007668).  
 **Regra:** referências preservadas como candidatas dos inventários; não certificam ocorrência, forma ou morfologia.
 
@@ -116,3 +116,15 @@
 ## Controle de conferência
 
 Não foram consultadas nesta etapa edições BHS/BHQ nem léxicos críticos para certificar cada ocorrência. Próxima etapa: verificar forma exata, lema, morfologia, sintaxe e perícope, registrando edição efetivamente consultada. A transliteração permanece de trabalho e requer padronização editorial.
+
+
+## Atualização — varredura abrangente dos quatro lemas centrais
+
+A varredura automatizada dos 39 livros do corpus OSHB/WLC v2.2 localizou tokens associados aos identificadores H5315 (נֶפֶשׁ), H7307 (רוּחַ), H3820 (לֵב) e H3824 (לֵבָב). O relatório independente registra método, contagens por livro, proveniência e limitações:
+
+- [Varredura abrangente do corpus hebraico — נֶפֶשׁ, רוּחַ, לֵב e לֵבָב](VARREDURA_ABRANGENTE_CORPUS_HEBRAICO_NEFESH_RUACH_LEV_LEVAV.md)
+- Contagens automatizadas: H5315 = 754 tokens; H7307 = 378; H3820 = 595; H3824 = 252.
+- Esses números não certificam por si sós lema, forma, morfologia, sintaxe ou sentido. As referências permanecem pendentes de triagem contextual e auditoria.
+- A base OSHB/WLC não equivale a colação direta de BHS/BHQ com aparato crítico.
+
+A atualização não altera a classificação teológica dos termos nem inicia o TE oficial.
