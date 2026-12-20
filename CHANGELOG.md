@@ -1,3 +1,7 @@
+## [1.6.0] — 2026-12-20
+- Inclusão do inventário documental de comentários, notas e observações históricas do Salmo 23, distinguindo extensões explicativas do texto canônico, minuta TE, manuscrito expositivo e comentários de rodapé pendentes.
+- Registro dos limites da busca pública e da restrição contínua do SRC-006; nenhum texto bíblico ou status editorial foi alterado e nenhum comentário foi aprovado.
+
 ## [1.5.0] — 2026-12-20
 - Inclusão da auditoria das decisões editoriais históricas do Salmo 23, confirmando a preservação das decisões no texto canônico e registrando ressalvas linguísticas já identificadas na minuta TE.
 - Registro das pendências de validação do TE e dos limites de aprovação: texto bíblico aprovado, TE em revisão, TD/FE pendentes; nenhum texto bíblico foi alterado.
