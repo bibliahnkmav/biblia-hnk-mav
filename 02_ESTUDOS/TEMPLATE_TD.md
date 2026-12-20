@@ -59,7 +59,7 @@ responsible:
 ## 12. Mensagem para guardar
 
 ## 13. Fontes e rastreabilidade
-[Incluir TE matriz e fontes complementares efetivamente consultadas.]
+[Incluir TE matriz e fontes complementares efetivamente consultadas. *Quem se Importa Comigo?* e materiais Vida do Pai podem ser usados para comunicação/formação/aplicação se consultados e pertinentes; não como substitutos da exegese. Registrar edição, localização, data e direitos.]
 
 ## 14. Salvaguardas e checklist
 - [ ] TE aprovado e identificado
@@ -69,4 +69,6 @@ responsible:
 - [ ] Nenhuma promessa de cura ou imunidade
 - [ ] NA citado com fonte oficial, quando aplicável
 - [ ] Aplicação segura e respeitosa
+- [ ] Linguagem acessível sem infantilizar; preservar imagens e dignidade bíblica
+- [ ] Leitura em voz alta e clareza verificadas
 - [ ] Aprovação própria do TD registrada
