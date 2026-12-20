@@ -184,3 +184,13 @@ Achados:
 - Nos destinos públicos específicos consultados, não foi localizado arquivo autônomo de comentários por versículo com aprovação registrada.
 - O SRC-006 continua restrito. A etapa não publica seu conteúdo nem declara encerrada a busca de material histórico que dependa de revisão contextual.
 - Nenhum texto bíblico ou status editorial foi alterado; nenhum comentário foi aprovado.
+
+## 14. Retificação metodológica do status dos estudos — 20/12/2026
+
+Retificação solicitada pelo responsável: **nenhum TE oficial foi iniciado para qualquer passagem**. As classificações anteriores do material exploratório do Salmo 23 como “minuta TE em EM_REVISAO” foram superadas.
+
+- Salmo 23: texto bíblico APROVADO; TE, TD e FE oficiais NÃO_INICIADOS. O arquivo exploratório foi reclassificado como fonte histórica não oficial.
+- Salmo 91: texto bíblico APROVADO (vv. 1–16); TE, TD e FE oficiais NÃO_INICIADOS. O estudo existente pertence ao formato antigo e permanece fonte histórica.
+- Pesquisas, manuscritos, auditorias, templates ou arquivos com títulos de estudo não constituem início de modelo oficial.
+- A DEC-2026-12-19-003 mantém a obrigatoriedade dos três modelos por passagem. A especificação operacional detalhada, templates e checklist permanecem EM_REVISAO até aprovação formal.
+- Nenhum texto bíblico foi alterado.
