@@ -2,7 +2,7 @@
 content_id: PASS-XXX-TD-001
 study_model: TD
 version: 0.1.0
-status: NÃO_INICIADO
+status: TEMPLATE
 passage_id: PASS-XXX
 passage_reference:
 te_content_id:
