@@ -26,7 +26,7 @@ Cada passagem terá três modelos-base obrigatórios e distintos:
 2. **TD — Terapêutico-Devocional:** estudo para leitura individual, reflexão, relacionamento com Deus e aplicação espiritual responsável.
 3. **FE — Focado para Espiritualidade:** material de apoio à pregação, derivado do TE e do TD, com duração máxima de 20 minutos.
 
-O **TE é o fundamento obrigatório** do TD e do FE. Os três modelos não são resumos uns dos outros e não devem repetir integralmente o mesmo conteúdo.
+O **TE é o fundamento teológico obrigatório** de todos os modelos derivados. O TD deriva diretamente do TE aprovado. O FE oficial deriva diretamente do TD aprovado e mantém vínculo explícito com a versão do TE. Os três modelos não são resumos uns dos outros e não devem repetir integralmente o mesmo conteúdo.
 
 A segmentação do FE por público e contexto está definida pela DEC-2026-12-20-005: FE oficial para o público geral e FE-NA para clínicas e contextos de recuperação. Aplicar os templates e critérios próprios de cada modalidade. A decisão não altera o caráter obrigatório do TE, TD e FE por passagem nem inicia automaticamente estudos.
 
@@ -135,7 +135,7 @@ O TD não deve transformar toda passagem em conteúdo sobre dependência químic
 
 ### Etapa 6 — Elaboração do FE
 
-Com base no TE aprovado e em diálogo com o TD, desenvolver material de apoio ao pregador. O FE deve:
+Com base diretamente no TD aprovado, preservando a interpretação e a linhagem teológica do TE aprovado, desenvolver material de apoio ao pregador. O FE deve:
 
 1. apresentar título, passagem, público, objetivo e mensagem central;
 2. propor roteiro oral claro, natural e expositivo;
@@ -155,7 +155,8 @@ A pesquisa do TE não tem limite de duração. O limite de 20 minutos aplica-se 
 Revisar os materiais em conjunto:
 
 - TE × TD: o devocional preserva a interpretação fundamentada?
-- TE × FE: a pregação comunica o sentido e o fluxo da passagem?
+- TD × FE: a pregação comunica oralmente a mensagem e as aplicações do TD aprovado?
+- TE × FE: a pregação preserva a interpretação e os limites do TE que fundamenta a cadeia?
 - TD × FE: as aplicações são coerentes, sem confundir suas finalidades?
 - Texto × estudos: os estudos respeitam a redação bíblica aprovada?
 - Fontes × afirmações: as conclusões estão sustentadas e rastreáveis?
