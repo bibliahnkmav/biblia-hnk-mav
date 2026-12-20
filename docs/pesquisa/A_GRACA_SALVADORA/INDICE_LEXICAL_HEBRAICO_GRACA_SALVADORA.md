@@ -144,3 +144,7 @@ Foi realizada uma primeira classificação contextual das ocorrências dos quatr
 - **Torá — Êxodo a Deuteronômio:** [MATRIZ_CONTEXTUAL_TORA_EXODO_A_DEUTERONOMIO_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_TORA_EXODO_A_DEUTERONOMIO_NEFESH_RUACH_LEV_LEVAV.md). Lote concluído em nível de extração de referências/contagens; classificação contextual preliminar; conferência crítica e lexicográfica pendente.
 
 **Totais do lote Êxodo–Deuteronômio (OSHB/WLC v2.2):** H5315 (*nephesh*), 162 tokens em 138 versículos; H7307 (*ruach*), 27 tokens em 24 versículos; H3820 (*lev*), 54 tokens em 49 versículos; H3824 (*levav*), 52 tokens em 48 versículos. Estes números são específicos dos quatro livros e não substituem a varredura abrangente do corpus.
+
+- **Livros históricos — Josué a Ester:** [MATRIZ_CONTEXTUAL_LIVROS_HISTORICOS_JOSUE_A_ESTER_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_LIVROS_HISTORICOS_JOSUE_A_ESTER_NEFESH_RUACH_LEV_LEVAV.md). OSHB/WLC v2.2; extração de referências concluída; triagem contextual e conferência crítica ainda pendentes.
+
+**Totais do lote Josué–Ester:** H5315 (*nephesh*), 132 tokens em 111 versículos; H7307 (*ruach*), 66 tokens em 61 versículos; H3820 (*lev*), 109 tokens em 104 versículos; H3824 (*levav*), 98 tokens em 85 versículos. Contagens restritas aos doze livros do lote.
