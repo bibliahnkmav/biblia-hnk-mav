@@ -435,15 +435,12 @@ O valor deste registro está em preservar o caminho de investigação e a proven
 
 **Nenhum dos dois substitui a conversa original.** A transcrição/exportação integral, se disponível, deverá ser preservada separadamente, sem confundir uma fonte original com uma reconstrução editorial.
 
----
 
-**Fim do registro cronológico reconstruído.**
-
-## 9. Atualização de governança documental — auditoria do PR #101
+## 9. Atualização de governança documental — auditoria dos PRs #101 e #102
 
 **Data da verificação:** 20/12/2026.
 
-Após autorização para revisar e consolidar a documentação, foi consultado o estado efetivo do Pull Request #101 no GitHub.
+Após autorização para revisar, consolidar e preservar a documentação, foram consultados os estados efetivos dos Pull Requests #101 e #102 no GitHub.
 
 A verificação confirmou:
 
@@ -456,6 +453,6 @@ A verificação confirmou:
 
 Esta constatação corrige o estado documental relatado anteriormente: embora o histórico tivesse sido criado e incluído na branch de trabalho, ele **não foi incorporado à main pelo PR #101**.
 
-Para preservar a proveniência, este histórico continua sendo identificado como reconstrução cronológica, não como transcrição literal do chat. A inclusão deste arquivo na branch principal deverá ocorrer somente por revisão e merge de um PR próprio. O merge técnico não equivale à aprovação editorial de qualquer tese teológica ou ao início dos estudos oficiais.
+Para preservar a proveniência, este histórico continua sendo identificado como reconstrução cronológica, não como transcrição literal do chat. Posteriormente, o PR #102 — “Preservar histórico cronológico — A Graça Salvadora” — foi aberto da branch `docs/historico-graca-salvadora` para `main`, com um arquivo alterado e 461 adições. O PR foi mesclado em 20/12/2026; commit de merge: `610943a5a1f5b2c7db09ff57654ef047a6623783`. A presença deste histórico na `main` foi conferida após o merge. O merge técnico não equivale à aprovação editorial de qualquer tese teológica ou ao início dos estudos oficiais.
 
-**Estado do trabalho nesta atualização:** o plano metodológico está na `main`; o histórico cronológico está sendo encaminhado separadamente para revisão; os cadernos de pesquisa ainda não foram iniciados; TE, TD, FE e FE-NA oficiais não foram iniciados por esta atualização.
+**Estado documental confirmado em 20/12/2026:** o plano metodológico e este histórico cronológico reconstruído estão na `main`; os PRs #101 e #102 estão mesclados. Os cadernos de pesquisa ainda não foram iniciados; TE, TD, FE e FE-NA oficiais não foram iniciados por esta atualização.
