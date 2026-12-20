@@ -148,3 +148,7 @@ Foi realizada uma primeira classificação contextual das ocorrências dos quatr
 - **Livros históricos — Josué a Ester:** [MATRIZ_CONTEXTUAL_LIVROS_HISTORICOS_JOSUE_A_ESTER_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_LIVROS_HISTORICOS_JOSUE_A_ESTER_NEFESH_RUACH_LEV_LEVAV.md). OSHB/WLC v2.2; extração de referências concluída; triagem contextual e conferência crítica ainda pendentes.
 
 **Totais do lote Josué–Ester:** H5315 (*nephesh*), 132 tokens em 111 versículos; H7307 (*ruach*), 66 tokens em 61 versículos; H3820 (*lev*), 109 tokens em 104 versículos; H3824 (*levav*), 98 tokens em 85 versículos. Contagens restritas aos doze livros do lote.
+
+- **Livros poéticos e de sabedoria — Jó a Cântico dos Cânticos:** [MATRIZ_CONTEXTUAL_LIVROS_POETICOS_SABEDORIA_JO_A_CANTICO_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_LIVROS_POETICOS_SABEDORIA_JO_A_CANTICO_NEFESH_RUACH_LEV_LEVAV.md). OSHB/WLC v2.2; extração de referências concluída; trilhas contextuais preliminares; conferência crítica pendente.
+
+**Totais do lote Jó–Cântico:** H5315 (*nephesh*), 250 tokens em 242 versículos; H7307 (*ruach*), 115 tokens em 110 versículos; H3820 (*lev*), 257 tokens em 245 versículos; H3824 (*levav*), 47 tokens em 45 versículos. Contagens restritas aos cinco livros.
