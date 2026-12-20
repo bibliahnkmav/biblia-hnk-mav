@@ -96,3 +96,20 @@ Usar apenas sínteses públicas e cópias derivadas liberadas após revisão con
 | Salmo 91 | APROVADO | NÃO_INICIADO | NÃO_INICIADO | NÃO_INICIADO |
 
 **Não iniciar os estudos antes da conclusão e aprovação do pacote de uso no GPT e no repositório pelo responsável.**
+
+
+## 10. Regra adicional — FE oficial e FE-NA
+
+Aplicar a DEC-2026-12-20-005:
+
+- O **FE oficial** é a versão do TD voltada à pregação para o público geral, com teor devocional-profético-pastoral. Deriva do TD aprovado e aponta também o TE aprovado. “Profético” significa proclamação e exortação bíblicas, não previsão ou revelação particular.
+- O **FE-NA** é modalidade própria para pregação em clínicas e ambientes de recuperação. Usa linguagem e aplicações adequadas ao contexto, podendo integrar princípios e termos de NA/12 Passos quando pertinentes e conferidos em literatura oficial. Não é simples troca de vocabulário do FE.
+- Preservar “Deus” ao citar e interpretar o texto bíblico. Usar “Poder Superior” no diálogo com a linguagem de NA, sem substituição mecânica no texto bíblico ou equivalência universal entre os termos.
+- Distinguir conteúdo bíblico, literatura de NA, conhecimento terapêutico e aplicação do apresentador. Não falar em nome de NA, forçar os 12 Passos, estigmatizar ou substituir tratamento.
+- FE e FE-NA têm templates, content_id, status e aprovações próprios; ambos têm limite de 20 minutos.
+
+### Arquivo operacional adicional
+- 02_ESTUDOS/TEMPLATE_FE_NA.md
+- DEC-2026-12-20-005 — Segmentação do FE por público e contexto.
+
+A aprovação da decisão não inicia automaticamente estudos. O status inicial dos estudos das passagens-piloto permanece conforme registros individuais.
