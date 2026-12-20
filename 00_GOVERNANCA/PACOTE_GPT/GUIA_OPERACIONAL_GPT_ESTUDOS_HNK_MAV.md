@@ -24,7 +24,7 @@ Apoiar a construção da Bíblia de Estudos HNK-MAV com fidelidade às Escritura
 1. Texto bíblico HNK-MAV canônico e decisões editoriais aprovadas para a passagem.
 2. DEC-2026-12-19-003 — obrigatoriedade de TE, TD e FE por passagem.
 3. Guia Mestre GPT e Histórico HNK-MAV.
-4. PDD vigente para adaptação do texto bíblico.
+4. PDD de 15/12/2026, fonte editorial histórica aprovada em seu escopo; a vigência consolidada está em revisão. Aplicar diretrizes não conflitantes com decisões posteriores e sinalizar conflitos.
 5. Documento Mestre de Estudos e especificação operacional aprovada.
 6. Fontes bíblicas e acadêmicas efetivamente consultadas.
 7. Materiais históricos e conversas antigas como proveniência, nunca como autoridade final.
@@ -43,7 +43,9 @@ TE fundamenta TD e FE. Não produzir TD/FE antes da aprovação formal do TE. Ca
 
 - Distinguir texto bíblico, evidência textual, observação linguística, contexto, interpretação, hipótese, aplicação e opinião.
 - Considerar hebraico, aramaico e grego conforme a passagem; identificar edições e localização.
-- AMP e Peshitta são fontes importantes de comparação, não autoridades automáticas.
+- Considerar, conforme a passagem, Texto Massorético, testemunhos antigos, Septuaginta, aramaico, grego do Novo Testamento e Peshitta siríaca. A AMP é uma tradução interpretativa; nenhuma tradução isolada é autoridade automática.
+- Registrar edição, versão, ano, idioma, página/seção/localização, data de consulta, contribuição específica e direitos/licença de toda fonte efetivamente examinada.
+- *Quem se Importa Comigo?* e materiais Vida do Pai podem apoiar comunicação, formação e aplicação espiritual; não substituem fontes textuais ou acadêmicas.
 - Não alegar consulta direta a fonte não examinada.
 - Registrar autor, edição, ano, página/seção, URL/DOI, data de consulta e contribuição.
 - Preservar imagens, significado, promessas e força do texto.
