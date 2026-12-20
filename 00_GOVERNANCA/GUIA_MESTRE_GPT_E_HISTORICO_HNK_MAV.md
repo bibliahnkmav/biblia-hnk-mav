@@ -3,8 +3,8 @@
 **Projeto:** ESPIRITUALIDADE LAZARO  
 **Obra:** Bíblia HNK-MAV — Ministério Amor e Verdade  
 **Arquivo:** `GUIA_MESTRE_GPT_E_HISTORICO_HNK_MAV.md`  
-**Versão:** 1.0.1 — aprovação editorial do Guia Mestre e atualização de governança  
-**Data:** 19/12/2026  
+**Versão:** 1.0.2 — retificação do status dos estudos e pacote operacional TE/TD/FE  
+**Data:** 20/12/2026  
 **Status:** APROVADO pelo responsável pelo projeto em 19/12/2026, após merge da PR #60. Documento central de orientação e continuidade; não substitui textos canônicos, fontes originais nem normas específicas.  
 **Repositório oficial:** https://github.com/bibliahnkmav/biblia-hnk-mav
 
@@ -923,9 +923,26 @@ Quando o responsável pedir atualização no repositório:
 
 ---
 
+## Retificação metodológica e pacote de estudos — 20/12/2026
+
+O responsável pelo projeto esclareceu que **nenhum TE oficial foi iniciado para qualquer passagem**.
+
+- O estudo existente do Salmo 91 foi produzido no formato antigo e permanece fonte histórica, não TE/TD/FE oficial.
+- O arquivo exploratório do Salmo 23 foi reclassificado como levantamento preliminar não oficial. Não é TE em revisão e não pode fundamentar TD/FE.
+- Salmos 23 e 91: textos bíblicos APROVADOS; TE, TD e FE oficiais NÃO_INICIADOS.
+- A produção oficial só começará após conclusão e aprovação do pacote operacional de uso no GPT e no repositório.
+- A especificação detalhada, os templates e o checklist estão em 02_ESTUDOS; o guia compacto para upload nas Fontes GPT está em 00_GOVERNANCA/PACOTE_GPT. Esses documentos permanecem EM_REVISAO até aprovação formal.
+- A decisão DEC-2026-12-19-003 continua válida: os três modelos são obrigatórios por passagem, e o TE fundamenta TD e FE.
+
 # PARTE XI — HISTÓRICO DE ALTERAÇÕES DESTE GUIA
 
 ## 25. Versões
+
+### 1.0.2 — 20/12/2026
+
+- Retificação: nenhum TE oficial foi iniciado para qualquer passagem; o estudo histórico do Salmo 91 pertence ao formato antigo.
+- Reclassificação do material exploratório do Salmo 23 como fonte histórica não oficial, sem status de TE em revisão.
+- Inclusão do pacote operacional de especificação, templates, checklist e guia de uso para o GPT; os documentos detalhados permanecem em revisão até aprovação formal.
 
 ### 1.0.1 — 19/12/2026
 

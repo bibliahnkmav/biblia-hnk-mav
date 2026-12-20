@@ -1,3 +1,10 @@
+## [1.7.0] — 2026-12-20
+- Retificação formal: nenhum TE oficial foi iniciado para qualquer passagem; o estudo histórico do Salmo 91 pertence ao formato antigo.
+- Reclassificação do material exploratório do Salmo 23 como fonte histórica não oficial; removida a classificação anterior de “minuta TE em EM_REVISAO”.
+- Preparação do pacote operacional: especificação TE/TD/FE, três templates, checklist e guia operacional para upload nas Fontes GPT.
+- Atualização das notas de status dos Salmos 23 e 91, do Guia Mestre e do quadro de status documental. Textos bíblicos canônicos não foram alterados.
+- Especificação detalhada e templates permanecem EM_REVISAO até validação formal; DEC-2026-12-19-003 continua sendo a decisão aprovada sobre a obrigatoriedade dos três modelos.
+
 ## [1.6.0] — 2026-12-20
 - Inclusão do inventário documental de comentários, notas e observações históricas do Salmo 23, distinguindo extensões explicativas do texto canônico, minuta TE, manuscrito expositivo e comentários de rodapé pendentes.
 - Registro dos limites da busca pública e da restrição contínua do SRC-006; nenhum texto bíblico ou status editorial foi alterado e nenhum comentário foi aprovado.

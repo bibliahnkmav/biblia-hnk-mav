@@ -1,18 +1,20 @@
-# SALMO 23 — ESTUDO TEOLÓGICO-ESPIRITUAL
+> **Aviso de uso:** este arquivo é fonte histórica exploratória. Não é modelo oficial, não tem status de TE em revisão e não substitui a produção formal do TE.
+
+# SALMO 23 — LEVANTAMENTO EXPLORATÓRIO PRELIMINAR (NÃO OFICIAL)
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
-**Modelo:** TE — Teológico-Espiritual  
-**Versão:** 0.1 — primeira matriz de pesquisa e exposição  
+**Classificação:** material exploratório histórico; NÃO é modelo TE oficial  
+**Versão:** registro histórico reclassificado — conteúdo preservado  
 **Data:** 19/12/2026  
-**Status:** EM_REVISAO — não aprovado para publicação.  
+**Status:** MATERIAL HISTÓRICO NÃO OFICIAL — não é TE iniciado, não está em revisão como modelo oficial e não pode fundamentar TD/FE.  
 **Texto-base:** Salmo 23 — redação HNK-MAV aprovada em arquivo canônico próprio.  
-**Função:** estudo matriz que fundamentará o TD e o FE, após validação.
+**Função:** preservar observações exploratórias anteriores para consulta crítica; não constitui estudo oficial.
 
-> **Salvaguarda editorial:** este estudo não altera a redação aprovada do Salmo 23. Observações sobre extensões explicativas, escolhas de linguagem ou possíveis redundâncias são análises do texto, não autorização para modificá-lo.
+> **RETIFICAÇÃO DE STATUS — 20/12/2026:** o responsável esclareceu que nenhum TE oficial foi iniciado para qualquer passagem. Este arquivo foi produzido anteriormente e recebeu classificação indevida como minuta TE. Seu conteúdo foi preservado como levantamento exploratório preliminar, não oficial, sem validação metodológica final. Não utilizar como TE, não derivar TD/FE dele e não presumir que suas observações ou fontes estejam aprovadas. Quando o TE oficial do Salmo 23 for iniciado, deverá começar pelo template vigente, com nova avaliação das fontes e das afirmações aqui registradas. Este material não altera o texto bíblico canônico.
 
 ## 1. Objetivo e método
 
-Este estudo busca compreender o Salmo 23 em seu contexto bíblico, literário, histórico e linguístico, distinguindo:
+Este levantamento exploratório buscou observar o Salmo 23 em seu contexto bíblico, literário, histórico e linguístico, distinguindo:
 
 - o que o texto hebraico afirma;
 - como a Septuaginta grega e a Peshitta siríaca testemunham a tradição textual;
@@ -339,7 +341,7 @@ Quando houver conexão com recuperação, ela será apresentada como aplicação
 3. Conferir diretamente a AMP e as fontes comparativas que o projeto adota; não atribuir a elas conclusões ainda não verificadas.
 4. Integrar, quando os materiais estiverem disponíveis para consulta direta, a obra Quem se Importa Comigo? e os materiais Vida do Pai, mantendo-os como recursos complementares e não como substitutos da exegese.
 5. Revisar a bibliografia acadêmica e acrescentar estudos específicos sobre hesed, a estrutura poética e a imagem do anfitrião.
-6. Após aprovação deste TE, desenvolver o TD e o FE como registros independentes.
+6. Este arquivo não é TE e não autoriza iniciar TD ou FE. Os três modelos oficiais deverão ser produzidos do zero conforme a especificação operacional vigente, após sua aprovação.
 
 ## 11. Fontes consultadas nesta versão
 

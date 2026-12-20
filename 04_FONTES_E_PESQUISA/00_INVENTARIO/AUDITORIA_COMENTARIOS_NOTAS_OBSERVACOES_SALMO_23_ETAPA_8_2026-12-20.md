@@ -7,6 +7,8 @@ data: 2026-12-20
 versao: 1.0.0
 ---
 
+> **ADENDO DE RETIFICAÇÃO — 20/12/2026:** o responsável esclareceu que nenhum TE oficial foi iniciado para qualquer passagem. Onde este relatório menciona “minuta TE” ou descreve o material exploratório do Salmo 23 como TE em revisão, leia-se **levantamento exploratório preliminar não oficial**, posteriormente reclassificado e preservado como fonte histórica. Esse material não é TE oficial, não está em revisão como modelo oficial e não fundamenta TD/FE. A análise abaixo permanece útil apenas como inventário das observações presentes nesse material; não constitui validação do TE. O estudo oficial deverá começar do zero após aprovação do pacote operacional.
+
 # Inventário de comentários, notas e observações históricas do Salmo 23 — etapa 8
 
 ## 1. Objetivo e limites
@@ -22,7 +24,7 @@ A auditoria respeita a restrição do SRC-006. O histórico integral de conversa
 1. `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/TEXTO_HNK_MAV_APROVADO.md`
 2. `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/TEXTO_HNK_MAV_APROVADO_HISTORICO.md`
 3. `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/NOTA_DE_STATUS_DA_CONSOLIDACAO.md`
-4. `01_BANCO_MESTRE/passagens/SALMOS/SALMO_23/ESTUDO_TEOLOGICO_ESPIRITUAL_EM_REVISAO.md`
+4. `04_FONTES_E_PESQUISA/02_FONTES_ORIGINAIS/LEVANTAMENTO_EXPLORATORIO_SALMO_23_NAO_OFICIAL.md`
 5. `04_FONTES_E_PESQUISA/02_FONTES_ORIGINAIS/ESTUDO_BASE_HISTORICO_SALMO_23.md`
 6. `04_FONTES_E_PESQUISA/00_INVENTARIO/MATRIZ_CONSOLIDADA_COBERTURA_BANCO_MESTRE.md`
 7. `04_FONTES_E_PESQUISA/00_INVENTARIO/AUDITORIA_DECISOES_EDITORIAIS_HISTORICAS_SALMO_23_ETAPA_7_2026-12-20.md`
