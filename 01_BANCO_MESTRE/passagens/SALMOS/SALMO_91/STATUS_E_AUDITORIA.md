@@ -53,3 +53,8 @@ Revisar especialmente os versículos 3, 7 e 10, conforme apontado no histórico,
 - Estudo Teológico-Espiritual: material-base a auditar e reorganizar.
 - Estudo Terapêutico-Devocional: a desenvolver a partir da matriz validada.
 - Estudo Focado para Espiritualidade: material de palestra existente a revisar e adequar ao limite de 20 minutos.
+
+
+## Retificação de classificação metodológica — 20/12/2026
+
+O estudo histórico do Salmo 91 auditado neste arquivo pertence ao formato antigo de estudo e exposição. A auditoria documental não o transforma em TE oficial nem constitui início do modelo TE atual. O TE, TD e FE oficiais do Salmo 91 permanecem NÃO_INICIADOS até produção e registro formais conforme a especificação operacional vigente.
