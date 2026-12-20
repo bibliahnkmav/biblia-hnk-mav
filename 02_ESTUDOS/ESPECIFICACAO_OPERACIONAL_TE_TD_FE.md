@@ -52,7 +52,7 @@ Cada modelo possui content_id, versão, autoria/responsável, fontes, status e e
 7. Bíblia é fundamento espiritual; conhecimentos terapêuticos e NA são contribuições complementares, quando pertinentes.
 8. Não inventar fontes, edições, páginas, citações, dados históricos, variantes ou consultas.
 9. Registrar fontes efetivamente examinadas, com edição, localização e contribuição.
-10. Não usar AMP ou Peshitta como autoridade automática. Comparar testemunhos conforme a pergunta textual.
+10. Não usar AMP ou Peshitta como autoridade automática. O Texto Massorético, os testemunhos antigos, a Septuaginta, a Peshitta siríaca e o texto grego do Novo Testamento devem ser considerados conforme a passagem e a pergunta textual; não presumir que todos sejam igualmente pertinentes em toda passagem. A AMP deve ser reconhecida como tradução interpretativa.
 11. Não prometer cura, imunidade ao sofrimento, riqueza, ausência de recaída ou resultados que o texto não garante.
 12. Não diagnosticar, prescrever tratamento nem substituir acompanhamento profissional.
 13. Preservar decisões editoriais aprovadas e registrar divergências sem harmonização silenciosa.
@@ -146,7 +146,7 @@ Para cada fonte utilizada, registrar: identificador; autor/entidade; título; ed
 
 Categorias: texto bíblico primário, testemunho textual, tradução, léxico/gramática, comentário acadêmico, fonte histórica, fonte científica/clínica, literatura oficial de NA e material interno do projeto.
 
-AMP, Peshitta, *Quem se Importa Comigo?* e materiais Vida do Pai devem ser registrados conforme consulta real. Não declarar leitura ou cotejo que não ocorreu. Fontes internas de aplicação não substituem fontes exegéticas.
+AMP, Peshitta siríaca, *Quem se Importa Comigo?* e materiais Vida do Pai devem ser registrados conforme consulta real, com título/autor ou entidade, edição/versão, ano, idioma, página/seção/localização, data de consulta, contribuição específica e situação de direitos/licença. Para línguas bíblicas, identificar a edição crítica ou edição-base efetivamente utilizada e a localização do texto. Não declarar leitura ou cotejo que não ocorreu. A obra *Quem se Importa Comigo?* e os materiais Vida do Pai podem contribuir para comunicação, formação e aplicação espiritual, mas não substituem análise textual bíblica nem fontes acadêmicas específicas. Fontes internas de aplicação não substituem fontes exegéticas.
 
 ## 9. Fluxo obrigatório de produção
 
