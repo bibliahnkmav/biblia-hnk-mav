@@ -327,7 +327,7 @@ Esta especificação registra a correção de estado comunicada pelo responsáve
 content_id: PASS-XXX-TE-001
 study_model: TE
 version: 0.1.0
-status: RASCUNHO
+status: TEMPLATE
 passage_id: PASS-XXX
 passage_reference:
 title:
@@ -441,7 +441,7 @@ source_plan:
 content_id: PASS-XXX-TD-001
 study_model: TD
 version: 0.1.0
-status: NÃO_INICIADO
+status: TEMPLATE
 passage_id: PASS-XXX
 passage_reference:
 te_content_id:
@@ -520,7 +520,7 @@ responsible:
 content_id: PASS-XXX-FE-001
 study_model: FE
 version: 0.1.0
-status: NÃO_INICIADO
+status: TEMPLATE
 passage_id: PASS-XXX
 passage_reference:
 te_content_id:
