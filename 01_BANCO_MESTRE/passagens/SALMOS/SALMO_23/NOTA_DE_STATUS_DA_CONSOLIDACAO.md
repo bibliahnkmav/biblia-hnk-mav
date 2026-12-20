@@ -9,12 +9,24 @@ A redação HNK-MAV do Salmo 23 está registrada como texto aprovado. A existên
 
 ## Decisões editoriais preservadas
 
-- Preservar a imagem do Pastor, campos verdes e águas tranquilas.
+- Nos casos em que o texto bíblico muda significativamente da referência a Deus em terceira pessoa para a fala dirigida a Ele, explicitar a transição com uma introdução contextual (por exemplo, “Então digo ao Senhor”), sem apagar a mudança de interlocução presente no texto-fonte. A expressão introdutória é recurso editorial HNK-MAV, não tradução literal quando não houver equivalente explícito no original.
+- Na redação contemporânea, evitar formas de tratamento como “Tu”, “Tua” e “Teu” quando puderem ser substituídas sem perda do sentido; preservar, porém, a oração dirigida a Deus quando essa interlocução estiver presente no texto bíblico.
+- Preservar a imagem do Pastor, pastagens verdes e águas tranquilas.
 - Preservar “por amor do Seu nome”; a conexão com identidade, caráter e autoridade é explicação teológica, e a imagem do selo real deve ser apresentada apenas como ilustração, não como menção literal do hebraico.
 - Preservar “vale da sombra da morte”, “vara” e “cajado”; explicar suas dimensões sem reduzi-las a metáforas psicológicas.
 - Preservar mesa diante dos inimigos, óleo, cálice transbordante e casa do Senhor; não converter cálice em promessa automática de riqueza material.
-- Preservar “misericórdia” e a extensão explicativa aprovada; a explicação não esgota a amplitude do termo bíblico.
+- Preservar “misericórdia” e reconhecer que a explicação devocional não esgota a amplitude do termo bíblico.
 - Distinguir acréscimos explicativos HNK-MAV de tradução literal.
+- A revisão editorial aprovada em 20/12/2026 adotou como critério adicional a fluidez do português brasileiro contemporâneo, sem reduzir a precisão e a amplitude do texto bíblico.
+
+## Redação consolidada aprovada em 20/12/2026
+
+1. O Senhor é o meu pastor; nada me faltará, pois Ele cuida de mim e me dá aquilo de que preciso.
+2. Ele me faz descansar em pastagens verdes e me conduz a águas tranquilas, onde encontro descanso, paz e renovação.
+3. Ele restaura minha vida, renova minhas forças e me guia pelos caminhos de justiça, por amor do Seu nome, pois Ele é fiel ao Seu caráter e às Suas promessas.
+4. Mesmo que eu atravesse o vale da sombra da morte, passando por momentos de profunda escuridão, medo e sofrimento, não terei medo, pois o Senhor está comigo. Então digo ao Senhor: “Sua vara me protege, e Seu cajado me guia e me dá segurança.”
+5. O Senhor prepara uma mesa para mim, mesmo diante dos meus inimigos. Ele unge minha cabeça com óleo, demonstrando Seu cuidado e a honra que me concede. Meu cálice transborda!
+6. Certamente, a bondade e a misericórdia do Senhor me acompanharão todos os dias da minha vida. Sua compaixão permanece comigo, mesmo quando falho e não mereço. Viverei na casa do Senhor, desfrutando de Sua presença, em comunhão com Ele e sob Seu cuidado por toda a minha vida.
 
 ## Próximas etapas
 
