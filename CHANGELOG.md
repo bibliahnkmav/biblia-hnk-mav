@@ -1,3 +1,7 @@
+## [1.5.0] — 2026-12-20
+- Inclusão da auditoria das decisões editoriais históricas do Salmo 23, confirmando a preservação das decisões no texto canônico e registrando ressalvas linguísticas já identificadas na minuta TE.
+- Registro das pendências de validação do TE e dos limites de aprovação: texto bíblico aprovado, TE em revisão, TD/FE pendentes; nenhum texto bíblico foi alterado.
+
 ## [1.4.0] — 2026-12-19
 - Inclusão da matriz de decomposição do estudo-base histórico do Salmo 23, com cotejo contra a minuta TE, distinção entre material expositivo e aplicações para TD/FE e identificação de lacuna de exposição independente do v. 6 na fonte histórica.
 - Registro de que alegações terapêuticas e conexões com NA exigem validação e não integram automaticamente a exegese; nenhum texto bíblico ou status editorial foi alterado.
