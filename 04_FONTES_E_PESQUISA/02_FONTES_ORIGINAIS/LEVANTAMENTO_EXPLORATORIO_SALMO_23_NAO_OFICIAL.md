@@ -1,4 +1,6 @@
-> **Aviso de uso:** este arquivo é fonte histórica exploratória. Não é modelo oficial, não tem status de TE em revisão e não substitui a produção formal do TE.\n\n# SALMO 23 — LEVANTAMENTO EXPLORATÓRIO PRELIMINAR (NÃO OFICIAL)
+> **Aviso de uso:** este arquivo é fonte histórica exploratória. Não é modelo oficial, não tem status de TE em revisão e não substitui a produção formal do TE.
+
+# SALMO 23 — LEVANTAMENTO EXPLORATÓRIO PRELIMINAR (NÃO OFICIAL)
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Classificação:** material exploratório histórico; NÃO é modelo TE oficial  
