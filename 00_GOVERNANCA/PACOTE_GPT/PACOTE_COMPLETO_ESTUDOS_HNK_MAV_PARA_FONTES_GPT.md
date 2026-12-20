@@ -11,7 +11,7 @@ Este arquivo consolida as instruções e os instrumentos operacionais para prepa
 
 # GUIA OPERACIONAL PARA O GPT — ESTUDOS BÍBLICOS HNK-MAV
 
-**Versão:** 0.1.0  
+**Versão:** 0.1.1  
 **Data:** 20/12/2026  
 **Status:** EM_REVISAO — pacote de instruções para validação e upload nas Fontes do GPT  
 **Fonte oficial:** repositório bibliahnkmav/biblia-hnk-mav
@@ -117,7 +117,7 @@ Usar apenas sínteses públicas e cópias derivadas liberadas após revisão con
 ---
 id: SPEC-ESTUDOS-HNK-001
 tipo: especificacao-operacional-dos-modelos-de-estudo
-versao: 0.1.0
+versao: 0.1.1
 data: 2026-12-20
 status: EM_REVISAO — pacote operacional para validação do responsável
 aplica-se-a: todas as passagens bíblicas da Bíblia HNK-MAV
