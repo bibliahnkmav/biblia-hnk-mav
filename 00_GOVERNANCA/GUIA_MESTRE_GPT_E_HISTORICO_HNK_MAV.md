@@ -3,8 +3,8 @@
 **Projeto:** ESPIRITUALIDADE LAZARO  
 **Obra:** Bíblia HNK-MAV — Ministério Amor e Verdade  
 **Arquivo:** `GUIA_MESTRE_GPT_E_HISTORICO_HNK_MAV.md`  
-**Versão:** 1.0.1 — aprovação editorial do Guia Mestre e atualização de governança  
-**Data:** 19/12/2026  
+**Versão:** 1.0.2 — retificação do status dos estudos e pacote operacional TE/TD/FE  
+**Data:** 20/12/2026  
 **Status:** APROVADO pelo responsável pelo projeto em 19/12/2026, após merge da PR #60. Documento central de orientação e continuidade; não substitui textos canônicos, fontes originais nem normas específicas.  
 **Repositório oficial:** https://github.com/bibliahnkmav/biblia-hnk-mav
 
@@ -927,7 +927,7 @@ Quando o responsável pedir atualização no repositório:
 
 ## 25. Versões
 
-### 1.0.1 — 19/12/2026
+### 1.0.2 — 20/12/2026\n\n- Retificação: nenhum TE oficial foi iniciado para qualquer passagem; o estudo histórico do Salmo 91 pertence ao formato antigo.\n- Reclassificação do material exploratório do Salmo 23 como fonte histórica não oficial, sem status de TE em revisão.\n- Inclusão do pacote operacional de especificação, templates, checklist e guia de uso para o GPT; os documentos detalhados permanecem em revisão até aprovação formal.\n\n### 1.0.1 — 19/12/2026
 
 - Aprovação editorial do Guia Mestre pelo responsável pelo projeto após o merge da PR #60.
 - Registro da regra obrigatória dos três modelos de estudo por passagem bíblica: TE, TD e FE.
