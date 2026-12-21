@@ -363,3 +363,51 @@ Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](E
 - Pendências: verbetes CAL individuais; revisão gramatical independente em Cook/Rosenthal; colação BHS/BHQ e aparato; avaliação crítica da LXX; Peshitta siríaca; pesquisa documental mais ampla sobre tributação aquemênida.
 - Status: pesquisa preliminar contextual; não é concordância exaustiva, TE oficial ou aprovação de tese teológica.
 
+
+
+## 24. Auditoria contextual — Esdras 7:25–26
+
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 26.
+
+**Unidade:** nomeação de magistrados e juízes, instrução dos que não conhecem as leis de Deus e sanções previstas no encerramento do rescrito de Artaxerxes.
+
+### Formas e campos lexicais registrados
+
+| Referência | Forma | Lema/expressão de trabalho | Campo semântico e observação |
+|---|---|---|---|
+| Ed 7:25 | כְּחָכְמַת אֱלָהָךְ | חכם + אלה | Segundo a sabedoria de teu Deus; fonte divina da capacidade de Ezra. |
+| Ed 7:25 | דִּי־בִידָךְ | יד | “Que está em tua mão”; idiomatismo possivelmente referente à sabedoria/capacidade disponível. |
+| Ed 7:25 | מֶנִּי | מנה | Nomear/designar/estabelecer autoridades. |
+| Ed 7:25 | שָׁפְטִין | שפט | Magistrados/juízes; a LXX apresenta γραμματεῖς em vez do termo massorético para juízes. |
+| Ed 7:25 | דַיָּנִין | דין | Juízes/autoridades judiciais; distinção funcional exata em relação a שָׁפְטִין permanece discutida. |
+| Ed 7:25 | דָּאיְנִין | דין | Julgar/decidir; função judicial. |
+| Ed 7:25 | בַּעֲבַר נַהֲרָה | עבר + נהר | Além do Rio; designação administrativa da região a oeste do Eufrates. |
+| Ed 7:25 | דָּתֵי אֱלָהָךְ | דת | Leis/decretos de teu Deus; forma plural. |
+| Ed 7:25 | תְּהוֹדְעוּן | ידע, forma causativa | Fazer saber/instruir; forma plural, possivelmente incluindo Ezra e os juízes. |
+| Ed 7:26 | עָבֵד | עבד | Fazer/praticar/cumprir; particípio no contexto de observância normativa. |
+| Ed 7:26 | דָּתָא דִּי־אֱלָהָךְ | דת | Lei/decreto de teu Deus. |
+| Ed 7:26 | דָּתָא דִּי מַלְכָּא | דת | Lei/decreto do rei; repetição do mesmo termo persa. |
+| Ed 7:26 | אָסְפַּרְנָא | empréstimo persa | Com rigor/diligência/exatidão; a nuance “rapidamente” não é exclusiva. |
+| Ed 7:26 | דִּינָה | דין | Sentença/julgamento. |
+| Ed 7:26 | מִתְעֲבֵד | עבד | Ser executado/realizado; construção passiva/impessoal. |
+| Ed 7:26 | לְמוֹת | מות | Para morte; sanção máxima da lista. |
+| Ed 7:26 | לִשְׁרֹשִׁי | forma de leitura discutida | Traduzida como banimento/exílio em versões; Noss/Thomas registra alternativa de punição corporal à luz da versão grega de 1 Esdras. |
+| Ed 7:26 | לַעֲנָשׁ נִכְסִין | ענש + נכס | Penalização/confisco de bens ou propriedades. |
+| Ed 7:26 | לֶאֱסוּרִין | אסר | Prisão/cárcere; relação lexical com laços/grilhões. |
+
+### Resultados contextuais e limites
+
+- O v. 25 muda o destinatário da carta: dos tesoureiros, nos vv. 21–24, para Ezra.
+- “A sabedoria de teu Deus que está em tua mão” pode ser idiomatismo para capacidade concedida por Deus; não é necessário supor que Ezra estivesse segurando fisicamente um rolo.
+- Os dois termos para autoridades judiciais são coordenados; a distinção entre magistrados e juízes, ou entre funções administrativas e judiciais, não está definitivamente resolvida.
+- A jurisdição é situada em Além do Rio e qualificada em relação aos que conhecem as leis de Deus. A extensão exata do grupo que deveria ser instruído permanece discutida.
+- O verbo “instruir/fazer saber” está no plural, podendo abranger Ezra e os juízes nomeados.
+- O v. 26 distingue expressamente a lei de Deus e a lei do rei, repetindo o mesmo vocábulo persa דָּתָא. Não afirma identidade entre as duas nem explica todos os possíveis conflitos ou competências judiciais.
+- A lista de sanções inclui morte, uma segunda pena de leitura discutida, confisco de bens e prisão. Não afirma que toda infração receba automaticamente a pena máxima.
+- A forma שָׁפְטִין do Texto Massorético (“juízes”) é representada na LXX por γραμματεῖς (“escribas”); a variante deve permanecer registrada para avaliação textual.
+- Relações canônicas: Esdras 7:6,10,14,21–24,27–28; Neemias 8:1–8; Levítico 10:11; Deuteronômio 17:8–13; 31:9–13; Ester 1:13–14.
+- Contexto aquemênida: administração provincial, uso administrativo do aramaico e graus variáveis de continuidade institucional local sob autoridade imperial; contexto de plausibilidade, não prova da implementação integral deste decreto.
+- Fontes consultadas: TIPs/Noss–Thomas, SIL Translator’s Notes, Sefaria, NET Bible e Rüdiger Schmitt, *Encyclopaedia Iranica*, “Achaemenid Dynasty II. The Empire”.
+- Pendências: CAL lema a lema; Cook/Rosenthal; colação BHS/BHQ e aparato; exame crítico da LXX e 1 Esdras; consulta direta à Peshitta; pesquisa documental específica da prática judicial aquemênida.
+- Status: pesquisa preliminar contextual; não é TE oficial, não aprova tese teológica e não altera texto canônico.
+
