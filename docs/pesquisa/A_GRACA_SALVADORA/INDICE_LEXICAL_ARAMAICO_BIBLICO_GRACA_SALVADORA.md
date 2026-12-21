@@ -150,3 +150,17 @@ Em 21/12/2026 foi registrada no documento piloto a quinta rodada de auditoria, d
 - BHS/BHQ, aparato, gramáticas Cook/Rosenthal e verbetes lexicais especializados permanecem pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 14.
+
+
+## 13. Atualização de auditoria — Esdras 6:12
+
+Em 21/12/2026 foi registrada no documento piloto a sexta rodada de auditoria, dedicada à cláusula de maldição e ao fechamento do decreto de Dario.
+
+- A linha completa foi confrontada em Mova/Elamur e Sefaria. A continuação לְחַבָּלָה בֵּית־אֱלָהָא דֵךְ דִּי בִירוּשְׁלֶם explicita que a ação ameaçada envolve danificar/destruir esta casa de Deus em Jerusalém; ela não deve ser omitida ao interpretar o alcance da cláusula.
+- שַׁכִּן שְׁמֵהּ תַּמָּה foi analisado como “fez habitar seu nome ali”; o eco da fórmula deuteronômica sobre o nome de Deus é uma observação intertextual, não licença para substituir “nome” por “presença” no texto.
+- יְמַגַּר expressa a maldição/jussivo contra qualquer rei ou povo que estenda a mão para alterar e danificar o templo.
+- שָׂמֶת טְעֵם retoma em primeira pessoa a fórmula administrativa שָׂם טְעֵם de Esdras 6:3.
+- אָסְפַּרְנָא é traduzido pelo recurso Mova como “diligentemente”; a nuance “com diligência/prontidão” foi registrada sem fixar etimologia persa como fato independente.
+- A tentativa de consulta à linha do CAL não foi bem-sucedida; verbetes individuais, colação BHS/BHQ, Peshitta e revisão gramatical Cook/Rosenthal continuam pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 15.
