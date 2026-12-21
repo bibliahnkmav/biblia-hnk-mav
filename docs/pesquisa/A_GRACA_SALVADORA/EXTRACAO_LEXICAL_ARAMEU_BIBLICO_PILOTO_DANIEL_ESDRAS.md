@@ -1509,3 +1509,61 @@ A frase continua o rescrito atribuído a Artaxerxes, preservado na narrativa. É
 - Noss/Thomas e SIL consultados para alcance pragmático e identificação dos “irmãos”; a identificação como colegas sacerdotais é interpretação contextual, não nomeação explícita do versículo.
 - BHS/BHQ e aparato, LXX crítica, Peshitta e revisão gramatical integral não foram colacionados nesta rodada.
 - Estado desta ficha: linha textual conferida; principais formas, variantes de leitura, relações sintáticas e limite da autorização examinados; auditoria gramatical integral e textual crítica pendentes. Nenhuma conclusão teológica sistemática foi produzida.
+
+
+### 23. Auditoria de Esdras 7:19 — entrega dos utensílios para o serviço da casa de Deus
+
+**Texto aramaico conferido no CAL:**
+
+וּמָאנַיָּא דִּי־מִתְיַהֲבִין לָךְ לְפָלְחָן בֵּית אֱלָהָךְ הַשְׁלֵם קֳדָם אֱלָהּ יְרוּשְׁלֶם׃
+
+**Tradução de trabalho:** “E os utensílios que te forem entregues para o serviço da casa de teu Deus, entrega-os diante do Deus de Jerusalém.”
+
+A forma “te forem entregues” preserva a construção passiva e o destinatário singular. “Entrega-os” comunica a ordem final dirigida a Ezra. “Diante do Deus de Jerusalém” conserva a imagem espacial de קֳדָם, embora “ao Deus de Jerusalém” seja uma tradução idiomática possível no contexto de entrega dos objetos ao santuário.
+
+#### Texto, léxico e sintaxe
+
+- **וּמָאנַיָּא**: “e os utensílios/objetos/vasos”. O substantivo מָאנַיָּא é plural determinado, termo geral para instrumentos, recipientes, objetos ou utensílios. Como o versículo não fornece inventário nem descrição, não restringir a tradução a vasos litúrgicos de uma forma específica. “Utensílios” ou “objetos” preserva a generalidade.
+- **דִּי־מִתְיַהֲבִין**: oração relativa “que são/forem dados”. O particípio passivo plural concorda com מָאנַיָּא. O agente da entrega não é expresso. A tradução passiva é a mais transparente; “que te forem entregues” é uma reestruturação idiomática que mantém o destinatário indicado por לָךְ. Não afirmar que o rei é o único doador: o contexto mais amplo e Esdras 8:25–28 indicam contribuições de autoridades e da comunidade exilada, enquanto o versículo não identifica individualmente quem entrega cada objeto.
+- **לָךְ**: “a ti”, segunda pessoa masculina singular, referente a Ezra. A ordem do versículo é dirigida a ele, não diretamente a todos os sacerdotes ou à comunidade em plural.
+- **לְפָלְחָן**: “para o serviço/culto”. O substantivo פָלְחָן deriva da raiz פלח, associada a servir/prestar culto, especialmente em contexto religioso aramaico. Aqui indica a finalidade dos utensílios: o serviço da casa de Deus. Não traduzir como “trabalho” genérico sem considerar o contexto cultual; tampouco restringir automaticamente a um rito específico.
+- **בֵּית אֱלָהָךְ**: “a casa de teu Deus”. A expressão designa o santuário/templo de Jerusalém no contexto do rescrito. O sufixo é singular, concordando com o destinatário Ezra.
+- **הַשְׁלֵם**: imperativo Hafel, segunda pessoa masculina singular, da raiz שלם. Seu campo semântico básico inclui completar, tornar inteiro, concluir; no contexto administrativo, a instrução é entregar, repassar ou depositar os utensílios. O comentário UBS/Noss–Thomas observa que o sentido básico é “completar/finalizar”, mas que aqui significa entregar; outras traduções usam “depositar” ou “transferir”. A tradução não deve sugerir que Ezra precisa consertar ou completar fisicamente os utensílios.
+- **קֳדָם אֱלָהּ יְרוּשְׁלֶם**: literalmente “diante de/perante o Deus de Jerusalém”. קֳדָם tem valor espacial “diante de, na presença de”. Em português, “entrega-os diante do Deus de Jerusalém” conserva a imagem; “entrega-os ao Deus de Jerusalém” torna explícita a destinação cultual e é adotado por algumas traduções. O comentário UBS observa que “Deus de Jerusalém” provavelmente condensa a ideia “Deus de Israel, cuja habitação está em Jerusalém” (cf. 7:15). Essa expansão é explicativa, não deve ser inserida silenciosamente no texto principal.
+
+#### Identidade dos utensílios e relação com Esdras 8
+
+O versículo não apresenta uma lista dos objetos. O comentário UBS/Noss–Thomas adverte que não se trata dos utensílios do templo levados para a Babilônia e devolvidos por Ciro em Esdras 1:7; entende que são objetos fornecidos ao grupo de Ezra pelo rei e por judeus da diáspora. O comentário de Cambridge também distingue os objetos de 7:19 dos utensílios sagrados devolvidos por Ciro e relaciona-os aos itens enumerados em Esdras 8:25–27.
+
+Esdras 8:25–28 descreve a pesagem e a entrega de prata, ouro e utensílios para a casa de Deus, incluindo ofertas do rei, de seus conselheiros, de seus oficiais e de israelitas presentes. Esse paralelo apoia a leitura de que 7:19 se refere a objetos destinados ao serviço do templo durante a missão de Ezra. Ainda assim, a identificação detalhada depende do contexto narrativo posterior; 7:19, isoladamente, não especifica a origem de cada peça nem fornece catálogo.
+
+#### “Diante do Deus de Jerusalém”
+
+A expressão é incomum e deve ser preservada como tal na tradução profunda. O sentido contextual é a entrega dos utensílios ao serviço do santuário do Deus adorado em Jerusalém. “Diante do Deus de Jerusalém” não significa que a divindade esteja confinada geograficamente à cidade. A formulação pode ser uma forma condensada de referir-se ao Deus de Israel em seu santuário em Jerusalém, mas essa explicação pertence à nota interpretativa, não à tradução literal.
+
+#### Voz documental e limites interpretativos
+
+O versículo permanece dentro do rescrito atribuído a Artaxerxes, ainda na seção aramaica do documento (7:12–26). A ordem é dirigida a Ezra, que deve entregar os utensílios destinados ao serviço da casa de seu Deus. O texto não identifica todos os doadores, não descreve o inventário e não determina a função litúrgica de cada objeto. Não equiparar automaticamente esses utensílios aos vasos saqueados do primeiro templo e devolvidos por Ciro; o paralelo de Esdras 8 favorece a distinção.
+
+#### Fontes efetivamente consultadas
+
+- CAL, *Biblical Aramaic — Ezra 7*, linha 7:19 e contexto 7:12–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715. A linha completa e os tokens individuais foram disponibilizados no navegador; não se declara que cada verbete lexical foi consultado integralmente.
+- TIPs, *Translation commentary on Ezra 7:19*, citando Noss/Thomas, *A Handbook on Ezra* (UBS, 2005): https://tips.translation.bible/tip_verse/ezra-719/.
+- SIL, *Translator’s Notes on Ezra 7:19*, com alternativas de tradução para “entregar” e “diante do Deus de Jerusalém”: https://tips.translation.bible/story/sil-translators-notes-on-ezra-719/.
+- BibleHub, léxico de Esdras 7:19: https://biblehub.com/lexicon/ezra/7-19.htm.
+- Catena Bible, análise de formas e glossas de Esdras 7:19: https://catenabible.com/verse/nkjv/ezr/7/19.
+- Sefaria, Esdras 7:19–21, texto e contexto: https://www.sefaria.org/Ezra.7?lang2=en&with=all.
+- Cambridge Bible for Schools and Colleges, comentário de Esdras 7:19 e relação com 8:25–27: https://biblehub.com/commentaries/cambridge/ezra/7.htm.
+- Lee Carl Finley, tradução de trabalho do aramaico de Esdras 7, nota literal “complete” para הַשְׁלֵם: https://biblicalaramaic.weebly.com/uploads/2/6/4/9/26491188/aramaic_translations_ezra_7.pdf.
+- Oxford, *Aramaic Text of Ezra (4.8–6.18; 7.12–26)*, edição de referência para o trecho aramaico: https://arshama.classics.ox.ac.uk/downloads/Aramaic%20Texts%2000%20%28Ezra%29.pdf.
+- Lester L. Grabbe, discussão do rescrito de Artaxerxes em Esdras 7:12–26 e dos utensílios de 7:19: https://www.sbl-site.org/wp-content/uploads/2024/11/WattsPersia.pdf.
+
+#### Pendências e estado
+
+- Linha integral do CAL: conferida; tokens da linha acessíveis. Não foi feita auditoria independente de cada verbete CAL.
+- מָאנַיָּא, מִתְיַהֲבִין e פָלְחָן: formas e sentidos examinados com CAL, BibleHub, Catena e comentários de tradução; revisão morfológica independente com Cook/Rosenthal e consulta lexical especializada adicional permanecem pendentes.
+- הַשְׁלֵם: imperativo singular; campo semântico “completar/entregar” confrontado com comentário UBS e tradução literal de Finley. A análise morfológica independente permanece pendente.
+- קֳדָם: sentido espacial “diante de/perante” e opções idiomáticas “a/ao” examinados; não substituir a imagem sem nota editorial.
+- Esdras 8:25–28 e comentários foram usados para contextualizar a identidade dos utensílios; a lista posterior não deve ser retrojetada como se estivesse expressa em 7:19.
+- BHS/BHQ e aparato, LXX crítica, Peshitta e revisão gramatical integral não foram colacionados nesta rodada.
+- Estado desta ficha: linha textual conferida; principais termos, função, destinatário, comando e relação contextual examinados; auditoria gramatical integral e textual crítica pendentes. Nenhuma conclusão teológica sistemática foi produzida.
