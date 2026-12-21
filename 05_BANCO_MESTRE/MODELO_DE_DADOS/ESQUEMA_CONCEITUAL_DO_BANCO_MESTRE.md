@@ -31,6 +31,8 @@ Cada texto, nota ou estudo é um item independente. Campos previstos:
 | `content_id` | Identificador permanente da unidade editorial; não muda a cada revisão |
 | `content_type` | Tipo editorial: TB, NE, CB, ATE, EA, MP, REF, GUIA, PDD, DOC-MESTRE, MANUAL ou DEV |
 | `study_model` | Classificação independente do tipo editorial, aplicável aos estudos; ver seção 3 |
+| `delivery_context` | Contexto de entrega quando aplicável (ex.: `GENERAL_PUBLIC`, `NA_RECOVERY`); não cria novo modelo-base |
+| `content_variant` | Modalidade editorial contextual (ex.: `FE-NA`), quando aplicável; mantém identidade e aprovação próprias |
 | `passage_id` | Passagem relacionada, quando aplicável |
 | Referência bíblica | Livro, capítulo e intervalo de versículos, quando aplicável |
 | Título e conteúdo integral | Identificação e conteúdo do item |
@@ -47,7 +49,7 @@ Cada texto, nota ou estudo é um item independente. Campos previstos:
 
 ## 3. Modelos oficiais de estudo
 
-O campo `study_model` utiliza valores controlados e não substitui `content_type`:
+O campo `study_model` utiliza valores controlados e não substitui `content_type`. A modalidade contextual FE-NA mantém `study_model: FOCADO_ESPIRITUALIDADE`, com `delivery_context: NA_RECOVERY` e `content_variant: FE-NA`. Esses campos não criam um quarto modelo-base.
 
 | Valor de `study_model` | Abreviação de exibição | Finalidade |
 |---|---|---|
@@ -61,7 +63,7 @@ O Teológico-Espiritual fundamenta os outros dois. A versão simplificada ou dev
 
 Para cada passagem bíblica incorporada à Bíblia de Estudos HNK-MAV, devem existir três registros de estudo relacionados à mesma passagem: um TE, um TD e um FE. O TE é desenvolvido e validado como matriz antes da finalização de TD e FE. Cada registro mantém identidade (`content_id`), versão e status próprios. A passagem só pode ser considerada completa quanto aos estudos quando os três modelos estiverem produzidos e seus status individuais estiverem registrados.
 
-A regra não significa que um único registro de conteúdo contenha os três modelos; são três unidades editoriais distintas relacionadas à mesma passagem.
+A regra não significa que um único registro de conteúdo contenha os três modelos; são três unidades editoriais distintas relacionadas à mesma passagem. Modalidades contextuais como FE-NA são registros adicionais identificados por `content_variant` e `delivery_context`, sem ampliar a lista de modelos-base.
 
 ## 5. Identidade, versão e legado
 
