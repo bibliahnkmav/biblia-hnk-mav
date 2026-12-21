@@ -178,3 +178,18 @@ Em 21/12/2026 foi registrada no documento piloto a sétima rodada de auditoria, 
 - Colação BHS/BHQ, LXX crítica, Peshitta, verbetes lexicais individuais e revisão gramatical Cook/Rosenthal permanecem pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 16.
+
+
+## 15. Atualização de auditoria — Esdras 7:13
+
+Em 21/12/2026 foi registrada a oitava rodada de auditoria, sobre a fórmula de expedição do decreto e a autorização para acompanhar Ezra a Jerusalém.
+
+- A linha aramaica de Esdras 7:13 foi conferida diretamente no CAL. Os links de análise lexical individual do CAL não ficaram acessíveis nesta consulta.
+- מִנִּי שִׂים טְעֵם foi analisado como fórmula documental literalmente próxima de “de mim foi posto um decreto”; “expedi um decreto” é tradução idiomática possível, mas não reproduz toda a estrutura.
+- מִתְנַדַּב expressa disposição voluntária/reflexiva: quem se oferece ou deseja partir. O TIPs descreve a forma como particípio masculino com sentido reflexivo.
+- O decreto abrange pessoas do povo de Israel no reino, incluindo sacerdotes e levitas, que voluntariamente desejem ir a Jerusalém.
+- יְהָךְ tem valor permissivo no contexto; não deve ser traduzido de modo a sugerir que todos são obrigados a partir. “Pode ir contigo” ou “fica autorizado a ir contigo” explicita melhor a força do rescrito.
+- O OET/OSHB fornece análise de מִנִּי e שִׂים; o NET registra a tradução idiomática e a estrutura literal; TIPs e SIL esclarecem voluntariedade e permissão.
+- A análise gramatical independente, colação crítica, verbetes CAL individuais e consulta a Cook/Rosenthal permanecem pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 17.
