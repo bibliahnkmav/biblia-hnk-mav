@@ -17,6 +17,7 @@ audience: clinicas-e-contextos-de-recuperacao
 identity: biblico-pastoral-contextualizado-em-NA
 estimated_duration_minutes: 20
 decision: DEC-2026-12-20-005
+approval_decision: DEC-2026-12-20-006
 ---
 
 # [Título] — Focado para Espiritualidade em contexto de recuperação (FE-NA)
