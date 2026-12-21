@@ -254,4 +254,5 @@ Se esses documentos ainda estiverem em revisão ou tiverem status diferente, res
 
 | Versão | Data | Alteração |
 |---|---|---|
-| 1.0.0 | 2026-12-20 | Primeira versão do protocolo, aprovada pelo responsável no contexto do projeto. |\n| 1.0.1 | 2026-12-20 | Alinhamento da dependência FE oficial → TD aprovado, com linhagem explícita do TE, revisão cruzada e atualização do estado de publicação técnica; sem alteração da autoridade ou do status EM_REVISAO da especificação operacional. |
+| 1.0.0 | 2026-12-20 | Primeira versão do protocolo, aprovada pelo responsável no contexto do projeto. |
+| 1.0.1 | 2026-12-20 | Alinhamento da dependência FE oficial → TD aprovado, com linhagem explícita do TE, revisão cruzada e atualização do estado de publicação técnica; sem alteração da autoridade ou do status EM_REVISAO da especificação operacional. |
