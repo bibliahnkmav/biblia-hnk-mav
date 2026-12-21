@@ -1703,12 +1703,12 @@ Teologicamente, a unidade apresenta a providência divina operando no contexto d
 **Estado:** ampliação contextual e intertextual preliminar concluída; revisão gramatical integral, crítica textual e investigação histórica especializada permanecem em aberto. Não constitui TE oficial e não aprova tese teológica da pesquisa A Graça Salvadora.
 
 
-## 23. Auditoria contextual — Esdras 7:20–24
+## 25. Auditoria contextual — Esdras 7:20–24
 
 **Unidade examinada:** provisão complementar do tesouro real, ordem aos tesoureiros de Além do Rio, limites de suprimentos, justificativa do decreto e isenção fiscal de servidores do templo.  
 **Status:** pesquisa preliminar contextual; não constitui TE oficial nem altera texto canônico.
 
-### 23.1 Texto aramaico de trabalho e delimitação
+### 25.1 Texto aramaico de trabalho e delimitação
 
 Texto consonantal/vocalizado conforme a tradição massorética reproduzida nas fontes consultadas:
 
@@ -1724,7 +1724,7 @@ Texto consonantal/vocalizado conforme a tradição massorética reproduzida nas 
 
 A segmentação e algumas grafias variam entre recursos digitais; o texto acima é transcrição de trabalho, não colação independente de manuscritos. A unidade continua dentro do rescrito aramaico de 7:12–26. O v. 20 retoma a provisão mencionada no v. 18; os vv. 21–24 especificam a ordem aos tesoureiros e a proteção fiscal dos servidores do templo.
 
-### 23.2 Esdras 7:20 — necessidades adicionais e tesouro real
+### 25.2 Esdras 7:20 — necessidades adicionais e tesouro real
 
 - וּשְׁאָר (“e o restante/o que mais”) introduz provisões que não se esgotam nas compras enumeradas em 7:17–19.
 - חַשְׁחוּת é substantivo aramaico ligado à necessidade/necessidades. O contexto aponta para necessidades adicionais da casa de Deus que possam recair sobre Ezra para suprir; não é uma autorização financeira sem objeto ou finalidade.
@@ -1734,7 +1734,7 @@ A segmentação e algumas grafias variam entre recursos digitais; o texto acima 
 - Tradução de trabalho: “E o que mais for necessário para a casa de teu Deus, aquilo cuja provisão couber a ti, fornecerás da casa do tesouro do rei.”
 - Limite: a cláusula é vinculada às necessidades da casa de Deus. Não autoriza inferir financiamento ilimitado de qualquer projeto pessoal de Ezra.
 
-### 23.3 Esdras 7:21 — destinatários administrativos e execução diligente
+### 25.3 Esdras 7:21 — destinatários administrativos e execução diligente
 
 - וּמִנִּי אֲנָה (“e de mim, eu...”) enfatiza a autoridade emissora: Artaxerxes apresenta a ordem como decreto real.
 - שִׂים טְעֵם é fórmula administrativa para estabelecer/emitir uma ordem ou decreto. A construção não deve ser confundida com a lei de Deus mencionada na qualificação de Ezra.
@@ -1745,7 +1745,7 @@ A segmentação e algumas grafias variam entre recursos digitais; o texto acima 
 - יִתְעֲבִד é forma passiva/jussiva: “seja feito/executado”. A ordem se dirige aos funcionários, não é apenas conselho.
 - Tradução de trabalho: “E por mim, por mim, Artaxerxes, o rei, é estabelecido um decreto a todos os tesoureiros que estão em Além do Rio: tudo quanto Ezra, o sacerdote, escriba da lei do Deus do céu, vos solicitar, seja executado com toda diligência.”
 
-### 23.4 Esdras 7:22 — limites materiais e sal sem quantidade prescrita
+### 25.4 Esdras 7:22 — limites materiais e sal sem quantidade prescrita
 
 O versículo estabelece tetos para quatro categorias e uma exceção expressa para o sal:
 
@@ -1763,7 +1763,7 @@ O versículo estabelece tetos para quatro categorias e uma exceção expressa pa
 - O sal tem relação com as ofertas e o serviço cultual. Levítico 2:13 determina sal nas ofertas; Esdras 6:9 já inclui sal entre os suprimentos destinados ao serviço do templo. Esses paralelos explicam a pertinência do item, mas não autorizam atribuir ao v. 22 uma teologia de abundância irrestrita.
 - A ordem é dirigida aos tesoureiros e se refere a quantidades máximas para o atendimento das requisições de Ezra. Não significa que todos os itens seriam automaticamente entregues em sua totalidade, nem que o texto relata a execução integral dos tetos.
 
-### 23.5 Esdras 7:23 — ordem divina, diligência e receio de juízo
+### 25.5 Esdras 7:23 — ordem divina, diligência e receio de juízo
 
 - כָּל־דִּי מִן־טַעַם אֱלָהּ שְׁמַיָּא apresenta tudo o que procede da ordem/decreto do Deus do céu. A formulação faz a ordem divina funcionar como fundamento da diligência exigida dos funcionários.
 - יִתְעֲבֵד אַדְרַזְדָּא reúne a forma passiva “seja feito/executado” e o advérbio de origem persa אָדְרַזְדָּא, relacionado a execução precisa/completa. A nuance não deve ser reduzida automaticamente a velocidade.
@@ -1774,7 +1774,7 @@ O versículo estabelece tetos para quatro categorias e uma exceção expressa pa
 - O versículo não promete imunidade política, prosperidade ou proteção automática a governantes que apoiem instituições religiosas. Trata-se da justificativa interna desta ordem imperial específica.
 - Tradução de trabalho: “Tudo o que é ordenado pelo Deus do céu seja executado com exatidão para a casa do Deus do céu; pois por que haveria ira contra o reino do rei e seus filhos?”
 
-### 23.6 Esdras 7:24 — isenção fiscal e categorias de servidores
+### 25.6 Esdras 7:24 — isenção fiscal e categorias de servidores
 
 - מְהוֹדְעִין é forma causativa de “fazer saber/informar”: introduz uma comunicação formal adicional aos destinatários do decreto.
 - לָא שַׁלִּיט expressa ausência de autoridade/permissão para impor a cobrança. A disposição é jurídica e administrativa: os tesoureiros não estão autorizados a lançar esses encargos sobre os grupos enumerados.
@@ -1785,7 +1785,7 @@ O versículo estabelece tetos para quatro categorias e uma exceção expressa pa
 - A isenção tem paralelo de contexto em Esdras 6:8–10, onde o governo deve fornecer recursos para o culto; em Neemias 5:4, a tributação imperial aparece como peso econômico; Neemias 10:32–39 e 13:10–13 mostram a preocupação com a manutenção dos serviços e dos trabalhadores do templo. Esses textos são paralelos temáticos, não prova de que todas as disposições foram aplicadas sem falha.
 - O comentário UBS/Noss–Thomas relaciona a isenção a práticas persas de exceção fiscal para pessoal de templos e observa o contraste literário com as acusações de Esdras 4. Isso torna a medida historicamente plausível, mas não prova por si só a autenticidade integral do rescrito nem a implementação uniforme em toda a província.
 
-### 23.7 Leitura integrada da unidade
+### 25.7 Leitura integrada da unidade
 
 A progressão dos vv. 20–24 é administrativa e coerente:
 
@@ -1797,7 +1797,7 @@ A progressão dos vv. 20–24 é administrativa e coerente:
 
 A unidade combina patrocínio imperial, financiamento cultual e proteção fiscal de pessoal religioso. Ela não deve ser lida como prova de conversão do rei, como declaração de autonomia política de Judá ou como garantia de que o decreto foi executado integralmente. O texto apresenta a disposição formal do rescrito; a prática histórica exige investigação documental própria.
 
-### 23.8 Relações canônicas e históricas relevantes
+### 25.8 Relações canônicas e históricas relevantes
 
 - **Esdras 6:8–10:** provisão de recursos e animais para o culto; paralelo administrativo e cultual.
 - **Esdras 7:17–20:** sequência imediata de compras, utensílios e necessidades complementares.
@@ -1807,7 +1807,7 @@ A unidade combina patrocínio imperial, financiamento cultual e proteção fisca
 - **Neemias 10:32–39; 13:10–13:** manutenção material do templo e de seus servidores.
 - **Ester 1:14:** paralelo literário para conselheiros de alta posição, mas não deve ser usado para reconstruir sozinho a estrutura fiscal persa.
 
-### 23.9 Fontes consultadas e limites da auditoria
+### 25.9 Fontes consultadas e limites da auditoria
 
 - **Texto aramaico:** Sefaria, Ezra 7:20–24; OET/OSHB e páginas lexicais do Open English Translation para formas selecionadas.
 - **Comentário de tradução:** Noss/Thomas, *A Handbook on Ezra* (UBS Helps for Translators), por meio dos TIPs para 7:22–24.
