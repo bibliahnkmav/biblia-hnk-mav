@@ -63,7 +63,7 @@ O selo não deve ser reduzido a uma sensação subjetiva ou a uma experiência e
 
 - Gn 12:1–3; 17:1–8 — promessa, bênção e alcance das famílias da terra.
 - Êx 19:4–6; Dt 7:6–8 — eleição e pertencimento do povo, por iniciativa divina.
-- Is  planned  11:1–10; 49:5–6;  55:3–5 — esperança de governo, aliança e alcance às nações.
+- Is 11:1–10; 49:5–6; 55:3–5 — esperança de governo, aliança e alcance às nações.
 - Sl 110:1; 8:4–6 — linguagem de entronização e sujeição, retomada em Ef 1:20–22.
 - Lc 22:20; At 20:28; Rm 3:24–25; Cl 1:13–14 — sangue, redenção e perdão.
 - Rm 8:15–25; 2Co 1:21–22; 5:5; Gl 4:4–7 — adoção, Espírito como garantia e esperança futura.
