@@ -551,3 +551,31 @@ CAL lema a lema; Cook e Rosenthal; colação BHS/BHQ; edições críticas da LXX
 - Texto siríaco digital de Esdras: https://apostoliccodex.com/scripture/peshitta/ezra
 
 **Status:** auditoria crítica parcial; gramáticas, aparatos e verbetes CAL ainda não consultados diretamente; segunda sanção de Ed 7:26 indeterminada. Não é TE oficial.
+
+
+
+## 29. Rotas de acesso ampliadas — gramáticas, BHQ e Peshitta
+
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 31.  
+**Consulta:** 21/12/2026.
+
+### Novas rotas identificadas
+
+- **Cook (2022):** Google Play Books apresenta amostra gratuita; Cambridge oferece busca interna e acesso por eCollections; WorldCat confirma a edição impressa de 2022. A amostra não foi lida em páginas específicas nesta rodada.
+- **Rosenthal (2006):** Google Books expõe sumário indexado, mas sem prévia integral; Open Library permite consultar bibliotecas próximas, sem confirmação de exemplar em São Paulo. A edição de 1963 não deve ser usada para presumir paginação da edição ampliada de 2006.
+- **BHQ fascículo 20:** confirmados título, editor David Marcus, ano 2006, ISBN 978-3-438-05280-3 e presença de aparato e comentário. Há opções digitais comerciais e prévia incorporada, mas não foi consultado o aparato de Esdras 7:25–26.
+- **Peshitta Online:** ETCBC confirma que o portal Brill inclui o aparato crítico completo e introduções dos volumes impressos da edição de Leiden. O conteúdo específico de Esdras ainda não foi acessado.
+- A busca pública não confirmou holdings locais em São Paulo; isso não prova inexistência de exemplares em bibliotecas ou redes autenticadas.
+
+### Fontes
+
+- Cook, Google Play: https://play.google.com/store/books/details/Edward_Cook_Biblical_Aramaic_and_Related_Dialects?id=kdCIEAAAQBAJ
+- Cook, WorldCat: https://search.worldcat.org/title/Biblical-Aramaic-and-related-dialects-an-introduction/oclc/1347729584
+- Rosenthal, Google Books: https://books.google.com/books?id=YBILAQAAMAAJ
+- Rosenthal, Open Library: https://openlibrary.org/books/OL40228137M/A_Grammar_of_Biblical_Aramaic
+- BHQ 20: https://www.accordancebible.com/product/biblia-hebraica-quinta-fascicle-20-ezra-nehemiah/
+- BHQ, Biblia.com: https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3ABHQ
+- Peshitta Online: https://scholarlyeditions.brill.com/peso/
+- ETCBC, documentação do aparato: https://etcbc.nl/computational-linguistics/digitizating-and-annotating-the-syriac-versions-of-the-old-testament/
+
+**Status:** rotas de acesso identificadas; conteúdo gramatical e aparatos específicos ainda não consultados. Segunda sanção de Ed 7:26 permanece indeterminada.
