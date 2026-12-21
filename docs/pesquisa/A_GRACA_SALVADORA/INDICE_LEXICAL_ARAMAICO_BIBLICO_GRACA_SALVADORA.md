@@ -614,3 +614,17 @@ CAL lema a lema; Cook e Rosenthal; colação BHS/BHQ; edições críticas da LXX
 - Serviço de consulta ao catálogo: https://www.gov.br/pt-br/servicos/consultar-o-catalogo-online-da-biblioteca-do-arquivo-nacional
 
 **Status:** rotas institucionais identificadas; exemplares locais não confirmados; nenhuma consulta, reserva ou empréstimo foi solicitado. A auditoria textual de Esdras 7:25–26 permanece parcial e a segunda sanção de 7:26 continua indeterminada.
+
+
+
+## 31. Busca pública complementar e pedido bibliotecário
+
+**Consulta:** 21/12/2026.  
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 33.
+
+- Foram realizadas buscas públicas indexadas por ISBN e título para Cook, Rosenthal e BHQ 20, associadas aos domínios USP/DEDALUS e UNICAMP/ACERVUS. Os resultados não confirmaram exemplar local. Isso não equivale a pesquisa autenticada e exaustiva dentro dos catálogos.
+- Não foi confirmado holding brasileiro da edição crítica da Peshitta.
+- Foi preparado texto-base de solicitação bibliotecária com dados bibliográficos, perguntas sobre localização, número de chamada, acesso eletrônico, consulta presencial, empréstimo interbibliotecas e confirmação de aparato crítico.
+- O pedido não foi enviado; nenhuma reserva, empréstimo ou acesso temporário foi solicitado.
+
+**Status:** busca pública complementar realizada; holdings locais não confirmados; solicitações preparadas, não enviadas. A auditoria de Esdras 7:25–26 permanece parcial.
