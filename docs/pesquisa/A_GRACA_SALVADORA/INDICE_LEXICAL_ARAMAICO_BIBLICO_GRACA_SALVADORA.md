@@ -226,3 +226,20 @@ Em 21/12/2026 foi registrada no documento piloto a décima rodada de auditoria, 
 - Colação BHS/BHQ, aparato, LXX crítica, Peshitta, verbetes CAL individuais e revisão com Cook/Rosenthal/HALOT/DNWSI permanecem pendentes. Nenhuma conclusão teológica sistemática foi produzida.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 19.
+
+
+## 18. Atualização de auditoria — Esdras 7:16
+
+Em 21/12/2026 foi registrada no documento piloto a décima primeira rodada de auditoria, sobre os recursos encontrados na província da Babilônia e as ofertas voluntárias do povo e dos sacerdotes.
+
+- A linha aramaica integral de Esdras 7:16 foi conferida no navegador do CAL. Os links individuais de análise lexical testados retornaram erro de acesso; não se declara auditoria CAL lema por lema.
+- וְכֹל כְּסַף וּדְהַב דִּי תְהַשְׁכַּח בְּכֹל מְדִינַת בָּבֶל descreve toda a prata e o ouro que Ezra encontrar na província da Babilônia. “Encontrar” preserva a forma aramaica; “reunir/obter” é interpretação contextual possível. “Arrecadar” pode sugerir tributo compulsório e não deve ser adotado sem justificativa.
+- עִם introduz a segunda fonte de recursos: הִתְנַדָּבוּת עַמָּא וְכָהֲנַיָּא מִתְנַדְּבִין, “a contribuição voluntária do povo e dos sacerdotes que oferecem voluntariamente”.
+- O substantivo הִתְנַדָּבוּת e o particípio מִתְנַדְּבִין repetem o campo lexical נדב. O OET/OSHB etiqueta o particípio como Hithpaal; Veritas o chama Ithpaal. A diferença de nomenclatura deve permanecer anotada até consulta a gramática aramaica especializada; o sentido contextual de voluntariedade é sustentado.
+- O TIPs, citando Noss/Thomas, distingue os recursos que Ezra poderia obter na província das ofertas voluntárias da comunidade judaica e interpreta “seu Deus” em לְבֵית אֱלָהֲהֹם como referente ao povo e aos sacerdotes, não a Artaxerxes.
+- Em 7:16, ao contrário de 7:15, o texto efetivamente emprega בֵּית, “casa”: “para a casa de seu Deus, que está em Jerusalém”. Não uniformizar essa expressão com “cuja habitação está em Jerusalém” de 7:15.
+- O versículo não declara que todos os recursos provinciais eram doações espontâneas nem prova que todos os habitantes foram sujeitos a tributo compulsório. A natureza jurídica exata da obtenção não está integralmente especificada.
+- O CAL foi consultado para a linha completa; OET/OSHB, Veritas, NET, TIPs e Cambridge foram usados como recursos auxiliares. Mova/Elamur não forneceu ficha específica de 7:16 nesta rodada.
+- Colação BHS/BHQ, aparato, Peshitta, consulta gramatical independente e verbetes CAL individuais permanecem pendentes. Nenhuma conclusão teológica sistemática foi produzida.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 20.
