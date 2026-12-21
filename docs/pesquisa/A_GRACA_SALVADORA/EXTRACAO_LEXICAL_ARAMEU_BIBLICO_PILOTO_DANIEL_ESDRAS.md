@@ -1701,3 +1701,119 @@ Teologicamente, a unidade apresenta a providência divina operando no contexto d
 7. Só depois da auditoria lexical e textual aprofundada, consolidar uma tradução de trabalho definitiva para 7:12–19. Esta ampliação não altera o texto canônico HNK-MAV.
 
 **Estado:** ampliação contextual e intertextual preliminar concluída; revisão gramatical integral, crítica textual e investigação histórica especializada permanecem em aberto. Não constitui TE oficial e não aprova tese teológica da pesquisa A Graça Salvadora.
+
+
+## 23. Auditoria contextual — Esdras 7:20–24
+
+**Unidade examinada:** provisão complementar do tesouro real, ordem aos tesoureiros de Além do Rio, limites de suprimentos, justificativa do decreto e isenção fiscal de servidores do templo.  
+**Status:** pesquisa preliminar contextual; não constitui TE oficial nem altera texto canônico.
+
+### 23.1 Texto aramaico de trabalho e delimitação
+
+Texto consonantal/vocalizado conforme a tradição massorética reproduzida nas fontes consultadas:
+
+**7:20** וּשְׁאָר חַשְׁחוּת בֵּית אֱלָהָךְ דִּי יִפֶּל־לָךְ לְמִנְתַּן תִּנְתֵּן מִן־בֵּית גִּנְזֵי מַלְכָּא׃
+
+**7:21** וּמִנִּי אֲנָה אַרְתַּחְשַׁסְתְּא מַלְכָּא שִׂים טְעֵם לְכֹל גִּזַּבְרַיָּא דִּי בַּעֲבַר נַהֲרָה דִּי כָל־דִּי יִשְׁאֲלֶנְכוֹן עֶזְרָא כָהֲנָא סָפַר דָּתָא דִּי־אֱלָהּ שְׁמַיָּא אָסְפַּרְנָא יִתְעֲבִד׃
+
+**7:22** עַד־כְּסַף כַּכְּרִין מְאָה וְעַד־חִנְטִין כּוֹרִין מְאָה וְעַד־חֲמַר בַּתִּין מְאָה וְעַד־בַּתִּין מְשַׁח מְאָה וּמְלַח דִּי־לָא כְתָב׃
+
+**7:23** כָּל־דִּי מִן־טַעַם אֱלָהּ שְׁמַיָּא יִתְעֲבֵד אַדְרַזְדָּא לְבֵית אֱלָהּ שְׁמַיָּא דִּי־לְמָה לֶהֱוֵא קְצַף עַל־מַלְכוּת מַלְכָּא וּבְנוֹהִי׃
+
+**7:24** וּלְכֹם מְהוֹדְעִין דִּי כָל־כָּהֲנַיָּא וְלֵוָיֵא זַמָּרַיָּא תָרָעַיָּא נְתִינַיָּא וּפָלְחֵי בֵּית אֱלָהָא דְנָה מִנְדָּה בְלוֹ וַהֲלָךְ לָא שַׁלִּיט לְמִרְמֵא עֲלֵיהֹם׃
+
+A segmentação e algumas grafias variam entre recursos digitais; o texto acima é transcrição de trabalho, não colação independente de manuscritos. A unidade continua dentro do rescrito aramaico de 7:12–26. O v. 20 retoma a provisão mencionada no v. 18; os vv. 21–24 especificam a ordem aos tesoureiros e a proteção fiscal dos servidores do templo.
+
+### 23.2 Esdras 7:20 — necessidades adicionais e tesouro real
+
+- וּשְׁאָר (“e o restante/o que mais”) introduz provisões que não se esgotam nas compras enumeradas em 7:17–19.
+- חַשְׁחוּת é substantivo aramaico ligado à necessidade/necessidades. O contexto aponta para necessidades adicionais da casa de Deus que possam recair sobre Ezra para suprir; não é uma autorização financeira sem objeto ou finalidade.
+- דִּי יִפֶּל־לָךְ é construção idiomática: aquilo que “cair/recair sobre ti”, isto é, aquilo cuja provisão couber a Ezra. O verbo נְפַל não deve ser traduzido mecanicamente como queda física.
+- לְמִנְתַּן תִּנְתֵּן reforça a ideia de prover/dar o que for necessário; a repetição da raiz נתן tem função enfática/formal.
+- מִן־בֵּית גִּנְזֵי מַלְכָּא identifica a fonte: “da casa do tesouro do rei”. Cambridge interpreta o mecanismo como acesso a fundos locais da satrapia, alimentados pela receita imperial; essa explicação administrativa é comentário histórico, não informação detalhada pelo versículo.
+- Tradução de trabalho: “E o que mais for necessário para a casa de teu Deus, aquilo cuja provisão couber a ti, fornecerás da casa do tesouro do rei.”
+- Limite: a cláusula é vinculada às necessidades da casa de Deus. Não autoriza inferir financiamento ilimitado de qualquer projeto pessoal de Ezra.
+
+### 23.3 Esdras 7:21 — destinatários administrativos e execução diligente
+
+- וּמִנִּי אֲנָה (“e de mim, eu...”) enfatiza a autoridade emissora: Artaxerxes apresenta a ordem como decreto real.
+- שִׂים טְעֵם é fórmula administrativa para estabelecer/emitir uma ordem ou decreto. A construção não deve ser confundida com a lei de Deus mencionada na qualificação de Ezra.
+- גִּזַּבְרַיָּא designa os tesoureiros/administradores de tesouraria. O plural indica destinatários coletivos da ordem.
+- בַּעֲבַר נַהֲרָה (“na região além do rio”) é designação geopolítica administrativa, normalmente referida à província aquemênida a oeste do Eufrates, do ponto de vista da administração imperial oriental. Não significa simplesmente “do outro lado” sem referência geográfica.
+- A cláusula relativa identifica o que Ezra, sacerdote e escriba da lei do Deus do céu, pedir aos tesoureiros. A ordem não descreve um cheque em branco: o limite quantitativo é explicitado no v. 22.
+- אָסְפַּרְנָא é termo de origem persa associado a execução cuidadosa, exata, completa ou diligente. “Rapidamente” aparece em algumas traduções, mas não deve ser fixado como único sentido. O paralelo funcional com a exigência de cumprimento integral favorece “com toda diligência/exatidão”.
+- יִתְעֲבִד é forma passiva/jussiva: “seja feito/executado”. A ordem se dirige aos funcionários, não é apenas conselho.
+- Tradução de trabalho: “E por mim, por mim, Artaxerxes, o rei, é estabelecido um decreto a todos os tesoureiros que estão em Além do Rio: tudo quanto Ezra, o sacerdote, escriba da lei do Deus do céu, vos solicitar, seja executado com toda diligência.”
+
+### 23.4 Esdras 7:22 — limites materiais e sal sem quantidade prescrita
+
+O versículo estabelece tetos para quatro categorias e uma exceção expressa para o sal:
+
+| Item | Limite indicado | Observação |
+|---|---:|---|
+| Prata | 100 talentos | Quantidade por peso; equivalência moderna depende do padrão histórico adotado. |
+| Trigo | 100 coros | Medida de capacidade/volume; conversões variam entre fontes. |
+| Vinho | 100 batos | Medida de capacidade; não fixar equivalência moderna exata. |
+| Azeite | 100 batos | O texto diz óleo; azeite de oliva é interpretação contextual provável, não especificação lexical explícita. |
+| Sal | Sem quantidade escrita | A cláusula final indica que não foi estabelecido limite numérico escrito. |
+
+- כְּכְּרִין/כּוֹרִין (talento/coro, conforme item) e בַּתִּין (batos) são unidades antigas. As estimativas modernas variam de acordo com peso do siclo, padrão do talento e capacidade atribuída às medidas.
+- O comentário UBS/Noss–Thomas apresenta, como aproximações e não equivalentes exatos, cerca de 3.400 kg para 100 talentos de prata, cerca de 10.000 kg para 100 coros de trigo e cerca de 2.000 litros para 100 batos de vinho ou óleo; registra cálculos alternativos em outras edições. Não transformar esses números em certeza metrológica.
+- דִּי־לָא כְתָב significa literalmente “que não foi escrito/prescrito”. A expressão é entendida como ausência de quantidade fixada por escrito para o sal. “Sem limite” é tradução funcional, mas deve ser explicada: ausência de teto numérico declarado no decreto, não promessa de suprimento infinito.
+- O sal tem relação com as ofertas e o serviço cultual. Levítico 2:13 determina sal nas ofertas; Esdras 6:9 já inclui sal entre os suprimentos destinados ao serviço do templo. Esses paralelos explicam a pertinência do item, mas não autorizam atribuir ao v. 22 uma teologia de abundância irrestrita.
+- A ordem é dirigida aos tesoureiros e se refere a quantidades máximas para o atendimento das requisições de Ezra. Não significa que todos os itens seriam automaticamente entregues em sua totalidade, nem que o texto relata a execução integral dos tetos.
+
+### 23.5 Esdras 7:23 — ordem divina, diligência e receio de juízo
+
+- כָּל־דִּי מִן־טַעַם אֱלָהּ שְׁמַיָּא apresenta tudo o que procede da ordem/decreto do Deus do céu. A formulação faz a ordem divina funcionar como fundamento da diligência exigida dos funcionários.
+- יִתְעֲבֵד אַדְרַזְדָּא reúne a forma passiva “seja feito/executado” e o advérbio de origem persa אָדְרַזְדָּא, relacionado a execução precisa/completa. A nuance não deve ser reduzida automaticamente a velocidade.
+- לְבֵית אֱלָהּ שְׁמַיָּא delimita a finalidade: a casa do Deus do céu.
+- קְצַף significa ira/indignação e, nesta construção, a ameaça é entendida como ira divina contra o reino do rei e seus filhos. O comentário NET observa que o termo aramaico costuma designar ira divina no corpus bíblico, embora existam exceções; isso é um dado de uso, não uma regra absoluta.
+- A pergunta retórica “por que haveria ira contra o reino do rei e seus filhos?” funciona como justificativa para a execução da ordem. “Filhos” pode incluir a continuidade dinástica/herdeiros no contexto da realeza; não é necessário restringir a descendentes imediatos.
+- É importante distinguir: o rescrito atribui ao rei a motivação de evitar a ira do Deus do céu; o texto não revela integralmente a convicção religiosa pessoal de Artaxerxes. O v. 27–28, já na voz de Ezra, interpreta a benevolência do rei como ação providencial de Deus.
+- O versículo não promete imunidade política, prosperidade ou proteção automática a governantes que apoiem instituições religiosas. Trata-se da justificativa interna desta ordem imperial específica.
+- Tradução de trabalho: “Tudo o que é ordenado pelo Deus do céu seja executado com exatidão para a casa do Deus do céu; pois por que haveria ira contra o reino do rei e seus filhos?”
+
+### 23.6 Esdras 7:24 — isenção fiscal e categorias de servidores
+
+- מְהוֹדְעִין é forma causativa de “fazer saber/informar”: introduz uma comunicação formal adicional aos destinatários do decreto.
+- לָא שַׁלִּיט expressa ausência de autoridade/permissão para impor a cobrança. A disposição é jurídica e administrativa: os tesoureiros não estão autorizados a lançar esses encargos sobre os grupos enumerados.
+- לְמִרְמֵא (“lançar/colocar sobre”) é imagem verbal para impor um encargo. A tradução “cobrar” explicita a função fiscal no contexto, mas a imagem literal é “lançar sobre eles”.
+- A enumeração inclui sacerdotes, levitas, cantores, porteiros/guardiões, netineus e servidores da casa de Deus. O escopo é vinculado aos servidores desta casa de Deus, isto é, ao centro cultual de Jerusalém mencionado no rescrito; não é isenção universal para todo trabalhador religioso de qualquer localidade.
+- מִנְדָּה, בְלוֹ e הֲלָךְ são três termos fiscais coordenados. A literatura os traduz como tributo, imposto/taxa e pedágio/taxa de passagem, mas as fronteiras exatas entre as categorias antigas não são totalmente seguras. Há propostas de correspondência com formas fiscais/documentais acádicas; não converter essas etimologias em certeza sobre a forma concreta de arrecadação em cada local.
+- É prudente preservar três categorias na tradução e explicar em nota, evitando fundi-las como sinônimos perfeitos ou afirmar sem ressalva que uma delas era especificamente imposto territorial, taxa sobre produção ou serviço fundiário.
+- A isenção tem paralelo de contexto em Esdras 6:8–10, onde o governo deve fornecer recursos para o culto; em Neemias 5:4, a tributação imperial aparece como peso econômico; Neemias 10:32–39 e 13:10–13 mostram a preocupação com a manutenção dos serviços e dos trabalhadores do templo. Esses textos são paralelos temáticos, não prova de que todas as disposições foram aplicadas sem falha.
+- O comentário UBS/Noss–Thomas relaciona a isenção a práticas persas de exceção fiscal para pessoal de templos e observa o contraste literário com as acusações de Esdras 4. Isso torna a medida historicamente plausível, mas não prova por si só a autenticidade integral do rescrito nem a implementação uniforme em toda a província.
+
+### 23.7 Leitura integrada da unidade
+
+A progressão dos vv. 20–24 é administrativa e coerente:
+
+1. O v. 20 abre acesso a recursos adicionais do tesouro real para necessidades da casa de Deus.
+2. O v. 21 converte a autorização em ordem dirigida aos tesoureiros de Além do Rio.
+3. O v. 22 define tetos quantitativos para prata, trigo, vinho e óleo, deixando o sal sem quantidade escrita.
+4. O v. 23 apresenta a ordem do Deus do céu como fundamento para a execução cuidadosa e registra a preocupação com a ira divina contra a dinastia.
+5. O v. 24 limita a competência fiscal dos funcionários quanto aos servidores vinculados à casa de Deus em Jerusalém.
+
+A unidade combina patrocínio imperial, financiamento cultual e proteção fiscal de pessoal religioso. Ela não deve ser lida como prova de conversão do rei, como declaração de autonomia política de Judá ou como garantia de que o decreto foi executado integralmente. O texto apresenta a disposição formal do rescrito; a prática histórica exige investigação documental própria.
+
+### 23.8 Relações canônicas e históricas relevantes
+
+- **Esdras 6:8–10:** provisão de recursos e animais para o culto; paralelo administrativo e cultual.
+- **Esdras 7:17–20:** sequência imediata de compras, utensílios e necessidades complementares.
+- **Esdras 8:24–30:** custódia, pesagem e entrega dos recursos e utensílios; ajuda a acompanhar a execução posterior, sem provar automaticamente a execução de cada cláusula de 7:20–24.
+- **Levítico 2:13:** sal nas ofertas; esclarece o contexto cultual do suprimento.
+- **Neemias 5:4:** pressão de tributos e encargos sobre a comunidade.
+- **Neemias 10:32–39; 13:10–13:** manutenção material do templo e de seus servidores.
+- **Ester 1:14:** paralelo literário para conselheiros de alta posição, mas não deve ser usado para reconstruir sozinho a estrutura fiscal persa.
+
+### 23.9 Fontes consultadas e limites da auditoria
+
+- **Texto aramaico:** Sefaria, Ezra 7:20–24; OET/OSHB e páginas lexicais do Open English Translation para formas selecionadas.
+- **Comentário de tradução:** Noss/Thomas, *A Handbook on Ezra* (UBS Helps for Translators), por meio dos TIPs para 7:22–24.
+- **Contexto administrativo:** Cambridge Bible for Schools and Colleges, comentário a Esdras 7:20–24; Lester L. Grabbe, discussão do “Artaxerxes Firman” em *Persia and Torah*.
+- **Comparação textual:** Polyglot de Esdras, com texto aramaico e LXX; a visualização consultada não substitui uma edição crítica completa.
+- **Fontes digitais consultadas:** Sefaria, TIPs/Translation Commentary, OET/OSHB, Cambridge, NET Bible, Polyglot e comentário de Grabbe.
+- **Pendências:** consulta direta aos verbetes individuais do CAL para todos os lemas; revisão gramatical independente em Cook e Rosenthal; colação BHS/BHQ com aparato; avaliação crítica da LXX; consulta direta à Peshitta siríaca; investigação documental específica de práticas fiscais aquemênidas e de paralelos epigráficos.
+- **Limite metodológico:** não se declara confirmação independente de cada forma morfológica. A transcrição e as análises são de trabalho, com divergências e incertezas preservadas. Esta seção não decide questões teológicas sistemáticas e não inicia TE oficial.
+
