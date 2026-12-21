@@ -1451,3 +1451,61 @@ A instrução está dentro do rescrito real, não é uma ordem narratorial indep
 - Demais formas e morfologia: identificadas a partir da linha do CAL e recursos auxiliares; conferência morfológica independente completa: pendente.
 - BHS/BHQ e aparato, LXX crítica e Peshitta: não colacionados nesta rodada. A Polyglot foi consultada como testemunho comparativo digital, não como substituto de edição crítica.
 - Estado desta ficha: texto da linha conferido; principais relações lexicais e rituais examinadas; auditoria gramatical integral e textual crítica pendentes. Nenhuma conclusão teológica sistemática foi produzida.
+
+
+### 22. Auditoria de Esdras 7:18 — destinação do restante da prata e do ouro
+
+**Texto aramaico conferido no navegador do CAL:**
+
+וּמָה דִי עֲלָךְ וְעַל־אֶחָךְ יֵיטַב בִּשְׁאָר כַּסְפָּא וְדַהֲבָה לְמֶעְבַּד כִּרְעוּת אֱלָהֲכֹם תַּעַבְדוּן׃
+
+**Nota de leitura:** o CAL apresenta as formas escritas עליך e אחיך e registra como Qere עֲלָךְ e אֶחָךְ. A linha exibe, portanto, variantes de escrita/leitura que devem permanecer anotadas; não se deve apagar a informação massorética ao transcrever o versículo.
+
+**Tradução de trabalho:** “E aquilo que parecer bom a ti e a teus irmãos fazer com o restante da prata e do ouro, fareis conforme a vontade de vosso Deus.”
+
+A tradução mantém a mudança entre o destinatário singular (Ezra) e o grupo plural que executará a decisão. “Parecer bom” expressa o verbo יֵיטַב; “restante” preserva בִּשְׁאָר; e “conforme a vontade de vosso Deus” traduz כִּרְעוּת אֱלָהֲכֹם sem substituir “vontade” por “lei”, embora a lei de Deus seja uma referência contextual próxima no próprio rescrito (7:14).
+
+#### Texto, léxico e sintaxe
+
+- **וּמָה דִי**: “e o que/qualquer coisa que”. A construção introduz o conteúdo da decisão autorizada. A tradução idiomática “o que quer que” ou “aquilo que” é adequada; não há necessidade de transformar a expressão em autorização ilimitada, pois a oração final estabelece o critério que governa a ação.
+- **עֲלָךְ וְעַל־אֶחָךְ**: literalmente “a ti e a teus irmãos/companheiros”. O primeiro destinatário é Ezra, no singular; “irmãos” é plural. O comentário Noss/Thomas entende que os irmãos são os companheiros sacerdotais de Ezra e recomenda “companheiros/colegas” quando “irmãos” puder ser mal compreendido. Essa identificação é uma interpretação contextual plausível, não uma informação genealógica expressa pelo versículo. O texto não nomeia esses companheiros.
+- **יֵיטַב**: forma verbal Peal imperfeita, terceira pessoa masculina singular, do lema טבב/יטב (A3191), “ser bom, agradável, parecer bom”. O sujeito lógico é a coisa/ação que Ezra e seus companheiros considerarem boa. O sentido não é “fazer o bem” em abstrato, mas considerar apropriado o que fazer com os recursos restantes.
+- **בִּשְׁאָר כַּסְפָּא וְדַהֲבָה**: “com/no restante da prata e do ouro”. שְׁאָר indica o que resta ou remanesce; כַּסְפָּא e דַהֲבָה identificam os recursos. O texto retoma o conjunto financeiro dos versículos 15–17. A inferência de que se trata do saldo após a compra dos animais e dos elementos sacrificiais é sustentada pelo encadeamento e pelo comentário UBS, mas o versículo não apresenta uma prestação de contas nem quantifica o saldo.
+- **לְמֶעְבַּד**: preposição לְ mais infinitivo construto Peal de עֲבַד, “fazer”. A expressão é “para fazer”, isto é, o que considerarem bom fazer com o restante. O verbo é amplo e não significa lexicalmente “gastar”, “comprar” ou “construir”; essas ações só podem ser especificadas pelo contexto.
+- **כִּרְעוּת אֱלָהֲכֹם**: “conforme a vontade/o desejo de vosso Deus”. רְעוּת é substantivo feminino singular em estado construto, com os sentidos “boa vontade”, “agrado”, “desejo” ou “vontade”. BDB registra a ocorrência de Esdras 7:18 como “vontade de Deus” e a ocorrência paralela de Esdras 5:17 como “vontade do rei”. A expressão não contém o substantivo דָּתָא (“lei”) usado em 7:12–14; portanto, “segundo a lei de vosso Deus” não é tradução lexical direta de 7:18. A lei pode ser um parâmetro contextual, como propõe Noss/Thomas, mas deve ser apresentada como interpretação, não como substituição do termo “vontade”.
+- **תַּעַבְדוּן**: Peal imperfeito, segunda pessoa masculina plural, do lema עֲבַד, “fazer”. A forma plural mostra que a execução da decisão é dirigida a Ezra e aos seus companheiros/comunidade responsável, não somente a Ezra isoladamente. A construção final pode ser traduzida “fareis” ou, em português mais natural, “assim procedereis”.
+
+#### Alcance da autorização e contexto do rescrito
+
+O versículo dá a Ezra e aos seus companheiros margem para decidir o que fazer com o saldo dos recursos, mas subordina essa decisão à vontade de Deus. A autorização não é apresentada como poder financeiro sem limite. O contexto imediato é o financiamento do culto e do templo: 7:17 determina a aquisição de animais, ofertas de cereal e libações; 7:18 trata do restante; 7:19 passa aos utensílios destinados ao serviço da casa de Deus; e 7:20 prevê recursos adicionais para outras necessidades da casa de Deus, quando necessário.
+
+Noss/Thomas entende que “o restante da prata e do ouro” é o saldo após a compra dos animais e dos demais elementos sacrificiais e que a liberdade de escolha se refere ao uso desse saldo para o templo. A SIL apresenta paráfrases que explicitam o uso dos recursos restantes e a condição de agir conforme o que Deus deseja. Essas são explicações contextuais de tradutores; o texto de 7:18 não enumera os possíveis gastos nem repete literalmente “para o templo” nesta oração. A sequência 7:19–20 reforça o enquadramento cultual, mas não autoriza acrescentar ao versículo uma lista de destinações que ele não contém.
+
+A expressão “conforme a vontade de vosso Deus” é o limite explícito da autorização. Noss/Thomas relaciona esse critério à “lei de teu Deus” mencionada em 7:14. A relação é contextual e interpretativa: a lei pode expressar a vontade divina no âmbito da missão de Ezra, mas os dois termos aramaicos não são idênticos e devem permanecer distintos na tradução e no índice lexical.
+
+#### Voz documental e limites interpretativos
+
+A frase continua o rescrito atribuído a Artaxerxes, preservado na narrativa. É o rei que concede a Ezra e aos seus companheiros a autoridade administrativa descrita. O versículo não afirma que o rei conhecia em detalhe a vontade de Deus, nem que sua autorização substituía a legislação israelita. Tampouco define todos os usos possíveis do saldo. A narrativa apresenta a autorização dentro de um contexto de apoio imperial à comunidade e ao culto em Jerusalém.
+
+#### Fontes efetivamente consultadas
+
+- CAL, navegador de *Biblical Aramaic — Ezra 7*, linha 7:18 e contexto 7:12–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715. A linha integral foi conferida. O CAL exibe as variantes escritas/leitura em עֲלָךְ e אֶחָךְ; os links individuais dos lemas foram tentados, mas as páginas lexicais não ficaram acessíveis.
+- TIPs, *Translation commentary on Ezra 7:18*, com excerto de Noss/Thomas, *A Handbook on Ezra* (UBS, 2005): https://tips.translation.bible/tip_verse/ezra-718/.
+- SIL, *Translator’s Notes on Ezra 7:18*: https://tips.translation.bible/story/sil-translators-notes-on-ezra-718/.
+- OET/OSHB, תַּעַבְדוּן, Peal imperfeito 2ª pessoa masculina plural: https://freely-given.org/OBD/ref/HebWrd/EZRc7v18w13.htm.
+- OET/OSHB, לְמֶעְבַּד, infinitivo construto Peal de עבד: https://freely-given.org/OBD/ref/HebWrd/EZRc7v18w10.htm.
+- OET/OSHB, כִּרְעוּת, substantivo feminino singular em estado construto: https://freely-given.org/OBD/ref/HebWrd/EZRc7v18w11.htm.
+- Bruhman Translator’s Bible, verbete רְעוּת: https://bruhman.bible/btb/lexicon/lemma/H7470.
+- BDB, רְעוּת (A7470), “boa vontade/vontade”, com referências a Esdras 5:17 e 7:18: https://www.blueletterbible.org/lexicon/h7470/net/wlc/.
+- BibleHub, léxico de Esdras 7:18: https://biblehub.com/lexicon/ezra/7-18.htm.
+- Estudo da Masora das seções aramaicas, registro de formas excedentes/Qere em Esdras 7:18: https://www.degruyterbrill.com/document/doi/10.31826/9781463249977-006/pdf.
+
+#### Pendências e estado
+
+- Linha integral do CAL: conferida. Verbetes individuais: tentados, mas inacessíveis.
+- Variantes escritas/Qere em עֲלָךְ e אֶחָךְ: registradas a partir da apresentação do CAL; cotejo direto com aparato de BHS/BHQ e manuscrito-base permanece pendente.
+- יֵיטַב, לְמֶעְבַּד e תַּעַבְדוּן: formas e lemas confrontados com OET/OSHB e recursos lexicais; revisão morfológica independente com Cook/Rosenthal permanece pendente.
+- רְעוּת: sentido “boa vontade/vontade” apoiado por BDB e Bruhman; amplitude semântica e relação contextual com 7:14 examinadas sem equiparar lexicalmente “vontade” e “lei”.
+- Noss/Thomas e SIL consultados para alcance pragmático e identificação dos “irmãos”; a identificação como colegas sacerdotais é interpretação contextual, não nomeação explícita do versículo.
+- BHS/BHQ e aparato, LXX crítica, Peshitta e revisão gramatical integral não foram colacionados nesta rodada.
+- Estado desta ficha: linha textual conferida; principais formas, variantes de leitura, relações sintáticas e limite da autorização examinados; auditoria gramatical integral e textual crítica pendentes. Nenhuma conclusão teológica sistemática foi produzida.
