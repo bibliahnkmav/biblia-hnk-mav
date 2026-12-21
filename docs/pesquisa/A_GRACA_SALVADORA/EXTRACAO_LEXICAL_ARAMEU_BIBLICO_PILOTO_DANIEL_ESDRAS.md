@@ -707,3 +707,106 @@ O versículo integra a transcrição do decreto de Ciro recuperado nos arquivos 
 - OET/STEPBible, wordlink de יִתְבְּנֵא: https://freely-given.org/OBD/ref/HebWrd/EZRc6v3w13.htm (consulta em 21/12/2026).
 - OET/STEPBible, wordlink de רוּמֵהּ: https://freely-given.org/OBD/ref/HebWrd/EZRc6v3w20.htm (consulta em 21/12/2026).
 - OET/STEPBible, wordlink de פְּתָיֵהּ: https://freely-given.org/OBD/ref/HebWrd/EZRc6v3w23.htm (consulta em 21/12/2026).
+
+
+## 15. Sexta rodada de auditoria — Esdras 6:12
+
+**Data:** 21/12/2026  
+**Escopo:** exame da cláusula de maldição contra quem tentar alterar ou danificar o templo, seguido da declaração formal de Dario e da ordem de execução do decreto. Foram confrontados o excerto WLC vocalizado e anotado em Mova/Elamur, o texto aramaico apresentado em Sefaria e recursos lexicais/interlineares auxiliares. A tentativa de abrir a linha correspondente do CAL não foi bem-sucedida nesta consulta; não se declara, portanto, confirmação individual de verbetes CAL.
+
+### 15.1 Texto aramaico e delimitação
+
+Mova/Elamur apresenta o excerto:
+
+וֵאלָהָא דִּי שַׁכִּן שְׁמֵהּ תַּמָּה יְמַגַּר כָּל־מֶלֶךְ וְעַם דִּי יִשְׁלַח יְדֵהּ לְהַשְׁנָיָה
+
+e, como fechamento:
+
+אֲנָה דָרְיָוֶשׁ שָׂמֶת טְעֵם אָסְפַּרְנָא יִתְעֲבִד
+
+O texto de Sefaria apresenta também a continuação intermediária לְחַבָּלָה בֵּית־אֱלָהָא דֵךְ דִּי בִירוּשְׁלֶם: “para danificar/destruir esta casa de Deus que está em Jerusalém”. Essa continuação é indispensável para compreender o alcance da ação ameaçada. O recorte do piloto inicial omitia essa parte; a auditoria registra a necessidade de ler a cláusula completa.
+
+### 15.2 Estrutura sintática e discursiva
+
+1. **Identificação de Deus:** וֵאלָהָא דִּי שַׁכִּן שְׁמֵהּ תַּמָּה — “e o Deus que fez habitar seu nome ali”. A oração relativa introduzida por דִּי qualifica אֱלָהָא.
+2. **Ação de שַׁכִּן:** Mova analisa a forma como Pael perfeito, 3ª masc. singular, “fez habitar/estabeleceu”. שְׁמֵהּ (“seu nome”) é o objeto; תַּמָּה (“ali”) indica o lugar.
+3. **Maldição/jussivo:** יְמַגַּר — “que derrube/abata”, Pael jussivo, 3ª masc. singular segundo Mova. O sujeito é אֱלָהָא; o objeto é כָּל־מֶלֶךְ וְעַם (“qualquer rei e povo/nação”).
+4. **O alvo da condição:** דִּי יִשְׁלַח יְדֵהּ לְהַשְׁנָיָה — “que estenda sua mão para alterar”. A segunda oração relativa qualifica o rei ou povo ameaçado pela maldição. יְדֵהּ (“sua mão”) funciona na expressão idiomática “estender a mão para”.
+5. **Ação lesiva explicitada:** לְחַבָּלָה בֵּית־אֱלָהָא דֵךְ דִּי בִירוּשְׁלֶם — o infinitivo com לְ expressa a ação de danificar/destruir esta casa de Deus em Jerusalém. A relação entre “alterar” e “danificar” deve ser lida no encadeamento da cláusula, sem apagar a diferença lexical entre os dois verbos.
+6. **Declaração do emissor:** אֲנָה דָרְיָוֶשׁ שָׂמֶת טְעֵם — “Eu, Dario, estabeleci/expedi um decreto”. O perfeito de primeira pessoa é performativo/formal no contexto de chancela real.
+7. **Ordem final:** אָסְפַּרְנָא יִתְעֲבִד — “que seja executado com diligência/prontamente”. אָסְפַּרְנָא modifica a execução; יִתְעֲבִד é forma passiva/jussiva segundo Mova.
+
+### 15.3 Formas lexicais e morfológicas
+
+| Forma | Lema/elementos de trabalho | Sentido/contexto | Estado |
+|---|---|---|---|
+| וֵאלָהָא | וְ + אֱלָהָא | “E o Deus”; substantivo determinado coordenado com a sequência anterior do decreto. | Forma conferida em Mova e Sefaria |
+| דִּי | partícula relativa | Introduz a oração que qualifica “Deus”. | Função sintática reportada por Mova |
+| שַׁכִּן | שכן | “Fez habitar/estabeleceu”; Pael perfeito 3ª masc. singular segundo Mova. | Forma e análise reportadas; revisão gramatical independente pendente |
+| שְׁמֵהּ | שם + sufixo 3ª masc. singular | “Seu nome”; objeto de שַׁכִּן. | Forma e função corroboradas por Mova e recursos interlineares |
+| תַּמָּה | תַּמָּה | “Ali”; advérbio locativo. | Forma e sentido contextual localizados |
+| יְמַגַּר | מגר | “Que derrube/abata”; Pael jussivo 3ª masc. singular segundo Mova. | Forma e força volitiva reportadas; morfologia independente pendente |
+| כָּל־מֶלֶךְ | כל + מלך | “Todo rei/qualquer rei”. | Forma e sentido localizados |
+| וְעַם | וְ + עם | “E povo/nação”; coordenado com “rei”. | Forma e sentido localizados |
+| דִּי | partícula relativa | Introduz a condição que identifica quem é alvo da maldição. | Função sintática reportada por Mova |
+| יִשְׁלַח | שלח | “Estender/enviar”; Peal imperfeito 3ª masc. singular segundo Mova. Aqui integra a expressão “estender a mão”. | Forma e análise reportadas; revisão independente pendente |
+| יְדֵהּ | יד + sufixo 3ª masc. singular | “Sua mão”; objeto de יִשְׁלַח. | Forma e segmentação localizadas |
+| לְהַשְׁנָיָה | לְ + שני | “Para alterar/mudar”; infinitivo Haphel segundo Mova. | Forma e análise reportadas; revisão independente pendente |
+| לְחַבָּלָה | לְ + חבל | “Para danificar/destruir”; infinitivo/forma verbal causativa conforme análise a revisar. | Forma e sentido contextual localizados; conjugação pendente |
+| בֵּית־אֱלָהָא | בית + אלה | “Casa de Deus”; cadeia construta. | Forma e relação genitiva localizadas |
+| דֵךְ | demonstrativo aramaico | “Esta”; determina “casa de Deus”. | Forma e função localizadas |
+| דִּי | partícula relativa | “Que/que está”; introduz complemento locativo relativo. | Função sintática reportada |
+| בִירוּשְׁלֶם | בְּ + ירושלם | “Em Jerusalém”. | Forma localizada |
+| אֲנָה | pronome independente | “Eu”; sujeito explícito da declaração de Dario. | Forma e função localizadas |
+| דָרְיָוֶשׁ | nome próprio | “Dario”. | Forma localizada |
+| שָׂמֶת | שום | “Estabeleci/expedi”; Peal perfeito 1ª pessoa singular segundo Mova. | Forma e análise reportadas; comparação com שָׂם em 6:3 |
+| טְעֵם | טעם | “Decreto/ordem”; objeto de שָׂמֶת. | Sentido contextual localizado; verbete individual CAL pendente |
+| אָסְפַּרְנָא | empréstimo persa proposto | “Com diligência/prontamente”; advérbio de modo. | Glossa e origem reportadas por Mova; etimologia independente pendente |
+| יִתְעֲבִד | עבד | “Seja feito/executado”; Hithpeel jussivo 3ª masc. singular, passivo segundo Mova. | Forma e análise reportadas; revisão gramatical independente pendente |
+
+### 15.4 Observações lexicais e teológicas controladas
+
+1. **“Fazer habitar o nome” não é simplesmente dizer que Deus habita fisicamente no edifício.** A expressão do versículo é “o Deus que fez habitar seu nome ali”. Mova observa eco da fórmula deuteronômica sobre o nome de Deus fazendo morada num lugar. Isso é uma relação intertextual relevante, mas não autoriza substituir “nome” por “presença” na tradução sem nota explicativa.
+2. **A maldição pertence ao teor do decreto real.** Dario invoca o Deus de Jerusalém contra qualquer rei ou povo que tente alterar o decreto e danificar o templo. O texto registra a fórmula político-religiosa do documento; não deve ser convertido em promessa geral de que toda intervenção contra qualquer edifício religioso receberá a mesma sanção.
+3. **“Alterar” e “danificar/destruir” são ações relacionadas no contexto, mas lexicalmente distintas.** לְהַשְׁנָיָה deriva de שני; לְחַבָּלָה é associado à raiz חבל. A tradução deve preservar a sequência e o complemento, evitando fundir os dois termos sem justificativa.
+4. **שָׂמֶת טְעֵם retoma a fórmula administrativa de Esdras 6:3.** Em 6:3, שָׂם טְעֵם apresenta Ciro como emissor em terceira pessoa; em 6:12, שָׂמֶת טְעֵם é a declaração em primeira pessoa de Dario. Mova observa que o perfeito funciona como declaração formal do decreto.
+5. **אָסְפַּרְנָא não deve ser traduzido automaticamente como “rapidamente”.** Mova verte “diligently”; outras versões usam “com toda a prontidão”, “com diligência” ou “com rapidez”. A nuance pode incluir execução cuidadosa e sem demora. A etimologia persa proposta exige fonte especializada antes de ser afirmada como conclusão.
+6. **O escopo da relativa:** a segunda oração com דִּי qualifica “qualquer rei e povo”; a ameaça não se dirige apenas ao agente individual, mas também a uma coletividade política.
+
+### 15.5 Limites e pendências
+
+- Mova/Elamur apresenta o texto WLC vocalizado, transliteração, glossas e análise sintática. O próprio recurso identifica os excertos como WLC/Sefaria, não como edição crítica independente.
+- Sefaria foi consultada para a linha completa e confirma a continuação לְחַבָּלָה בֵּית־אֱלָהָא דֵךְ דִּי בִירוּשְׁלֶם, ausente do recorte resumido inicial do piloto.
+- A linha CAL correspondente foi tentada, mas não ficou acessível. Nenhum verbete individual CAL é considerado confirmado nesta rodada.
+- A forma לְחַבָּלָה e a conjugação de חבל precisam de revisão gramatical e lexical; não promover a classificação morfológica sem Cook/Rosenthal ou fonte equivalente.
+- A etimologia persa de אָסְפַּרְנָא permanece proposta pelo recurso anotado; requer confirmação independente.
+- A colação BHS/BHQ, aparato e comparação direta com a Peshitta permanecem pendentes.
+- Nenhuma conclusão teológica sistemática foi produzida.
+
+### 15.6 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Texto de Esdras 6:12 em Mova/Elamur | CONFERIDO COMO TEXTO AUXILIAR WLC |
+| Linha completa em Sefaria | CONFERIDA |
+| Oração relativa sobre o nome de Deus | ESTRUTURA EXAMINADA |
+| שַׁכִּן / שְׁמֵהּ / תַּמָּה | FORMAS E FUNÇÕES REPORTADAS; GRAMÁTICA INDEPENDENTE PENDENTE |
+| יְמַגַּר | JUSSIVO/MALDIÇÃO IDENTIFICADO; REVISÃO MORFOLÓGICA PENDENTE |
+| יִשְׁלַח יְדֵהּ לְהַשְׁנָיָה | EXPRESSÃO “ESTENDER A MÃO PARA ALTERAR” EXAMINADA |
+| לְחַבָּלָה בֵּית־אֱלָהָא דֵךְ | CONTINUAÇÃO TEXTUAL RECUPERADA; MORFOLOGIA DE חבל PENDENTE |
+| שָׂמֶת טְעֵם | DECLARAÇÃO FORMAL EM PRIMEIRA PESSOA IDENTIFICADA |
+| אָסְפַּרְנָא | “COM DILIGÊNCIA/PRONTIDÃO” REPORTADO; ETIMOLOGIA PENDENTE |
+| יִתְעֲבִד | SENTIDO PASSIVO/JUSSIVO REPORTADO; REVISÃO INDEPENDENTE PENDENTE |
+| Verbetes CAL individuais | NÃO CONFIRMADOS NESTA CONSULTA |
+| BHS/BHQ e aparato | PENDENTES |
+| Cook/Rosenthal e léxicos especializados | PENDENTES |
+| Conclusão teológica | NÃO PRODUZIDA |
+
+### 15.7 Fontes da rodada
+
+- Elamur/Mova, “Biblical Aramaic texts, annotated”, §3.6 Ezra 6:12: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consulta em 21/12/2026).
+- Sefaria, Ezra 6:12, texto aramaico e tradução: https://www.sefaria.org/Ezra.6.12?no_applink=1 (consulta em 21/12/2026).
+- Rightly Bible, Ezra 6:12, dados interlineares STEPBible: https://rightlybible.com/ezra/6/12 (consulta em 21/12/2026).
+- BibleHub, Ezra 6:12, interlinear e léxico: https://biblehub.com/lexicon/ezra/6-12.htm (consulta em 21/12/2026).
+- Bruhman Translator's Bible, Ezra 6:12, texto aramaico interlinear: https://bruhman.bible/btb/interlinear/15%20-%20Ezra/6/Ezra.6.12 (consulta em 21/12/2026).
+- Elamur/Mova, “The verb in Biblical Aramaic”, seção 6.2, fórmulas de decretos e uso performativo do perfeito: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/verbs/ (consulta em 21/12/2026).
