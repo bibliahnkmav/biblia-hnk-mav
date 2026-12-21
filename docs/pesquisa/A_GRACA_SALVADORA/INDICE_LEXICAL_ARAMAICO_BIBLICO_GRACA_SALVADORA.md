@@ -135,3 +135,18 @@ Em 21/12/2026 foi registrada no documento piloto a quarta rodada de auditoria, a
 - Verbetes CAL individuais, colação BHS/BHQ e revisão gramatical com Cook/Rosenthal permanecem pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 13.
+
+
+## 12. Atualização de auditoria — Esdras 6:3
+
+Em 21/12/2026 foi registrada no documento piloto a quinta rodada de auditoria, dedicada ao decreto de Ciro sobre a reconstrução do templo.
+
+- O CAL permitiu conferir diretamente a linha aramaica completa de Esdras 6:3. Os links de verbetes lexicais individuais não ficaram acessíveis nesta consulta; portanto, não se declara auditoria CAL lema por lema.
+- Mova/Elamur identifica a fórmula “no ano um de Ciro, o rei”, o ato “Ciro, o rei, estabeleceu um decreto”, a retomada do tópico “casa de Deus em Jerusalém” por בַּיְתָא e a ordem passiva/diretiva יִתְבְּנֵא.
+- דָבְחִין דִּבְחִין foi analisado como verbo e objeto cognato: “oferecem sacrifícios”.
+- A cláusula וְאֻשּׁוֹהִי מְסוֹבְלִין refere-se às fundações. A tradução pode ser “erguidas/levantadas”, “restauradas” ou “mantidas/conservadas”; a escolha permanece pendente de análise lexical e textual.
+- A leitura aramaica massorética apresenta sessenta côvados tanto para altura quanto para largura. A nota do NET reporta que a Peshitta siríaca traz vinte côvados para a largura, provavelmente por harmonização com 1 Reis 6:2; a tradição siríaca não foi colacionada diretamente nesta rodada.
+- A forma “holocaustos são oferecidos” encontrada em algumas traduções não deve ser confundida com a leitura aramaica de Esdras 6:3; o comentário TIPs relaciona essa formulação ao paralelo de 1 Esdras 6:24.
+- BHS/BHQ, aparato, gramáticas Cook/Rosenthal e verbetes lexicais especializados permanecem pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 14.
