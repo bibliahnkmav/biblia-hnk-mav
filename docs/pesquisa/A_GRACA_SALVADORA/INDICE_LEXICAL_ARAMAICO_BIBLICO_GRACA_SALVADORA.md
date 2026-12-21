@@ -120,3 +120,18 @@ Em 21/12/2026 foi registrada no documento piloto uma terceira rodada de auditori
 - A consulta individual CAL dos lemas, a colação BHS/BHQ e a revisão gramatical com Cook/Rosenthal permanecem pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 12.
+
+
+## 11. Atualização de auditoria — Esdras 4:12–13
+
+Em 21/12/2026 foi registrada no documento piloto a quarta rodada de auditoria, abrangendo Esdras 4:12–13.
+
+- Esdras 4:12 apresenta a fórmula epistolar “seja dado a conhecer ao rei”, seguida da identificação dos judeus que chegaram a Jerusalém e da acusação de que a cidade é rebelde e má.
+- Os termos relativos à construção, às muralhas e às fundações foram identificados, mas a morfologia e o aspecto verbal de בָּנַיִן, שַׁכְלִילוּ e יַחִיטוּ ainda requerem revisão gramatical.
+- Esdras 4:13 formula a alegação de que, caso a cidade seja reconstruída e as muralhas concluídas, os tributos deixarão de ser pagos e a receita dos reis será prejudicada.
+- מִנְדָּה, בְלוֹ e וַהֲלָךְ designam encargos fiscais coordenados, mas não devem ser tratados como sinônimos perfeitos; a diferenciação administrativa histórica permanece pendente.
+- וְאַפְּתֹם recebeu glossa auxiliar “receita/tesouro”, ainda sem confirmação individual no CAL e sem análise sintática final.
+- A acusação deve ser atribuída aos remetentes da carta, não apresentada como descrição neutra do narrador.
+- Verbetes CAL individuais, colação BHS/BHQ e revisão gramatical com Cook/Rosenthal permanecem pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 13.
