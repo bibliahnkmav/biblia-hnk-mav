@@ -810,3 +810,99 @@ O texto de Sefaria apresenta também a continuação intermediária לְחַבָ
 - BibleHub, Ezra 6:12, interlinear e léxico: https://biblehub.com/lexicon/ezra/6-12.htm (consulta em 21/12/2026).
 - Bruhman Translator's Bible, Ezra 6:12, texto aramaico interlinear: https://bruhman.bible/btb/interlinear/15%20-%20Ezra/6/Ezra.6.12 (consulta em 21/12/2026).
 - Elamur/Mova, “The verb in Biblical Aramaic”, seção 6.2, fórmulas de decretos e uso performativo do perfeito: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/verbs/ (consulta em 21/12/2026).
+
+
+## 16. Sétima rodada de auditoria — Esdras 7:12
+
+**Data:** 21/12/2026  
+**Escopo:** abertura do rescrito de Artaxerxes, identificação do emissor e destinatário, títulos de Esdras e fórmula final גְּמִיר וּכְעֶנֶת. Foram consultados diretamente o texto do capítulo 7 no CAL, a análise de Mova/Elamur, o TIPs Translation Commentary, o NET Bible e o texto aramaico de Sefaria. A tentativa de abrir os verbetes lexicais individuais do CAL retornou erro de acesso; por isso, somente a linha do versículo é considerada diretamente conferida no CAL.
+
+### 16.1 Texto aramaico
+
+O CAL apresenta:
+
+אַרְתַּחְשַׁסְתְּא מֶלֶךְ מַלְכַיָּא לְעֶזְרָא כָהֲנָא סָפַר דָּתָא דִּי אֱלָהּ שְׁמַיָּא גְּמִיר וּכְעֶנֶת׃
+
+Mova/Elamur apresenta a mesma sequência, com transliteração e glosas morfológicas. A carta começa com o remetente e seu título, segue com o destinatário e seus títulos e termina com a expressão cuja interpretação é discutida.
+
+### 16.2 Estrutura epistolar
+
+1. **Remetente:** אַרְתַּחְשַׁסְתְּא — Artaxerxes.
+2. **Título régio:** מֶלֶךְ מַלְכַיָּא — “rei dos reis”. A construção é um título imperial e também pode funcionar como expressão superlativa (“o maior/supremo dos reis”). O contexto epistolar favorece preservar a forma titulária.
+3. **Destinatário:** לְעֶזְרָא — “a Ezra”.
+4. **Função religiosa:** כָהֲנָא — “o sacerdote”.
+5. **Título/função escribal:** סָפַר דָּתָא — “escriba da lei/decreto”. A expressão pode designar um escriba especializado na lei; não deve ser automaticamente ampliada para “doutor” ou “perito” sem explicitar que isso é interpretação funcional.
+6. **Objeto da especialização:** דִּי אֱלָהּ שְׁמַיָּא — “do Deus do céu”. A partícula דִּי liga “lei” ao “Deus do céu”; אֱלָהּ שְׁמַיָּא é uma cadeia construta.
+7. **Fórmula final:** גְּמִיר וּכְעֶנֶת — expressão de difícil delimitação sintática e pragmática; não fixar tradução definitiva nesta etapa.
+
+### 16.3 Formas lexicais e morfológicas
+
+| Forma | Lema/elementos de trabalho | Sentido/contexto | Estado |
+|---|---|---|---|
+| אַרְתַּחְשַׁסְתְּא | nome próprio | Artaxerxes; remetente do rescrito. | Forma textual conferida no CAL e em Mova |
+| מֶלֶךְ | מלך | “Rei”; primeiro elemento da construção titulária. | Forma e função localizadas |
+| מַלְכַיָּא | מלך | “Reis”, plural determinado; complemento de מֶלֶךְ. | Forma e função localizadas |
+| לְעֶזְרָא | לְ + nome próprio | “A Ezra”; introduz o destinatário. | Forma e função localizadas |
+| כָהֲנָא | כהן | “O sacerdote”; título/função de Ezra. | Forma textual localizada; estado nominal reportado por Mova |
+| סָפַר | ספר | “Escriba”; em estado construto, ligado a דָּתָא. | Forma e relação construta localizadas |
+| דָּתָא | empréstimo iraniano proposto, cf. persa antigo dāta- | “Lei/decreto”; objeto da função de escriba. O campo semântico pode envolver lei, norma ou decreto conforme contexto. | Sentido contextual localizado; etimologia e amplitude semântica requerem fonte especializada |
+| דִּי | partícula relativa/genitiva | “De”; liga a expressão “lei” ao “Deus do céu”. | Função sintática reportada por Mova |
+| אֱלָהּ | אלה | “Deus”; primeiro elemento da cadeia “Deus do céu”. | Forma e função localizadas |
+| שְׁמַיָּא | שמים | “Céu(s)”; forma determinada plural, em cadeia com אֱלָהּ. | Forma e função localizadas |
+| גְּמִיר | גמר (lema de trabalho) | “Completo/perfeito”; pode qualificar Ezra como escriba ou integrar saudação abreviada, conforme interpretação. | Forma textual conferida; função sintática e pragmática não resolvidas |
+| וּכְעֶנֶת | וְ + כְּעֶנֶת | “E agora/quanto ao presente”; pode iniciar o conteúdo do rescrito ou integrar fórmula convencional de encerramento da saudação. | Forma textual conferida; delimitação discursiva discutida |
+
+### 16.4 Questão central: גְּמִיר וּכְעֶנֶת
+
+Há alternativas interpretativas documentadas:
+
+- **Saudação abreviada:** muitas traduções entendem גְּמִיר como “perfeita/inteira” e pressupõem uma saudação de paz abreviada; וּכְעֶנֶת seria “e agora”. Essa opção resulta em fórmulas como “perfeita paz, e agora”.
+- **Qualificação de Esdras:** algumas traduções relacionam גְּמִיר ao destinatário, entendendo-o como escriba completo/perito. Essa leitura depende da ligação sintática do adjetivo com סָפַר דָּתָא e da forma masculina גְּמִיר.
+- **Transição epistolar:** וּכְעֶנֶת pode marcar a passagem da identificação e saudação para o conteúdo do decreto, que começa em 7:13. Também foi proposta a leitura como expressão equivalente a “e assim por diante”, indicando que uma saudação mais extensa foi abreviada.
+- **Tradição grega:** a nota do NET informa que a LXX interpreta a expressão como referência à conclusão da mensagem e da resposta. Isso é testemunho de interpretação antiga, não prova isolada da leitura do aramaico.
+
+O TIPs registra a tradução “Paz. E agora”, mas essa solução é uma opção de tradução, não demonstração definitiva da sintaxe. O NET documenta explicitamente as alternativas: “completo e agora”, “perfeito e agora”, saudação abreviada, qualificação de Esdras e transição para o corpo da carta.
+
+**Decisão desta auditoria:** manter a expressão sem resolução final. Para uma tradução de trabalho, “... escriba da lei do Deus do céu. Paz e agora...” pode ser considerada como opção tradicional de leitura, mas deve vir acompanhada de nota editorial sobre a incerteza de גְּמִיר וּכְעֶנֶת. Não incorporar “perito” ao texto principal sem decisão editorial e fundamentação adicional.
+
+### 16.5 Observações histórico-contextuais
+
+- “Rei dos reis” é título imperial usado por soberanos do antigo Oriente Próximo; não deve ser confundido com o uso teológico cristológico do mesmo título em outros contextos bíblicos.
+- O rescrito está em aramaico, língua administrativa internacional no período persa. Esdras 7:12–26 constitui uma unidade documental dentro da narrativa.
+- O uso de דָּתָא no contexto da “lei do Deus do céu” aproxima o vocabulário administrativo/legislativo persa do conteúdo religioso judaico. A palavra não deve ser reduzida automaticamente a “Torá” em sentido técnico sem examinar o contexto e o uso no restante da unidade.
+- O texto apresenta Ezra como sacerdote e escriba da lei do Deus do céu. A extensão de sua competência como intérprete, mestre ou administrador aparece mais claramente nos versículos seguintes e não deve ser toda introduzida em 7:12.
+
+### 16.6 Limites e pendências
+
+- A linha completa de Esdras 7:12 foi consultada no CAL; os verbetes individuais não abriram nesta consulta.
+- Mova/Elamur apresenta a análise de que כָהֲנָא e סָפַר דָּתָא descrevem Ezra; essa leitura é coerente com a estrutura do endereço, mas ainda deve ser revisada com gramática especializada.
+- A origem iraniana de דָּתָא é proposta por Mova e reconhecida na bibliografia de aramaico imperial; etimologia e desenvolvimento semântico precisam de confirmação em Cook/Rosenthal ou léxico histórico.
+- A função de גְּמִיר e a delimitação de וּכְעֶנֶת permanecem controversas; não se declara consenso.
+- Não houve colação própria de BHS/BHQ, aparato, LXX crítica ou Peshitta.
+- Nenhuma conclusão teológica foi produzida; esta etapa é textual, lexical, epistolar e histórico-linguística.
+
+### 16.7 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Linha aramaica de Esdras 7:12 no CAL | CONFERIDA |
+| Estrutura remetente/destinatário | EXAMINADA |
+| מֶלֶךְ מַלְכַיָּא | TÍTULO “REI DOS REIS” IDENTIFICADO |
+| כָהֲנָא סָפַר דָּתָא | TÍTULOS/FUNÇÕES DE EZRA IDENTIFICADOS |
+| דָּתָא | “LEI/NORMA/DECRETO” NO CONTEXTO; ETIMOLOGIA PENDENTE |
+| גְּמִיר | FORMA LOCALIZADA; FUNÇÃO SINTÁTICA E PRAGMÁTICA EM ABERTO |
+| וּכְעֶנֶת | “E AGORA” COMO GLOSSA; FUNÇÃO DISCURSIVA EM ABERTO |
+| Verbetes CAL individuais | NÃO RECUPERADOS |
+| BHS/BHQ, LXX crítica e Peshitta | PENDENTES |
+| Cook/Rosenthal e léxicos especializados | PENDENTES |
+| Conclusão teológica | NÃO PRODUZIDA |
+
+### 16.8 Fontes da rodada
+
+- CAL, *Biblical Aramaic — Ezra 7*, linha 7:12 e contexto 7:13–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715 (consulta em 21/12/2026).
+- Mova/Elamur, “Biblical Aramaic texts, annotated”, §3.7 Ezra 7:12: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consulta em 21/12/2026).
+- NET Bible, Ezra 7:12–14, nota textual sobre גְּמִיר וּכְעֶנֶת: https://www.biblegateway.com/passage/?search=Ezra+7%3A12-14&version=NET (consulta em 21/12/2026).
+- TIPs Translation Commentary, Ezra 7:12: https://tips.translation.bible/tip_verse/ezra-712/ (consulta em 21/12/2026).
+- Sefaria, Ezra 7:12, texto e tradução: https://www.sefaria.org/Ezra.7.12?lang2=en&with=all (consulta em 21/12/2026).
+- STEP Bible, Ezra 7:12–26, texto e notas NET: https://www.stepbible.org/?q=version%3DNET2full%7Creference%3DEzra.7.12-Ezra.7.26 (consulta em 21/12/2026).
+- Oxford, *Aramaic Text of Ezra (4.8–6.18; 7.12–26)*: https://arshama.classics.ox.ac.uk/downloads/Aramaic%20Texts%2000%20%28Ezra%29.pdf (consulta em 21/12/2026).
