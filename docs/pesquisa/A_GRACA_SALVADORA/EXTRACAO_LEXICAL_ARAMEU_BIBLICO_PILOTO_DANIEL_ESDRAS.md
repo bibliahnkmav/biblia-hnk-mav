@@ -1817,3 +1817,80 @@ A unidade combina patrocínio imperial, financiamento cultual e proteção fisca
 - **Pendências:** consulta direta aos verbetes individuais do CAL para todos os lemas; revisão gramatical independente em Cook e Rosenthal; colação BHS/BHQ com aparato; avaliação crítica da LXX; consulta direta à Peshitta siríaca; investigação documental específica de práticas fiscais aquemênidas e de paralelos epigráficos.
 - **Limite metodológico:** não se declara confirmação independente de cada forma morfológica. A transcrição e as análises são de trabalho, com divergências e incertezas preservadas. Esta seção não decide questões teológicas sistemáticas e não inicia TE oficial.
 
+
+
+## 26. Auditoria contextual — Esdras 7:25–26
+
+**Unidade examinada:** delegação de autoridade a Ezra para nomear magistrados e juízes, instruir os que não conhecem as leis de Deus e aplicar a ordem judicial prevista no decreto.  
+**Status:** pesquisa preliminar contextual; não constitui TE oficial nem altera texto canônico.
+
+### 26.1 Texto aramaico de trabalho e delimitação
+
+**7:25** וְאַנְתְּ עֶזְרָא כְּחָכְמַת אֱלָהָךְ דִּי־בִידָךְ מֶנִּי שָׁפְטִין וְדַיָּנִין דִּי־לֶהֱוֹן דָּאיְנִין לְכָל־עַמָּה דִּי בַּעֲבַר נַהֲרָה לְכָל־יָדְעֵי דָּתֵי אֱלָהָךְ וְדִי לָא יָדַע תְּהוֹדְעוּן׃
+
+**7:26** וְכָל־דִּי־לָא לֶהֱוֵא עָבֵד דָּתָא דִּי־אֱלָהָךְ וְדָתָא דִּי מַלְכָּא אָסְפַּרְנָא דִּינָה לֶהֱוֵא מִתְעֲבֵד מִנֵּהּ הֵן לְמוֹת הֵן לִשְׁרֹשִׁי הֵן־לַעֲנָשׁ נִכְסִין וְלֶאֱסוּרִין׃
+
+A grafia de algumas formas e a leitura da segunda penalidade apresentam variação entre recursos e tradições de leitura. A transcrição acima segue a forma massorética reproduzida nas fontes consultadas; não equivale a colação independente de BHS/BHQ e aparato.
+
+A unidade fecha o rescrito aramaico de 7:12–26. Há uma mudança explícita de destinatário: nos vv. 21–24 a ordem se dirige aos tesoureiros; no v. 25 volta-se a Ezra, com o pronome de segunda pessoa e seu nome. O v. 26 encerra o conteúdo do decreto, sem fórmula formal de despedida.
+
+### 26.2 Esdras 7:25 — sabedoria, nomeação e jurisdição
+
+- וְאַנְתְּ עֶזְרָא (“e tu, Ezra”) marca a retomada do destinatário individual. A mudança de destinatário merece parágrafo próprio na tradução, pois altera o foco administrativo da carta.
+- כְּחָכְמַת אֱלָהָךְ (“segundo a sabedoria de teu Deus”) atribui a sabedoria a Deus como sua fonte. A expressão seguinte דִּי־בִידָךְ é literalmente “que está em tua mão”. O idiomatismo pode indicar a capacidade/sabedoria concedida a Ezra e disponível para exercer a tarefa. A interpretação de que Ezra estaria fisicamente segurando um rolo da Torá é possível como leitura proposta, mas não é exigida pela expressão; Noss/Thomas considera mais provável a habilidade dada por Deus para aplicar a lei e escolher juízes.
+- מֶנִּי é forma imperativa de nomear/estabelecer/designar. O decreto confere a Ezra a responsabilidade de selecionar ou instalar autoridades; não descreve o procedimento de nomeação nem os critérios completos de seleção.
+- שָׁפְטִין e דַיָּנִין são dois termos coordenados para autoridades judiciais. Traduções os apresentam como magistrados e juízes, ou juízes e administradores. A hipótese de que representem duas classes funcionais do sistema persa — tribunais ordinários e tribunais reais — é comentada por Noss/Thomas, mas não deve ser tratada como certeza lexical ou histórica demonstrada pelo versículo.
+- דִּי־לֶהֱוֹן דָּאיְנִין descreve a função: que julguem/exerçam julgamento. A raiz דון está ligada a julgar/decidir; a tradução deve preservar a dimensão judicial, não diluí-la em mera supervisão administrativa.
+- לְכָל־עַמָּה דִּי בַּעֲבַר נַהֲרָה localiza a jurisdição na região administrativa de Além do Rio, geralmente identificada com a província a oeste do Eufrates. A expressão geográfica não significa que Ezra recebeu autoridade irrestrita sobre todos os povos e matérias da satrapia.
+- לְכָל־יָדְעֵי דָּתֵי אֱלָהָךְ delimita o grupo descrito como conhecedor das leis de Deus. O substantivo דָּתֵי está no plural: “leis/decretos de teu Deus”. Pode referir-se ao conjunto de instruções divinas reconhecidas pela comunidade; não se deve apagar o plural sem justificar a escolha tradutória.
+- וְדִי לָא יָדַע תְּהוֹדְעוּן: literalmente, “e aquele que não sabe, fareis saber/instruireis”. A forma verbal final está no plural; pode incluir Ezra e os juízes recém-nomeados, e não apenas Ezra isoladamente. O objeto “as leis de teu Deus” é recuperado do contexto.
+- A extensão exata do grupo a ser instruído é discutida. Noss/Thomas considera improvável que o rei estivesse concedendo a Ezra autoridade para ensinar indiscriminadamente todos os habitantes da província; propõe como possibilidades os judeus sem instrução suficiente, crianças, ou pessoas vinculadas às comunidades judaicas. Essas são hipóteses de escopo, não identificações explícitas do texto.
+- Tradução de trabalho: “E tu, Ezra, segundo a sabedoria de teu Deus que está em tua mão, designa magistrados e juízes para que julguem todo o povo que está em Além do Rio, todos os que conhecem as leis de teu Deus; e aos que não as conhecem, vós os instruireis.”
+
+### 26.3 Esdras 7:26 — duas referências normativas e sanções
+
+- וְכָל־דִּי־לָא לֶהֱוֵא עָבֵד introduz a categoria de quem não cumpre/não observa. עָבֵד é particípio de “fazer/praticar”; a ideia contextual é não cumprir as disposições normativas.
+- דָּתָא דִּי־אֱלָהָךְ וְדָתָא דִּי מַלְכָּא repete o termo persa דָּתָא (“lei, decreto, ordem”) para duas referências: a lei de teu Deus e a lei do rei. A repetição é deliberada e deve ser preservada na tradução.
+- O texto não declara que as duas leis sejam idênticas, nem explica como resolveria eventual conflito entre elas. Tampouco autoriza afirmar que Ezra recebeu competência ilimitada para administrar toda a legislação persa. O escopo da jurisdição e a identidade de quem profere cada sentença permanecem questões interpretativas.
+- אָסְפַּרְנָא funciona como advérbio de execução rigorosa/cuidadosa/diligente, retomando o vocabulário usado na ordem aos tesoureiros em 7:21 e o campo de execução diligente em 7:23. “Rapidamente” é uma possibilidade em algumas traduções, mas não deve ser o único sentido imposto.
+- דִּינָה לֶהֱוֵא מִתְעֲבֵד apresenta a sentença/julgamento como algo que deve ser executado contra o infrator. A construção é passiva/impessoal; o versículo não identifica expressamente o agente de cada punição.
+- A lista apresenta quatro tipos de sanção em ordem decrescente de gravidade: morte; uma segunda penalidade de leitura/tradução discutida; confisco de bens; prisão.
+- A forma לִשְׁרֹשִׁי é tradicionalmente traduzida como banimento/exílio em muitas versões. Noss/Thomas registra, porém, que a palavra pode ter relação com punição corporal e que a versão grega de 1 Esdras 8:24 a traduz nessa direção. A variante de leitura massorética e a história da palavra exigem nota crítica; não se deve apresentar “banimento” como certeza incontestável sem registrar a alternativa.
+- לַעֲנָשׁ נִכְסִין expressa punição/penalização dos bens, isto é, confisco ou tomada dos recursos/propriedades. Não é apenas uma multa monetária em sentido moderno necessariamente.
+- וְלֶאֱסוּרִין refere-se a prisão/cárcere. O comentário UBS observa que o vocábulo tem relação básica com laços/grilhões e, por extensão, prisão. A prisão não aparece como sanção típica da legislação da Torá em termos equivalentes, mas é conhecida no ambiente jurídico persa.
+- A enumeração não estabelece que toda infração recebesse automaticamente a pena máxima. Noss/Thomas entende que a punição deveria corresponder à gravidade da culpa. Essa proporcionalidade é uma explicação contextual do comentário, não uma escala processual detalhada no próprio versículo.
+- Tradução de trabalho com nota: “E todo aquele que não cumprir a lei de teu Deus e a lei do rei, que a sentença seja executada contra ele com rigor: seja para morte, seja para banimento [ou punição corporal, conforme a interpretação da forma], seja para confisco de bens, seja para prisão.”
+- O texto registra a linguagem coercitiva de um decreto imperial antigo. Sua presença na Escritura não transforma automaticamente cada sanção em mandamento universal para comunidades religiosas ou autoridades contemporâneas.
+
+### 26.4 Relação entre lei divina, lei real e autoridade delegada
+
+O bloco 7:25–26 deve ser lido em continuidade com 7:14, onde Ezra recebe uma comissão para examinar Judá e Jerusalém segundo a lei de seu Deus, e com 7:21–24, que organiza o suporte administrativo e fiscal ao templo.
+
+A carta apresenta uma articulação entre:
+1. a sabedoria atribuída ao Deus de Ezra;
+2. as leis de Deus conhecidas e ensinadas na comunidade;
+3. a autoridade real que delega a Ezra a nomeação de magistrados e juízes;
+4. a lei do rei, cuja observância também é exigida;
+5. sanções reconhecidas pelo poder imperial.
+
+A distinção entre as duas referências normativas é textual. A forma de sua aplicação prática, os limites da competência de Ezra e a relação entre tribunais locais e tribunais reais não são integralmente explicados no rescrito. O decreto não deve ser transformado em prova de que a administração persa entregou soberania política plena a Judá.
+
+### 26.5 Relações canônicas e contexto histórico
+
+- **Esdras 7:6, 10, 14:** sabedoria, dedicação de Ezra ao estudo/prática/ensino da lei e comissão de investigação.
+- **Esdras 7:21–24:** ordem aos tesoureiros, suprimentos e isenções que antecedem a comissão judicial.
+- **Esdras 7:27–28:** a narrativa volta à voz de Ezra e interpreta a benevolência real como ação do Senhor; essa leitura narrativa não deve ser confundida com a voz do decreto.
+- **Neemias 8:1–8:** leitura, explicação e entendimento da lei; paralelo relevante para a dimensão instrutiva, sem presumir identidade completa entre os episódios.
+- **Levítico 10:11; Deuteronômio 17:8–13; 31:9–13:** instrução, aplicação e julgamento na tradição legal de Israel; paralelos temáticos, não prova de que o decreto reproduza literalmente uma única instituição mosaica.
+- **Ester 1:13–14:** paralelo literário para conselheiros e autoridades do império, sem definir por si só os cargos de Esdras 7:25.
+- **Contexto aquemênida:** a administração persa era provincial e multiétnica, empregava aramaico em comunicação administrativa e permitia graus variados de continuidade de costumes e instituições locais sob controle imperial. Isso torna plausível a combinação de autoridade real e normas comunitárias, mas não prova a execução histórica integral deste decreto específico.
+
+### 26.6 Fontes consultadas e limites da auditoria
+
+- **Texto aramaico e comparação de traduções:** TIPs, Ezra 7:25–26; Sefaria, Ezra 7:25–26; NET Bible, Ezra 7:25–26; recursos interlineares auxiliares.
+- **Comentário de tradução:** Noss, Philip A.; Thomas, Kenneth J. *A Handbook on Ezra*. UBS Helps for Translators, 2005, comentários a 7:25–26, reproduzidos nos TIPs.
+- **Notas de tradução:** SIL Translator’s Notes sobre Ezra 7:25–26, com alternativas para o escopo da instrução, o sentido de “lei”, a formulação impessoal da sentença e as penas.
+- **Contexto persa:** Rüdiger Schmitt, “Achaemenid Dynasty II. The Empire”, *Encyclopaedia Iranica*, especialmente as seções sobre estrutura provincial, autonomia local, administração e uso administrativo do aramaico.
+- **Comparação textual relevante:** NET registra que, para o texto massorético שָׁפְטִין (“juízes”), a LXX traz γραμματεῖς (“escribas”). A variante deve ser mantida no aparato de pesquisa; não substituir silenciosamente “juízes” por “escribas”.
+- **Pendências:** consulta direta aos verbetes CAL individuais; revisão gramatical independente em Cook e Rosenthal; colação BHS/BHQ com aparato; exame crítico da LXX e de 1 Esdras para a segunda penalidade; consulta direta à Peshitta siríaca; pesquisa documental sobre a prática de jurisdição local e sanções no período aquemênida.
+- **Limite metodológico:** esta auditoria não certifica morfologia palavra por palavra nem resolve a história jurídica do decreto. As interpretações alternativas foram registradas em vez de harmonizadas artificialmente. Não constitui TE oficial, não aprova tese teológica e não altera o texto canônico HNK-MAV.
