@@ -275,3 +275,20 @@ Em 21/12/2026 foi registrada no documento piloto a auditoria de Esdras 7:18, sob
 - Fontes: CAL, TIPs/Noss–Thomas, SIL Translator’s Notes, OET/OSHB, Bruhman, BDB, BibleHub e estudo da Masora das seções aramaicas. Colação BHS/BHQ e aparato, LXX crítica, Peshitta e revisão gramatical independente completa permanecem pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 22.
+
+
+## 21. Auditoria contextual — Esdras 7:19
+
+Em 21/12/2026 foi registrada no documento piloto a auditoria de Esdras 7:19, sobre os utensílios destinados ao serviço da casa de Deus.
+
+- Texto aramaico conferido no CAL: וּמָאנַיָּא דִּי־מִתְיַהֲבִין לָךְ לְפָלְחָן בֵּית אֱלָהָךְ הַשְׁלֵם קֳדָם אֱלָהּ יְרוּשְׁלֶם.
+- Tradução de trabalho: “E os utensílios que te forem entregues para o serviço da casa de teu Deus, entrega-os diante do Deus de Jerusalém.”
+- מָאנַיָּא é termo geral para utensílios, objetos ou recipientes; o versículo não lista nem descreve os itens. Não restringir a tradução a um tipo específico de vaso litúrgico.
+- מִתְיַהֲבִין é forma passiva plural (“são/forem dados”), com לָךְ dirigido a Ezra no singular. O agente da entrega não é explicitado; não atribuir todos os objetos exclusivamente ao rei.
+- לְפָלְחָן indica serviço/culto da casa de Deus. הַשְׁלֵם é imperativo singular de שלם, cujo sentido básico envolve completar/finalizar, mas no contexto significa entregar, repassar ou depositar os utensílios. “Completar” não deve sugerir reparo físico.
+- קֳדָם significa “diante de/perante”. “Ao Deus de Jerusalém” é opção idiomática contextual; a tradução profunda pode conservar “diante do Deus de Jerusalém”. O comentário UBS entende a expressão como forma condensada de “Deus de Israel, cuja habitação está em Jerusalém”, mas essa expansão é explicativa, não texto explícito.
+- Noss/Thomas e Cambridge distinguem esses utensílios dos vasos do primeiro templo devolvidos por Ciro em Esdras 1:7 e os relacionam aos objetos recebidos/pesados em Esdras 8:25–28. A conexão contextual é plausível, mas 7:19 não apresenta catálogo nem identifica cada doador.
+- O versículo permanece no rescrito atribuído a Artaxerxes e dirige a ordem a Ezra. Não determina a função litúrgica de cada objeto nem prova que todos os itens tinham uma única origem.
+- Fontes: CAL, TIPs/Noss–Thomas, SIL Translator’s Notes, BibleHub, Catena, Sefaria, Cambridge, Finley, Oxford e Grabbe. A auditoria morfológica independente integral, colação BHS/BHQ e aparato, LXX crítica e Peshitta permanecem pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 23.
