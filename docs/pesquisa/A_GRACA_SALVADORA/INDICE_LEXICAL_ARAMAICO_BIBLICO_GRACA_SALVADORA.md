@@ -193,3 +193,19 @@ Em 21/12/2026 foi registrada a oitava rodada de auditoria, sobre a fórmula de e
 - A análise gramatical independente, colação crítica, verbetes CAL individuais e consulta a Cook/Rosenthal permanecem pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 17.
+
+
+## 16. Atualização de auditoria — Esdras 7:14
+
+Em 21/12/2026 foi registrada a nona rodada de auditoria, sobre a comissão de Ezra pelo rei e seus sete conselheiros.
+
+- A linha de Esdras 7:14 foi conferida diretamente no CAL; os verbetes individuais não foram recuperados devido a erro de acesso.
+- שְׁלִיחַ foi entendido como “enviado”, particípio passivo singular referente a Ezra. “Autorizado” é uma tradução funcional possível, mas o NET registra em nota que o aramaico diz “enviado”.
+- לְבַקָּרָא significa “investigar/examinar/averiguar”. O estudo de Watts observa que o verbo בְּקָר no Pael normalmente tem esse sentido; “regular” não deve ser adotado sem justificativa contextual.
+- A missão é atribuída ao rei e aos sete conselheiros; Ester 1:14 oferece paralelo para o grupo de sete conselheiros/príncipes.
+- בְּדָת אֱלָהָךְ foi registrado como “segundo a lei do teu Deus”.
+- דִּי בִידָךְ foi preservado literalmente como “que está em tua mão”. “Em tua posse” é interpretação idiomática possível; domínio/conhecimento da lei também pode estar pressuposto pelo contexto, mas não deve ser convertido em definição lexical.
+- Esdras 7:25–26 amplia a dimensão administrativa e judicial da comissão; esses detalhes não devem ser introduzidos como se estivessem todos expressos em 7:14.
+- Colação crítica, verbetes individuais CAL, consulta direta a HALOT/DNWSI e gramática aramaica especializada permanecem pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 18.
