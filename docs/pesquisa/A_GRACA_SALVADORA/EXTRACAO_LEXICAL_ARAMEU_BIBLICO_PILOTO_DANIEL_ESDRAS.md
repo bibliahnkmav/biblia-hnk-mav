@@ -2377,3 +2377,74 @@ O WorldCat foi localizado como catálogo internacional para a obra de Cook. A bu
 - Brill Peshitta Online: https://scholarlyeditions.brill.com/peso/
 
 **Conclusão:** foram identificadas rotas concretas de acesso, mas ainda não houve consulta direta às páginas gramaticais de Cook/Rosenthal, ao aparato BHQ 20 ou ao aparato da Peshitta em Esdras. A segunda sanção de Esdras 7:26 permanece indeterminada. Não é TE oficial e não altera o texto canônico.
+
+
+
+## 32. Consulta dirigida a catálogos institucionais brasileiros — USP, UNICAMP e acervos nacionais/teológicos
+
+**Consulta:** 21/12/2026.  
+**Escopo:** localizar registros catalográficos e rotas de solicitação para Cook (2022), Rosenthal (2006), BHQ 20 e a edição crítica da Peshitta de Leiden.  
+**Resultado:** os portais institucionais e suas funções foram confirmados; a busca pública/indexada não permitiu confirmar exemplar específico dessas quatro fontes em USP, UNICAMP ou biblioteca teológica brasileira. Isso não equivale a uma busca negativa conclusiva dentro das interfaces autenticadas dos catálogos.
+
+### 32.1 USP — DEDALUS e Portal de Busca Integrada
+
+A USP confirma o DEDALUS como catálogo tradicional para localização de materiais físicos em suas bibliotecas. O catálogo permite pesquisa geral ou por biblioteca; o Portal de Busca Integrada abrange também recursos digitais e bases assinadas. A orientação institucional é conferir a biblioteca/localização e o estado do item no registro.
+
+**Rota:** https://dedalus.usp.br/  
+**Orientação institucional:** https://iri.usp.br/br/biblioteca/como-utilizar-a-biblioteca/onde-pesquisar
+
+A USP informa possibilidade de Empréstimo Entre Bibliotecas para materiais da UNESP e UNICAMP, com condições operacionais específicas. A página da Biblioteca da ECA esclarece que livros da UNICAMP devem ser retirados e devolvidos na própria UNICAMP, sem malote da universidade.
+
+**Orientação sobre empréstimo entre bibliotecas:** https://www.eca.usp.br/biblioteca/perguntas-frequentes
+
+### 32.2 UNICAMP — ACERVUS
+
+O Sistema de Bibliotecas da UNICAMP confirma que o ACERVUS reúne o acervo das bibliotecas, incluindo livros impressos e eletrônicos, e permite consultar localização e disponibilidade. A instituição recomenda busca rápida ou combinada e conferência dos detalhes do exemplar.
+
+**Catálogo:** https://www.sbu.unicamp.br/catalogo-acervus/  
+**Orientação de pesquisa:** https://www.ifch.unicamp.br/node/116285  
+**Contato geral do CRA/SBU divulgado no portal:** sbucra@unicamp.br
+
+A consulta física é aberta ao público em geral, mas o empréstimo domiciliar é restrito à comunidade universitária, conforme informação institucional. Portanto, eventual localização de exemplar não significa automaticamente direito de empréstimo externo.
+
+### 32.3 Biblioteca Nacional e outros catálogos
+
+A busca identificou o catálogo da Biblioteca do Arquivo Nacional, que permite pesquisa por título, autor, assunto e ISBN; não foi identificado registro específico das quatro obras nessa instituição. Esse catálogo não deve ser confundido com o catálogo da Biblioteca Nacional.
+
+**Biblioteca do Arquivo Nacional:** http://biblioteca.an.gov.br/  
+**Informações e contato:** https://www.gov.br/pt-br/servicos/consultar-o-catalogo-online-da-biblioteca-do-arquivo-nacional
+
+A pesquisa web também não confirmou holdings específicos em bibliotecas teológicas brasileiras. Recomenda-se consultar diretamente bibliotecas de programas de pós-graduação em Teologia, Ciências da Religião, Estudos Bíblicos e Línguas Semíticas, solicitando busca por ISBN, título e autor. Não se atribui acervo a nenhuma instituição sem registro verificável.
+
+### 32.4 Dados para busca catalográfica
+
+| Obra | Dados de busca prioritários |
+|---|---|
+| Cook, *Biblical Aramaic and Related Dialects: An Introduction* (2022) | Autor: Edward Cook; ISBN impresso: 9781108494366 (hardback) ou 9781108714488 (paperback); e-book: 9781108637596 |
+| Rosenthal, *A Grammar of Biblical Aramaic* (7ª ed. ampliada, 2006) | Autor: Franz Rosenthal; ISBN 9783447052511 |
+| BHQ, Fascicle 20: *Ezra and Nehemiah* (2006) | Editor: David Marcus; ISBN 9783438052803 |
+| *The Old Testament in Syriac according to the Peshitta Version* — edição de Leiden/Brill | Pesquisar pelo título da série e pelo livro bíblico; solicitar ao bibliotecário identificação do volume/parte que contém Esdras e confirmação de presença do aparato crítico. Não presumir volume ou paginação sem catálogo. |
+
+### 32.5 Resultado e procedimento recomendado
+
+1. Pesquisar cada ISBN no DEDALUS, primeiro em “Catálogo Geral” e depois, se necessário, em bibliotecas específicas.
+2. Repetir no ACERVUS por ISBN, autor e título; abrir o registro completo e conferir biblioteca, número de chamada e disponibilidade.
+3. Para Peshitta, pesquisar o título da série e pedir confirmação explícita de que o exemplar inclui o aparato crítico, não apenas uma edição textual ou reprodução.
+4. Se não houver exemplar local, perguntar sobre consulta presencial, comutação bibliográfica, empréstimo entre bibliotecas ou acesso institucional a Cambridge eCollections/Brill Peshitta Online.
+5. Registrar como “não localizado na busca realizada” até haver resposta institucional; não converter ausência de resultado indexado em afirmação de inexistência.
+
+### 32.6 Fontes desta rodada
+
+- USP, DEDALUS: https://dedalus.usp.br/
+- USP, orientação sobre DEDALUS e Busca Integrada: https://iri.usp.br/br/biblioteca/como-utilizar-a-biblioteca/onde-pesquisar
+- USP, orientação sobre empréstimo entre bibliotecas: https://www.eca.usp.br/biblioteca/perguntas-frequentes
+- UNICAMP, Catálogo ACERVUS: https://www.sbu.unicamp.br/catalogo-acervus/
+- UNICAMP, orientação de busca: https://www.ifch.unicamp.br/node/116285
+- Biblioteca do Arquivo Nacional: http://biblioteca.an.gov.br/
+- Serviço do Arquivo Nacional: https://www.gov.br/pt-br/servicos/consultar-o-catalogo-online-da-biblioteca-do-arquivo-nacional
+- Cook, Cambridge — dados bibliográficos e ISBNs: https://www.cambridge.org/highereducation/books/biblical-aramaic-and-related-dialects/5F79B5258F1E8F157F195E243458A750
+- Rosenthal, Harrassowitz — ISBN: https://www.harrassowitz-verlag.de/A_Grammar_of_Biblical_Aramaic/title_3038.ahtml
+- BHQ — projeto editorial e fascículo Ezra–Nehemiah: https://www.die-bibel.de/en/home/current-projects/biblia-hebraica-quinta-bhq
+- Peshitta, proveniência e limites da transcrição eletrônica: https://github.com/ETCBC/peshitta/blob/master/docs/about.md
+
+**Conclusão:** foram identificados e documentados os caminhos oficiais de pesquisa da USP e UNICAMP, além de dados bibliográficos normalizados para pedidos. Nenhum exemplar local foi confirmado nesta rodada. A próxima ação material, caso se deseje obter resposta conclusiva, é executar as buscas dentro das interfaces DEDALUS e ACERVUS e/ou encaminhar pedidos formais às bibliotecas. Nenhuma mensagem foi enviada e nenhuma reserva ou empréstimo foi solicitado.
