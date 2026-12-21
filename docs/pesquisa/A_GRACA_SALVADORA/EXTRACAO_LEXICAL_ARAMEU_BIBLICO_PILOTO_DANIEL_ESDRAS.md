@@ -491,3 +491,113 @@ A estrutura apresentada pelo recurso é:
 - NET Bible, Ezra 4:8–9 e notas sobre “lord of the command”, “scribe” e עַל: https://classic.net.bible.org/passage.php?passage=ezr+4%3A8%2C9%2C17 (consulta em 21/12/2026).
 - GreekLab, Ezra 4:8 interlinear, formas בעל, טעם, ספרא, כתבו e אגרה: https://www.greeklab.org/interlinear.php?book=Ezra&cap=4&verse=8 (consulta em 21/12/2026).
 - BibleHub, Ezra 4:8 lexicon: https://biblehub.com/lexicon/ezra/4-8.htm (consulta em 21/12/2026).
+
+
+## 13. Quarta rodada de auditoria — Esdras 4:12–13
+
+**Data:** 21/12/2026  
+**Escopo:** conferência das formas e da estrutura argumentativa da acusação em Esdras 4:12–13. Foram confrontados o texto e as análises de Mova/Elamur, dados de STEPBible apresentados por Rightly, notas do NET Bible e uma referência lexicográfica judaica em Sefaria. Esta rodada é uma auditoria comparativa preliminar; não substitui colação de BHS/BHQ, consulta individual de todos os verbetes CAL nem revisão integral com Cook/Rosenthal.
+
+### 13.1 Texto e estrutura de Esdras 4:12
+
+O recurso Mova/Elamur apresenta, em sequência, a fórmula de notificação ao rei, a identificação dos judeus que chegaram a Jerusalém e a caracterização acusatória da cidade. A oração final descreve construção de edifícios/muralhas e reparação de fundações.
+
+Estrutura:
+- יְדִיעַ לֶהֱוֵא לְמַלְכָּא — fórmula “seja dado a conhecer ao rei”;
+- דִּי יְהוּדָיֵא ... — oração relativa que identifica os judeus;
+- סְלִקוּ ... אֲתוֹ — verbos de movimento: “subiram/partiram” e “vieram/chegaram”;
+- קִרְיְתָא מָרָדְתָּא וּבִישְׁתָּא — caracterização da cidade como rebelde e má;
+- בָּנַיִן ... שַׁכְלִילוּ ... יַחִיטוּ — descrição das obras, com particípio de construção e formas verbais relacionadas à conclusão/reparação.
+
+### 13.2 Formas de Esdras 4:12
+
+| Forma | Resultado | Estado |
+|---|---|---|
+| יְדִיעַ | Particípio passivo Peal, masc. singular, de ידע, “conhecido”; integra a fórmula impessoal de notificação. | Forma e análise reportadas por Mova; gramática independente pendente |
+| לֶהֱוֵא | Forma de הוה, analisada como imperfeito Peal 3ª masc. singular; com o particípio forma “seja conhecido/dado a conhecer”. | Forma localizada; modalidade e sintaxe pendentes de gramática |
+| לְמַלְכָּא | “Ao rei”; preposição לְ־ mais substantivo determinado “rei”. | Forma e sentido contextual localizados; verbete CAL individual pendente |
+| יְהוּדָיֵא | Gentílico “judeus/judaítas”, plural determinado. | Forma localizada; discussão de gentílico e estado pendente |
+| סְלִקוּ | “Subiram”; Mova analisa Peal perfeito, 3ª masc. plural, do lema סלק. | Forma localizada; morfologia reportada, gramática pendente |
+| מִן־לְוָתָךְ | Expressão preposicional “de junto de ti/da tua parte”; o sufixo de 2ª masc. singular refere-se ao rei. | Segmentação reportada; análise sintática independente pendente |
+| עֲלֶינָא | “A nós/para nós”; forma preposicional com sufixo de 1ª pessoa plural, conforme análise do recurso. | Forma localizada; segmentação e função pendentes |
+| אֲתוֹ | “Vieram/chegaram”; Mova analisa Peal perfeito, 3ª masc. plural, do lema אתי. | Forma localizada; morfologia reportada, gramática pendente |
+| לִירוּשְׁלֶם | “A/para Jerusalém”; preposição לְ־ mais nome próprio. | Forma localizada |
+| קִרְיְתָא | “Cidade”, feminino determinado. O léxico judaico consultado em Sefaria também registra a expressão קִרְיְתָא דָךְ em 4:13 como “esta cidade”. | Sentido contextual corroborado; lema e estado pendentes |
+| מָרָדְתָּא | “Rebelde”, feminino determinado, concordando com קִרְיְתָא. | Forma e glossa corroboradas por Mova/Elamur e STEPBible; morfologia independente pendente |
+| וּבִישְׁתָּא | “E má/perversa”, feminino determinado, coordenado com מָרָדְתָּא. Mova registra a forma com u- inicial; Rightly/STEPBible também identifica a forma. | Forma e glossa contextual corroboradas; variante textual e morfologia crítica pendentes |
+| בָּנַיִן | “Estão construindo”; particípio ativo Peal, masculino plural, do lema בנה, segundo Mova. | Forma localizada; análise reportada, revisão gramatical pendente |
+| וְשׁוּרַיָּא | “E as muralhas”; substantivo plural determinado, de שׁוּר. | Forma e glossa contextual localizadas; verbete CAL individual pendente |
+| שַׁכְלִילוּ | “Concluíram/terminaram”; Mova analisa Shaphel perfeito, 3ª masc. plural, e relaciona o verbo à conclusão da muralha. Rightly/STEPBible associa a forma à família lexical “complete”. | Forma e sentido contextual corroborados; forma verbal e lema exatos pendentes |
+| וְאֻשַּׁיָּא | “E as fundações”; substantivo plural determinado. | Forma e glossa contextual localizadas; origem acádica proposta por Mova, ainda não auditada independentemente |
+| יַחִיטוּ | “Reparam”; Mova analisa Haphel imperfeito, 3ª masc. plural, do lema חיט. Rightly/STEPBible traduz “they are repairing”. | Forma e sentido contextual localizados; raiz, conjugação e aspecto pendentes de revisão gramatical |
+
+### 13.3 Texto e estrutura de Esdras 4:13
+
+O versículo retoma a fórmula de notificação e apresenta uma condição: se a cidade for reconstruída e as muralhas concluídas, os habitantes deixarão de pagar os tributos mencionados; isso prejudicaria a receita dos reis. O texto deve ser lido como argumento dos remetentes da carta, não como descrição neutra ou verificação independente da política tributária.
+
+### 13.4 Formas de Esdras 4:13
+
+| Forma | Resultado | Estado |
+|---|---|---|
+| כְּעַן | Advérbio “agora”; introduz a nova etapa do argumento. | Forma e sentido corroborados por STEPBible/Rightly |
+| יְדִיעַ לֶהֱוֵא | Repetição da fórmula “seja dado a conhecer”. | Fórmula localizada; análise gramatical independente pendente |
+| לְמַלְכָּא | “Ao rei”. | Forma localizada |
+| הֵן | Partícula condicional “se/caso”. | Forma e sentido corroborados por léxico/interlinear |
+| קִרְיְתָא דָךְ | “Esta cidade”; substantivo determinado mais demonstrativo. Sefaria registra a expressão e a glosa “esta”. | Expressão contextual corroborada |
+| תִּתְבְּנֵא | “For reconstruída”; forma passiva/medio-passiva de בנה, analisada em STEPBible como Ithpeel imperfeito, 3ª fem. singular. | Forma localizada; conjugação e valor aspectual pendentes de gramática |
+| וְשׁוּרַיָּה | “E as muralhas”; forma nominal plural determinada. | Forma localizada |
+| יִשְׁתַּכְלְלוּן | “Forem concluídas/estiverem terminadas”; forma verbal da família שכלל, analisada em STEPBible como forma passiva/medio-passiva. | Forma localizada; conjugação e análise pendentes |
+| לָא | Negação “não”. | Forma e sentido confirmados |
+| יִנְתְּנוּן | “Darão/pagarão”; forma verbal de נתן, imperfeito Peal 3ª masc. plural, conforme STEPBible. O sentido “pagar” é determinado pelo objeto tributário. | Forma localizada; análise morfológica reportada |
+| מִנְדָּה | Tributo/imposto. A tradição lexicográfica judaica consultada em Sefaria distingue este termo como prestação ou parcela devida ao rei. | Sentido contextual localizado; delimitação fiscal exata pendente |
+| בְלוֹ | Tributo/taxa; STEPBible registra como termo de origem estrangeira. | Sentido contextual localizado; etimologia pendente |
+| וַהֲלָךְ | Tributo/taxa alfandegária ou pedágio, segundo STEPBible/Rightly e a tradição lexicográfica em Sefaria. | Sentido contextual localizado; escopo fiscal exato pendente |
+| וְאַפְּתֹם | Termo ligado à receita/tesouro real; STEPBible apresenta “revenue” e CAL deve ser consultado individualmente para estabelecer o alcance semântico. | Forma localizada; glossa e função sintática pendentes |
+| מַלְכִים | “Reis”, plural de מלך. | Forma e sentido contextual localizados |
+| תְּהַנְזִק | Forma causativa de נזק, com sentido “prejudicará/causará dano”; a tradução de STEPBible é “it will injure”. O objeto semântico é a receita/posição dos reis conforme a construção. | Forma localizada; conjugação e sintaxe pendentes |
+
+### 13.5 Observações semânticas e discursivas
+
+1. **A fórmula יְדִיעַ לֶהֱוֵא é linguagem de comunicação oficial.** “Seja dado a conhecer” não deve ser reduzido a uma declaração devocional sobre conhecimento; no contexto, é fórmula epistolar dirigida ao rei.
+2. **Os adjetivos מָרָדְתָּא e בִּישְׁתָּא pertencem à retórica acusatória dos remetentes.** O texto registra a caracterização que os oficiais fazem de Jerusalém; não se deve converter automaticamente a acusação em juízo narratorial do livro.
+3. **A sequência de obras é importante.** O particípio בָּנַיִן apresenta a construção como atividade em curso na representação dos acusadores; שַׁכְלִילוּ e יַחִיטוּ são apresentados na mesma frase em formas verbais diferentes. Não harmonizar os tempos/aspectos sem exame gramatical.
+4. **A expressão “muralhas” e “fundações” deve permanecer distinta.** שׁוּרַיָּא e אֻשַּׁיָּא designam elementos arquitetônicos diferentes. Não inverter os objetos nem atribuir “fundações” a שׁוּרַיָּא.
+5. **Os três tributos não devem ser tratados como sinônimos perfeitos.** מִנְדָּה, בְלוֹ e וַהֲלָךְ aparecem coordenados. Fontes lexicográficas os associam, respectivamente, a tributo/prestação, taxa fiscal e pedágio/taxa de passagem; a delimitação histórica de cada encargo exige documentação administrativa do período.
+6. **O argumento tributário é uma alegação política.** O texto apresenta a previsão dos remetentes de que a reconstrução levaria à retenção de tributos e prejudicaria a receita real. Não é prova, por si só, de que Jerusalém efetivamente deixaria de pagar tributos.
+7. **וְאַפְּתֹם requer atenção especial.** A glossa “receita/tesouro” aparece em recurso STEPBible/Rightly; deve-se conferir o lema no CAL e a sintaxe da frase antes de escolher equivalente português definitivo.
+8. **A sequência é parte de uma carta de oposição.** O gênero documental e a intenção retórica devem controlar a interpretação; não transformar o conteúdo da acusação em informação neutra sobre a cidade ou em afirmação teológica.
+
+### 13.6 Limites e pendências
+
+- Texto e análise de Mova/Elamur foram consultados para 4:12; dados de STEPBible foram confrontados por Rightly para 4:12–13.
+- A página CAL não foi consultada individualmente para todos os lemas desta rodada. A referência de Sefaria ao léxico aramaico judaico auxilia a semântica de 4:13, mas não substitui CAL, BDB, HALOT ou gramática moderna.
+- As formas verbais de שַׁכְלִילוּ, יַחִיטוּ, תִּתְבְּנֵא, יִשְׁתַּכְלְלוּן e תְּהַנְזִק precisam de revisão em Cook/Rosenthal.
+- As variantes Qere/Ketiv e a vocalização devem ser conferidas no aparato BHS/BHQ; a presença de variantes reportadas em recursos digitais não basta para estabelecer a leitura crítica.
+- A etimologia e a história fiscal dos três tributos requerem fontes históricas especializadas.
+- Nenhuma conclusão teológica ou antropológica é produzida por esta auditoria.
+
+### 13.7 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Texto e estrutura de Esdras 4:12 | CONFERIDOS EM RECURSO ANOTADO; COLAÇÃO CRÍTICA PENDENTE |
+| Fórmula יְדִיעַ לֶהֱוֵא | LOCALIZADA; ANÁLISE GRAMATICAL INDEPENDENTE PENDENTE |
+| Acusação “cidade rebelde e má” | SENTIDO CONTEXTUAL LOCALIZADO; RETÓRICA ATRIBUÍDA AOS REMETENTES |
+| בָּנַיִן / שַׁכְלִילוּ / יַחִיטוּ | FORMAS E GLOSSAS LOCALIZADAS; MORFOLOGIA/ASPECTO PENDENTES |
+| Texto e estrutura de Esdras 4:13 | CONFRONTADOS EM STEPBIBLE/RIGHTLY E SIFERIA |
+| מִנְדָּה / בְלוֹ / וַהֲלָךְ | CAMPO FISCAL LOCALIZADO; DIFERENCIAÇÃO HISTÓRICA PENDENTE |
+| וְאַפְּתֹם | GLOSSA “RECEITA/TESOURO” REPORTADA; CAL E SINTAXE PENDENTES |
+| תְּהַנְזִק | SENTIDO “PREJUDICAR/CAUSAR DANO” LOCALIZADO; MORFOLOGIA PENDENTE |
+| Verbetes CAL individuais | PENDENTES |
+| Colação BHS/BHQ e aparato | PENDENTE |
+| Auditoria gramatical com Cook/Rosenthal | PENDENTE |
+| Conclusão teológica | NÃO PRODUZIDA |
+
+### 13.8 Fontes da rodada
+
+- Elamur/Mova, “Biblical Aramaic texts, annotated”, §3.2 Ezra 4:12: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consulta em 21/12/2026).
+- Rightly Bible, Ezra 4:12, dados STEPBible/Tyndale House: https://rightlybible.com/ezra/4/12 (consulta em 21/12/2026).
+- Rightly Bible, Ezra 4:13, dados STEPBible/Tyndale House: https://rightlybible.com/ezra/4/13 (consulta em 21/12/2026).
+- Sefaria, *Sefer HaShorashim, Biblical Aramaic Lexicon*, Ezra 4:13:1: https://www.sefaria.org/Sefer_HaShorashim%2C_Biblical_Aramaic_Lexicon%2C_Ezra.4.13.1 (consulta em 21/12/2026).
+- NET Bible, Ezra 4:13 e notas lexicais: https://biblehub.com/lexicon/ezra/4-13.htm (consulta em 21/12/2026).
+- Greenspan, *An Introduction to Aramaic*, excerto de Ezra 4:12–16: https://hmisrael.com/wp-content/uploads/2020/07/greenspahn_-_an_introduction_to_aramaic_2nd_edn.pdf (consulta em 21/12/2026).
