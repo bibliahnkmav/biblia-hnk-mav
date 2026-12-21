@@ -1264,3 +1264,127 @@ O texto não informa a motivação interior do rei. Tampouco apresenta a frase c
 - *Ezra — A Polyglot Book*, texto massorético, LXX e fragmentos hexaplares em Ezra 7:15: https://adfonteslibrary.org/ezra-polyglot (consulta em 21/12/2026).
 - *Aramaic: Its History, Development and Relationship to Biblical Hebrew*, Appendix M, tradução de Ezra 7:15: https://biblicalaramaic.weebly.com/uploads/2/6/4/9/26491188/aramaic_translations_ezra_7.pdf (consulta em 21/12/2026).
 - Mova/Elamur, “Biblical Aramaic texts, annotated”, delimitação e seleção de excertos: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consulta em 21/12/2026).
+
+
+## 20. Auditoria de Esdras 7:16 — recursos encontrados na Babilônia e ofertas do povo e dos sacerdotes
+
+**Data da rodada:** 21/12/2026.  
+**Escopo:** prata e ouro que Ezra poderia encontrar em toda a província da Babilônia; contribuições voluntárias do povo e dos sacerdotes; destino dos recursos para a casa de seu Deus em Jerusalém.
+
+### 20.1 Texto aramaico e tradução de trabalho
+
+Linha conferida no navegador do CAL:
+
+וְכֹל כְּסַף וּדְהַב דִּי תְהַשְׁכַּח בְּכֹל מְדִינַת בָּבֶל עִם הִתְנַדָּבוּת עַמָּא וְכָהֲנַיָּא מִתְנַדְּבִין לְבֵית אֱלָהֲהֹם דִּי בִירוּשְׁלֶם׃
+
+Tradução de trabalho:
+
+“E toda a prata e o ouro que encontrares em toda a província da Babilônia, juntamente com a contribuição voluntária do povo e dos sacerdotes que oferecem voluntariamente para a casa de seu Deus, que está em Jerusalém.”
+
+A forma verbal תְהַשְׁכַּח é dirigida a Ezra (segunda pessoa masculina singular, segundo a análise do OET/OSHB); “que encontrares” preserva a forma, enquanto “que conseguires obter/reunir” pode expressar a autorização no contexto. A escolha final deve considerar o paralelismo com a ordem de levar os recursos e o comentário de tradução.
+
+### 20.2 Estrutura e distribuição dos recursos
+
+O versículo reúne duas fontes de recursos, ligadas pela preposição עִם (“com/juntamente com”):
+
+1. **Prata e ouro encontrados em toda a província da Babilônia:** וְכֹל כְּסַף וּדְהַב דִּי תְהַשְׁכַּח בְּכֹל מְדִינַת בָּבֶל. O texto autoriza Ezra a reunir ou obter esses recursos na província; não identifica aqui cada doador nem limita a origem a uma lista de indivíduos.
+2. **Contribuições voluntárias do povo e dos sacerdotes:** עִם הִתְנַדָּבוּת עַמָּא וְכָהֲנַיָּא מִתְנַדְּבִין. O substantivo הִתְנַדָּבוּת designa a contribuição/oferta voluntária; מִתְנַדְּבִין é particípio plural que caracteriza os ofertantes como pessoas que oferecem voluntariamente.
+
+A interpretação de Noss/Thomas, reproduzida no TIPs, entende que Ezra está autorizado a receber contribuições dos habitantes da Babilônia e também as ofertas voluntárias dos israelitas — povo e sacerdotes — destinadas à casa de seu Deus. O comentário observa que “povo” e “sacerdotes” representam os grupos leigos e sacerdotais da comunidade judaica. A identificação explícita de “povo de Israel” é uma explicitação contextual; o aramaico neste versículo diz עַמָּא, “o povo”.
+
+O comentário também registra que algumas traduções procuram expressar a generosidade por “ofertas generosas”, mas o sentido lexical básico do campo נדב é voluntariedade, não necessariamente uma medida quantificável de generosidade. Não substituir “voluntário” por “generoso” sem razão contextual.
+
+### 20.3 תְהַשְׁכַּח — “que encontrares”
+
+O OET/OSHB e o recurso Veritas analisam תְהַשְׁכַּח como Haphel imperfeito, segunda pessoa masculina singular, do verbo relacionado a מצא/שכח no aramaico do versículo, com o sentido contextual “encontrar”. A nota do NET também assinala que o aramaico diz literalmente “find”, embora a tradução principal use “collect”.
+
+A diferença entre “encontrar” e “reunir/obter” é de tradução contextual:
+- “encontrar” conserva a imagem verbal e é a opção mais literal;
+- “reunir/obter” comunica a autorização administrativa para recolher os recursos disponíveis;
+- “arrecadar” pode sugerir tributo compulsório, o que não deve ser pressuposto a partir deste verbo.
+
+O comentário TIPs entende que Ezra está autorizado a adquirir ou recolher contribuições dos habitantes da Babilônia. Isso é interpretação pragmática do rescrito, não prova de que todo o montante fosse imposto obrigatório. O próprio versículo distingue esses recursos das ofertas explicitamente voluntárias do povo e dos sacerdotes.
+
+### 20.4 הִתְנַדָּבוּת … מִתְנַדְּבִין — substantivo e particípio da voluntariedade
+
+A construção repete a raiz נדב em duas formas:
+- הִתְנַדָּבוּת: substantivo feminino em estado construto, “contribuição/oferta voluntária de”;
+- מִתְנַדְּבִין: particípio ativo plural, analisado pelo OET/OSHB como forma hithpaal, “os que oferecem voluntariamente”.
+
+O recurso Veritas descreve o particípio como Ithpaal, enquanto o OET/OSHB emprega a etiqueta Hithpaal. A diferença de nomenclatura das formas verbais aramaicas deve ser registrada e harmonizada somente após consulta a uma gramática especializada; não é necessário resolver essa nomenclatura para reconhecer o valor contextual de voluntariedade.
+
+A sequência não é mera repetição vazia: o substantivo nomeia a oferta; o particípio caracteriza o povo e os sacerdotes como ofertantes voluntários. A tradução pode evitar uma repetição pouco natural em português, desde que não apague a ênfase textual.
+
+### 20.5 לְבֵית אֱלָהֲהֹם דִּי בִירוּשְׁלֶם — destino das ofertas
+
+A expressão significa “para a casa de seu Deus, que está em Jerusalém”:
+- לְבֵית — “para a casa de”, com preposição לְ;
+- אֱלָהֲהֹם — “seu Deus”, com sufixo pronominal plural;
+- דִּי בִירוּשְׁלֶם — oração relativa, “que está em Jerusalém”.
+
+O sufixo plural em “seu Deus” retoma o povo e os sacerdotes, não Artaxerxes. O TIPs destaca explicitamente que, em aramaico, o pronome “seu” se refere ao povo de Israel. A expressão “casa de seu Deus” designa no contexto o santuário/templo de Jerusalém; aqui, diferentemente de 7:15, o substantivo “casa” está efetivamente presente no texto.
+
+A distinção entre os versículos deve ser mantida:
+- 7:15: “o Deus de Israel, cuja habitação está em Jerusalém” — מִשְׁכְּנֵהּ;
+- 7:16: “a casa de seu Deus, que está em Jerusalém” — לְבֵית אֱלָהֲהֹם דִּי בִירוּשְׁלֶם.
+
+Não uniformizar as duas expressões como se fossem a mesma construção.
+
+### 20.6 Continuidade com Esdras 7:15 e 7:17
+
+A sequência apresenta uma progressão:
+- 7:15: prata e ouro oferecidos pelo rei e seus conselheiros;
+- 7:16: prata e ouro que Ezra pode encontrar na província, somados às ofertas voluntárias do povo e dos sacerdotes;
+- 7:17: instruções para utilizar os recursos na aquisição de animais e ofertas para o altar da casa de Deus.
+
+Essa continuidade ajuda a compreender o destino cultual dos recursos, mas 7:17 deve ser analisado em sua própria rodada. Não antecipar sua lista de animais, ofertas de cereal e libações como conteúdo lexical de 7:16.
+
+### 20.7 Voz documental, contexto e limites
+
+O versículo integra o rescrito atribuído a Artaxerxes. É uma autorização dirigida a Ezra para reunir e transportar recursos destinados à comunidade e ao culto em Jerusalém. A formulação não permite afirmar que todos os recursos da província eram doações espontâneas, pois o texto distingue os metais encontrados na província das ofertas explicitamente voluntárias do povo e dos sacerdotes.
+
+Também não permite concluir que o rei tenha imposto tributo religioso geral a todos os habitantes da Babilônia. A possibilidade de solicitar/recolher contribuições é interpretação contextual do comentário de tradução; a natureza jurídica exata de cada contribuição não é especificada integralmente no versículo.
+
+### 20.8 Fontes e comparação
+
+- O CAL apresenta a linha aramaica integral de Esdras 7:16 e os links para análise lexical individual. Os links individuais testados nesta rodada retornaram erro de acesso; não se declara auditoria lexical CAL lema por lema.
+- O OET/OSHB fornece dados segmentados e morfológicos para מְדִינַת, עַמָּא, וְכָהֲנַיָּא, הִתְנַדָּבוּת, מִתְנַדְּבִין, לְבֵית e דִּי. É recurso auxiliar, não edição crítica nem validação gramatical independente.
+- O Veritas descreve דִּי תְהַשְׁכַּח como oração relativa e תְהַשְׁכַּח como Haphel imperfeito 2ms; identifica מִתְנַדְּבִין como particípio Ithpaal plural. Sua nomenclatura verbal difere da etiqueta do OET/OSHB.
+- O NET registra em nota que a forma aramaica de תְהַשְׁכַּח é “find”, embora traduza idiomaticamente por “collect”.
+- O TIPs, citando Noss/Thomas, distingue os recursos encontrados na província das ofertas voluntárias da comunidade judaica e interpreta “seu Deus” como referente ao povo e aos sacerdotes.
+- Cambridge confirma a distinção entre recursos do rei, recursos obtidos na província e ofertas voluntárias dos judeus na Babilônia; trata-se de comentário secundário, não de prova independente da obrigação jurídica dos habitantes.
+- Mova/Elamur não foi usado como fonte morfológica específica de 7:16 nesta rodada.
+
+### 20.9 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Linha aramaica integral de Esdras 7:16 no CAL | CONFERIDA |
+| וְכֹל כְּסַף וּדְהַב | “TODA A PRATA E O OURO” |
+| תְהַשְׁכַּח | “QUE ENCONTRARES”; Haphel imperfeito 2ms reportado |
+| בְּכֹל מְדִינַת בָּבֶל | “EM TODA A PROVÍNCIA DA BABILÔNIA” |
+| הִתְנַדָּבוּת | “CONTRIBUIÇÃO/OFERTA VOLUNTÁRIA” |
+| עַמָּא וְכָהֲנַיָּא | “O POVO E OS SACERDOTES” |
+| מִתְנַדְּבִין | “QUE OFERECEM VOLUNTARIAMENTE”; particípio plural reportado |
+| לְבֵית אֱלָהֲהֹם | “PARA A CASA DE SEU DEUS”; referente plural examinado |
+| Recursos provinciais versus ofertas voluntárias | DISTINÇÃO CONTEXTUAL EXAMINADA |
+| Verbetes individuais CAL | NÃO RECUPERADOS |
+| Cook/Rosenthal, BHS/BHQ, aparato e Peshitta | PENDENTES |
+| Conclusão teológica sistemática | NÃO PRODUZIDA |
+
+### 20.10 Fontes da rodada
+
+- CAL, *Biblical Aramaic — Ezra 7*, linha 7:16 e contexto 7:12–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715 (consulta em 21/12/2026).
+- TIPs, *Translation commentary on Ezra 7:16*, com excerto de Noss/Thomas, *A Handbook on Ezra*: https://tips.translation.bible/tip_verse/ezra-716/ (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:16, וְכֹל: https://freely-given.org/OBD/ref/HebWrd/EZRc7v16w1.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:16, מְדִינַת: https://freely-given.org/OBD/ref/HebWrd/EZRc7v16w7.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:16, הִתְנַדָּבוּת: https://freely-given.org/OBD/ref/HebWrd/EZRc7v16w10.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:16, עַמָּא: https://freely-given.org/OBD/ref/HebWrd/EZRc7v16w11.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:16, וְכָהֲנַיָּא: https://freely-given.org/OBD/ref/HebWrd/EZRc7v16w12.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:16, מִתְנַדְּבִין: https://freely-given.org/OBD/ref/HebWrd/EZRc7v16w13.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:16, לְבֵית: https://freely-given.org/OBD/ref/HebWrd/EZRc7v16w14.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:16, דִּי: https://freely-given.org/OBD/ref/HebWrd/EZRc7v16w16.htm (consulta em 21/12/2026).
+- NET Bible, Ezra 7:16 e nota sobre תְהַשְׁכַּח (“find”): https://classic.net.bible.org/verse.php/verse.php?book=Ezr&chapter=7&verse=16 (consulta em 21/12/2026).
+- Bruhman Translator's Bible, Ezra 7:16, interlinear: https://bruhman.bible/btb/interlinear/15%20-%20Ezra/7/Ezra.7.16 (consulta em 21/12/2026).
+- Veritas, “Relative Clause and Freewill Offering — Ezra 7:16”: https://www.veritasapp.au/education/aramaic/res-more4-ezra-7-16 (consulta em 21/12/2026).
+- Cambridge Bible for Schools and Colleges, Ezra 7:15–17: https://www.biblehub.com/commentaries/cambridge/ezra/7.htm (consulta em 21/12/2026).
