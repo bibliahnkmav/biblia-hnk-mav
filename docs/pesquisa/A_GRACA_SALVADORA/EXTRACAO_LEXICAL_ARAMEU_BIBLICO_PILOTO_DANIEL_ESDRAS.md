@@ -2206,3 +2206,98 @@ Knoppers chama atenção para outras diferenças:
 5. Reavaliar a tradução da segunda sanção apenas depois de reunir esses testemunhos.
 
 **Conclusão:** a rodada esclareceu a distinção entre *ketiv* e *qere* em 7:25–26 e demonstrou que a tradição grega de Esdras e 1 Esdras diverge em pontos importantes. A interpretação da segunda sanção continua indeterminada. Cook e Rosenthal foram identificados bibliograficamente, mas não consultados diretamente no texto integral. A auditoria permanece aberta e não autoriza o início do TE oficial.
+
+
+
+## 30. Auditoria de acesso às gramáticas e aos aparatos — Esdras 7:25–26
+
+**Consulta:** 21/12/2026.  
+**Escopo:** tentativa documentada de acesso direto a Cook e Rosenthal; verificação das possibilidades de consulta à BHS/BHQ; reavaliação da rota de acesso ao texto e aparato da Peshitta; repetição da tentativa de abrir fichas lexicais individuais do CAL.  
+**Status:** auditoria de acesso e proveniência. Não equivale a consulta integral às obras nem encerra a crítica textual.
+
+### 30.1 Edward Cook — acesso e alcance verificável
+
+A página oficial da Cambridge oferece as funções “Search in this book” e “Search within full text”, além de amostra limitada, mas a visualização pública acessível nesta consulta não expôs as páginas internas necessárias para conferir diretamente as formas de Esdras 7:25–26.
+
+O índice público de conteúdo consultado para a obra confirma que o capítulo 18, “Reading Guide for Biblical Aramaic and Related Dialects”, inclui leituras de Daniel e Esdras 4:24–5:17. Não inclui Esdras 7:25–26 entre as leituras guiadas listadas. Isso não prova ausência de discussão gramatical dos fenômenos em outros capítulos ou no glossário; apenas delimita o que o índice consultado permite afirmar.
+
+**Resultado:** Cook permanece fonte gramatical prioritária, mas não foi consultado diretamente para os versículos desta unidade. Não atribuir a ele uma análise específica de שָׁפְטִין, דַיָּנִין, תְּהוֹדְעוּן ou לִשְׁרֹשִׁי sem acesso às páginas correspondentes.
+
+### 30.2 Franz Rosenthal — acesso e alcance verificável
+
+O registro do Google Books para a 7ª edição ampliada (Harrassowitz, 2006; 107 páginas; índice bíblico compilado por Daniel M. Gurtner) informa expressamente “No preview available”. O registro permite confirmar dados editoriais, não o conteúdo das páginas.
+
+O registro de uma edição anterior de 1963 apresenta trechos de sumário, com tópicos de morfologia e sintaxe, mas não fornece a discussão das ocorrências de Esdras 7:25–26. Não é metodologicamente válido transferir automaticamente a paginação ou o conteúdo de uma edição anterior para a 7ª edição.
+
+**Resultado:** a gramática foi localizada bibliograficamente, mas seu conteúdo relevante não foi consultado. A busca por páginas específicas permanece pendente, preferencialmente por acesso institucional, biblioteca ou exemplar físico/digital autorizado.
+
+### 30.3 BHS e BHQ — texto disponível versus aparato consultado
+
+A Deutsche Bibelgesellschaft disponibiliza uma visualização digital identificada como BHS para Esdras 7. A página consultada permite ler o texto bíblico, inclusive o bloco aramaico 7:25–26, mas não expõe nesta visualização o aparato crítico necessário para avaliar as variantes discutidas.
+
+A descrição editorial da BHS confirma que sua edição contém variantes textuais significativas e propostas de correção em aparato. A BHQ, fascículo 20 (Esdras–Neemias), é identificada como edição com novo aparato crítico e volume de comentário para os casos difíceis; o acesso localizado nesta rodada é comercial, sem amostra pública do aparato de Esdras 7:25–26.
+
+**Resultado:** texto BHS digital foi localizado; aparato BHS não foi efetivamente colacionado. BHQ fascículo 20 foi identificado como recurso pertinente, mas seu aparato não foi consultado. Não declarar concluída a crítica textual massorética.
+
+### 30.4 CAL — nova tentativa de consulta lexical individual
+
+A página “BA Ezra chapter 7” foi aberta novamente. Ela apresenta a sequência textual de 7:12–26 e links de análise por palavra. Foram acionados os links correspondentes a:
+- 7:25 שָׁפְטִין;
+- 7:25 וְדַיָּנִין;
+- 7:25 דָּאיְנִין;
+- 7:26 לִשְׁרֹשִׁי.
+
+Os quatro endereços de análise lexical retornaram erro de acesso na ferramenta de consulta. A tentativa confirma a existência dos links e sua localização no texto, mas não permite registrar definições, atestações ou bibliografia dos verbetes.
+
+**Resultado:** fichas lexicais individuais CAL continuam pendentes. Não converter falha de acesso em resultado lexical.
+
+### 30.5 Peshitta — proveniência, edição e testemunho digital
+
+Foi localizada documentação metodológica do projeto ETCBC/Peshitta. Ela esclarece que:
+- o repositório eletrônico é um ambiente de pesquisa e processamento textual;
+- o texto eletrônico do Antigo Testamento reproduz a edição *The Old Testament in Syriac according to the Peshitta Version*, preparada pelo Peshitta Institute Leiden, quando o respectivo livro já foi publicado nessa edição;
+- para livros ainda não cobertos pela edição VTS, a base indicada é o Codex Ambrosianus;
+- o repositório não contém o aparato crítico impresso;
+- para estudo filológico ou histórico-textual, os próprios responsáveis orientam consultar o aparato da edição impressa; a edição eletrônica com aparato completo foi publicada em Brill Peshitta Online.
+
+A entrada enciclopédica “Peshitta”, da *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, descreve a política editorial da edição de Leiden: o texto-base não deve ser usado isoladamente, pois o aparato e as variantes manuscritas são indispensáveis. Portanto, a expressão “edição crítica” precisa ser usada com precisão: a edição de Leiden fornece texto-base e aparato de variantes, mas sua política editorial não equivale a uma reconstrução simples e definitiva do arquétipo.
+
+Uma transcrição digital consultável de Esdras 7:25–26 apresenta, na segunda sanção do v. 26, a expressão siríaca ܐܸܢ ܠܚܲܝܹ̈ܐ, literalmente associada a “para a vida”. Esse dado deve ser mantido como leitura/tradução de uma testemunha digital específica, não como prova de que o aramaico massorético signifique “vida”, nem como solução automática para a segunda sanção. A página digital consultada não identifica de forma suficiente o manuscrito ou aparato que fundamenta sua transcrição.
+
+**Resultado:** foi identificada uma rota legítima e tecnicamente adequada para a pesquisa siríaca — ETCBC/Peshitta e Brill Peshitta Online, com consulta ao aparato —, mas o aparato de Esdras 7:25–26 não foi acessado. O testemunho digital siríaco acrescenta uma leitura que merece registro, sem resolver a questão.
+
+### 30.6 Matriz atualizada de acesso e confiança
+
+| Recurso/questão | O que foi efetivamente verificado | O que permanece pendente |
+|---|---|---|
+| Cook (2022) | Página oficial, funções de busca/amostra e índice público de leituras guiadas | Páginas gramaticais específicas de Ed 7:25–26 |
+| Rosenthal (2006) | Dados editoriais; Google Books informa ausência de prévia | Conteúdo da 7ª edição e índice bíblico aplicado aos versículos |
+| BHS | Texto digital de Esdras 7, incluindo 7:25–26 | Aparato crítico da edição |
+| BHQ fasc. 20 | Identificação do fascículo e descrição de seu novo aparato | Consulta ao aparato e comentário de Ed 7:25–26 |
+| CAL | Texto e links lexicais individuais localizados | Verbetes individuais; quatro tentativas retornaram erro |
+| Peshitta | Proveniência ETCBC/VTS/Codex Ambrosianus e orientação para uso do aparato; leitura siríaca digital “para a vida” em 7:26 | Identificação do testemunho exato de Esdras na transcrição, aparato Brill/Leiden e avaliação lexical siríaca |
+
+### 30.7 Conclusão crítica provisória
+
+1. Não foi possível obter, nesta rodada, acesso direto às páginas de Cook ou Rosenthal que permitisse uma análise gramatical específica de Esdras 7:25–26.
+2. A BHS digital fornece o texto, mas não substitui a consulta ao aparato. A BHQ fascículo 20 é o recurso crítico pertinente, porém seu aparato não foi acessado.
+3. O CAL permite localizar as palavras no texto, mas os verbetes individuais continuam inacessíveis nesta sessão.
+4. A documentação ETCBC esclarece a proveniência e os limites da transcrição eletrônica da Peshitta: o aparato impresso/Brill é necessário para uma conclusão histórico-textual.
+5. A leitura siríaca digital ܐܸܢ ܠܚܲܝܹ̈ܐ (“para a vida”) amplia o quadro comparativo, mas não resolve a segunda sanção do aramaico de Esdras 7:26.
+6. A oposição “banimento/expulsão” versus “punição corporal” permanece aberta; agora deve ser acompanhada também da leitura siríaca digital, sem harmonização prematura.
+
+**Status geral:** auditoria crítica parcial; acesso às gramáticas e aparatos ainda insuficiente; segunda sanção de 7:26 indeterminada. Não é TE oficial, não aprova tese teológica e não altera o texto canônico.
+
+### 30.8 Fontes e acessos desta rodada
+
+- Cook, *Biblical Aramaic and Related Dialects*, página oficial e busca no livro: https://www.cambridge.org/highereducation/books/biblical-aramaic-and-related-dialects/5F79B5258F1E8F157F195E243458A750
+- Índice público de conteúdo de Cook, com leituras guiadas de Esdras 4:24–5:17: https://www.kriso.lt/biblical-aramaic-related-dialects-introduction-db-9781108714488.html
+- Rosenthal, Google Books, 7ª edição ampliada: https://books.google.com/books?id=YBILAQAAMAAJ
+- Rosenthal, Google Books, edição de 1963 (sumário parcial): https://books.google.com/books/about/A_Grammar_of_Biblical_Aramaic.html?id=jnwOAAAAYAAJ
+- BHS, Esdras 7: https://www.die-bibel.de/bibel/BHS/EZR.7
+- BHQ, fascículo 20 (Esdras–Neemias), descrição editorial: https://www.accordancebible.com/product/biblia-hebraica-quinta-fascicle-20-ezra-nehemiah/
+- CAL, BA Ezra chapter 7: https://cal.huc.edu/showachapter.php?fullcoord=31000715
+- ETCBC/Peshitta, documentação de proveniência e aparato: https://github.com/ETCBC/peshitta/blob/master/docs/about.md
+- *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, “Peshitta”: https://gedsh.bethmardutho.org/Peshitta
+- Texto siríaco digital de Esdras: https://apostoliccodex.com/scripture/peshitta/ezra
+- Patristica, Ezra (Peshitta), registro cuja datação automática é inadequada e não deve ser reutilizada como data do texto: https://patristica.app/works/pta-peshitta/ezra
