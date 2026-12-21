@@ -1139,3 +1139,128 @@ A pesquisa de Jordan Scheetz sobre a relação entre Esdras, a lei e a linguagem
 - Ryle, *Ezra and Nehemiah*, comentário de Ezra 7:14: https://www.gospelstudies.org.uk/biblicalstudies/pdf/e-books/ryle/ezra-nehemiah_ryle.pdf (consulta em 21/12/2026).
 - BibleHub, Ezra 7:14 Lexicon: https://biblehub.com/lexicon/ezra/7-14.htm (consulta em 21/12/2026).
 - Armenian Cathedral, texto aramaico e testemunhos de tradução de Ezra 7:14: https://bible.armeniancathedral.org/book/tEzra_7.htm?wid=10712 (consulta em 21/12/2026).
+
+
+## 19. Auditoria de Esdras 7:15 — prata, ouro e a habitação do Deus de Israel
+
+**Data da rodada:** 21/12/2026.  
+**Escopo:** linha aramaica integral de Esdras 7:15; transporte da prata e do ouro; oferta voluntária do rei e de seus conselheiros; identificação do Deus de Israel e a expressão de sua habitação em Jerusalém.
+
+### 19.1 Texto e tradução de trabalho
+
+Linha apresentada pelo CAL:
+
+וּלְהֵיבָלָה כְּסַף וּדְהַב דִּי־מַלְכָּא וְיָעֲטוֹהִי הִתְנַדַּבוּ לֶאֱלָהּ יִשְׂרָאֵל דִּי בִירוּשְׁלֶם מִשְׁכְּנֵהּ׃
+
+Tradução de trabalho, deliberadamente próxima da estrutura:
+
+“E para levar a prata e o ouro que o rei e seus conselheiros ofereceram voluntariamente ao Deus de Israel, cuja habitação está em Jerusalém.”
+
+A formulação “para levares” explicita o destinatário singular de 7:12–14, Ezra, recuperado do contexto. O infinitivo inicial não deve ser lido como uma ordem isolada sem ligação à comissão anterior.
+
+### 19.2 Estrutura sintática e agentes
+
+- וּלְהֵיבָלָה abre a sequência com conjunção, preposição e infinitivo: “e para levar/transportar”. O sujeito implícito é Ezra, destinatário do rescrito.
+- כְּסַף וּדְהַב são os objetos coordenados: “prata e ouro”.
+- דִּי introduz a oração relativa que identifica esses bens.
+- מַלְכָּא וְיָעֲטוֹהִי são os agentes coordenados: “o rei e seus conselheiros”.
+- הִתְנַדַּבוּ é o verbo plural da oração relativa, relacionado à ideia de oferecer voluntariamente/doar por iniciativa própria.
+- לֶאֱלָהּ יִשְׂרָאֵל indica o destinatário da oferta: “ao Deus de Israel”.
+- A oração final דִּי בִירוּשְׁלֶם מִשְׁכְּנֵהּ identifica esse Deus como aquele cuja habitação está em Jerusalém.
+
+A construção distingue, portanto, quem transportará os bens (Ezra, no contexto), quem os ofereceu (o rei e seus conselheiros) e a quem foram oferecidos (o Deus de Israel).
+
+### 19.3 O verbo הִתְנַדַּבוּ — oferecer voluntariamente
+
+O OET/OSHB identifica a forma como perfeito, terceira pessoa masculina plural, no hithpael, sob o lema נדב, com a glossa “they have offered freely”. O BibleHub também registra o sentido “volunteer/offer freely” para a forma aramaica. O TIPs relaciona a expressão ao mesmo verbo de Esdras 7:13, onde מִתְנַדַּב descreve aquele que se oferece voluntariamente para ir a Jerusalém.
+
+A repetição lexical é importante, mas os participantes e os objetos são diferentes:
+- em 7:13, pessoas do povo de Israel, sacerdotes e levitas dispõem-se voluntariamente a partir;
+- em 7:15, o rei e seus conselheiros oferecem prata e ouro ao Deus de Israel.
+
+A forma verbal sustenta a ideia de oferta voluntária, não de tributo compulsório. Ainda assim, a auditoria não deve inferir motivações interiores, conversão religiosa ou uma teologia pessoal do rei. O versículo informa o ato descrito pelo rescrito, não o estado espiritual dos ofertantes.
+
+### 19.4 Prata e ouro: objeto e destino da oferta
+
+כְּסַף e דְּהַב designam prata e ouro. A coordenação apresenta os dois metais como objeto direto de הִתְנַדַּבוּ, enquanto וּלְהֵיבָלָה os vincula à tarefa de transporte confiada a Ezra.
+
+O versículo 16 amplia a provisão: acrescenta a prata e o ouro encontrados na província da Babilônia e as ofertas voluntárias do povo e dos sacerdotes para a casa de Deus em Jerusalém. O versículo 17, por sua vez, determina a utilização dos recursos para adquirir animais e elementos das ofertas e apresentá-los sobre o altar. Esses versículos seguintes ajudam a compreender o destino cultual dos recursos, mas não devem ser introduzidos como se todos os detalhes já estivessem expressos em 7:15.
+
+A expressão “ao Deus de Israel” identifica o destinatário da oferta. O contexto do capítulo vincula os bens ao culto e à casa de Deus em Jerusalém; não se deve, porém, substituir o objeto textual “Deus de Israel” por “templo” dentro da oração de 7:15.
+
+### 19.5 דִּי בִירוּשְׁלֶם מִשְׁכְּנֵהּ — “cuja habitação está em Jerusalém”
+
+A expressão combina:
+- דִּי — partícula relativa: “que/quem/cuja”;
+- בִירוּשְׁלֶם — “em Jerusalém”;
+- מִשְׁכְּנֵהּ — substantivo “habitação/morada” com sufixo de terceira pessoa masculina singular: “sua habitação”.
+
+A ordem aramaica coloca “em Jerusalém” antes do substantivo “sua habitação”. A tradução idiomática “cuja habitação está em Jerusalém” reorganiza a frase em português, sem alterar a relação básica. “O Deus de Israel, que habita em Jerusalém” também é uma solução possível, mas transforma o substantivo “habitação” em oração verbal. Para uma tradução que preserve a imagem nominal do original, “cuja habitação está em Jerusalém” é preferível.
+
+O termo מִשְׁכְּנֵהּ está relacionado à família lexical de “habitação/morada”. A forma não é simplesmente o substantivo hebraico מִשְׁכָּן transplantado sem análise; trata-se da forma aramaica no contexto. A tradução não deve apagar a imagem de habitação nem convertê-la automaticamente em “templo”: o templo é o referente contextual provável, mas o vocábulo usado neste ponto é “habitação”.
+
+O TIPs observa que a referência à habitação de Deus em Jerusalém aparece aqui, enquanto em outras partes próximas da carta se usa “casa” para o templo. Recomenda que tradutores preservem um equivalente de “habitação/residência”, em vez de substituir diretamente por “templo”. Essa observação favorece a manutenção da imagem no texto principal.
+
+A expressão não deve ser reduzida a uma afirmação de que Deus está espacialmente contido ou limitado à cidade. O versículo emprega linguagem de habitação associada a Jerusalém, em contexto de carta imperial sobre recursos destinados ao culto. A relação teológica entre presença divina, nome de Deus, templo e transcendência exige estudo canônico mais amplo; não pode ser resolvida por esta frase isolada.
+
+### 19.6 Voz documental e alcance teológico
+
+Esdras 7:12–26 apresenta o rescrito atribuído a Artaxerxes. Em 7:15, a identificação do Deus de Israel como aquele cuja habitação está em Jerusalém integra a linguagem do documento imperial dirigido a Ezra. É, portanto, uma declaração inserida no discurso do rei, tal como preservado na narrativa.
+
+É necessário distinguir:
+1. **O que o documento declara:** o rei e seus conselheiros ofereceram voluntariamente prata e ouro ao Deus de Israel, cuja habitação está em Jerusalém.
+2. **O que o contexto narrativo permite observar:** os recursos são encaminhados para Jerusalém e os versículos seguintes descrevem ofertas, altar e casa de Deus.
+3. **O que não se pode concluir somente daqui:** que Artaxerxes professava integralmente a fé de Israel, que compreendia a habitação divina nos mesmos termos teológicos do narrador ou que Deus esteja confinado a Jerusalém.
+
+O texto não informa a motivação interior do rei. Tampouco apresenta a frase como uma definição filosófica da localização de Deus. O estudo teológico deverá comparar a linguagem de habitação, nome e casa divina em outros textos, sem apagar a forma documental desta passagem.
+
+### 19.7 Comparação de testemunhos e recursos
+
+- O CAL apresenta a linha aramaica de 7:15 integralmente no navegador de Esdras 7.
+- O OET/OSHB oferece análise morfológica automatizada para הִתְנַדַּבוּ e glosas segmentadas para וּדְהַב e לֶאֱלָהּ. É dado auxiliar, não substitui gramática independente.
+- O TIPs (Noss/Thomas, *A Handbook on Ezra*) comenta o transporte dos metais, a oferta voluntária e a expressão “whose dwelling is in Jerusalem”; recomenda preservar um equivalente de “dwelling/residence”.
+- O NET e traduções comparativas vertem a expressão como “whose dwelling is in Jerusalem”.
+- A Polyglot de Esdras registra a LXX com κατασκηνοῦντι (“que habita/arma sua tenda”) e fragmentos hexaplares com uma forma equivalente a “cuja tenda/habitação está em Jerusalém”. Isso é testemunho de recepção/tradução grega, não substitui a leitura aramaica nem resolve sozinho a história textual.
+- O recurso Mova/Elamur consultado nesta rodada apresenta a delimitação do corpus e excertos selecionados de Esdras, mas não exibe uma ficha anotada específica de 7:15 na página consultada; portanto, não foi usado para afirmar análise morfológica própria deste versículo.
+- Os links individuais de análise lexical do CAL para as palavras de 7:15 retornaram erro de acesso nesta consulta. A linha integral foi conferida, mas não se declara auditoria de verbetes CAL individuais.
+
+### 19.8 Limites e pendências
+
+- Linha aramaica integral de Esdras 7:15 conferida no navegador do CAL.
+- הִתְנַדַּבוּ: forma, lema e glossa reportados pelo OET/OSHB; falta validação independente com gramática e léxico especializado.
+- מִשְׁכְּנֵהּ: sentido contextual “habitação/morada” sustentado pela tradução do versículo e pelo comentário TIPs; consulta individual ao verbete CAL não ficou acessível.
+- Não houve colação própria de BHS/BHQ com aparato, consulta direta a Cook/Rosenthal, HALOT/DNWSI ou edição crítica da LXX.
+- A LXX foi observada em fonte poliglota secundária; não foi feita colação crítica independente.
+- A Peshitta não foi consultada diretamente nesta rodada.
+- A análise teológica da linguagem de habitação divina permanece aberta; não se formulou conclusão sistemática.
+- A distinção entre a voz do rescrito e a voz narrativa deve ser mantida nas etapas posteriores.
+
+### 19.9 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Linha aramaica de Esdras 7:15 no CAL | CONFERIDA |
+| וּלְהֵיבָלָה | “E PARA LEVAR/TRANSPORTAR”; FUNÇÃO NO CONTEXTO EXAMINADA |
+| כְּסַף וּדְהַב | PRATA E OURO; OBJETO COORDENADO |
+| מַלְכָּא וְיָעֲטוֹהִי | REI E SEUS CONSELHEIROS; AGENTES DA OFERTA |
+| הִתְנַדַּבוּ | “OFERECERAM VOLUNTARIAMENTE”; ANÁLISE OET/OSHB REPORTADA |
+| לֶאֱלָהּ יִשְׂרָאֵל | “AO DEUS DE ISRAEL”; DESTINATÁRIO |
+| דִּי בִירוּשְׁלֶם מִשְׁכְּנֵהּ | “CUJA HABITAÇÃO ESTÁ EM JERUSALÉM”; IMAGEM PRESERVADA |
+| Voz do rescrito e alcance da declaração | DISTINÇÃO CONTEXTUAL EXAMINADA |
+| Verbetes individuais CAL | NÃO RECUPERADOS |
+| Mova/Elamur para 7:15 | NÃO DISPONIBILIZOU FICHA ESPECÍFICA NESTA CONSULTA |
+| BHS/BHQ, aparato, LXX crítica e Peshitta | PENDENTES |
+| Cook/Rosenthal, HALOT/DNWSI e gramática independente | PENDENTES |
+| Conclusão teológica sistemática | NÃO PRODUZIDA |
+
+### 19.10 Fontes da rodada
+
+- CAL, *Biblical Aramaic — Ezra 7*, linha 7:15 e contexto 7:12–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715 (consulta em 21/12/2026).
+- TIPs, *Translation commentary on Ezra 7:15*, com excerto de Noss/Thomas, *A Handbook on Ezra*: https://tips.translation.bible/tip_verse/ezra-715/ (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:15, הִתְנַדַּבוּ: https://freely-given.org/OBD/ref/HebWrd/EZRc7v15w7.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:15, וּדְהַב: https://freely-given.org/OBD/ref/HebWrd/EZRc7v15w3.htm (consulta em 21/12/2026).
+- OET/OSHB, Ezra 7:15, לֶאֱלָהּ: https://freely-given.org/OBD/ref/HebWrd/EZRc7v15w8.htm (consulta em 21/12/2026).
+- BibleHub, Ezra 7:15 Lexicon: https://biblehub.com/lexicon/ezra/7-15.htm (consulta em 21/12/2026).
+- *Ezra — A Polyglot Book*, texto massorético, LXX e fragmentos hexaplares em Ezra 7:15: https://adfonteslibrary.org/ezra-polyglot (consulta em 21/12/2026).
+- *Aramaic: Its History, Development and Relationship to Biblical Hebrew*, Appendix M, tradução de Ezra 7:15: https://biblicalaramaic.weebly.com/uploads/2/6/4/9/26491188/aramaic_translations_ezra_7.pdf (consulta em 21/12/2026).
+- Mova/Elamur, “Biblical Aramaic texts, annotated”, delimitação e seleção de excertos: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consulta em 21/12/2026).
