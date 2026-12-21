@@ -906,3 +906,109 @@ O TIPs registra a tradução “Paz. E agora”, mas essa solução é uma opç�
 - Sefaria, Ezra 7:12, texto e tradução: https://www.sefaria.org/Ezra.7.12?lang2=en&with=all (consulta em 21/12/2026).
 - STEP Bible, Ezra 7:12–26, texto e notas NET: https://www.stepbible.org/?q=version%3DNET2full%7Creference%3DEzra.7.12-Ezra.7.26 (consulta em 21/12/2026).
 - Oxford, *Aramaic Text of Ezra (4.8–6.18; 7.12–26)*: https://arshama.classics.ox.ac.uk/downloads/Aramaic%20Texts%2000%20%28Ezra%29.pdf (consulta em 21/12/2026).
+
+
+## 17. Oitava rodada de auditoria — Esdras 7:13
+
+**Data:** 21/12/2026  
+**Escopo:** fórmula de expedição do decreto, identificação dos grupos autorizados, voluntariedade da partida e autorização para acompanhar Ezra a Jerusalém.
+
+### 17.1 Texto aramaico
+
+Linha do CAL:
+
+מִנִּי שִׂים טְעֵם דִּי כָל מִתְנַדַּב בְּמַלְכוּתִי מִן עַמָּה יִשְׂרָאֵל וְכָהֲנוֹהִי וְלֵוָיֵא לִמְהָךְ לִירוּשְׁלֶם עִמָּךְ יְהָךְ׃
+
+O texto é confirmado também pelo TIPs e por recursos interlineares consultados. A grafia e vocalização variam ligeiramente entre apresentações digitais, sem alteração substancial identificada nesta rodada.
+
+### 17.2 Tradução de trabalho
+
+“Por mim é expedido um decreto: que todo aquele, dentre o povo de Israel em meu reino, que voluntariamente se oferecer para ir a Jerusalém — incluindo seus sacerdotes e os levitas — vá contigo.”
+
+Esta é uma tradução de trabalho explicativa, não proposta de texto canônico. A posição de “seus sacerdotes” na frase e o alcance exato da coordenação devem ser preservados na revisão final, sem inserir no texto principal uma explicação sintática que o aramaico não explicite.
+
+### 17.3 Estrutura e formas lexicais
+
+| Forma | Lema/elementos | Sentido e função | Estado |
+|---|---|---|---|
+| מִנִּי | מִן + sufixo pronominal 1cs | “De mim/por mim”; introduz a autoridade emissora. | Forma e segmentação apoiadas pelo OET/OSHB; linha CAL conferida |
+| שִׂים | שׂים | Verbo “pôr/estabelecer”; aqui em construção passiva/impessoal: “é posto/estabelecido”. O NET traduz “I have issued”, mas sua nota registra literalmente “from me is placed a decree”. | Forma CAL conferida; análise Peil perfeito 3ms reportada pelo OET; precisa revisão gramatical independente |
+| טְעֵם | טעם | “Decreto, ordem, decisão”; objeto de שִׂים. O campo semântico pode abranger decisão/ordem administrativa. | Forma CAL conferida; glossa contextual apoiada por léxicos interlineares |
+| דִּי | partícula | Introduz a cláusula que especifica o conteúdo/alcance do decreto: “que”. | Função sintática contextual |
+| כָל | כל | “Todo/todos”; quantificador do grupo autorizado. | Forma CAL conferida |
+| מִתְנַדַּב | נדב (candidato de lema) | Particípio masculino singular, com sentido reflexivo/voluntário: “aquele que se oferece”, “quem se dispõe”, “voluntário”. Não descreve obrigação compulsória. | Glossa e análise participial apoiadas pelo TIPs; confirmar em gramática e léxico aramaico |
+| בְּמַלְכוּתִי | בְּ + מלכות + sufixo 1cs | “Em meu reino”; delimita o grupo ao território sob domínio do rei. | Forma CAL conferida |
+| מִן | מן | “Dentre/de”; introduz a origem do grupo. | Forma CAL conferida |
+| עַמָּה | עם | “Povo”; ligado a “Israel”. | Forma CAL conferida |
+| יִשְׂרָאֵל | nome próprio | Israel; identifica o povo. | Forma CAL conferida |
+| וְכָהֲנוֹהִי | וְ + כהן + sufixo | “E seus sacerdotes”; o sufixo é registrado na análise interlinear como possessivo de 3ms. O antecedente/relação exata deve ser lido na construção, não isolado. | Forma CAL conferida; relação sintática requer cautela |
+| וְלֵוָיֵא | וְ + לוי | “E os levitas”; grupo explicitamente nomeado. | Forma CAL conferida |
+| לִמְהָךְ | לְ + הלך (candidato) | “Para ir/partir”; infinitivo que expressa a finalidade ou ação desejada. | Forma CAL conferida; glossa contextual apoiada por léxicos |
+| לִירוּשְׁלֶם | לְ + nome próprio | “A/para Jerusalém”; destino. | Forma CAL conferida |
+| עִמָּךְ | עם + sufixo 2ms | “Contigo”; Ezra é o destinatário masculino singular da autorização. | Forma CAL conferida |
+| יְהָךְ | הלך (candidato) | “Vá/irá”; forma verbal singular. No contexto jurídico, expressa permissão/autorização, não ordem para que todos partam. | Forma CAL conferida; valor permissivo apoiado pelo TIPs |
+
+### 17.4 Fórmula מִנִּי שִׂים טְעֵם
+
+A sequência é literalmente próxima de “de mim foi posto um decreto”. O NET traduz idiomaticamente “I have now issued a decree”, mas sua nota reconhece a formulação aramaica “from me is placed a decree”. O OET/OSHB registra מִנִּי como “from me” e שִׂים como forma Peil perfeita, com glossa “it is made/issue”.
+
+A tradução deve preservar dois elementos:
+- a origem da autoridade: “por mim/de minha parte”;
+- o caráter formal da decisão: “foi estabelecido/expedido um decreto”.
+
+Não reduzir a fórmula a uma fala informal (“eu acho/decidi”), pois é linguagem documental e administrativa. A equivalência “eu decreto” é possível em português corrente, mas é uma tradução funcional, não a reprodução da estrutura literal.
+
+### 17.5 Voluntariedade e grupos abrangidos
+
+O termo מִתְנַדַּב é central. O TIPs explica que a forma é um particípio masculino com sentido reflexivo: “oferece-se”, “deseja” ou “está disposto”. “Voluntário” é uma solução idiomática possível. A autorização não obriga todos os israelitas do reino a retornar; contempla aqueles que desejarem partir.
+
+A sequência menciona:
+- pessoas do povo de Israel que se encontram no reino;
+- seus sacerdotes;
+- os levitas.
+
+O NET verte a frase como “anyone in my kingdom from the people of Israel—even the priests and Levites”. O TIPs também entende a autorização como abrangendo qualquer pessoa disposta, inclusive sacerdotes e levitas. A tradução deve evitar que a coordenação seja entendida como se somente os sacerdotes e levitas pudessem ir, ou como se a partida fosse compulsória.
+
+### 17.6 Valor de יְהָךְ — “vá contigo”
+
+O TIPs observa que a forma verbal não é imperativa, embora indique permissão. Pode ser traduzida como “pode ir contigo”, “que vá contigo” ou “está autorizado a ir contigo”. A forma aparece no singular aramaico, mas a referência genérica a “todo aquele que...” pode produzir sentido plural em português, conforme a construção escolhida.
+
+“Vá contigo” isoladamente pode soar como ordem; por isso, “pode ir contigo” ou “fica autorizado a ir contigo” torna explícito o valor permissivo do decreto. A opção final deverá preservar o caráter jurídico da autorização.
+
+### 17.7 Contexto imediato e limites
+
+- Esdras 7:12 identifica remetente e destinatário do rescrito; 7:13 começa o conteúdo operativo da autorização.
+- O decreto permite que pessoas do povo de Israel, sacerdotes e levitas que voluntariamente desejem ir a Jerusalém acompanhem Ezra.
+- O versículo não declara que todos os israelitas do império foram obrigados a retornar.
+- O versículo não descreve ainda os recursos financeiros, os objetos do templo ou as competências administrativas de Ezra; esses assuntos aparecem nos versículos seguintes.
+- A expressão “meu reino” é a perspectiva documental do rei persa, não uma afirmação teológica sobre o domínio último de Deus.
+- A autorização régia não deve ser confundida com chamado espiritual individual, nem a voluntariedade do retorno deve ser convertida em regra universal sobre decisões de fé.
+
+### 17.8 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Linha aramaica de Esdras 7:13 no CAL | CONFERIDA |
+| מִנִּי | “DE MIM/POR MIM”; SEGMENTAÇÃO APOIADA PELO OET |
+| שִׂים טְעֵם | FÓRMULA DOCUMENTAL “FOI ESTABELECIDO/EXPEDIDO UM DECRETO” |
+| מִתְנַדַּב | VOLUNTARIEDADE IDENTIFICADA; REVISÃO LEXICAL ESPECIALIZADA PENDENTE |
+| בְּמַלְכוּתִי | “EM MEU REINO” |
+| GRUPOS MENCIONADOS | POVO DE ISRAEL, SACERDOTES E LEVITAS |
+| יְהָךְ | VALOR PERMISSIVO NO CONTEXTO, NÃO IMPERATIVO |
+| Verbetes individuais CAL | LINKS DE ANÁLISE NÃO ACESSÍVEIS NESTA CONSULTA |
+| BHS/BHQ, aparato e comparação crítica da LXX | PENDENTES |
+| Cook/Rosenthal e léxicos especializados | PENDENTES |
+| Conclusão teológica | NÃO PRODUZIDA |
+
+### 17.9 Fontes da rodada
+
+- CAL, *Biblical Aramaic — Ezra 7*, linha 7:13 e contexto 7:12–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715 (consulta em 21/12/2026).
+- TIPs, *Translation commentary on Ezra 7:13*: https://tips.translation.bible/tip_verse/ezra-713/ (consulta em 21/12/2026).
+- Noss e Thomas, *A Handbook on Ezra*, comentário de tradução reproduzido pelo TIPs: https://tips.translation.bible/story/translation-commentary-on-ezra-713/ (consulta em 21/12/2026).
+- SIL, *Translator’s Notes on Ezra 7:13*: https://tips.translation.bible/story/sil-translators-notes-on-ezra-713/ (consulta em 21/12/2026).
+- NET Bible, Ezra 7:13 e nota “from me is placed a decree”: https://biblia.com/bible/gs-netbible/ezra/7/13?culture=en (consulta em 21/12/2026).
+- BibleHub, Ezra 7:13 Lexicon: https://biblehub.com/lexicon/ezra/7-13.htm (consulta em 21/12/2026).
+- OET/OSHB wordlink, מִנִּי: https://freely-given.org/OBD/ref/HebWrd/EZRc7v13w1.htm (consulta em 21/12/2026).
+- OET/OSHB wordlink, שִׂים: https://freely-given.org/OBD/ref/HebWrd/EZRc7v13w2.htm (consulta em 21/12/2026).
+- Bruhman Translator’s Bible, Ezra 7:13 interlinear: https://bruhman.bible/btb/interlinear/15%20-%20Ezra/7/Ezra.7.13 (consulta em 21/12/2026).
+- NET Bible, Ezra 7:13–15: https://www.biblegateway.com/passage/?search=Ezra+7%3A13-15&version=NET (consulta em 21/12/2026).
