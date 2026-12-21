@@ -243,3 +243,19 @@ Em 21/12/2026 foi registrada no documento piloto a décima primeira rodada de au
 - Colação BHS/BHQ, aparato, Peshitta, consulta gramatical independente e verbetes CAL individuais permanecem pendentes. Nenhuma conclusão teológica sistemática foi produzida.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 20.
+
+
+## 19. Auditoria contextual — Esdras 7:17
+
+Em 21/12/2026 foi registrada no documento piloto a auditoria de Esdras 7:17, sobre a aplicação dos recursos à compra de animais e aos elementos acompanhantes das ofertas no altar.
+
+- O CAL permitiu conferir a linha aramaica integral; os links para os verbetes individuais não ficaram acessíveis, portanto não se declara confirmação CAL lema por lema.
+- תִקְנֵא foi identificado como Peal imperfeito, 2ª pessoa masculina singular, com o lema קנה/קנא e sentido “comprar/adquirir”. BDB registra expressamente a ocorrência de Esdras 7:17 e o sentido “acquire, buy”; “comprar” é a opção mais precisa no contexto de בְּכַסְפָּא, “com a prata/dinheiro”.
+- אָסְפַּרְנָא foi avaliado como expressão adverbial de execução cuidadosa, exata ou diligente. O comentário UBS/Noss–Thomas considera “exatamente/completamente” e “com diligência”; “rapidamente” não deve ser fixado como único sentido.
+- A enumeração distingue תּוֹרִין (bois), דִּכְרִין (carneiros) e אִמְּרִין (cordeiros), seguida de וּמִנְחָתְהוֹן (ofertas de cereal) e וְנִסְכֵּיהוֹן (libações). Os dois últimos elementos acompanham os sacrifícios animais, mas não são sinônimos nem devem ser fundidos numa categoria genérica.
+- וּתְקָרֵב הִמּוֹ ordena a apresentação/oferta do conjunto sobre o altar. “Oferecer” é verbo abrangente; “sacrificar” isoladamente não abrange cereal e libações, pois animais são abatidos, a oferta vegetal é apresentada e a libação é derramada.
+- Números 15:1–16 oferece paralelo especialmente relevante para as proporções de cereal, azeite e vinho associadas a cordeiros e carneiros. Levítico 1–2 ajuda a distinguir holocaustos animais e ofertas de cereal. Esdras 7:17, porém, não especifica quantidades, preparação nem modalidade sacrificial para cada animal; não importar medidas da Torá para dentro do versículo.
+- O versículo pertence ao rescrito atribuído a Artaxerxes, não à voz direta do narrador nem a uma nova promulgação da legislação mosaica. A ordem documenta destinação administrativa de recursos ao culto em Jerusalém, sem provar conversão pessoal do rei.
+- Fontes auxiliares: OET/OSHB, BDB A7066, TIPs/Noss–Thomas, SIL Translator’s Notes, OET interlinear, BibleHub, Polyglot e fontes bíblicas de Levítico 1–2 e Números 15. As análises morfológicas completas independentes, colação BHS/BHQ e aparato, LXX crítica e Peshitta continuam pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 21.
