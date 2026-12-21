@@ -1,6 +1,6 @@
 # Índice lexical do aramaico bíblico — A Graça Salvadora
 
-**Status:** PESQUISA PRELIMINAR — CORPUS DELIMITADO; EXTRAÇÃO LEXICAL AINDA NÃO INICIADA  
+**Status:** PESQUISA PRELIMINAR — CORPUS DELIMITADO; EXTRAÇÃO PILOTO INICIADA; EXTRAÇÃO INTEGRAL PENDENTE  
 **Versão de trabalho:** 0.2.0  
 **Corpus prioritário:** Daniel 2:4b–7:28; Esdras 4:8–6:18 e 7:12–26.  
 **Unidades breves registradas separadamente:** Gênesis 31:47 e Jeremias 10:11.
@@ -37,11 +37,23 @@ A fronteira de Daniel 2:4 deve ser estabelecida no nível da mudança efetiva de
 5. **Recurso experimental:** Mova/Elamur apresenta árvores sintáticas derivadas de MACULA e se declara experimental. Não é texto-base, edição crítica ou validação independente; usar apenas como pista auxiliar, se proveniência puder ser conferida.
 6. **Comparação:** LXX, Peshitta, versões antigas e traduções modernas em colunas separadas, sem retroverter formas nem presumir equivalências.
 
-## 4. Estado da extração
+## 4. Extração piloto iniciada
+
+Documento vinculado:
+- `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`
+- URL: https://github.com/bibliahnkmav/biblia-hnk-mav/blob/main/docs/pesquisa/A_GRACA_SALVADORA/EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md
+
+**Escopo efetivamente examinado:** excertos anotados de Esdras 4:8, 4:12–13, 5:11, 6:3, 6:12, 7:12 e Daniel 2:4, 2:20–22, 3:6, 3:16–18, 3:25, 5:25–28, 6:11 (numeração WLC; 6:10 em muitas versões) e 7:9, 13–14.
+
+**Estado:** extração piloto de formas e candidatos a lemas iniciada. As formas e análises foram transcritas de excertos WLC vocalizados e anotados por Mova/Elamur; não equivalem a conferência independente BHS/BHQ, aparato, CAL ou gramática. Não são contagem de frequência nem concordância integral do corpus.
+
+**Regra para o índice:** nenhum candidato será promovido a lema confirmado até consulta individual no CAL, conferência no texto-base/aparato e revisão gramatical. As tabelas do documento piloto registram candidatos e estados pendentes, inclusive empréstimos propostos, formas incertas e variantes Ketiv/Qere.
+
+## 5. Estado da extração
 
 Nenhum lema é pré-carregado. A extração lexical ainda não foi iniciada. Não serão importados lemas hebraicos por semelhança gráfica, raiz cognata ou equivalência presumida; os lemas serão acrescentados somente após localização e identificação da forma aramaica no corpus.
 
-## 5. Ficha de conferência por ocorrência
+## 6. Ficha de conferência por ocorrência
 
 | Campo | Registro exigido |
 |---|---|
@@ -59,7 +71,7 @@ Nenhum lema é pré-carregado. A extração lexical ainda não foi iniciada. Nã
 | Limites | Incertezas, variantes, homônimos e hipóteses não resolvidas |
 | Estado | LOCALIZADA / TEXTO CONFERIDO / MORFOLOGIA CONFERIDA / SINTAXE EXAMINADA / CONTEXTO EXAMINADO / AUDITADA / PENDENTE |
 
-## 6. Trilhas temáticas da pesquisa
+## 7. Trilhas temáticas da pesquisa
 
 A extração deve ser ampla, sem restringir o corpus a palavras que pareçam equivalentes aos lemas hebraicos *nephesh*, *ruach*, *lev/levav*, *basar* ou *neshamah*. Investigar todos os termos aramaicos que se relacionem aos eixos já aprovados:
 - vida, pessoa, morte, fôlego e existência;
@@ -71,11 +83,11 @@ A extração deve ser ampla, sem restringir o corpus a palavras que pareçam equ
 
 Esses eixos são guias de busca, não afirmações de que cada tema esteja presente em cada seção. Registrar também ocorrências que tensionem ou não confirmem hipóteses.
 
-## 7. Limites e estado
+## 8. Limites e estado
 
 - Delimitação do corpus: concluída.
 - Avaliação inicial de fontes digitais e bibliográficas: registrada no documento de fontes.
-- Extração de formas e lemas: pendente.
+- Extração piloto de formas e candidatos a lemas: iniciada; extração integral pendente.
 - Conferência morfológica e sintática: pendente.
 - Auditoria contextual e lexicográfica: pendente.
 - Comparação com Peshitta/LXX: não iniciada.
