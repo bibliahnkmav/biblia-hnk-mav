@@ -313,3 +313,53 @@ Foi acrescentada ao documento piloto a seção 24, reunindo as auditorias indivi
 - Pendências: consulta gramatical direta a Cook/Rosenthal; verbetes CAL individuais; colação BHS/BHQ e aparato; LXX crítica e testemunhos antigos; consulta direta à Peshitta; ampliação documental da história administrativa persa.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 24. Esta ampliação não constitui TE oficial nem altera texto canônico.
+
+
+## 23. Auditoria contextual — Esdras 7:20–24
+
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 25.
+
+**Unidade:** provisão adicional do tesouro real, ordem aos tesoureiros de Além do Rio, limites de suprimentos, justificativa do decreto e isenção fiscal dos servidores da casa de Deus.
+
+### Formas e campos lexicais registrados
+
+| Referência | Forma | Lema/expressão de trabalho | Campo semântico e observação |
+|---|---|---|---|
+| Ed 7:20 | חַשְׁחוּת | חשח (a confirmar) | Necessidade/necessidades; necessidades adicionais da casa de Deus. |
+| Ed 7:20 | יִפֶּל־לָךְ | נפל | “Recair/caber a ti”; idiomatismo para aquilo cuja provisão cabe a Ezra. |
+| Ed 7:20 | לְמִנְתַּן תִּנְתֵּן | נתן | Dar/prover; construção enfática no contexto. |
+| Ed 7:20 | בֵּית גִּנְזֵי מַלְכָּא | גנז | Casa do tesouro real; fonte administrativa dos recursos. |
+| Ed 7:21 | שִׂים טְעֵם | שום + טעם | Fórmula de emissão de decreto/ordem real. |
+| Ed 7:21 | גִּזַּבְרַיָּא | גִּזְבָּר | Tesoureiros/administradores de tesouraria. |
+| Ed 7:21 | בַּעֲבַר נַהֲרָה | עבר + נהר | Região administrativa de Além do Rio, geralmente a oeste do Eufrates. |
+| Ed 7:21 | אָסְפַּרְנָא | empréstimo persa | Execução cuidadosa, exata, completa ou diligente; “rapidamente” não é a única possibilidade. |
+| Ed 7:21,23 | יִתְעֲבִד | עבד | Forma passiva/jussiva: seja feito/executado. |
+| Ed 7:22 | כַּכְּרִין | ככר | Talentos; unidade de peso, equivalência moderna variável. |
+| Ed 7:22 | כּוֹרִין | כור | Coros; medida antiga de capacidade/volume. |
+| Ed 7:22 | בַּתִּין | בת | Batos; medida antiga de capacidade/volume. |
+| Ed 7:22 | מְלַח | מלח | Sal; sem quantidade escrita no decreto, não promessa de suprimento infinito. |
+| Ed 7:22 | דִּי־לָא כְתָב | כתב | “Sem prescrição escrita”; ausência de teto numérico declarado para o sal. |
+| Ed 7:23 | אַדְרַזְדָּא | empréstimo persa | Execução precisa/completa/diligente; nuance não deve ser reduzida automaticamente a velocidade. |
+| Ed 7:23 | קְצַף | קצף | Ira/indignação; neste contexto, ira divina contra o reino e os filhos/herdeiros do rei. |
+| Ed 7:23 | מַלְכוּת | מלך | Reino/domínio real. |
+| Ed 7:24 | מְהוֹדְעִין | ידע, forma causativa | Informar/fazer saber; fórmula de comunicação oficial. |
+| Ed 7:24 | מִנְדָּה | מנדא (lema a confirmar) | Categoria de tributo/encargo fiscal. |
+| Ed 7:24 | בְלוֹ | בלו | Categoria de imposto/taxa; fronteira exata com os termos próximos permanece incerta. |
+| Ed 7:24 | הֲלָךְ | הלך (forma fiscal) | Categoria de pedágio/encargo; não confundir automaticamente com o verbo hebraico “andar”. |
+| Ed 7:24 | שַׁלִּיט | שליט | Ter autoridade/ser autorizado; לָא שַׁלִּיט nega competência para impor a cobrança. |
+| Ed 7:24 | לְמִרְמֵא | רמא | Lançar/colocar sobre; idiomaticamente impor um encargo. |
+| Ed 7:24 | נְתִינַיָּא | נתין | Netineus/servidores do templo; manter a designação histórica sem reduzir a “doadores”. |
+| Ed 7:24 | פָּלְחֵי | פלח | Servidores/trabalhadores ligados ao serviço da casa de Deus. |
+
+### Resultados contextuais e limites
+
+- O v. 20 vincula a provisão adicional às necessidades da casa de Deus e à responsabilidade de Ezra; não concede financiamento irrestrito.
+- O v. 21 transforma a autorização em ordem administrativa aos tesoureiros de Além do Rio.
+- O v. 22 estabelece tetos para prata, trigo, vinho e óleo; o sal é exceção sem quantidade escrita. Estimativas modernas das unidades são aproximadas e divergentes.
+- O v. 23 fundamenta a diligência na ordem do Deus do céu e apresenta a possibilidade de ira contra o reino do rei e sua sucessão; não é promessa universal de imunidade política.
+- O v. 24 restringe a competência dos funcionários para impor três categorias de encargos fiscais aos grupos ligados à casa de Deus em Jerusalém. Os termos fiscais não devem ser tratados como sinônimos perfeitos, e a delimitação exata de cada tributo permanece discutida.
+- Relações canônicas registradas: Esdras 6:8–10; 7:17–20; 8:24–30; Levítico 2:13; Neemias 5:4; 10:32–39; 13:10–13.
+- Fontes consultadas: Sefaria, TIPs/Noss–Thomas, OET/OSHB, Cambridge, NET Bible e Grabbe, *Persia and Torah*.
+- Pendências: verbetes CAL individuais; revisão gramatical independente em Cook/Rosenthal; colação BHS/BHQ e aparato; avaliação crítica da LXX; Peshitta siríaca; pesquisa documental mais ampla sobre tributação aquemênida.
+- Status: pesquisa preliminar contextual; não é concordância exaustiva, TE oficial ou aprovação de tese teológica.
+
