@@ -579,3 +579,38 @@ CAL lema a lema; Cook e Rosenthal; colação BHS/BHQ; edições críticas da LXX
 - ETCBC, documentação do aparato: https://etcbc.nl/computational-linguistics/digitizating-and-annotating-the-syriac-versions-of-the-old-testament/
 
 **Status:** rotas de acesso identificadas; conteúdo gramatical e aparatos específicos ainda não consultados. Segunda sanção de Ed 7:26 permanece indeterminada.
+
+
+
+## 30. Consulta dirigida a catálogos brasileiros — rotas institucionais
+
+**Consulta:** 21/12/2026.  
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 32.
+
+### Resultados
+
+- **USP:** DEDALUS é o catálogo institucional para acervo físico; o Portal de Busca Integrada cobre também recursos digitais e bases assinadas. A busca pública/indexada não confirmou exemplar das obras-alvo.
+- **UNICAMP:** ACERVUS reúne livros impressos e eletrônicos e informa localização/disponibilidade. A busca pública/indexada não confirmou exemplar das obras-alvo. Consulta física é aberta ao público; empréstimo domiciliar é restrito à comunidade universitária, segundo a informação institucional.
+- **Empréstimo entre bibliotecas:** a USP informa condições para materiais da UNESP e UNICAMP; a operação para itens da UNICAMP exige retirada/devolução na própria universidade.
+- **Biblioteca do Arquivo Nacional:** catálogo público pesquisável por título, autor e ISBN, mas nenhum registro específico das quatro fontes foi confirmado. Não confundir com a Biblioteca Nacional.
+- **Bibliotecas teológicas brasileiras:** nenhum holding específico foi confirmado; devem ser consultadas diretamente, sem atribuir acervo não verificado.
+- A ausência de resultado em busca pública/indexada não prova inexistência de exemplar em catálogo autenticado ou não indexado.
+
+### Identificadores para consulta
+
+- Cook, 2022: ISBN 9781108494366 (hardback), 9781108714488 (paperback), 9781108637596 (digital).
+- Rosenthal, 7ª ed. ampliada, 2006: ISBN 9783447052511.
+- BHQ, Fascicle 20, Ezra and Nehemiah: ISBN 9783438052803.
+- Peshitta Leiden/Brill: pesquisar pelo título da série *The Old Testament in Syriac according to the Peshitta Version* e solicitar confirmação de que o exemplar inclui o aparato crítico de Esdras.
+
+### Fontes e rotas
+
+- DEDALUS: https://dedalus.usp.br/
+- USP — DEDALUS e Busca Integrada: https://iri.usp.br/br/biblioteca/como-utilizar-a-biblioteca/onde-pesquisar
+- USP — empréstimo entre bibliotecas: https://www.eca.usp.br/biblioteca/perguntas-frequentes
+- ACERVUS: https://www.sbu.unicamp.br/catalogo-acervus/
+- UNICAMP — orientação de busca: https://www.ifch.unicamp.br/node/116285
+- Biblioteca do Arquivo Nacional: http://biblioteca.an.gov.br/
+- Serviço de consulta ao catálogo: https://www.gov.br/pt-br/servicos/consultar-o-catalogo-online-da-biblioteca-do-arquivo-nacional
+
+**Status:** rotas institucionais identificadas; exemplares locais não confirmados; nenhuma consulta, reserva ou empréstimo foi solicitado. A auditoria textual de Esdras 7:25–26 permanece parcial e a segunda sanção de 7:26 continua indeterminada.
