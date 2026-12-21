@@ -410,3 +410,84 @@ A análise sintática publicada identifica פִתְגָמָא como objeto anteci
 - Open English Translation / OSHB, אֱלָהּ: https://freely-given.org/OBD/ref/HebWrd/EZRc5v11w9.htm (consulta em 21/12/2026).
 - Open English Translation / OSHB, פִתְגָמָא: https://freely-given.org/OBD/ref/HebWrd/EZRc5v11w2.htm (consulta em 21/12/2026).
 - Open English Translation / OSHB, הֲתִיבוּנָא: https://freely-given.org/OBD/ref/HebWrd/EZRc5v11w3.htm (consulta em 21/12/2026).
+
+
+## 12. Terceira rodada de auditoria — Esdras 4:8
+
+**Data:** 21/12/2026  
+**Escopo:** conferência do texto aramaico de Esdras 4:8 e da análise publicada para o cabeçalho da carta. Foram confrontados o texto vocalizado WLC apresentado por Mova/Elamur e Sefaria, uma transcrição de texto aramaico de Oxford, além de recursos de tradução e léxico. Não foi recuperada nesta rodada uma entrada CAL individual para cada forma; por isso, esta seção não certifica os lemas como auditados pelo CAL.
+
+### 12.1 Texto e estrutura
+
+Texto vocalizado apresentado por Mova/Elamur e Sefaria:
+
+רְחוּם בְּעֵל־טְעֵם וְשִׁמְשַׁי סָפְרָא כְּתַבוּ אִגְּרָה חֲדָה עַל־יְרוּשְׁלֶם לְאַרְתַּחְשַׁשְׂתְּא מַלְכָּא כְּנֵמָא
+
+A estrutura apresentada pelo recurso é:
+- sujeito coordenado: רְחוּם בְּעֵל־טְעֵם (“Reum, בעל־טעם”) e וְשִׁמְשַׁי סָפְרָא (“e Sinsai, o escriba”);
+- verbo plural: כְּתַבוּ (“escreveram”);
+- objeto direto: אִגְּרָה חֲדָה (“uma carta”);
+- complemento relativo a Jerusalém: עַל־יְרוּשְׁלֶם;
+- destinatário: לְאַרְתַּחְשַׁשְׂתְּא מַלְכָּא (“a Artaxerxes, o rei”);
+- marcador final: כְּנֵמָא (“assim/deste modo”), que aponta para o conteúdo da carta apresentado na sequência.
+
+### 12.2 Conferência lexical e morfológica
+
+| Forma | Resultado da conferência | Estado |
+|---|---|---|
+| רְחוּם | Nome próprio Reum, sujeito do enunciado. Não é lema lexical temático para esta pesquisa. | Texto conferido |
+| בְּעֵל־טְעֵם | Construção nominal de título. Mova/Elamur explica literalmente “master of decree” e relaciona a expressão ao acádico *bēl ṭēmi*; NET traduz funcionalmente “commander” e sua nota explica “lord of the command”. A identificação do cargo histórico exige cautela. | Forma e interpretação reportadas; etimologia e função histórica não conclusivas |
+| וְשִׁמְשַׁי | Nome próprio Sinsai, coordenado com Reum. | Texto conferido |
+| סָפְרָא | “O escriba”; substantivo determinado em aposição a Sinsai. NET observa que a função podia ser administrativa e de nível elevado, não apenas a de copista. | Forma e glossa contextual corroboradas; verbete CAL individual pendente |
+| כְּתַבוּ | Verbo “escreveram”; Mova/Elamur analisa Peal perfeito, terceira pessoa masculina plural. O sujeito coordenado plural confirma a concordância básica. | Forma textual conferida; morfologia reportada, revisão gramatical independente pendente |
+| אִגְּרָה | “Carta”; substantivo feminino no estado absoluto, conforme a análise Mova/Elamur. Há divergência etimológica: Mova/Elamur propõe empréstimo acádico; Strong/GreekLab registra origem persa. Não resolver a origem sem consulta especializada. | Forma e sentido contextual corroborados; etimologia pendente |
+| חֲדָה | Numeral feminino “uma”, concordando em gênero com אִגְּרָה. A combinação corresponde a “uma carta”, com valor indefinido natural em português. | Forma e concordância reportadas; auditoria gramatical independente pendente |
+| עַל־יְרוּשְׁלֶם | Preposição עַל mais o nome Jerusalém. O valor contextual pode ser “a respeito de” ou “contra”; NET registra ambas as possibilidades em nota, e traduções divergem. A preposição isolada não deve decidir a intenção política. | Texto conferido; nuance semântica contextual em aberto |
+| לְאַרְתַּחְשַׁשְׂתְּא | Preposição לְ־ mais nome próprio Artaxerxes; marca o destinatário da carta. | Texto conferido |
+| מַלְכָּא | “O rei”, substantivo determinado, em aposição/titulação de Artaxerxes. | Forma e glossa reportadas; verbete CAL individual pendente |
+| כְּנֵמָא | Advérbio/formulário “assim/deste modo”; Mova/Elamur observa que aponta para o documento que segue. Sefaria apresenta a mesma forma no texto vocalizado. | Forma e função discursiva corroboradas; verbete CAL individual pendente |
+
+### 12.3 Questões de tradução e interpretação
+
+1. **בְּעֵל־טְעֵם não deve ser reduzido a uma equivalência portuguesa única.** A composição literal remete a “senhor/mestre do decreto/comando”. “Comandante”, “chanceler” e “comissário” são traduções funcionais encontradas em fontes distintas. Para estudo lexical, manter a composição literal e registrar separadamente a hipótese sobre o cargo.
+2. **סָפְרָא identifica uma função administrativa.** “Escriba” é tradução direta, mas a nota do NET alerta que, neste contexto persa, o título podia designar um secretário oficial de alta função. Não restringir o termo à atividade de copiar manuscritos.
+3. **A etimologia de אִגְּרָה permanece em disputa nas fontes consultadas.** Mova/Elamur a chama de empréstimo acádico; GreekLab/Strong a registra como persa. O dado seguro nesta etapa é o uso contextual “carta”; a origem histórica do empréstimo permanece pendente.
+4. **עַל־יְרוּשְׁלֶם admite nuance contextual.** “A respeito de Jerusalém” é possível; “contra Jerusalém” também é adotado por traduções que enfatizam o teor acusatório da correspondência. O contexto mais amplo da carta é hostil à cidade, mas a escolha de tradução deve considerar a construção e o discurso, não apenas a intenção inferida.
+5. **כְּנֵמָא é marcador de apresentação.** Sua posição final sinaliza “assim/deste modo” e encaminha o leitor para a reprodução do conteúdo da carta. Não é necessário atribuir ao advérbio um sentido teológico especial.
+6. **A sequência é documental e administrativa.** O versículo identifica remetentes, funções, ação de escrever, objeto e destinatário. A interpretação histórica da administração persa deve ser desenvolvida com fontes históricas próprias, não inferida exclusivamente da morfologia.
+
+### 12.4 Limites e pendências
+
+- Texto vocalizado confrontado em Mova/Elamur e Sefaria; a transcrição de Oxford oferece uma forma consonantal e registra convenções de Ketiv/Qere, mas não substitui a colação do aparato de BHS/BHQ.
+- Não foi concluída consulta individual CAL de בעל, טעם, ספר, כתב, אגרת, חד, על, מלך e כנמא.
+- A etimologia de אִגְּרָה permanece divergente nas fontes auxiliares.
+- A identificação precisa do cargo בְּעֵל־טְעֵם requer bibliografia histórica/administrativa e lexicográfica especializada.
+- A análise morfológica de כְּתַבוּ e da concordância de חֲדָה requer revisão gramatical com Cook/Rosenthal.
+- A nuance de עַל־יְרוּשְׁלֶם deve ser avaliada na carta inteira, não decidida apenas por glossas.
+- Nenhuma conclusão teológica ou antropológica é produzida por esta rodada.
+
+### 12.5 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Texto vocalizado de Esdras 4:8 | CONFERIDO EM MOVA/ELAMUR E SEFARIA |
+| Sujeito coordenado e verbo plural כְּתַבוּ | ESTRUTURA CONFIRMADA; MORFOLOGIA INDEPENDENTE PENDENTE |
+| בְּעֵל־טְעֵם | TÍTULO IDENTIFICADO; EQUIVALÊNCIA FUNCIONAL E ETIMOLOGIA PENDENTES |
+| סָפְרָא | SENTIDO “ESCRIBA” CONFIRMADO; ESCOPO ADMINISTRATIVO CONTEXTUAL |
+| אִגְּרָה | SENTIDO “CARTA” CONFIRMADO; ETIMOLOGIA DIVERGENTE |
+| חֲדָה | CONCORDÂNCIA FEMININA REPORTADA; GRAMÁTICA PENDENTE |
+| עַל־יְרוּשְׁלֶם | VALOR “A RESPEITO DE/CONTRA” EM ABERTO |
+| כְּנֵמָא | FUNÇÃO DE MARCADOR “ASSIM” CORROBORADA |
+| Verbete CAL individual de cada lema | PENDENTE |
+| Colação BHS/BHQ e aparato | PENDENTE |
+| Auditoria gramatical com Cook/Rosenthal | PENDENTE |
+| Conclusão teológica | NÃO PRODUZIDA |
+
+### 12.6 Fontes da rodada
+
+- Elamur/Mova, “Biblical Aramaic texts, annotated”, §3.1 Ezra 4:8: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consulta em 21/12/2026).
+- Sefaria, Ezra 4:8 com manuscritos: https://www.sefaria.org/Ezra.4.8?lang2=en&with=manuscripts (consulta em 21/12/2026).
+- Oxford, “Aramaic Text of Ezra (4.8–6.18; 7.12–26)”: https://arshama.classics.ox.ac.uk/downloads/Aramaic%20Texts%2000%20%28Ezra%29.pdf (consulta em 21/12/2026).
+- NET Bible, Ezra 4:8–9 e notas sobre “lord of the command”, “scribe” e עַל: https://classic.net.bible.org/passage.php?passage=ezr+4%3A8%2C9%2C17 (consulta em 21/12/2026).
+- GreekLab, Ezra 4:8 interlinear, formas בעל, טעם, ספרא, כתבו e אגרה: https://www.greeklab.org/interlinear.php?book=Ezra&cap=4&verse=8 (consulta em 21/12/2026).
+- BibleHub, Ezra 4:8 lexicon: https://biblehub.com/lexicon/ezra/4-8.htm (consulta em 21/12/2026).
