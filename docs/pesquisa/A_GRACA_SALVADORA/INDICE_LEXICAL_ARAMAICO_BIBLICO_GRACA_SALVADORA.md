@@ -411,3 +411,52 @@ Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](E
 - Pendências: CAL lema a lema; Cook/Rosenthal; colação BHS/BHQ e aparato; exame crítico da LXX e 1 Esdras; consulta direta à Peshitta; pesquisa documental específica da prática judicial aquemênida.
 - Status: pesquisa preliminar contextual; não é TE oficial, não aprova tese teológica e não altera texto canônico.
 
+
+
+## 25. Síntese integrada — Esdras 7:12–26
+
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 27.
+
+### Estrutura do rescrito
+
+| Unidade | Conteúdo | Função |
+|---|---|---|
+| 7:12 | Remetente e destinatário | Identificação formal. |
+| 7:13 | Retorno voluntário | Autorização de deslocamento. |
+| 7:14 | Comissão real | Investigação segundo a lei de Deus. |
+| 7:15–16 | Prata, ouro e contribuições | Recursos destinados à casa de Deus. |
+| 7:17–19 | Ofertas e utensílios | Destinação cultual. |
+| 7:20 | Provisão complementar | Acesso ao tesouro real. |
+| 7:21–23 | Ordem aos tesoureiros | Execução financeira e diligência. |
+| 7:24 | Isenções fiscais | Proteção dos servidores da casa de Deus. |
+| 7:25–26 | Juízes, instrução e sanções | Organização judicial e normativa. |
+
+### Síntese lexical, literária e administrativa
+
+- O rescrito ocupa 7:12–26; 7:11 o introduz como documento e 7:27–28 retoma a voz de Ezra, com interpretação teológica da benevolência real.
+- A progressão vai do retorno e comissão à provisão cultual, administração financeira, proteção fiscal e organização judicial.
+- “Casa de Deus” é eixo de finalidade das disposições cultuais, materiais e fiscais, sem esgotar os temas judiciais dos vv. 25–26.
+- דָּתָא é usado para lei/decreto; o texto distingue a lei de Deus da lei do rei em 7:26, sem explicar todos os conflitos ou procedimentos entre elas.
+- As referências à lei “em tua mão” e à sabedoria “em tua mão” articulam conhecimento e competência de Ezra; não exigem interpretação física de um rolo.
+- נדב assinala voluntariedade em contextos específicos, mas nem todos os recursos do rescrito são doações voluntárias.
+- אָסְפַּרְנָא/אַדְרַזְדָּא reforçam execução cuidadosa/rigorosa; a tradução “rapidamente” não deve ser exclusiva.
+- Ezra recebe competências delegadas para investigação, administração de recursos, nomeação de autoridades e instrução. O texto não demonstra soberania plena sobre toda a satrapia.
+- O decreto combina patronato real, tesouraria imperial, contribuições voluntárias, proteção fiscal e delegação judicial; essas modalidades não devem ser fundidas.
+- A voz do decreto e a interpretação narrativa de Ezra em 7:27–28 devem permanecer distintas.
+
+### Questões abertas
+
+- Ed 7:12: גְּמִיר וּכְעֶנֶת.
+- Ed 7:22: equivalências modernas das medidas antigas.
+- Ed 7:24: distinção exata entre מִנְדָּה, בְלוֹ e הֲלָךְ.
+- Ed 7:25: שָׁפְטִין no TM versus γραμματεῖς na LXX; distinção entre os dois termos judiciais.
+- Ed 7:26: sentido de לִשְׁרֹשִׁי (banimento/exílio ou punição corporal).
+- Formação, autenticidade documental e execução histórica do rescrito não estão demonstradas apenas pela plausibilidade administrativa.
+
+### Limites e próximas auditorias
+
+- O rescrito não prova conversão pessoal do rei, soberania plena de Ezra, implementação uniforme ou validade universal das sanções.
+- A interpretação providencial aparece explicitamente na voz de Ezra em 7:27–28, não como declaração literal do rei no rescrito.
+- Próximas verificações: colação crítica do aramaico; CAL lema a lema; Cook/Rosenthal; LXX e 1 Esdras; Peshitta em coluna separada; documentação aquemênida fiscal e judicial.
+- Status: síntese preliminar; auditoria lexical e histórico-documental aberta; não é TE oficial nem aprovação de tese teológica.
+
