@@ -164,3 +164,17 @@ Em 21/12/2026 foi registrada no documento piloto a sexta rodada de auditoria, de
 - A tentativa de consulta à linha do CAL não foi bem-sucedida; verbetes individuais, colação BHS/BHQ, Peshitta e revisão gramatical Cook/Rosenthal continuam pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 15.
+
+
+## 14. Atualização de auditoria — Esdras 7:12
+
+Em 21/12/2026 foi registrada no documento piloto a sétima rodada de auditoria, dedicada à abertura do rescrito de Artaxerxes.
+
+- A linha aramaica de Esdras 7:12 foi conferida diretamente no CAL. A abertura dos verbetes individuais retornou erro de acesso; por isso, não se declara confirmação lexical individual pelo CAL.
+- A estrutura epistolar identifica Artaxerxes como remetente, “rei dos reis” como título, Ezra como destinatário, e כָהֲנָא סָפַר דָּתָא como títulos/funções associados a Ezra: sacerdote e escriba da lei.
+- דָּתָא foi registrado no contexto como “lei/norma/decreto”. A origem iraniana proposta para o termo e sua amplitude semântica exigem confirmação lexicográfica especializada.
+- גְּמִיר וּכְעֶנֶת permanece controverso. As opções incluem saudação abreviada (“paz/perfeita paz, e agora”), qualificação de Ezra como escriba completo/perito ou transição para o conteúdo do rescrito. A LXX preserva uma interpretação própria da fórmula.
+- A auditoria não fixou tradução definitiva para a fórmula final; recomendou manter nota de incerteza e não inserir “perito” no texto principal sem decisão editorial.
+- Colação BHS/BHQ, LXX crítica, Peshitta, verbetes lexicais individuais e revisão gramatical Cook/Rosenthal permanecem pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 16.
