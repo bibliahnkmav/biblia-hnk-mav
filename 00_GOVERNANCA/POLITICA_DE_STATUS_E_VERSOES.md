@@ -45,3 +45,28 @@ A política específica de cada coleção pode detalhar esses critérios.
 ## Proveniência
 
 A separação entre identidade permanente, versão editorial e status foi formalizada pela decisão registrada na Issue #36.
+
+
+## Semântica do estado TEMPLATE
+
+`TEMPLATE` é um estado de artefato-modelo, não um estado editorial de conteúdo bíblico ou estudo instanciado. Um template pode permanecer identificado como `status: TEMPLATE` e ser aprovado como padrão de formulário sem que qualquer estudo criado a partir dele esteja aprovado.
+
+Ao instanciar um template:
+1. atribuir ou resolver o `content_id` permanente da nova unidade editorial;
+2. atribuir `version` própria;
+3. atribuir um estado editorial controlado da lista acima (`RASCUNHO`, `EM_REVISAO`, `AGUARDANDO_APROVACAO`, `APROVADO`, etc.);
+4. registrar a proveniência e a aprovação específica da instância;
+5. não copiar `TEMPLATE` como status editorial da instância.
+
+## Migração rastreável de conteúdos canônicos legados
+
+A reconciliação de textos canônicos já aprovados deve seguir estas regras:
+1. não inferir `content_id` nem `version` pelo nome do arquivo, pelo `passage_id`, pela data do commit ou pelo status APROVADO;
+2. localizar evidência editorial primária (registro mestre, decisão, metadados canônicos ou histórico de aprovação);
+3. preservar o identificador histórico como `legacy_id`;
+4. atribuir `content_id` permanente somente quando a identidade editorial puder ser demonstrada; se não puder, registrar `PENDENTE_DE_IDENTIFICACAO` e submeter ao responsável;
+5. registrar a versão específica somente quando houver evidência; se ausente, manter `VERSAO_NAO_DETERMINADA` até resolução;
+6. manter tabela de correspondência com caminho, SHA do conteúdo, passage_id, legacy_id, content_id, version, status, fonte da evidência e decisão;
+7. não alterar o texto bíblico como parte da migração.
+
+A migração é documental e rastreável. Não equivale a nova aprovação do texto bíblico nem altera sua redação.
