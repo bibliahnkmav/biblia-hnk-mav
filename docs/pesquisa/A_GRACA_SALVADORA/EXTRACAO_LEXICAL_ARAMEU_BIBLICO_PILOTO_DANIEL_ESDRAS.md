@@ -2026,3 +2026,92 @@ A unidade pode contribuir para uma reflexão posterior sobre providência, autor
 7. Só então atualizar os graus de confiança por versículo e decidir quais questões permanecem abertas para futura exegese.
 
 **Conclusão de status:** a primeira síntese literária e contextual de Esdras 7:12–26 está organizada. A auditoria lexical e histórico-documental permanece aberta. Nenhum TE oficial foi iniciado ou aprovado por esta síntese.
+
+
+## 28. Auditoria crítica consolidada — Esdras 7:12–26
+
+**Consulta:** 21/12/2026. **Status:** auditoria crítica parcial; não é colação integral de manuscritos/edições críticas, não constitui TE oficial e não altera o texto canônico.
+
+### 28.1 Texto aramaico no CAL
+
+O navegador textual do Comprehensive Aramaic Lexicon (CAL), identificado como **BA Ezra chapter 7**, disponibiliza a sequência aramaica de 7:12–26, conferida nesta rodada versículo a versículo. A página institucional informa que o CAL permite pesquisa por forma, lema/raiz, glossas e citações ligadas ao contexto. Em 2026, descreve a base como contendo quase quatro milhões de palavras analisadas, cerca de 473 mil linhas, mais de 33 mil lemas e mais de 108 mil citações.
+
+**Limite:** as fichas lexicais individuais abertas por clique retornaram erro de acesso nesta sessão. Portanto, o texto corrido foi conferido, mas nenhum verbete individual pode ser marcado como auditado com base nesta rodada.
+
+A visualização do CAL apresenta formas alternativas em:
+- Ed 7:25: דָּאנִין, com leitura alternativa דָּאיְנִין;
+- Ed 7:26: לִשְׁרֹשׁוּ, com leitura alternativa לִשְׁרֹשִׁי.
+
+São pistas relevantes, mas a apresentação do navegador não substitui aparato crítico e não determina sozinha se cada diferença representa qere, variante manuscrita ou opção editorial. A classificação permanece pendente.
+
+### 28.2 Ed 7:25 — autoridades e divergência da LXX
+
+O Texto Massorético apresenta שָׁפְטִין e דַיָּנִין em coordenação. A NET registra que a LXX traz γραμματεῖς (“escribas”) onde o TM lê שָׁפְטִין (“juízes”). O CAL também apresenta forma alternativa ligada a דָּיָן.
+
+Consequências:
+1. Não tratar os dois termos aramaicos como sinônimos perfeitos sem demonstração.
+2. Não substituir “juízes” por “escribas” no texto-base sem decisão textual fundamentada.
+3. Manter TM, LXX e as formas exibidas pelo CAL em colunas distintas.
+4. A divergência grega pode refletir outra leitura, interpretação funcional ou tradição textual; esta rodada não decide entre essas possibilidades.
+
+### 28.3 Ed 7:26 — segunda sanção e testemunhos
+
+A segunda sanção, לִשְׁרֹשִׁי, permanece discutida entre banimento/exílio e punição corporal. O CAL exibe לִשְׁרֹשׁוּ e registra ao lado לִשְׁרֹשִׁי; a história da alternativa ainda exige aparato crítico.
+
+**1 Esdras 8:24:** o texto grego consultado apresenta morte (θανάτῳ), punição/castigo (τιμωρίᾳ), penalidade pecuniária (ἀργυρικῇ ζημίᾳ) e remoção/condução (ἀπαγωγῇ, traduzida na versão consultada como banimento). A distribuição não corresponde mecanicamente à sequência do aramaico. 1 Esdras é testemunho de tradição textual/interpretativa relacionada, não equivalência palavra por palavra do texto aramaico.
+
+**Peshitta siríaca — Ed 7:26:** a transcrição digital consultada apresenta:
+ܐܢ ܠܡܘܬܐ ܘܐܢ ܠܚܝ̈ܐ ܘܐܢ ܠܚܘܣܪܢܐ ܕܢܟ̈ܣܐ ܘܐܢ ܠܒܝܬ ܐܣܝܪ̈ܐ
+
+A forma ܠܚܝ̈ܐ não deve ser identificada automaticamente com “banimento” ou “punição corporal”. Sua leitura literal aparente é semanticamente estranha na lista e exige léxico siríaco, edição crítica e exame de manuscritos. O dado seguro, por ora, é que a transcrição siríaca diverge da sequência lexical aramaica na segunda categoria; significado e história da leitura continuam pendentes.
+
+A página digital consultada não identificou suficientemente sua edição-base. Seus metadados exibem “400 BC”, datação anacrônica para uma tradução siríaca, que foi descartada. A transcrição é apenas pista comparativa, não colação crítica concluída.
+
+### 28.4 Peshitta em coluna independente
+
+A Peshitta é uma tradução siríaca, não o mesmo corpus linguístico que o aramaico bíblico de Esdras. Seu valor aqui é comparativo: pode preservar escolhas interpretativas e leituras da tradição siríaca.
+
+A transcrição digital do capítulo 7 permite observar correspondências gerais em 7:12–25 quanto ao título régio, Ezra como escriba, lei “em tua mão”, destinação dos recursos à casa de Deus, provisão do tesouro, isenções e designação de autoridades. Em 7:26, apresenta formulação própria para a lista de sanções. Nada disso certifica a leitura siríaca contra manuscritos ou edições críticas. É necessário identificar a edição-base e consultar aparato e léxicos siríacos.
+
+### 28.5 Contexto aquemênida: alcance da evidência
+
+Muhammad A. Dandamayev, em “Achaemenid Taxation”, descreve tributos provinciais, pagamentos em prata, contribuições em espécie e distinções entre impostos e presentes regulados. “Além do Rio” aparece em listas antigas como região tributária que incluía Síria, Palestina, Fenícia e Chipre, embora listas de Heródoto e inscrições imperiais não correspondam perfeitamente.
+
+Mayer I. Gruber, em “Judeo-Persian Communities: Achaemenid Period”, relaciona Esdras 7:12–14 à política aquemênida de reconhecimento/promulgação de normas locais sob autoridade real, comparando-a a iniciativas de codificação de leis locais no Egito. É interpretação histórico-comparativa do autor, não prova direta da execução integral do decreto de Esdras.
+
+A documentação torna plausível a coexistência de administração imperial, costumes locais e regimes fiscais diferenciados. Não demonstra soberania plena de Ezra sobre a satrapia, execução uniforme das cláusulas, extensão das isenções além dos grupos nomeados nem transcrição diplomática integral contemporânea.
+
+### 28.6 Quadro de segurança
+
+| Questão | Resultado | Estado |
+|---|---|---|
+| Texto aramaico 7:12–26 | Sequência conferida no navegador CAL | Texto digital conferido; edição crítica pendente |
+| Lemas individuais | Fichas CAL não abriram nesta sessão | Pendente |
+| 7:25 — שָׁפְטִין / γραμματεῖς | Divergência TM/LXX registrada pela NET | Avaliação textual pendente |
+| 7:25 — formas de דָּיָן | CAL exibe leitura alternativa | Pendente |
+| 7:26 — לִשְׁרֹשִׁי | Alternativa no CAL; 1 Esdras apresenta punição e banimento em categorias distintas | Questão aberta |
+| 7:26 — Peshitta ܠܚܝ̈ܐ | Forma siríaca divergente, sentido não estabelecido | Pendente |
+| Contexto fiscal persa | Estrutura tributária e contribuições diversas documentadas | Corrobora contexto, não prova o decreto |
+| Autenticidade/execução | Não resolvidas pelos paralelos consultados | Pendente |
+
+### 28.7 Fontes consultadas
+
+- CAL, *BA Ezra chapter 7*: https://cal.huc.edu/showachapter.php?fullcoord=31000715
+- CAL, “The Advantages of the Online Comprehensive Aramaic Lexicon”: https://cal.huc.edu/advantages.htm
+- NET Bible, Ezra 7:12–26: https://classic.net.bible.org/passage.php?passage=Ezr+7%3A12-26
+- Rahlfs, 1 Esdras 8:21–24: https://www.thekoinebible.com/text/rahlfs/1-esdras/08.html
+- Peshitta, Ezra 7, transcrição Patristica: https://patristica.app/works/pta-peshitta/ezra — edição-base/aparato não identificados na visualização.
+- Muhammad A. Dandamayev, “Achaemenid Taxation”, *Encyclopaedia Iranica*: https://www.iranicaonline.org/articles/achaemenid-taxation/
+- Mayer I. Gruber, “Judeo-Persian Communities ii. Achaemenid Period”, *Encyclopaedia Iranica*: https://www.iranicaonline.org/articles/judeo-persian-communities-ii-achaemenid-period/
+
+### 28.8 Pendências para fechar a auditoria
+
+1. Consultar individualmente os verbetes CAL; a falha desta sessão não pode ser tratada como consulta concluída.
+2. Consultar diretamente Cook, *Biblical Aramaic and Related Dialects* (2022), e Rosenthal, *A Grammar of Biblical Aramaic*, registrando páginas e observações efetivamente verificadas.
+3. Colacionar BHS/BHQ e aparato para 7:12, 7:25 e 7:26, distinguindo qere, variantes manuscritas e decisões editoriais.
+4. Examinar edições críticas da LXX de Esdras e de 1 Esdras.
+5. Identificar a edição-base e testemunhos da Peshitta; consultar léxicos siríacos para ܠܚܝ̈ܐ.
+6. Aprofundar a documentação aquemênida sobre isenções fiscais, templos, autoridades comunitárias e jurisdição provincial.
+7. Atualizar depois a matriz de confiança por versículo, distinguindo resolvido, provável e indeterminado.
+
+**Conclusão:** o texto digital aramaico foi conferido e a comparação com Peshitta e 1 Esdras revelou dados relevantes, sobretudo em 7:26. A auditoria permanece parcial: verbetes CAL, gramáticas especializadas e aparatos críticos ainda não foram consultados. Nenhum TE oficial foi iniciado ou aprovado.
