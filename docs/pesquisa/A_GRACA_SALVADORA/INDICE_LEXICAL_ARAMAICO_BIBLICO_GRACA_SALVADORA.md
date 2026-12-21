@@ -493,3 +493,31 @@ CAL lema a lema; Cook e Rosenthal; colação BHS/BHQ; edições críticas da LXX
 
 **Status:** auditoria crítica parcial; texto digital conferido; aparatos e fichas lexicais pendentes; não é TE oficial nem aprovação de tese teológica.
 
+
+
+## 27. Rodada complementar — crítica textual de Esdras 7:25–26
+
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 29.  
+**Consulta:** 21/12/2026.
+
+### Resultados adicionais
+
+- CAL exibe formas alternativas em 7:25 e 7:26; as fichas lexicais individuais continuam inacessíveis nesta sessão.
+- Gary N. Knoppers (2015) esclarece que, em 7:25, דַיָּנִין é *qere* (particípio plural de דין), enquanto דיינין é *ketiv*. Em 7:26, שווש é *ketiv* e שרשי é *qere*. Essas categorias não devem ser confundidas genericamente com variantes de manuscritos.
+- Em 7:25, a LXX de Esdras traz γραμματεῖς para שָׁפְטִין; 1 Esdras 8:23 traz κριτάς. A tradição grega não é uniforme.
+- A segunda sanção de 7:26 permanece indeterminada: há argumento por “banimento” a partir de שרש (“arrancar pela raiz”) e argumentos por “punição corporal”, apoiados por estudos citados por Knoppers e pelo termo παιδεία em 1 Esdras.
+- O TM apresenta תְּהוֹדְעוּן plural em 7:25; 1 Esdras e a tradição siríaca apresentam singular. O dado foi registrado, sem reconstrução conjectural.
+- אָסְפַּרְנָא em 7:26 é traduzido por Knoppers como “cuidadosamente/diligentemente”; 1 Esdras usa ἐπιμελῶς, enquanto a LXX de Esdras traz ἑτοίμως (“prontamente”).
+- Cook (2022) e Rosenthal (7ª ed., 2006) foram confirmados bibliograficamente. O conteúdo integral não foi consultado; portanto, a revisão gramatical direta permanece pendente.
+
+### Fontes
+
+- CAL: https://cal.huc.edu/showachapter.php?fullcoord=31000715
+- Knoppers, *Journal of Hebrew Scriptures* 15 (2015), art. 3: https://jhsonline.org/article/view/25463
+- NET Bible, Ezra 7:25–26: https://classic.net.bible.org/passage.php?passage=Ezr+7%3A25%2C26
+- LXX Ezra / 1 Esdras: https://mxc.biblindex.org/en/bible/septuaginta/ezr-ne-7%3A27
+- Cook, *Biblical Aramaic and Related Dialects* (2022): https://www.cambridge.org/highereducation/books/biblical-aramaic-and-related-dialects/5F79B5258F1E8F157F195E243458A750
+- Rosenthal, *A Grammar of Biblical Aramaic* (7ª ed., 2006): https://www.harrassowitz-verlag.de/A_Grammar_of_Biblical_Aramaic/title_3038.ahtml
+
+**Status:** crítica textual aprofundada parcialmente; consulta integral a Cook/Rosenthal, fichas CAL e aparatos críticos ainda pendentes; não é TE oficial.
+
