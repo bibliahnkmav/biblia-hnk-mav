@@ -3,7 +3,7 @@ id: SPEC-ESTUDOS-HNK-001
 tipo: especificacao-operacional-dos-modelos-de-estudo
 versao: 0.1.2
 data: 2026-12-20
-status: EM_REVISAO — pacote operacional para validação do responsável
+status: APROVADO — aprovação explícita do responsável em 2026-12-20 (AS)
 aplica-se-a: todas as passagens bíblicas da Bíblia HNK-MAV
 decisao-estrutural: DEC-2026-12-19-003
 ---
@@ -14,7 +14,7 @@ decisao-estrutural: DEC-2026-12-19-003
 
 Este documento transforma a arquitetura aprovada na DEC-2026-12-19-003 em instruções operacionais, modelos de arquivo, critérios de pesquisa, revisão e aprovação. É um pacote de trabalho para uso no repositório e como fonte de conhecimento do GPT.
 
-**Status desta versão:** EM_REVISAO. A decisão de que os três modelos são obrigatórios por passagem já está aprovada. Esta especificação detalhada, seus templates e checklists dependem de validação editorial do responsável. Publicação técnica no GitHub não equivale a aprovação normativa.
+**Status desta versão:** APROVADO pelo responsável em 2026-12-20 (AS), após revisão consolidada do pacote operacional. A aprovação normativa não substitui a aprovação individual de cada estudo, não inicia automaticamente qualquer passagem e não concede direitos de reprodução ou distribuição externa.
 
 ## 2. Correção de estado metodológico — regra obrigatória
 
@@ -212,7 +212,7 @@ Sem esses elementos, o GPT deve dizer que o estudo oficial ainda não começou.
 - Guia Mestre GPT e Histórico HNK-MAV: orientação central de identidade, hierarquia e operação.
 - PDD de 15/12/2026: fonte editorial histórica aprovada para adaptação bíblica; minutas posteriores não devem ser tratadas como aprovadas.
 - Documento Mestre de Estudos v1.0: fonte histórica aprovada em seu escopo; não confundir suas três bases de integração com os três modelos TE/TD/FE.
-- Esta especificação operacional detalha os modelos, mas permanece EM_REVISAO até aprovação formal.
+- Esta especificação operacional detalha os modelos e foi aprovada formalmente em 2026-12-20, conforme DEC-2026-12-20-006.
 - SRC-006 permanece restrito; não carregar o histórico integral nem o Banco Mestre integral que o incorpora nas Fontes GPT.
 
 ## 14. Histórico de correção
@@ -238,3 +238,17 @@ A especificação e os templates permanecem com o status documental anterior (EM
 ## 15. Histórico da revisão operacional 0.1.2 — EM_REVISAO
 
 Em 20/12/2026, após revisão de consistência com a DEC-2026-12-20-005, foram propostas e incorporadas nesta minuta as seguintes correções: (a) cadeia TE → TD → FE oficial; (b) pré-requisito de TD aprovada para início da FE oficial; (c) FE-NA como modalidade contextual opcional, derivada da TE e com registro próprio; (d) atualização do fluxo de produção e da tabela de estado das passagens-piloto; (e) distinção entre aprovação dos modelos-base e aprovação da modalidade contextual. A versão permanece **EM_REVISAO** e aguarda validação editorial explícita do responsável. A revisão não inicia estudos, não altera textos bíblicos aprovados e não declara templates/checklists independentes como atualizados sem identificação e revisão de seus arquivos próprios.
+
+
+## 16. Aprovação normativa — DEC-2026-12-20-006
+
+Em 2026-12-20, o responsável aprovou explicitamente o pacote operacional consolidado (resposta **AS**), incluindo a especificação v0.1.2 e as decisões de harmonização documental registradas na revisão consolidada REV-PACOTE-ESTUDOS-HNK-001.
+
+Aprovações e limites:
+- FE-NA permanece modalidade contextual opcional. Seu registro usa `study_model: FOCADO_ESPIRITUALIDADE`, `delivery_context: NA_RECOVERY` e `content_variant: FE-NA`.
+- `status: TEMPLATE` descreve o artefato-modelo, não um estudo instanciado nem aprovação editorial. Cada instância recebe content_id, version e status editorial próprios.
+- Identidade e versão dos textos canônicos legados serão reconciliadas por migração rastreável, com tabela de correspondência, preservação de identificadores legados e proveniência. Nenhum ID ou versão será inferido apenas do nome do arquivo ou passage_id.
+- O protocolo v1.0.1 e os documentos operacionais alinhados passam a integrar o pacote aprovado, respeitando seus estados próprios.
+- Esta aprovação não inicia TE, TD, FE ou FE-NA para Salmo 23, Salmo 91 ou qualquer outra passagem; não altera texto bíblico; não concede direitos externos.
+
+A aprovação da especificação não substitui aprovações individuais futuras de conteúdo.
