@@ -1,6 +1,8 @@
 ---
 content_id: PASS-XXX-FE-NA-001
-study_model: FE-NA
+study_model: FOCADO_ESPIRITUALIDADE
+delivery_context: NA_RECOVERY
+content_variant: FE-NA
 version: 1.0.0
 status: TEMPLATE
 passage_id: PASS-XXX
