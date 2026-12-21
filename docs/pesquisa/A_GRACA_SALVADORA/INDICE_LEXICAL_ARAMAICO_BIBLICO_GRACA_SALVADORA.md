@@ -460,3 +460,36 @@ Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](E
 - Próximas verificações: colação crítica do aramaico; CAL lema a lema; Cook/Rosenthal; LXX e 1 Esdras; Peshitta em coluna separada; documentação aquemênida fiscal e judicial.
 - Status: síntese preliminar; auditoria lexical e histórico-documental aberta; não é TE oficial nem aprovação de tese teológica.
 
+
+
+## 26. Auditoria crítica consolidada — Esdras 7:12–26
+
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 28.  
+**Consulta:** 21/12/2026.
+
+### Resultados
+
+- O CAL disponibiliza o texto aramaico de Esdras 7:12–26 em “BA Ezra chapter 7”; a sequência foi conferida. As fichas lexicais individuais não abriram nesta sessão, portanto os lemas não foram auditados individualmente.
+- O navegador CAL apresenta formas alternativas em 7:25 (relacionadas a דָּיָן) e 7:26 (לִשְׁרֹשׁוּ / לִשְׁרֹשִׁי). A natureza das alternativas depende de conferência do aparato.
+- Em 7:25, a NET registra שָׁפְטִין (“juízes”) no TM e γραμματεῖς (“escribas”) na LXX. A divergência permanece aberta.
+- Em 7:26, 1 Esdras 8:24 apresenta morte, punição, penalidade pecuniária e remoção/banimento, em distribuição que não equivale palavra por palavra ao aramaico.
+- A transcrição digital da Peshitta apresenta ܠܚܝ̈ܐ na segunda categoria de 7:26. O sentido não foi estabelecido; não traduzir automaticamente como banimento ou punição corporal.
+- A edição-base da transcrição siríaca não foi identificada suficientemente; metadado cronológico anacrônico foi descartado.
+- Fontes sobre tributação aquemênida confirmam diversidade de impostos, pagamentos em espécie e presentes regulados. Isso contextualiza, mas não prova a execução do decreto.
+
+### Pendências
+
+CAL lema a lema; Cook e Rosenthal; colação BHS/BHQ; edições críticas da LXX e 1 Esdras; identificação da edição Peshitta e léxicos siríacos; documentação aquemênida específica sobre isenções e jurisdição.
+
+### Fontes
+
+- CAL: https://cal.huc.edu/showachapter.php?fullcoord=31000715
+- CAL — metodologia: https://cal.huc.edu/advantages.htm
+- NET Bible: https://classic.net.bible.org/passage.php?passage=Ezr+7%3A12-26
+- Rahlfs, 1 Esdras 8:21–24: https://www.thekoinebible.com/text/rahlfs/1-esdras/08.html
+- Peshitta, transcrição digital: https://patristica.app/works/pta-peshitta/ezra
+- Dandamayev, *Encyclopaedia Iranica*: https://www.iranicaonline.org/articles/achaemenid-taxation/
+- Gruber, *Encyclopaedia Iranica*: https://www.iranicaonline.org/articles/judeo-persian-communities-ii-achaemenid-period/
+
+**Status:** auditoria crítica parcial; texto digital conferido; aparatos e fichas lexicais pendentes; não é TE oficial nem aprovação de tese teológica.
+
