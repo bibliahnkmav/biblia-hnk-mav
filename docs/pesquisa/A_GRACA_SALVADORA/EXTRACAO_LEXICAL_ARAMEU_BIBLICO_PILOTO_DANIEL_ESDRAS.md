@@ -2301,3 +2301,79 @@ Uma transcrição digital consultável de Esdras 7:25–26 apresenta, na segunda
 - *Gorgias Encyclopedic Dictionary of the Syriac Heritage*, “Peshitta”: https://gedsh.bethmardutho.org/Peshitta
 - Texto siríaco digital de Esdras: https://apostoliccodex.com/scripture/peshitta/ezra
 - Patristica, Ezra (Peshitta), registro cuja datação automática é inadequada e não deve ser reutilizada como data do texto: https://patristica.app/works/pta-peshitta/ezra
+
+
+
+## 31. Nova rodada de acesso a fontes — Cook, Rosenthal, BHQ e Peshitta Online
+
+**Consulta:** 21/12/2026.  
+**Escopo:** busca por amostras públicas, catálogos bibliográficos e acesso institucional/comercial às fontes necessárias para a auditoria de Esdras 7:25–26.  
+**Status:** levantamento de rotas de acesso; não equivale a consulta integral às obras ou aparatos.
+
+### 31.1 Edward Cook — amostra pública identificada
+
+O Google Play Books apresenta *Biblical Aramaic and Related Dialects: An Introduction* (Cambridge University Press, 2022; 431 páginas) com a opção “Free sample”. A página pública confirma que se trata de e-book e informa o acesso à amostra, mas a ferramenta de pesquisa desta sessão não expôs o conteúdo da amostra nem páginas específicas sobre Esdras 7:25–26.
+
+O catálogo WorldCat confirma a edição impressa de 2022 e sua descrição bibliográfica. A página Cambridge também oferece busca dentro do livro e identifica a disponibilidade em eCollections de bibliotecas.
+
+**Rota de acesso a testar:** abrir a amostra gratuita no Google Play Books; em paralelo, solicitar à biblioteca universitária acesso pela plataforma Cambridge eCollections ou empréstimo interbibliotecas.
+
+**Limite:** nenhuma página da amostra foi efetivamente lida nesta rodada. Não atribuir a Cook análise específica dos versículos.
+
+### 31.2 Franz Rosenthal — prévia indexada e empréstimo
+
+O Google Books da 7ª edição ampliada (2006) apresenta trechos indexados de sumário e paginação de tópicos gramaticais, mas continua sem prévia integral. O registro Open Library apresenta a edição de 2006 e a opção “Nearby Libraries”; o registro de edição de 1963 indica possibilidade de empréstimo/consulta em bibliotecas próximas, sem confirmar exemplar disponível em instituição brasileira ou em São Paulo.
+
+O sumário indexado inclui tópicos como negações, advérbios temporais, partícula interrogativa, formas verbais e sintaxe. Não foi possível localizar no material publicamente exposto uma página que trate especificamente das formas de Esdras 7:25–26.
+
+**Rota de acesso a testar:** localizar a edição de 2006 por ISBN 9783447052511 em catálogo universitário, solicitar empréstimo interbibliotecas ou consultar exemplar físico. Não transferir paginação da edição de 1963 para a edição ampliada de 2006.
+
+### 31.3 BHQ — fascículo 20 confirmado e opções de consulta
+
+A busca confirmou:
+- *Biblia Hebraica Quinta*, Fascicle 20: Ezra and Nehemiah, editado por David Marcus, Deutsche Bibelgesellschaft, 2006, ISBN 978-3-438-05280-3.
+- O fascículo inclui texto diplomático, aparato, masora e comentário dos casos textuais difíceis.
+- Há opções digitais comerciais anunciadas por Accordance e Olive Tree, além de registro de prévia incorporada em Biblia.com; não foi confirmada nesta rodada a abertura do conteúdo específico de Esdras 7:25–26.
+- Um levantamento bibliográfico de Ezra–Nehemiah confirma a referência editorial e sua relevância para o estudo do livro.
+
+**Rota de acesso a testar:** consulta em biblioteca de Teologia/Estudos Bíblicos ou acesso digital institucional; se indisponível, aquisição do fascículo ou módulo digital. A BHS continua sendo referência de comparação, mas não substitui a BHQ quando o objetivo é consultar seu aparato e comentário próprios.
+
+### 31.4 Peshitta Online — rota crítica confirmada
+
+O ETCBC informa explicitamente que Brill Peshitta Online contém o aparato crítico completo e as introduções presentes nos volumes impressos da edição de Leiden. A página oficial Brill descreve a edição como publicação do Peshitta Institute e afirma que apresenta evidência dos manuscritos antigos conhecidos e introduções individuais dos livros.
+
+A opção “Search and Browse” e as opções de compra estão disponíveis no portal. O acesso integral depende de assinatura institucional ou compra, conforme a modalidade oferecida.
+
+**Rota de acesso a testar:** verificar se uma biblioteca universitária possui assinatura Brill Peshitta Online; caso contrário, solicitar acesso temporário/demonstração ou consultar o volume impresso correspondente da edição *The Old Testament in Syriac according to the Peshitta Version*. A transcrição eletrônica pública continua útil para leitura do texto, mas não substitui o aparato.
+
+### 31.5 Catálogos e disponibilidade local
+
+O WorldCat foi localizado como catálogo internacional para a obra de Cook. A busca pública desta rodada não confirmou exemplar específico em biblioteca de São Paulo para Cook, Rosenthal, BHQ 20 ou Peshitta Online. Isso não significa que não existam exemplares: catálogos institucionais locais e sistemas de acesso autenticado podem não ser indexados publicamente.
+
+**Bibliotecas e catálogos a consultar diretamente:** USP/DEDALUS, UNICAMP/ACERVUS, Biblioteca Nacional, bibliotecas de faculdades de Teologia e redes de empréstimo interbibliotecas. Nenhuma disponibilidade local é declarada como confirmada nesta etapa.
+
+### 31.6 Quadro de acesso
+
+| Fonte | Rota pública localizada | Situação de consulta do conteúdo relevante |
+|---|---|---|
+| Cook (2022) | Amostra gratuita Google Play; busca Cambridge; WorldCat | Amostra identificada, mas páginas de Ed 7:25–26 não lidas |
+| Rosenthal (2006) | Google Books com sumário indexado; Open Library; catálogo editorial | Sem prévia integral; nenhuma página específica conferida |
+| BHQ 20 | Biblia.com, Accordance, Olive Tree e edição impressa | Fascículo identificado; aparato de Ed 7:25–26 não consultado |
+| Peshitta Leiden/Brill | Brill Peshitta Online; volumes impressos | Portal e conteúdo do aparato confirmados; acesso ao aparato de Esdras não obtido |
+| WorldCat | Registro bibliográfico de Cook | Confirma edição, não disponibilidade local |
+
+### 31.7 Fontes desta rodada
+
+- Google Play Books, Cook: https://play.google.com/store/books/details/Edward_Cook_Biblical_Aramaic_and_Related_Dialects?id=kdCIEAAAQBAJ
+- Cambridge, Cook: https://www.cambridge.org/highereducation/books/biblical-aramaic-and-related-dialects/5F79B5258F1E8F157F195E243458A750
+- WorldCat, Cook: https://search.worldcat.org/title/Biblical-Aramaic-and-related-dialects-an-introduction/oclc/1347729584
+- Google Books, Rosenthal 2006: https://books.google.com/books?id=YBILAQAAMAAJ
+- Open Library, Rosenthal: https://openlibrary.org/books/OL40228137M/A_Grammar_of_Biblical_Aramaic
+- Harrassowitz, Rosenthal: https://www.harrassowitz-verlag.de/A_Grammar_of_Biblical_Aramaic/title_3038.ahtml
+- BHQ 20, Accordance: https://www.accordancebible.com/product/biblia-hebraica-quinta-fascicle-20-ezra-nehemiah/
+- BHQ, Biblia.com preview: https://biblia.com/api/plugins/embeddedpreview?resourceName=LLS%3ABHQ
+- BHQ, Olive Tree: https://media.olivetree.com/store/product/47151
+- ETCBC, Peshitta e aparato: https://etcbc.nl/computational-linguistics/digitizating-and-annotating-the-syriac-versions-of-the-old-testament/
+- Brill Peshitta Online: https://scholarlyeditions.brill.com/peso/
+
+**Conclusão:** foram identificadas rotas concretas de acesso, mas ainda não houve consulta direta às páginas gramaticais de Cook/Rosenthal, ao aparato BHQ 20 ou ao aparato da Peshitta em Esdras. A segunda sanção de Esdras 7:26 permanece indeterminada. Não é TE oficial e não altera o texto canônico.
