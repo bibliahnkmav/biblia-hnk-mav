@@ -292,3 +292,24 @@ Em 21/12/2026 foi registrada no documento piloto a auditoria de Esdras 7:19, sob
 - Fontes: CAL, TIPs/Noss–Thomas, SIL Translator’s Notes, BibleHub, Catena, Sefaria, Cambridge, Finley, Oxford e Grabbe. A auditoria morfológica independente integral, colação BHS/BHQ e aparato, LXX crítica e Peshitta permanecem pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 23.
+
+
+## 22. Ampliação integrada — Esdras 7:12–19
+
+Foi acrescentada ao documento piloto a seção 24, reunindo as auditorias individuais de Esdras 7:12–19 em uma leitura da unidade documental.
+
+- A unidade está inserida no rescrito aramaico de Esdras 7:12–26, introduzido em 7:11; em 7:27 a narrativa retorna à primeira pessoa de Ezra. Deve-se distinguir a voz documental atribuída a Artaxerxes da interpretação narrativa de 7:27–28.
+- A sequência 7:12–19 articula cabeçalho/saudação; autorização voluntária de deslocamento; comissão de investigação segundo a lei de Deus; três fluxos de recursos; destinação de recursos para animais, ofertas de cereal e libações; decisão sobre o saldo segundo a vontade de Deus; e entrega de utensílios para o serviço do santuário.
+- גְּמִיר וּכְעֶנֶת em 7:12 permanece incerto. “Paz”, “saudações”, “perfeito” e “e assim por diante” representam propostas interpretativas/tradutórias distintas. Não fixar uma solução sem nota crítica.
+- O campo lexical נדב conecta a disposição voluntária das pessoas em 7:13 às ofertas do rei/conselheiros em 7:15 e às contribuições do povo/sacerdotes em 7:16. A voluntariedade não deve ser generalizada automaticamente a todos os recursos da província mencionados em 7:16a.
+- לְבַקָּרָא em 7:14 é melhor entendido como investigar/examinar/averiguar; “a lei que está em tua mão” preserva a imagem textual, sem reduzir seu sentido a posse material ou domínio intelectual.
+- 7:15–16 distingue a oferta do rei e conselheiros, os recursos que Ezra encontrar na província e as contribuições voluntárias do povo e sacerdotes. “Arrecadar” em 7:16a pode pressupor cobrança fiscal não explicitada pelo verbo.
+- 7:15 usa imagem de “habitação” em Jerusalém; 7:16 usa “casa de seu Deus”. Preservar a distinção lexical, mesmo quando ambas as expressões se referem ao santuário.
+- 7:17 distingue animais, ofertas de cereal e libações; Números 15:1–16 e Levítico 1–2 ajudam a contextualizar, mas não autorizam importar quantidades ou procedimentos não descritos no rescrito.
+- 7:18 usa רְעוּת (“vontade/agrado”), não דָּתָא (“lei”). A conexão entre vontade divina e lei é contextual, não equivalência lexical. “Irmãos” como companheiros sacerdotais é proposta contextual, não identificação nominal explícita.
+- 7:19 emprega מָאנַיָּא, termo geral para utensílios, e הַשְׁלֵם no sentido contextual de entregar/repassar/depositar. A relação com Esdras 8:25–28 é plausível; não há catálogo nem identificação completa da origem dos itens.
+- A bibliografia histórica registra argumentos favoráveis à autenticidade e paralelos administrativos aquemênidas, mas também objeções quanto à forma e adaptação do documento. Status: questão acadêmica debatida, sem conclusão final nesta pesquisa.
+- Fontes ampliadas: CAL, TIPs/Noss–Thomas, Cambridge, NET, Sefaria, OET/OSHB, Encyclopaedia Iranica, Grabbe em *Persia and Torah* e a tese de Christopher M. Jones (University of Wisconsin–Madison).
+- Pendências: consulta gramatical direta a Cook/Rosenthal; verbetes CAL individuais; colação BHS/BHQ e aparato; LXX crítica e testemunhos antigos; consulta direta à Peshitta; ampliação documental da história administrativa persa.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 24. Esta ampliação não constitui TE oficial nem altera texto canônico.
