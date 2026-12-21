@@ -275,9 +275,60 @@ Esta síntese apenas agrupa o vocabulário presente nos excertos examinados. Nã
 | Comparação com Peshitta/LXX | Não iniciada |
 | Conclusão teológica/antropológica | Não produzida nem aprovada |
 
+
+## 10. Primeira rodada de auditoria — CAL e texto de Daniel
+
+**Data:** 21/12/2026  
+**Escopo auditado:** Daniel 2:20–22 e 3:12–18, por confronto com as páginas de texto do CAL; consulta lexical complementar de פְּלַח e שֵׁיזִב no BDB reproduzido pela Blue Letter Bible. A auditoria de Esdras e dos demais excertos permanece pendente.
+
+### 10.1 Daniel 2:20–22
+
+O navegador do CAL para “32000: BA Daniel chapter 2” confirma as formas:
+- Dn 2:20: חָכְמְתָא e גְּבוּרְתָא.
+- Dn 2:21: יָהֵב חָכְמְתָא לְחַכִּימִין וּמַנְדְּעָא לְיָדְעֵי בִינָה.
+- Dn 2:22: גָּלֵא עַמִּיקָתָא וּמְסַתְּרָתָא; יָדַע מָה בַחֲשׁוֹכָא; ונהירא/#ק#וּנְהוֹרָא/ עִמֵּהּ שְׁרֵא.
+
+**Resultado:** חָכְמְתָא, מַנְדְּעָא e בִינָה estão presentes no texto do CAL. חָכְמְתָא ocorre em 2:20 e 2:21. Em 2:21, מַנְדְּעָא e בִינָה aparecem numa relação sintática própria; não devem ser tratados como sinônimos perfeitos. A página do capítulo permite conferir as formas no contexto, mas a consulta individual dos verbetes lexicais do CAL não foi recuperada nesta rodada. Portanto, forma textual conferida; verbete, definição lexical e morfologia independente ainda pendentes.
+
+**Variante:** em Dn 2:22, o CAL exibe ונהירא/#ק#וּנְהוֹרָא/, distinguindo Ketiv e Qere. Ambas as leituras devem permanecer registradas até cotejo com o aparato de BHS/BHQ.
+
+### 10.2 Daniel 3:12–18
+
+O CAL, em “32000: BA Daniel chapter 3”, confirma:
+- Dn 3:12: לָא פָלְחִין.
+- Dn 3:14: פָּלְחִין.
+- Dn 3:16: חַשְׁחִין אֲנַחְנָה.
+- Dn 3:17: אֱלָהַנָא דִּי אֲנַחְנָא פָלְחִין ... יְשֵׁיזִב.
+- Dn 3:18: לֵאלָהָיךְ לָא אִיתַנָא פָלְחִין ... לָא נִסְגֻּד. O CAL marca אִיתַנָא como Qere e איתינא como Ketiv.
+
+**Resultado lexical parcial:** BDB descreve פְּלַח como “pay reverence to, serve (deity)” e inclui Dn 3:12,14,18 entre as ocorrências de פָּלְחִין. Para שֵׁיזִב, BDB registra “deliver” e identifica יְשֵׁיזִב em Dn 3:17 como imperfeito 3ª masc. singular. A possível relação histórica com forma assíria é apresentada como hipótese etimológica, não certeza. A conjugação exata ainda requer revisão gramatical.
+
+**Distinção contextual:** em Dn 3:17, os jovens afirmam que Deus é capaz de livrá-los; em 3:18, declaram que não prestarão culto à imagem mesmo diante da possibilidade de não serem livrados. A perícope não formula uma promessa universal de livramento físico.
+
+### 10.3 Ajustes de controle
+
+1. Separar sempre forma textual, lema e análise morfológica.
+2. Não fundir פלח (“servir/prestar culto”) com סגד (“prostrar-se/adorar”); ambos ocorrem no argumento de Dn 3.
+3. Preservar Ketiv/Qere em Dn 3:18 (אִיתַנָא / איתינא) e Dn 2:22 (נהירא / וּנְהוֹרָא).
+4. A classificação de שיזב como Shaphel não será considerada auditada apenas com base em BDB ou na anotação da ferramenta; exige cotejo gramatical.
+
+### 10.4 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Texto CAL de Daniel 2:20–22 | CONFERIDO |
+| Formas חָכְמְתָא, מַנְדְּעָא, בִינָה no contexto | LOCALIZADAS E CONFERIDAS NO CAL |
+| Verbete CAL individual desses lemas | PENDENTE |
+| Variante de Dn 2:22 | IDENTIFICADA; aparato BHS/BHQ PENDENTE |
+| Texto CAL de Daniel 3:12–18 | CONFERIDO |
+| פְּלַח / פָלְחִין | APOIO LEXICOGRÁFICO BDB LOCALIZADO; gramática pendente |
+| שֵׁיזִב / יְשֵׁיזִב | APOIO LEXICOGRÁFICO BDB LOCALIZADO; gramática pendente |
+| Variante de Dn 3:18 | IDENTIFICADA; aparato BHS/BHQ PENDENTE |
+| Esdras e demais excertos | PENDENTES |
+
 ## 9. Referências
 
 - Elamur/Mova. “Biblical Aramaic texts, annotated”. https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consultado em 20/12/2026).
-- Comprehensive Aramaic Lexicon. “Getting Started”; “Lexicon Browser”; “Search for Dialects and Texts”. https://cal.huc.edu/cal_new_user_guide.html ; https://cal.huc.edu/searching/fullbrowser.html ; https://cal.huc.edu/newtextmenu.html (consultados em 20/12/2026).
-- Aramaic Archive. “Biblical Aramaic — Ezra 4:8–6:18; 7:12–26”. https://www.aramaicarchive.org/archive/ezra (consultado em 20/12/2026).
+- Comprehensive Aramaic Lexicon. “32000: BA Daniel chapter 2” e “32000: BA Daniel chapter 3”, páginas consultadas em 21/12/2026: https://cal.huc.edu/get_a_chapter.php?cset=H&file=32000&sub=2 ; https://cal.huc.edu/get_a_chapter.php?clen=5&cset=H&file=32000&sub=3. “Getting Started”; “Lexicon Browser”; “Search for Dialects and Texts”. https://cal.huc.edu/cal_new_user_guide.html ; https://cal.huc.edu/searching/fullbrowser.html ; https://cal.huc.edu/newtextmenu.html (consultados em 20/12/2026).
+- Brown, Driver e Briggs. Verbete aramaico פְּלַח (BDB H6399) e שֵׁיזִב (BDB H7804), reproduzidos em Blue Letter Bible: https://www.blueletterbible.org/lexicon/h6399/lxx/wlc/0-1/ ; https://www.blueletterbible.org/lexicon/h7804/nasb95/wlc/0-1/ (consultados em 21/12/2026).\n- Aramaic Archive. “Biblical Aramaic — Ezra 4:8–6:18; 7:12–26”. https://www.aramaicarchive.org/archive/ezra (consultado em 20/12/2026).
 
