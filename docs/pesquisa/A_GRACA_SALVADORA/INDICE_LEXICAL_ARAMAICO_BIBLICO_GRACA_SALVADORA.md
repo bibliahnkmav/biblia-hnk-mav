@@ -51,7 +51,7 @@ Documento vinculado:
 
 ## 5. Estado da extração
 
-Nenhum lema é pré-carregado. A extração lexical ainda não foi iniciada. Não serão importados lemas hebraicos por semelhança gráfica, raiz cognata ou equivalência presumida; os lemas serão acrescentados somente após localização e identificação da forma aramaica no corpus.
+Nenhum lema confirmado é pré-carregado. A extração piloto de formas e candidatos a lemas foi iniciada, mas a extração integral permanece pendente. Não serão importados lemas hebraicos por semelhança gráfica, raiz cognata ou equivalência presumida; candidatos só serão promovidos a entradas confirmadas após localização e identificação da forma aramaica no corpus, consulta lexicográfica e conferência textual.
 
 ## 6. Ficha de conferência por ocorrência
 
