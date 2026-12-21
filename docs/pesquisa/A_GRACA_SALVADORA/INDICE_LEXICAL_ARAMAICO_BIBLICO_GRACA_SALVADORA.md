@@ -259,3 +259,19 @@ Em 21/12/2026 foi registrada no documento piloto a auditoria de Esdras 7:17, sob
 - Fontes auxiliares: OET/OSHB, BDB A7066, TIPs/Noss–Thomas, SIL Translator’s Notes, OET interlinear, BibleHub, Polyglot e fontes bíblicas de Levítico 1–2 e Números 15. As análises morfológicas completas independentes, colação BHS/BHQ e aparato, LXX crítica e Peshitta continuam pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 21.
+
+
+## 20. Auditoria contextual — Esdras 7:18
+
+Em 21/12/2026 foi registrada no documento piloto a auditoria de Esdras 7:18, sobre a destinação do restante da prata e do ouro.
+
+- A linha aramaica integral foi conferida no navegador do CAL. O recurso registra variantes escritas/Qere em עֲלָךְ e אֶחָךְ; os links dos verbetes lexicais individuais não ficaram acessíveis.
+- A construção וּמָה דִי introduz “o que/qualquer coisa que”; יֵיטַב expressa aquilo que parecer bom/agradável a Ezra e a seus companheiros; לְמֶעְבַּד é infinitivo “fazer”; תַּעַבְדוּן é Peal imperfeito, 2ª pessoa masculina plural (“fareis”). A alternância entre Ezra singular e a execução plural deve ser preservada.
+- בִּשְׁאָר כַּסְפָּא וְדַהֲבָה significa “com o restante da prata e do ouro”. A leitura de que se trata do saldo após a compra dos animais e dos itens sacrificiais é sustentada pelo encadeamento 7:17–18 e pelo comentário UBS, mas não há quantificação do saldo no versículo.
+- רְעוּת, em כִּרְעוּת אֱלָהֲכֹם, é substantivo feminino singular em estado construto e significa “boa vontade, agrado, desejo ou vontade”. BDB registra a ocorrência de Esdras 7:18 como “vontade de Deus” e a ocorrência paralela de 5:17 como “vontade do rei”.
+- O texto usa “vontade” (רְעוּת), não “lei” (דָּתָא). A relação com a lei de Deus em 7:14 é contextual e interpretativa, como propõe Noss/Thomas; não substituir lexicalmente “vontade” por “lei”.
+- O comentário Noss/Thomas entende “irmãos” como companheiros sacerdotais de Ezra e limita a autorização ao uso do saldo para o templo. É uma leitura contextual plausível, não uma identificação explicitamente detalhada pelo versículo. A sequência 7:19–20 confirma o enquadramento cultual, mas 7:18 não enumera as destinações do saldo.
+- A autorização é concedida no rescrito atribuído a Artaxerxes e permanece subordinada à vontade de Deus. Não é liberdade financeira irrestrita nem prova de conversão religiosa do rei.
+- Fontes: CAL, TIPs/Noss–Thomas, SIL Translator’s Notes, OET/OSHB, Bruhman, BDB, BibleHub e estudo da Masora das seções aramaicas. Colação BHS/BHQ e aparato, LXX crítica, Peshitta e revisão gramatical independente completa permanecem pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 22.
