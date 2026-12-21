@@ -209,3 +209,20 @@ Em 21/12/2026 foi registrada a nona rodada de auditoria, sobre a comissão de Ez
 - Colação crítica, verbetes individuais CAL, consulta direta a HALOT/DNWSI e gramática aramaica especializada permanecem pendentes.
 
 Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 18.
+
+
+## 17. Atualização de auditoria — Esdras 7:15
+
+Em 21/12/2026 foi registrada no documento piloto a décima rodada de auditoria, dedicada à prata e ao ouro oferecidos voluntariamente pelo rei e seus conselheiros ao Deus de Israel.
+
+- A linha aramaica integral de Esdras 7:15 foi conferida no navegador do CAL. Os links individuais de análise lexical retornaram erro de acesso; não se declara confirmação dos verbetes pelo CAL.
+- וּלְהֵיבָלָה introduz a finalidade de levar/transportar os metais; o destinatário da ação é Ezra, recuperado da comissão nos versículos anteriores.
+- כְּסַף וּדְהַב são os objetos coordenados “prata e ouro”. מַלְכָּא וְיָעֲטוֹהִי são os agentes da oferta; הִתְנַדַּבוּ é analisado pelo OET/OSHB como perfeito hithpael, terceira pessoa masculina plural, com o sentido “ofereceram voluntariamente”.
+- A oferta é dirigida לֶאֱלָהּ יִשְׂרָאֵל, “ao Deus de Israel”. A relação com 7:13 é lexicalmente relevante: ali o mesmo campo de voluntariedade descreve pessoas que se dispõem a ir a Jerusalém; aqui descreve a oferta de bens pelo rei e seus conselheiros. Não inferir, a partir do verbo, a motivação interior ou conversão religiosa do rei.
+- דִּי בִירוּשְׁלֶם מִשְׁכְּנֵהּ foi traduzido de modo próximo à estrutura como “cuja habitação está em Jerusalém”. A imagem nominal de “habitação/morada” deve ser preservada; “templo” pode ser referente contextual, mas não é o substantivo empregado nesta expressão.
+- O TIPs recomenda manter equivalente de “habitação/residência”, observando que a formulação difere do uso de “casa” para o templo em outros pontos da carta. A Polyglot registra a LXX com κατασκηνοῦντι e fragmentos hexaplares que também preservam a imagem de habitação/tenda; testemunho comparativo, não substituto do texto aramaico.
+- A frase pertence ao rescrito atribuído a Artaxerxes, preservado na narrativa. Deve-se distinguir a declaração documental do rei da voz narrativa e não concluir que o rei professava integralmente a fé de Israel ou que Deus esteja espacialmente limitado a Jerusalém.
+- O recurso Mova/Elamur consultado não apresentou ficha específica de Esdras 7:15 nesta rodada. OET/OSHB foi usado como apoio morfológico, sem validação gramatical independente.
+- Colação BHS/BHQ, aparato, LXX crítica, Peshitta, verbetes CAL individuais e revisão com Cook/Rosenthal/HALOT/DNWSI permanecem pendentes. Nenhuma conclusão teológica sistemática foi produzida.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 19.
