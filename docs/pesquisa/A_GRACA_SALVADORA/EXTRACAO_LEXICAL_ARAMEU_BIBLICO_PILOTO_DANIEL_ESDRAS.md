@@ -2115,3 +2115,94 @@ A documentação torna plausível a coexistência de administração imperial, c
 7. Atualizar depois a matriz de confiança por versículo, distinguindo resolvido, provável e indeterminado.
 
 **Conclusão:** o texto digital aramaico foi conferido e a comparação com Peshitta e 1 Esdras revelou dados relevantes, sobretudo em 7:26. A auditoria permanece parcial: verbetes CAL, gramáticas especializadas e aparatos críticos ainda não foram consultados. Nenhum TE oficial foi iniciado ou aprovado.
+
+
+## 29. Rodada complementar de crítica textual e avaliação gramatical — Esdras 7:25–26
+
+**Consulta:** 21/12/2026.  
+**Escopo:** aprofundamento das formas massoréticas e alternativas exibidas pelo CAL, comparação com LXX e 1 Esdras, avaliação do estudo de Gary N. Knoppers e identificação do alcance verificável das gramáticas de Cook e Rosenthal.  
+**Status:** complemento crítico parcial. Não é colação direta de manuscritos nem consulta integral às gramáticas impressas; não constitui TE oficial.
+
+### 29.1 CAL: formas, *ketiv* e *qere*
+
+A página do CAL para BA Ezra chapter 7 permite clicar em cada palavra para análise lexical. A sequência de 7:25–26 foi novamente examinada. A própria página exibe:
+- 7:25: דאנין/#ק#דָּאיְנִין/;
+- 7:26: לשׁרשׁו/#ק#לִשְׁרֹשִׁי/.
+
+As páginas individuais abertas por clique continuam inacessíveis nesta sessão. Assim, a consulta confirma a apresentação das formas e a marcação de leitura alternativa pelo CAL, mas não fornece fichas lexicais consultadas.
+
+O estudo de Knoppers (2015), nas notas 23–29, permite precisar parte da questão:
+- Em 7:25, ele identifica a forma verbal לֶהֱוֹן דָּאנִין como *qere* e discute שָׁפְטִין versus γραμματεῖς na LXX.
+- Para o substantivo seguinte, Knoppers informa que a forma vocalizada דַיָּנִין é *qere*, participial plural de דין, enquanto o *ketiv* é דיינין.
+- Em 7:26, o autor registra שווש como *ketiv* e שרשי como *qere*.
+
+A distinção é importante: o *ketiv* e o *qere* são dados da tradição massorética e não devem ser descritos genericamente como duas variantes de manuscritos independentes. A natureza e a antiguidade das leituras exigem aparato e história textual próprios.
+
+### 29.2 Esdras 7:25 — duas questões distintas
+
+**Primeira questão: שָׁפְטִין / γραμματεῖς**
+
+A nota textual da NET confirma que o TM lê שָׁפְטִין (“juízes”), enquanto a LXX apresenta γραμματεῖς (“escribas”). Knoppers observa que γραμματεῖς provavelmente reflete uma forma como ספרין. Entretanto, 1 Esdras 8:23 emprega κριτάς (“juízes”), o que mostra que a tradição grega não é uniforme nesse ponto.
+
+Consequência: não é correto resumir a evidência dizendo apenas “a Septuaginta lê escribas” como se toda a tradição grega concordasse. A forma da LXX de Esdras e a de 1 Esdras devem permanecer identificadas separadamente.
+
+**Segunda questão: וְדַיָּנִין / דיינין**
+
+Knoppers registra *qere* דַיָּנִין, interpretado como particípio plural da raiz דין, e *ketiv* דיינין. A observação apoia a leitura funcional de pessoas que julgam/exercem função judicial, mas não determina por si só uma diferença institucional precisa entre שָׁפְטִין e דַיָּנִין. “Magistrados e juízes” continua sendo uma tradução contextual possível, não uma identificação segura de dois cargos persas tecnicamente distintos.
+
+### 29.3 Esdras 7:26 — natureza da segunda sanção
+
+A divergência não se limita a “banimento” versus “punição corporal” como opções arbitrárias de tradução. Há uma discussão etimológica e textual:
+- Uma interpretação relaciona שרשי à raiz שרש, “arrancar pela raiz”, daí “expulsar/banir”.
+- Outra considera a forma como designação de punição corporal, posição defendida em estudos citados por Knoppers (Rundgren, Falk e Blenkinsopp).
+- 1 Esdras 8:24 apresenta παιδείαν, termo de disciplina/castigo, como segunda categoria, favorecendo uma leitura punitiva, embora não resolva sozinho a forma aramaica.
+- A LXX de Esdras 7:26 apresenta παιδείαν na segunda categoria e δεσμά na quarta; a formulação de 1 Esdras também precisa ser mantida como testemunho próprio.
+
+A leitura “banimento” continua possível, sobretudo pela análise lexical que relaciona שרש a arrancar/excluir. A leitura “punição corporal” também tem apoio em bibliografia especializada e na tradição grega de 1 Esdras. A evidência reunida nesta rodada não permite encerrar a questão.
+
+### 29.4 Outras variantes e diferenças de tradução relevantes
+
+Knoppers chama atenção para outras diferenças:
+- 7:25: o *qere* תְּהוֹדְעוּן plural (“fareis saber/instruireis”) é preservado no TM; 1 Esdras 8:23 e a tradição siríaca apresentam forma singular esperada. O plural pode refletir a presença de Ezra e dos juízes como destinatários coletivos, mas a sintaxe deve ser examinada no contexto.
+- 7:26: o TM lê דָּתָא (“lei”) em forma determinada/singular; as versões citadas por Knoppers apresentam a forma singular esperada em outras tradições. A diferença deve ser registrada sem reconstrução conjectural automática.
+- 7:26: o TM mantém “a lei de teu Deus e a lei do rei”; 1 Esdras 8:24 formula a segunda parte como “a lei de teu Deus e a do rei”. A diferença não altera a distinção básica entre as duas fontes normativas, mas deve constar do aparato comparativo.
+- 7:26: אָסְפַּרְנָא é entendido por Knoppers como “cuidadosamente/diligentemente”, em concordância com 1 Esdras 8:24 (ἐπιμελῶς). A LXX de Esdras usa ἑτοίμως (“prontamente/prontamente preparado”), evidenciando nuance tradutória diferente. A tradução “com diligência” permanece bem fundamentada, sem excluir a nuance de prontidão.
+
+### 29.5 Cook e Rosenthal: alcance real da consulta
+
+**Edward Cook, *Biblical Aramaic and Related Dialects: An Introduction* (2022).** A página oficial da Cambridge confirma publicação, escopo e método: introdução abrangente ao aramaico bíblico em relação a dialetos contemporâneos, com leitura indutiva de textos primários e tratamento gramatical amplo. A página pública consultada não disponibilizou o texto integral nem uma análise específica de Esdras 7:25–26.
+
+**Franz Rosenthal, *A Grammar of Biblical Aramaic*, 7ª edição ampliada (2006), com índice bíblico compilado por Daniel M. Gurtner.** A página editorial confirma 107 páginas, descrição gramatical, atenção especial à sintaxe, paradigmas verbais e glossário completo. O índice de citações bíblicas é um recurso útil para localizar ocorrências, mas a página pública não fornece a análise das formas de Esdras 7:25–26.
+
+**Conclusão metodológica:** Cook e Rosenthal foram identificados e avaliados bibliograficamente, mas não foram consultados diretamente no conteúdo integral nesta rodada. Não atribuir a esses autores conclusões específicas sobre os versículos sem acesso às páginas correspondentes. A revisão gramatical independente permanece pendente.
+
+### 29.6 Matriz atualizada de confiança
+
+| Questão | Evidência adicional | Avaliação atual |
+|---|---|---|
+| Ed 7:25 — שָׁפְטִין / γραμματεῖς | LXX Ezra traz γραμματεῖς; 1 Esdras 8:23 traz κριτάς; Knoppers sugere possível forma ספרין por trás da LXX | Variante real entre tradições; leitura original não decidida |
+| Ed 7:25 — דַיָּנִין / דיינין | Knoppers identifica *qere* participial plural e *ketiv* consonantal | Distinção de leitura esclarecida; função institucional exata permanece aberta |
+| Ed 7:25 — תְּהוֹדְעוּן | TM plural; 1 Esdras e tradição siríaca com singular | Diferença de número registrada; explicação sintática pendente |
+| Ed 7:26 — דָּתָא | TM e versões diferem na forma gramatical | Não afeta a distinção de “lei de Deus” e “lei do rei”; história da forma pendente |
+| Ed 7:26 — אָסְפַּרְנָא | TM e 1 Esdras favorecem diligência/cuidado; LXX Ezra, prontidão | “Com diligência” tem apoio; nuance de prontidão não deve ser apagada |
+| Ed 7:26 — segunda sanção | *Ketiv/qere*, LXX, 1 Esdras e bibliografia apoiam alternativas distintas | Indeterminada: punição corporal ou banimento |
+| Cook/Rosenthal | Dados editoriais e escopo confirmados; texto integral não consultado | Revisão gramatical ainda não realizada |
+
+### 29.7 Fontes específicas desta rodada
+
+- CAL, *BA Ezra chapter 7*, especialmente linhas 7:25–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715
+- Gary N. Knoppers, “The Construction of Judean Diasporic Identity in Ezra–Nehemiah”, *Journal of Hebrew Scriptures* 15 (2015), artigo 3, DOI 10.5508/jhs.2015.v15.a3, especialmente pp. 8–9 e notas 23–29: https://jhsonline.org/article/view/25463
+- NET Bible, Ezra 7:25–26: https://classic.net.bible.org/passage.php?passage=Ezr+7%3A25%2C26
+- LXX Ezra 7:25–26 e 1 Esdras 8:23–24, comparação textual: https://mxc.biblindex.org/en/bible/septuaginta/ezr-ne-7%3A27
+- Edward Cook, *Biblical Aramaic and Related Dialects: An Introduction* (Cambridge, 2022): https://www.cambridge.org/highereducation/books/biblical-aramaic-and-related-dialects/5F79B5258F1E8F157F195E243458A750
+- Franz Rosenthal, *A Grammar of Biblical Aramaic*, 7ª ed. ampliada (Harrassowitz, 2006): https://www.harrassowitz-verlag.de/A_Grammar_of_Biblical_Aramaic/title_3038.ahtml
+
+### 29.8 Próximas verificações
+
+1. Obter acesso às páginas relevantes de Cook e Rosenthal e conferir as formas e construções de Esdras 7:12–26, registrando páginas exatas.
+2. Consultar CAL por uma rota alternativa ou edição local para obter as fichas individuais dos lemas; registrar falhas de acesso sem convertê-las em resultados.
+3. Colacionar BHS/BHQ e seus aparatos, bem como edições críticas da LXX de Esdras e 1 Esdras.
+4. Identificar edição crítica e manuscritos da Peshitta; verificar as formas siríacas de 7:25–26 com léxicos próprios.
+5. Reavaliar a tradução da segunda sanção apenas depois de reunir esses testemunhos.
+
+**Conclusão:** a rodada esclareceu a distinção entre *ketiv* e *qere* em 7:25–26 e demonstrou que a tradição grega de Esdras e 1 Esdras diverge em pontos importantes. A interpretação da segunda sanção continua indeterminada. Cook e Rosenthal foram identificados bibliograficamente, mas não consultados diretamente no texto integral. A auditoria permanece aberta e não autoriza o início do TE oficial.
