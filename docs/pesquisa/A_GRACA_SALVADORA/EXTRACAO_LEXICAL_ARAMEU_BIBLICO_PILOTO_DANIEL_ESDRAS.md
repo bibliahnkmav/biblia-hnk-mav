@@ -1012,3 +1012,130 @@ O TIPs observa que a forma verbal não é imperativa, embora indique permissão.
 - OET/OSHB wordlink, שִׂים: https://freely-given.org/OBD/ref/HebWrd/EZRc7v13w2.htm (consulta em 21/12/2026).
 - Bruhman Translator’s Bible, Ezra 7:13 interlinear: https://bruhman.bible/btb/interlinear/15%20-%20Ezra/7/Ezra.7.13 (consulta em 21/12/2026).
 - NET Bible, Ezra 7:13–15: https://www.biblegateway.com/passage/?search=Ezra+7%3A13-15&version=NET (consulta em 21/12/2026).
+
+
+## 18. Nona rodada de auditoria — Esdras 7:14
+
+**Data:** 21/12/2026  
+**Escopo:** autoridade emissora da missão, os sete conselheiros, objeto da investigação em Judá e Jerusalém e a expressão בְּדָת אֱלָהָךְ דִּי בִידָךְ (“segundo a lei do teu Deus, que está em tua mão”).
+
+### 18.1 Texto aramaico
+
+Linha consultada diretamente no CAL:
+
+כָּל־קֳבֵל דִּי מִן־קֳדָם מַלְכָּא וְשִׁבְעַת יָעֲטֹהִי שְׁלִיחַ לְבַקָּרָא עַל־יְהוּד וְלִירוּשְׁלֶם בְּדָת אֱלָהָךְ דִּי בִידָךְ׃
+
+O CAL disponibiliza a linha integral e links para análise lexical palavra a palavra. As tentativas de abrir os verbetes individuais nesta rodada retornaram erro de acesso; portanto, a conferência direta do CAL se limita ao texto da linha.
+
+### 18.2 Tradução de trabalho
+
+“Visto que, da parte do rei e de seus sete conselheiros, foste enviado para investigar Judá e Jerusalém segundo a lei do teu Deus, que está em tua mão.”
+
+A tradução procura preservar:
+- a relação da missão com a autoridade do rei e dos conselheiros;
+- a forma passiva singular “foste enviado”;
+- o propósito investigativo de לְבַקָּרָא;
+- o vínculo entre a investigação e a lei do Deus de Ezra;
+- a expressão “que está em tua mão”, sem substituir silenciosamente a imagem por uma interpretação.
+
+“Estás autorizado” é uma tradução funcional possível, adotada pelo NET, mas a nota do próprio NET registra que o aramaico diz literalmente “enviado”. Para o texto de trabalho, preferir “foste enviado”; a dimensão de autorização decorre do contexto documental.
+
+### 18.3 Formas lexicais e morfológicas
+
+| Forma | Lema/elementos de trabalho | Sentido e função | Estado |
+|---|---|---|---|
+| כָּל־קֳבֵל | expressão adverbial | “Visto que/porquanto”; introduz a razão ou fundamento da missão. Traduções variam conforme a construção. | Linha CAL conferida; função contextual examinada |
+| דִּי | partícula relativa/conjuntiva | “Que/porque”; conecta a expressão causal à origem da missão. | Forma CAL conferida |
+| מִן־קֳדָם | מן + קדם | “Da parte de/perante”; expressão que indica procedência ou autoridade diante do rei. | Linha CAL conferida; nuance sintática a revisar |
+| מַלְכָּא | מלך | “O rei”; Artaxerxes, remetente do rescrito. | Forma CAL conferida |
+| וְשִׁבְעַת | וְ + שבע | “E sete”; numeral ligado aos conselheiros. | Forma CAL conferida |
+| יָעֲטֹהִי | יעץ (candidato de lema) + sufixo | “Seus conselheiros”; o sufixo pronominal remete ao rei. | Forma CAL conferida; morfologia independente pendente |
+| שְׁלִיחַ | שלח | Particípio passivo singular: “enviado”. Refere-se a Ezra. | Glossa e análise apoiadas pelo NET e TIPs; gramática independente pendente |
+| לְבַקָּרָא | בקר | Infinitivo: “investigar, examinar, averiguar”. Indica o propósito da missão. | Sentido apoiado pelo estudo de Watts e recursos lexicais; análise de binyan e morfologia independente pendente |
+| עַל־יְהוּד | על + nome próprio | “Acerca de/sobre Judá”; objeto temático da investigação. | Linha CAL conferida |
+| וְלִירוּשְׁלֶם | וְ + לְ + nome próprio | “E acerca de/para Jerusalém”; segundo referente da investigação. | Linha CAL conferida |
+| בְּדָת | בְּ + דת | “Segundo/por meio da lei”; a preposição pode indicar norma ou critério da investigação. | Linha CAL conferida; nuance preposicional pendente |
+| אֱלָהָךְ | אלה + sufixo 2ms | “Teu Deus”; referência ao Deus de Ezra. | Linha CAL conferida |
+| דִּי | partícula relativa | “Que”; introduz a oração que qualifica a lei. | Linha CAL conferida |
+| בִידָךְ | בְּ + יד + sufixo 2ms | “Em tua mão”; expressão literal de posse/alcance, possivelmente implicando domínio ou familiaridade com a lei. | Linha CAL conferida; alcance idiomático interpretativo |
+
+### 18.4 A autoridade da missão: rei e sete conselheiros
+
+A formulação associa a missão à autoridade do rei e de seus sete conselheiros. O documento não apresenta a comissão como decisão autônoma de Ezra. A referência aos sete conselheiros tem paralelo em Ester 1:14, onde aparecem os sete príncipes da Pérsia e da Média que tinham acesso à presença do rei.
+
+O comentário de tradução Noss/Thomas observa que esses conselheiros eram nobres de famílias importantes, autoridades em leis e costumes e conselheiros próximos do soberano. Essa descrição é contextual e deve ser tratada como reconstrução histórica, não como conteúdo lexical explícito de Esdras 7:14.
+
+A expressão aramaica pode ser traduzida literalmente como “da presença/do diante do rei e de seus sete conselheiros”. O NET escolhe “autorizado pelo rei e seus sete conselheiros”, solução que explicita a força administrativa da comissão. Para a tradução de trabalho, “da parte do rei e de seus sete conselheiros foste enviado” preserva melhor a forma e permite explicar a autorização em nota.
+
+### 18.5 O propósito: לְבַקָּרָא — investigar/examinar
+
+O infinitivo לְבַקָּרָא expressa o propósito da missão. O estudo de Watts, publicado pela Society of Biblical Literature, observa que o verbo aramaico בְּקָר no Pael normalmente significa “investigar” ou “examinar”, citando também Esdras 4:15,19 e 6:1. O autor adverte que traduzi-lo como “regular” pode alterar significativamente a compreensão da tarefa de Ezra.
+
+O objeto da investigação é “Judá e Jerusalém”, e o critério é “a lei do teu Deus”. O versículo não especifica sozinho todos os procedimentos, perguntas ou resultados da investigação. Os detalhes de sua autoridade administrativa e judicial são desenvolvidos em Esdras 7:25–26.
+
+Portanto:
+- “investigar” ou “examinar” são opções preferíveis;
+- “visitar” é possível em algumas tradições de tradução, mas enfraquece a dimensão investigativa;
+- “regular” ou “governar” não deve ser introduzido como se fosse o significado lexical inequívoco do verbo.
+
+### 18.6 “Segundo a lei do teu Deus, que está em tua mão”
+
+A expressão possui duas partes:
+
+1. בְּדָת אֱלָהָךְ — “segundo/por meio da lei do teu Deus”.
+2. דִּי בִידָךְ — “que está em tua mão”.
+
+A imagem “em tua mão” deve ser preservada no texto de trabalho. O NET a interpreta como “em tua posse” e registra em nota a forma aramaica literal “in your hand”. Outras traduções mantêm a imagem literal.
+
+No contexto, há pelo menos duas dimensões que podem coexistir:
+- **material/documental:** Ezra tem a lei consigo, possivelmente em forma escrita;
+- **competência/conhecimento:** a lei está sob seu domínio e é conhecida por ele, como escriba identificado em 7:12.
+
+A segunda dimensão é contextual e interpretativa; não deve ser transformada em definição lexical de “mão”. O próprio desenvolvimento da unidade ajuda a delimitar o alcance: em 7:25, Ezra recebe instrução para nomear magistrados e juízes segundo a sabedoria de seu Deus que está em sua mão. Isso reforça a relação entre a lei, o conhecimento de Ezra e a tarefa administrativa, mas não autoriza afirmar que 7:14, isoladamente, lhe conceda autoridade ilimitada.
+
+A pesquisa de Jordan Scheetz sobre a relação entre Esdras, a lei e a linguagem do livro observa a recorrência da fórmula “lei do teu Deus” e sua relação com a comissão de Ezra. O estudo é contribuição acadêmica secundária, não substituto da análise do texto.
+
+### 18.7 Contexto histórico e intertextual
+
+- A referência aos sete conselheiros encontra paralelo literário em Ester 1:14. A comparação é pertinente, mas não prova por si só todos os detalhes institucionais da corte persa.
+- O rescrito apresenta uma comissão oficial, em linguagem administrativa aramaica, dirigida a Ezra.
+- A missão está vinculada à lei do Deus de Ezra; o texto preserva a distinção entre a autoridade imperial que envia e a norma religiosa que orienta a investigação.
+- Esdras 7:25–26 amplia o quadro com a nomeação de magistrados e juízes e com sanções. Esses versículos não devem ser antecipados como se estivessem todos expressos em 7:14.
+- O texto não afirma que o rei se converteu à fé de Israel; ele reconhece a lei do Deus de Ezra no âmbito de sua política e comissão.
+
+### 18.8 Limites e pendências
+
+- Linha de Esdras 7:14 consultada diretamente no CAL; verbetes individuais não foram recuperados devido a erro de acesso.
+- A análise de שְׁלִיחַ como particípio passivo singular é apoiada pelo TIPs e pela estrutura; revisão gramatical independente ainda pendente.
+- O sentido de בְּקָר como “investigar/examinar” é apoiado pelo estudo de Watts e pelos paralelos internos de Esdras; consulta direta a HALOT/DNWSI e gramática aramaica especializada ainda pendente.
+- A nuance de כָּל־קֳבֵל דִּי מִן־קֳדָם foi mantida aberta entre “porquanto/da parte de/perante”.
+- “Em tua mão” foi preservado. A interpretação como posse documental e domínio da lei foi registrada como possibilidade contextual, não como conclusão lexical definitiva.
+- Não houve colação própria de BHS/BHQ, aparato, LXX crítica ou Peshitta.
+- Nenhuma conclusão teológica sistemática foi produzida.
+
+### 18.9 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Linha aramaica de Esdras 7:14 no CAL | CONFERIDA |
+| Rei e sete conselheiros como autoridade emissora | EXAMINADO |
+| שְׁלִיחַ | “ENVIADO”; PARTICÍPIO PASSIVO SINGULAR REPORTADO |
+| לְבַקָּרָא | “INVESTIGAR/EXAMINAR”; SENTIDO CONTEXTUAL EXAMINADO |
+| בְּדָת אֱלָהָךְ | “SEGUNDO A LEI DO TEU DEUS” |
+| דִּי בִידָךְ | “QUE ESTÁ EM TUA MÃO”; IMAGEM PRESERVADA |
+| Verbetes individuais CAL | NÃO RECUPERADOS |
+| BHS/BHQ, aparato, LXX crítica e Peshitta | PENDENTES |
+| HALOT/DNWSI, Cook/Rosenthal e gramática especializada | PENDENTES |
+| Conclusão teológica | NÃO PRODUZIDA |
+
+### 18.10 Fontes da rodada
+
+- CAL, *Biblical Aramaic — Ezra 7*, linha 7:14 e contexto 7:12–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715 (consulta em 21/12/2026).
+- NET Bible, Ezra 7:14 e notas sobre “sent” e “in your hand”: https://biblia.com/bible/gs-netbible/ezra/7/14?culture=en (consulta em 21/12/2026).
+- Noss/Thomas, *A Handbook on Ezra*, comentário de tradução de Ezra 7:14, reproduzido em TIPs: https://tips.translation.bible/tip_source/noss-thomas-ubs-helps-for-translators/page/3/ (consulta em 21/12/2026).
+- Cambridge Bible for Schools and Colleges, comentário de Ezra 7:14, reproduzido em BibleHub: https://biblehub.com/commentaries/ezra/7-14.htm (consulta em 21/12/2026).
+- Jordan Scheetz, pesquisa acadêmica sobre lei e autoridade em Esdras, dissertação: https://services.phaidra.univie.ac.at/api/object/o%3A1260481/get#page=120 (consulta em 21/12/2026).
+- Lester L. Grabbe, discussão do rescrito de Artaxerxes em Esdras 7:12–26: https://www.sbl-site.org/wp-content/uploads/2024/11/WattsPersia.pdf (consulta em 21/12/2026).
+- Ryle, *Ezra and Nehemiah*, comentário de Ezra 7:14: https://www.gospelstudies.org.uk/biblicalstudies/pdf/e-books/ryle/ezra-nehemiah_ryle.pdf (consulta em 21/12/2026).
+- BibleHub, Ezra 7:14 Lexicon: https://biblehub.com/lexicon/ezra/7-14.htm (consulta em 21/12/2026).
+- Armenian Cathedral, texto aramaico e testemunhos de tradução de Ezra 7:14: https://bible.armeniancathedral.org/book/tEzra_7.htm?wid=10712 (consulta em 21/12/2026).
