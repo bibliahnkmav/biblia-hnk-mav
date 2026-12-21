@@ -92,3 +92,27 @@ As porções extensas de aramaico bíblico incluem Daniel 2:4b–7:28 e Esdras 4
 - Suchard, Benjamin D., “The Origins of the Biblical Aramaic Reading Tradition”, Vetus Testamentum 71 (2021), pp. 105–119: https://doi.org/10.1163/15685330-12341443
 
 **Conclusão de status:** foram identificadas fontes digitais úteis para triagem nos quatro corpora de interesse. Isso ainda não significa que qualquer referência dos índices esteja individualmente conferida. A conferência textual crítica e a análise contextual permanecem em aberto.
+
+### Complemento de avaliação — aramaico bíblico (20/12/2026)
+
+**Delimitação linguística:** além das seções extensas de Daniel e Esdras, registrar separadamente a expressão aramaica de Gn 31:47 e o versículo aramaico de Jr 10:11. Não os misturar às matrizes lexicais hebraicas.
+
+**CAL — aptidão e limite refinados**
+- O guia de uso do CAL confirma acesso a navegador de lemas, busca por glossas, localizador de citações, coleções textuais e recursos bibliográficos: https://cal.huc.edu/cal_new_user_guide.html.
+- O manual histórico de entrada/formato do CAL esclarece que, em regra, os textos são transferidos sem tags gramaticais ou lexicais; portanto, CAL não deve ser descrito genericamente como corpus bíblico integralmente anotado palavra por palavra. Consultar o registro e a documentação de cada entrada/texto.
+- A cobertura do CAL atravessa vários dialetos e períodos. Toda evidência deverá ser filtrada para **Biblical Aramaic** e registrada com identificação da fonte textual, não apenas com o lema encontrado.
+- O CAL será recurso lexical/corpus comparativo e de localização de atestações, não substituto da edição crítica de Daniel/Esdras nem garantia automática de morfologia/sintaxe anotadas.
+
+**Gramática de referência identificada**
+- Edward Cook, *Biblical Aramaic and Related Dialects: An Introduction* (Cambridge University Press, 2022), DOI: https://doi.org/10.1017/9781108637596. A obra declara descrever o dialeto bíblico e oferece leituras de Daniel e Esdras. Utilizar bibliograficamente e para consulta gramatical; não reproduzir conteúdo protegido.
+- Franz Rosenthal, *A Grammar of Biblical Aramaic* (1963), permanece referência gramatical identificada no levantamento bibliográfico; registrar edição efetivamente consultada.
+
+**Recurso digital experimental — não adotado como texto-base**
+- Mova/Elamur apresenta árvores de dependência para passagens de aramaico bíblico derivadas de árvores MACULA, identificadas pelo próprio recurso como conversão experimental, sem treebank aramaico independente para validação. URL: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/
+- Status: candidato auxiliar para exploração sintática, não fonte primária, não edição crítica e não validação independente. Só usar em ocorrência específica quando a proveniência e a transformação puderem ser verificadas.
+- Não utilizar estatísticas agregadas de unidades morfológicas como contagem de palavras sem conhecer segmentação, filtro de língua e versão do corpus.
+
+**Referências externas consultadas**
+- CAL, *Getting Started with the Comprehensive Aramaic Lexicon*: https://cal.huc.edu/cal_new_user_guide.html.
+- Stephen A. Kaufman, *The Comprehensive Aramaic Lexicon: Text Entry and Format Manual* (1987; manual histórico disponibilizado pelo CAL): https://cal.huc.edu/pdfs/CalManualIntrol.pdf.
+- Edward Cook, *Biblical Aramaic and Related Dialects* (2022): https://doi.org/10.1017/9781108637596.
