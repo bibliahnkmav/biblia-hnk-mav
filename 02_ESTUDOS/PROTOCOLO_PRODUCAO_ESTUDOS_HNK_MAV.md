@@ -24,7 +24,7 @@ Cada passagem terá três modelos-base obrigatórios e distintos:
 
 1. **TE — Teológico-Espiritual:** estudo matriz, com investigação textual, linguística, histórica, literária e teológica.
 2. **TD — Terapêutico-Devocional:** estudo para leitura individual, reflexão, relacionamento com Deus e aplicação espiritual responsável.
-3. **FE — Focado para Espiritualidade:** material de apoio à pregação, derivado do TE e do TD, com duração máxima de 20 minutos.
+3. **FE — Focado para Espiritualidade:** material de apoio à pregação para o público geral, derivado diretamente do TD aprovado e vinculado ao TE aprovado, com duração máxima de 20 minutos.
 
 O **TE é o fundamento teológico obrigatório** de todos os modelos derivados. O TD deriva diretamente do TE aprovado. O FE oficial deriva diretamente do TD aprovado e mantém vínculo explícito com a versão do TE. Os três modelos não são resumos uns dos outros e não devem repetir integralmente o mesmo conteúdo.
 
@@ -114,7 +114,7 @@ Antes de submeter o TE, revisar:
 
 Após a revisão, submeter a versão identificada à aprovação explícita do responsável. Registrar versão, data e evidência da aprovação.
 
-**Portão obrigatório:** TD e FE oficiais não podem ser finalizados nem aprovados antes da aprovação formal do TE correspondente.
+**Portão obrigatório:** TD não pode ser iniciado antes da aprovação formal do TE. FE oficial não pode ser iniciado antes da aprovação formal do TE e do TD correspondentes.
 
 ### Etapa 5 — Elaboração do TD
 
@@ -157,7 +157,6 @@ Revisar os materiais em conjunto:
 - TE × TD: o devocional preserva a interpretação fundamentada?
 - TD × FE: a pregação comunica oralmente a mensagem e as aplicações do TD aprovado?
 - TE × FE: a pregação preserva a interpretação e os limites do TE que fundamenta a cadeia?
-- TD × FE: as aplicações são coerentes, sem confundir suas finalidades?
 - Texto × estudos: os estudos respeitam a redação bíblica aprovada?
 - Fontes × afirmações: as conclusões estão sustentadas e rastreáveis?
 - Público × linguagem: o vocabulário é adequado ao destinatário declarado?
@@ -184,11 +183,11 @@ Após aprovação editorial:
 1. publicar a versão aprovada no caminho oficial do repositório;
 2. atualizar nota de status e índices pertinentes;
 3. preservar versões anteriores e proveniência;
-4. registrar commit e PR correspondentes;
+4. registrar o commit correspondente e a referência de aprovação editorial;
 5. distinguir APROVADO de PUBLICADO;
 6. produzir derivados para impressão ou outros meios somente a partir do conteúdo aprovado.
 
-O merge técnico não substitui o registro de aprovação editorial.
+A publicação técnica direta no repositório não substitui o registro de aprovação editorial.
 
 ### Etapa 10 — Avaliação posterior e melhoria controlada
 
@@ -202,7 +201,7 @@ Após uso em leitura, reunião, palestra ou formação, registrar dúvidas, difi
 | G2 — Pesquisa | Plano de fontes e proveniência registrados |
 | G3 — TE | Estudo elaborado e auditado |
 | G4 — Aprovação TE | Aprovação explícita do TE registrada |
-| G5 — TD e FE | Modelos derivados do TE aprovado |
+| G5 — TD e FE | TD derivado do TE aprovado; FE oficial derivado do TD aprovado e vinculado ao TE |
 | G6 — Revisão cruzada | Coerência e qualidade verificadas |
 | G7 — Aprovação final | Aprovações individuais registradas |
 | G8 — Publicação | Arquivos oficiais, status e histórico atualizados |
@@ -243,6 +242,7 @@ Este protocolo deve ser lido em conjunto com:
 - `02_ESTUDOS/TEMPLATE_TE.md`
 - `02_ESTUDOS/TEMPLATE_TD.md`
 - `02_ESTUDOS/TEMPLATE_FE.md`
+- `02_ESTUDOS/TEMPLATE_FE_NA.md`
 - `02_ESTUDOS/CHECKLIST_PRODUCAO_REVISAO_APROVACAO.md`
 - `00_GOVERNANCA/PACOTE_GPT/GUIA_OPERACIONAL_GPT_ESTUDOS_HNK_MAV.md`
 - `00_GOVERNANCA/GUIA_MESTRE_GPT_E_HISTORICO_HNK_MAV.md`
