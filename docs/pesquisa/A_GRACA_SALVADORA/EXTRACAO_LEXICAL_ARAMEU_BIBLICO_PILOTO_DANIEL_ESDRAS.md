@@ -1388,3 +1388,66 @@ Também não permite concluir que o rei tenha imposto tributo religioso geral a 
 - Bruhman Translator's Bible, Ezra 7:16, interlinear: https://bruhman.bible/btb/interlinear/15%20-%20Ezra/7/Ezra.7.16 (consulta em 21/12/2026).
 - Veritas, “Relative Clause and Freewill Offering — Ezra 7:16”: https://www.veritasapp.au/education/aramaic/res-more4-ezra-7-16 (consulta em 21/12/2026).
 - Cambridge Bible for Schools and Colleges, Ezra 7:15–17: https://www.biblehub.com/commentaries/cambridge/ezra/7.htm (consulta em 21/12/2026).
+
+
+### 21. Auditoria de Esdras 7:17 — aquisição dos animais e ofertas para o altar
+
+**Texto aramaico conferido no navegador do CAL:**
+
+כָּל־קֳבֵל דְּנָה אָסְפַּרְנָא תִקְנֵא בְּכַסְפָּא דְנָה תּוֹרִין דִּכְרִין אִמְּרִין וּמִנְחָתְהוֹן וְנִסְכֵּיהוֹן וּתְקָרֵב הִמּוֹ עַל־מַדְבְּחָה דִּי בֵּית אֱלָהֲכֹם דִּי בִירוּשְׁלֶם׃
+
+**Tradução de trabalho:** “Por isso, com toda diligência, comprarás com esta prata bois, carneiros e cordeiros, juntamente com suas ofertas de cereal e suas libações; e os apresentarás sobre o altar da casa de vosso Deus, que está em Jerusalém.”
+
+A tradução é de trabalho e conserva a força diretiva do rescrito. “Comprarás” expressa o verbo lexical; “com toda diligência” procura preservar o advérbio e sua ênfase. A construção não deve ser tratada como fala direta do narrador: integra o conteúdo do documento atribuído a Artaxerxes, dentro da narrativa de Esdras.
+
+#### Texto, léxico e sintaxe
+
+- **כָּל־קֳבֵל דְּנָה**: fórmula causal/conclusiva, aproximadamente “por isso”, “por esta razão”. O valor exato deve ser lido no encadeamento do rescrito, não isolado como simples marcador temporal.
+- **אָסְפַּרְנָא**: advérbio/formulação adverbial traduzida nas fontes como “com toda diligência”, “cuidadosamente”, “com exatidão” ou “de modo completo”. O comentário UBS observa que a ideia literal se aproxima de “exatamente, completamente” e que, no contexto financeiro, “gastar cuidadosamente” pode comunicar a instrução. Em Esdras, a recorrência do termo em 5:8; 6:8,12–13; 7:17,21,26 sugere ênfase administrativa na execução cuidadosa/estrita. Não reduzir seu sentido a rapidez física; “prontidão” pode ser nuance contextual, mas não é a única nem a mais segura glossa.
+- **תִקְנֵא**: verbo Peal imperfeito, segunda pessoa masculina singular segundo OET/OSHB, lema קנא/קנה (A7066). BDB registra para o aramaico bíblico o sentido “adquirir, comprar”, especificamente Esdras 7:17, com objeto e בְּכַסְפָּא (“com a prata”). Portanto, “comprar” é a tradução mais bem sustentada; “adquirir” pode funcionar como equivalente mais amplo, mas “escolher” ou “obter” não expressa tão precisamente o valor lexical atestado. O verbo é dirigido a Ezra no singular.
+- **בְּכַסְפָּא דְנָה**: “com esta prata/este dinheiro”. כֶּסֶף pode designar prata e, por extensão contextual, dinheiro/recursos monetários. O demonstrativo retoma os recursos mencionados no rescrito, especialmente 7:15–16. Não se deve pressupor que todo o montante seja uma única doação voluntária: 7:15 descreve prata e ouro oferecidos pelo rei e conselheiros; 7:16 distingue os valores que Ezra encontraria na província e as contribuições voluntárias do povo e dos sacerdotes.
+- **תּוֹרִין**: bois/touros, animais do rebanho bovino. **דִּכְרִין**: carneiros, machos adultos do rebanho ovino. **אִמְּרִין**: cordeiros. As três classes são coordenadas e não devem ser fundidas em “animais” numa tradução que pretenda preservar a enumeração.
+- **וּמִנְחָתְהוֹן**: “e suas ofertas de cereal”. O substantivo designa oferta vegetal/de cereal; não é o mesmo item que o sacrifício animal. **וְנִסְכֵּיהוֹן**: “e suas libações”, ofertas líquidas derramadas. A repetição do sufixo plural “suas” liga as ofertas de cereal e as libações aos animais sacrificiais enumerados. A relação é de acompanhamento ritual, não de sinonímia.
+- **וּתְקָרֵב הִמּוֹ**: “e os apresentarás/oferecerás”. O verbo é dirigido a Ezra; o pronome retoma o conjunto de animais e elementos sacrificiais. O verbo abrangente “apresentar/oferecer” é preferível a “sacrificar” como tradução única, pois nem o cereal nem a libação são abatidos como animais. No contexto, os animais serão sacrificados, o cereal será apresentado como oferta e a libação será derramada.
+- **עַל־מַדְבְּחָה דִּי בֵּית אֱלָהֲכֹם דִּי בִירוּשְׁלֶם**: “sobre o altar da casa de vosso Deus, que está em Jerusalém”. O substantivo explícito é “altar”; “casa” designa o santuário/templo no contexto. O pronome “vosso” está no plural e se refere à comunidade judaica, não apenas a Ezra individualmente.
+
+#### Distinção dos elementos sacrificiais e relação com a Torá
+
+O versículo reúne três classes de animais e dois tipos de acompanhamento ritual. Não chama tudo indistintamente de “oferta” no mesmo sentido:
+
+1. **Animais:** bois, carneiros e cordeiros — destinados ao sacrifício no altar.
+2. **Ofertas de cereal (מִנְחָה):** oferta vegetal que acompanha os sacrifícios; a legislação de Levítico 2 descreve modalidades com farinha, azeite e, em certos casos, incenso.
+3. **Libações (נֶסֶךְ):** oferta líquida derramada; Números 15:1–16 associa quantidades de farinha/azeite e vinho a diferentes animais, incluindo cordeiro e carneiro. Números 15:5,7,10 especifica vinho para a libação.
+
+A correspondência com Números 15 é relevante para compreender que as ofertas de cereal e as libações acompanham os sacrifícios animais. Contudo, Esdras 7:17 não especifica quantidades, proporções, preparação ou qual modalidade sacrificial deve ser aplicada a cada animal. Não inserir no texto de Esdras as medidas de Números 15 nem afirmar que cada animal listado necessariamente corresponde, sem exceção, a uma única modalidade. Levítico 1 descreve o holocausto animal; Levítico 2 trata da oferta de cereal; Levítico 23:13 e Números 15 oferecem paralelos para a libação. A legislação da Torá ilumina o vocabulário e o sistema ritual, mas não elimina a concisão do rescrito.
+
+O comentário UBS/Noss–Thomas entende que os animais e os suprimentos se destinavam às ofertas regulares do templo e explica que a oferta de cereal era de produto da terra e que a libação envolvia bebida, normalmente vinho. Essa é uma explicação contextual do comentário; a frase de Esdras 7:17, por si só, não discrimina todos os procedimentos litúrgicos.
+
+#### Voz documental e limites interpretativos
+
+A instrução está dentro do rescrito real, não é uma ordem narratorial independente nem uma nova legislação mosaica. O rei autoriza/ordena que os recursos sejam aplicados ao culto do Deus de Israel. Isso documenta uma determinação administrativa imperial no relato; não prova, por si só, conversão religiosa de Artaxerxes, nem transforma o rei em legislador do culto israelita. A forma do texto preserva a identidade da comunidade (“vosso Deus”) e o local de execução (“Jerusalém”).
+
+#### Fontes efetivamente consultadas
+
+- CAL, navegador de *Biblical Aramaic — Ezra 7*, linha 7:17 e contexto 7:12–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715. A linha completa foi localizada e conferida; os links individuais dos lemas abriram páginas inacessíveis nesta consulta. Portanto, não se declara confirmação CAL lema por lema.
+- OET/OSHB, palavra תִקְנֵא, com lema קנה, glossa “buy” e análise Peal imperfeito, 2ms: https://freely-given.org/OBD/ref/HebWrd/EZRc7v17w5.htm.
+- BDB, entrada aramaica קְנָא (A7066), “acquire, buy”, com referência explícita a Esdras 7:17: https://www.blueletterbible.org/lexicon/h7066/net/wlc/0-1/.
+- OET, entrada אָסְפַּרְנָא e ocorrências em Esdras 7:17 e 7:21: https://freely-given.org/OBD/ref/HebLem/%CA%BC%C5%8D%C5%9F%C9%99pparn%C4%81%CA%BC.htm.
+- TIPs, comentário de tradução de Esdras 7:17, citando Noss/Thomas, UBS 2005: https://tips.translation.bible/story/translation-commentary-on-ezra-717/.
+- SIL Translator’s Notes, Esdras 7:17: https://tips.translation.bible/story/sil-translators-notes-on-ezra-717/.
+- OET interlinear e notas de Esdras 7:17: https://freely-given.org/OBD/ilr/EZR/C7V17.htm.
+- BibleHub, léxico de Esdras 7:17: https://biblehub.com/lexicon/ezra/7-17.htm.
+- Polyglot, texto massorético, LXX e fragmentos hexaplares de Esdras 7:17: https://adfonteslibrary.org/ezra-polyglot. A LXX apresenta uma interpretação divergente no início da frase; não foi usada para substituir o texto aramaico massorético.
+- NET Bible, nota de Esdras 7:17: https://study.bible.org/byverse/Ezra%2B7%3A17?side=studies.
+- Números 15:1–16: https://www.biblegateway.com/passage/?search=Numbers+15%3A1-16&version=NIV.
+- Levítico 1–2: https://classic.net.bible.org/passage.php/o/w/passage.php?mode=text&passage=Lev+1--2.
+- Estudo acadêmico de sacrifício e ofertas de cereal/libação no AT, University of South Africa: https://www.saet.ac.uk/Christianity/SacrificeandtheOldTestament.
+
+#### Pendências e estado
+
+- Linha completa do CAL: conferida. Verbetes individuais CAL: tentados, mas inacessíveis.
+- תִקְנֵא: lema, sentido “comprar/adquirir” e análise morfológica reportada pelo OET/OSHB; BDB consultado para o lema e a ocorrência. Revisão independente com Cook/Rosenthal e aparato crítico: pendente.
+- אָסְפַּרְנָא: glossa contextual comparada em OET e comentário UBS; verbete CAL individual e etimologia: pendentes. Não fixar “rapidamente” como tradução exclusiva.
+- Demais formas e morfologia: identificadas a partir da linha do CAL e recursos auxiliares; conferência morfológica independente completa: pendente.
+- BHS/BHQ e aparato, LXX crítica e Peshitta: não colacionados nesta rodada. A Polyglot foi consultada como testemunho comparativo digital, não como substituto de edição crítica.
+- Estado desta ficha: texto da linha conferido; principais relações lexicais e rituais examinadas; auditoria gramatical integral e textual crítica pendentes. Nenhuma conclusão teológica sistemática foi produzida.
