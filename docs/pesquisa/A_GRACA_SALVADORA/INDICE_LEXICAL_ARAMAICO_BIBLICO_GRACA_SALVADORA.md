@@ -92,3 +92,16 @@ Esses eixos são guias de busca, não afirmações de que cada tema esteja prese
 - Auditoria contextual e lexicográfica: pendente.
 - Comparação com Peshitta/LXX: não iniciada.
 - Nenhuma conclusão teológica ou antropológica aprovada por este índice.
+
+
+## 9. Atualização de auditoria — Esdras 5:11
+
+Em 21/12/2026 foi registrada uma segunda rodada de auditoria no documento piloto vinculado. Resultado restrito ao que foi efetivamente consultado:
+
+- O texto e a análise sintática de Esdras 5:11 foram conferidos no recurso Mova/Elamur, com confronto pontual com dados OET/OSHB.
+- O CAL apresenta a expressão מִקַּדְמַת דְּנָה em Esdras 5:11 com sentido “anteriormente” e a ocorrência de שְׁכַלְלֵהּ sob o lema verbal škll, “completar/perfeiçoar” uma obra de construção.
+- A classificação de הִמּוֹ permanece em aberto: Mova/Elamur a analisa como pronome de terceira pessoa plural com função copular; OET/OSHB a etiqueta como partícula de afirmação. Não promover a análise a conclusão.
+- Os demais lemas e a morfologia de Esdras 5:11 permanecem candidatos ou formas localizadas, não entradas lexicalmente confirmadas.
+- Colação BHS/BHQ, aparato crítico e revisão gramatical com Cook/Rosenthal continuam pendentes.
+
+Documento de auditoria: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 11.
