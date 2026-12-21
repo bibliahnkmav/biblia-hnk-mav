@@ -1,27 +1,82 @@
 # Índice lexical do aramaico bíblico — A Graça Salvadora
 
-**Status:** PESQUISA PRELIMINAR — ÍNDICE DE LEVANTAMENTO PENDENTE  
-**Corpus delimitado pelo protocolo:** Daniel 2:4b–7:28; Esdras 4:8–6:18 e 7:12–26.
+**Status:** PESQUISA PRELIMINAR — CORPUS DELIMITADO; EXTRAÇÃO LEXICAL AINDA NÃO INICIADA  
+**Versão de trabalho:** 0.2.0  
+**Corpus prioritário:** Daniel 2:4b–7:28; Esdras 4:8–6:18 e 7:12–26.  
+**Unidades breves registradas separadamente:** Gênesis 31:47 e Jeremias 10:11.
 
-## Estado da extração dos lotes 1 e 2
+## 1. Princípio de separação dos corpora
 
-Os inventários-fonte declaram expressamente que o aramaico bíblico ainda não foi inventariado de modo suficiente e que o lote 2 apresenta apenas uma agenda de levantamento. Portanto, este índice não contém lemas nem formas aramaicas presumidas por analogia com o hebraico ou com a Peshitta.
+Este índice registra somente aramaico bíblico. Não misturar:
+- texto hebraico de Daniel e Esdras;
+- aramaico bíblico;
+- Peshitta siríaca;
+- Targumim e outras variedades aramaicas;
+- traduções modernas.
 
-## Ficha a preencher por ocorrência
+A Peshitta poderá ser consultada em coluna comparativa própria, sem substituir automaticamente o texto aramaico bíblico.
 
-| Campo | Registro |
+## 2. Delimitação
+
+| Unidade | Referência | Tratamento |
+|---|---|---|
+| Seção extensa | Daniel 2:4b–7:28 | Corpus prioritário |
+| Seção extensa | Esdras 4:8–6:18 | Corpus prioritário |
+| Seção extensa | Esdras 7:12–26 | Corpus prioritário |
+| Unidade breve | Gênesis 31:47 | Registro separado |
+| Unidade breve | Jeremias 10:11 | Registro separado |
+
+A fronteira de Daniel 2:4 deve ser estabelecida no nível da mudança efetiva de língua, não simplesmente incluindo ou excluindo o versículo inteiro. Em Daniel 2:4, a frase introdutória hebraica precede a mudança para o aramaico. A ficha deverá marcar a expressão inicial hebraica e o início da fala aramaica separadamente.
+
+## 3. Fontes e função de cada uma
+
+1. **Texto-base:** edição crítica da Bíblia Hebraica efetivamente consultada, conforme o protocolo do projeto (BHQ quando o fascículo estiver disponível; BHS nos demais casos). Registrar edição, aparato consultado e variantes pertinentes.
+2. **CAL — Comprehensive Aramaic Lexicon:** ferramenta de busca lexical, citações e comparação entre variedades aramaicas. Filtrar explicitamente Biblical Aramaic; não assumir que toda atestação do CAL pertence ao corpus bíblico. O CAL não deve ser tratado genericamente como texto integralmente anotado com tags morfológicas.
+3. **Gramática:** Edward Cook, *Biblical Aramaic and Related Dialects* (2022), e Franz Rosenthal, *A Grammar of Biblical Aramaic* (1963), conforme disponibilidade e edição efetivamente consultada.
+4. **Léxicos:** BDB (apêndice aramaico, com suas limitações históricas), HALOT e recursos especializados de aramaico bíblico, registrando a entrada realmente consultada.
+5. **Recurso experimental:** Mova/Elamur apresenta árvores sintáticas derivadas de MACULA e se declara experimental. Não é texto-base, edição crítica ou validação independente; usar apenas como pista auxiliar, se proveniência puder ser conferida.
+6. **Comparação:** LXX, Peshitta, versões antigas e traduções modernas em colunas separadas, sem retroverter formas nem presumir equivalências.
+
+## 4. Estado da extração
+
+Nenhum lema é pré-carregado. A extração lexical ainda não foi iniciada. Não serão importados lemas hebraicos por semelhança gráfica, raiz cognata ou equivalência presumida; os lemas serão acrescentados somente após localização e identificação da forma aramaica no corpus.
+
+## 5. Ficha de conferência por ocorrência
+
+| Campo | Registro exigido |
 |---|---|
-| Referência | Livro, capítulo, versículo e perícope |
-| Forma aramaica | Forma efetivamente localizada no texto |
-| Lema | Somente após identificação em recurso especializado |
-| Morfologia | Categoria e traços morfológicos |
-| Sintaxe | Função na oração |
-| Contexto | Contexto literário e histórico |
-| Tradução | Tradução contextual, sem equivalência automática |
-| Edição | Edição efetivamente consultada |
-| Fonte | Léxico/gramática consultado |
-| Estado | LOCALIZADA / TEXTO CONFERIDO / MORFOLOGIA CONFERIDA / CONTEXTO EXAMINADO / AUDITADA / PENDENTE |
+| Referência | Livro, capítulo, versículo e limites exatos da expressão |
+| Língua | Aramaico bíblico; registrar transição quando houver mistura |
+| Edição | Texto-base e edição efetivamente consultada |
+| Forma | Forma consonantal/vocalizada como apresentada pela edição |
+| Lema | Identificado em fonte especializada; registrar variante de lematização |
+| Morfologia | Categoria, estado, gênero, número, pessoa, conjugação/forma verbal e afixos pertinentes |
+| Sintaxe | Função e relação com a oração |
+| Contexto | Perícope, gênero, discurso e contexto histórico-literário |
+| Campo semântico | Valores possíveis sustentados por léxico e contexto |
+| Comparação | Hebraico, LXX, Peshitta ou outras testemunhas, sempre identificadas |
+| Fonte | Léxico, gramática, edição ou recurso digital efetivamente consultado |
+| Limites | Incertezas, variantes, homônimos e hipóteses não resolvidas |
+| Estado | LOCALIZADA / TEXTO CONFERIDO / MORFOLOGIA CONFERIDA / SINTAXE EXAMINADA / CONTEXTO EXAMINADO / AUDITADA / PENDENTE |
 
-## Próxima operação
+## 6. Trilhas temáticas da pesquisa
 
-Percorrer separadamente as seções aramaicas de Daniel e Esdras, extrair ocorrências relacionadas aos eixos da pesquisa e só então acrescentar lemas. Distinguir sempre aramaico bíblico de siríaco da Peshitta. Não há certificação lexical nesta versão.
+A extração deve ser ampla, sem restringir o corpus a palavras que pareçam equivalentes aos lemas hebraicos *nephesh*, *ruach*, *lev/levav*, *basar* ou *neshamah*. Investigar todos os termos aramaicos que se relacionem aos eixos já aprovados:
+- vida, pessoa, morte, fôlego e existência;
+- interioridade, pensamento, intenção, desejo e disposição;
+- corpo, carne, condição humana e mortalidade;
+- espírito, vento, sopro e ação divina;
+- graça, misericórdia, salvação, libertação, aliança, arrependimento, renovação e restauração;
+- juízo, fidelidade, obediência, perseverança e esperança.
+
+Esses eixos são guias de busca, não afirmações de que cada tema esteja presente em cada seção. Registrar também ocorrências que tensionem ou não confirmem hipóteses.
+
+## 7. Limites e estado
+
+- Delimitação do corpus: concluída.
+- Avaliação inicial de fontes digitais e bibliográficas: registrada no documento de fontes.
+- Extração de formas e lemas: pendente.
+- Conferência morfológica e sintática: pendente.
+- Auditoria contextual e lexicográfica: pendente.
+- Comparação com Peshitta/LXX: não iniciada.
+- Nenhuma conclusão teológica ou antropológica aprovada por este índice.
