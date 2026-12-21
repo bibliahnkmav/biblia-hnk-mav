@@ -2448,3 +2448,79 @@ A pesquisa web também não confirmou holdings específicos em bibliotecas teol�
 - Peshitta, proveniência e limites da transcrição eletrônica: https://github.com/ETCBC/peshitta/blob/master/docs/about.md
 
 **Conclusão:** foram identificados e documentados os caminhos oficiais de pesquisa da USP e UNICAMP, além de dados bibliográficos normalizados para pedidos. Nenhum exemplar local foi confirmado nesta rodada. A próxima ação material, caso se deseje obter resposta conclusiva, é executar as buscas dentro das interfaces DEDALUS e ACERVUS e/ou encaminhar pedidos formais às bibliotecas. Nenhuma mensagem foi enviada e nenhuma reserva ou empréstimo foi solicitado.
+
+
+
+## 33. Busca pública complementar e preparação de solicitações bibliotecárias
+
+**Consulta:** 21/12/2026.  
+**Escopo:** buscas públicas indexadas por ISBN/título associadas aos catálogos USP/DEDALUS e UNICAMP/ACERVUS; consolidação de um pedido bibliotecário reproduzível.  
+**Limite de acesso:** os resultados indexados consultados não exibiram registros específicos das quatro fontes-alvo nos catálogos institucionais. Não foi possível executar uma pesquisa autenticada e exaustiva dentro de todas as interfaces de catálogo; portanto, o resultado correto é “não confirmado pela busca pública realizada”, e não “inexistente”.
+
+### 33.1 Resultado da busca pública
+
+Foram feitas buscas por:
+- ISBN 9781108494366, 9783447052511 e 9783438052803;
+- títulos *Biblical Aramaic and Related Dialects*, *A Grammar of Biblical Aramaic* e *Ezra and Nehemiah*;
+- autor Edward Cook, Franz Rosenthal e editor David Marcus;
+- domínios públicos associados à USP e à UNICAMP.
+
+Os resultados recuperados confirmaram principalmente registros editoriais, bibliográficos e de cursos que recomendam as obras, mas não apresentaram um registro de exemplar local da USP ou UNICAMP. A pesquisa pública não localizou registro específico da edição crítica da Peshitta em acervo brasileiro.
+
+**Distinção importante:** ausência de resultado em buscador ou índice público não equivale a ausência no catálogo institucional. A confirmação exige pesquisa dentro do DEDALUS/ACERVUS ou resposta da equipe bibliotecária.
+
+### 33.2 Pedido bibliotecário — texto-base para envio
+
+**Assunto:** Consulta de acervo e acesso bibliográfico — Aramaico bíblico, BHQ e Peshitta
+
+Prezada equipe da Biblioteca,
+
+Estou desenvolvendo uma pesquisa bíblico-filológica sobre o texto aramaico de Esdras, especialmente Esdras 7:25–26, e gostaria de consultar a disponibilidade das seguintes obras no acervo da instituição:
+
+1. Edward Cook, *Biblical Aramaic and Related Dialects: An Introduction*. Cambridge University Press, 2022. ISBN 9781108494366 (impresso); ISBN 9781108714488 (brochura); ISBN 9781108637596 (digital).
+2. Franz Rosenthal, *A Grammar of Biblical Aramaic*. 7ª edição ampliada. Harrassowitz, 2006. ISBN 9783447052511.
+3. *Biblia Hebraica Quinta*, Fascicle 20: *Ezra and Nehemiah*, ed. David Marcus. Deutsche Bibelgesellschaft, 2006. ISBN 9783438052803.
+4. *The Old Testament in Syriac according to the Peshitta Version* (edição de Leiden/Brill), especificamente o volume/parte que contém Esdras e seu aparato crítico.
+
+Se possível, solicito informar:
+
+- se a obra consta do catálogo, incluindo número de chamada, biblioteca e situação do exemplar;
+- se há acesso eletrônico institucional ou assinatura das plataformas Cambridge eCollections ou Brill Peshitta Online;
+- se é possível consulta presencial por pesquisador externo;
+- se há empréstimo entre bibliotecas, comutação bibliográfica ou outro meio regular de acesso;
+- no caso da Peshitta, se o exemplar inclui aparato crítico e introdução editorial, e não apenas o texto siríaco.
+
+A consulta tem finalidade acadêmica e filológica, voltada à verificação de variantes, formas gramaticais e testemunhos textuais. Não é necessário digitalizar ou reproduzir capítulos; a necessidade é identificar a possibilidade regular de consulta às páginas e aos aparatos pertinentes.
+
+Agradeço desde já pela orientação.
+
+Atenciosamente,
+
+[Nome do pesquisador/projeto]  
+[Instituição, se aplicável]  
+[Contato]
+
+### 33.3 Adaptações recomendadas por instituição
+
+- **USP/DEDALUS:** solicitar pesquisa por ISBN e também por título/autor; pedir biblioteca depositária, número de chamada, situação do exemplar e condições para pesquisador externo. Perguntar se o Portal de Busca Integrada permite acesso remoto às plataformas assinadas.
+- **UNICAMP/ACERVUS:** solicitar pesquisa por ISBN e título; confirmar se há exemplar impresso ou eletrônico e as condições de consulta presencial. A informação institucional consultada distingue consulta pública de empréstimo domiciliar, que é restrito à comunidade universitária.
+- **Bibliotecas de Teologia/Estudos Bíblicos:** encaminhar o mesmo pedido, acrescentando interesse em coleções de línguas semíticas, crítica textual do Antigo Testamento e versões siríacas.
+- **Brill:** se a biblioteca não tiver assinatura, perguntar sobre acesso institucional temporário, demonstração ou consulta local supervisionada. Não presumir que uma prévia pública inclua o aparato completo.
+
+### 33.4 Estado operacional
+
+- Busca pública por ISBN/título: realizada; nenhum holding local confirmado.
+- Consulta autenticada aos catálogos: não realizada/concluída.
+- Pedido bibliotecário: preparado, não enviado.
+- Solicitação de empréstimo, reserva ou acesso temporário: não realizada.
+- Auditoria filológica de Esdras 7:25–26: permanece parcial; a segunda sanção de 7:26 continua indeterminada.
+
+### 33.5 Fontes de controle
+
+- Cambridge, Cook e seus ISBNs: https://www.cambridge.org/highereducation/books/biblical-aramaic-and-related-dialects/5F79B5258F1E8F157F195E243458A750
+- WorldCat, Cook: https://search.worldcat.org/title/Biblical-Aramaic-and-related-dialects-an-introduction/oclc/1347729584
+- USP, DEDALUS: https://dedalus.usp.br/
+- UNICAMP, ACERVUS: https://www.sbu.unicamp.br/catalogo-acervus/
+- Rosenthal, Harrassowitz: https://www.harrassowitz-verlag.de/A_Grammar_of_Biblical_Aramaic/title_3038.ahtml
+- BHQ, fascículo 20: https://www.accordancebible.com/product/biblia-hebraica-quinta-fascicle-20-ezra-nehemiah/
+- Brill Peshitta Online: https://scholarlyeditions.brill.com/peso/
