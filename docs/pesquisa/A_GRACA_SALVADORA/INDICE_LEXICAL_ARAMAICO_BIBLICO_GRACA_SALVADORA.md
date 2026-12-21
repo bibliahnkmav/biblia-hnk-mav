@@ -521,3 +521,33 @@ CAL lema a lema; Cook e Rosenthal; colação BHS/BHQ; edições críticas da LXX
 
 **Status:** crítica textual aprofundada parcialmente; consulta integral a Cook/Rosenthal, fichas CAL e aparatos críticos ainda pendentes; não é TE oficial.
 
+
+
+
+## 28. Atualização da auditoria crítica — acesso às gramáticas e aparatos de Esdras 7:25–26
+
+**Documento detalhado:** `EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md`, seção 30.  
+**Consulta:** 21/12/2026.
+
+### Resultados adicionais
+
+- Cook (2022): a página oficial permite busca no livro e amostra limitada; o índice público das leituras guiadas inclui Esdras 4:24–5:17, mas não lista Esdras 7:25–26. Isso não prova ausência de discussão gramatical desses fenômenos em outros capítulos. As páginas específicas não foram consultadas.
+- Rosenthal (7ª ed., 2006): Google Books informa ausência de prévia; dados editoriais e sumário não substituem consulta ao conteúdo. A edição de 1963 oferece apenas sumário parcial nesta rota.
+- BHS: texto digital de Esdras 7 localizado, mas aparato não exibido. BHQ fascículo 20 (Esdras–Neemias) identificado como recurso com novo aparato e comentário; conteúdo crítico não acessado.
+- CAL: links para os verbetes individuais de שָׁפְטִין, וְדַיָּנִין, דָּאיְנִין e לִשְׁרֹשִׁי foram acionados, mas retornaram erro de acesso. Fichas lexicais seguem pendentes.
+- Peshitta: a documentação ETCBC esclarece a proveniência do texto eletrônico e orienta consultar o aparato impresso/Brill para pesquisa filológica e histórico-textual. O repositório de texto simples não contém o aparato.
+- Uma transcrição siríaca digital de Esdras 7:26 apresenta ܐܸܢ ܠܚܲܝܹ̈ܐ (“para a vida”) na segunda categoria. O testemunho exato e seu aparato não foram identificados; registrar como dado de uma transcrição específica, não como solução do aramaico massorético.
+- A segunda sanção de Ed 7:26 continua indeterminada: banimento/expulsão, punição corporal e a leitura siríaca digital não devem ser harmonizados prematuramente.
+
+### Fontes e proveniência
+
+- Cook, Cambridge: https://www.cambridge.org/highereducation/books/biblical-aramaic-and-related-dialects/5F79B5258F1E8F157F195E243458A750
+- Rosenthal, Google Books: https://books.google.com/books?id=YBILAQAAMAAJ
+- BHS, Esdras 7: https://www.die-bibel.de/bibel/BHS/EZR.7
+- BHQ fascículo 20: https://www.accordancebible.com/product/biblia-hebraica-quinta-fascicle-20-ezra-nehemiah/
+- CAL, BA Ezra chapter 7: https://cal.huc.edu/showachapter.php?fullcoord=31000715
+- ETCBC/Peshitta: https://github.com/ETCBC/peshitta/blob/master/docs/about.md
+- GEDSH, “Peshitta”: https://gedsh.bethmardutho.org/Peshitta
+- Texto siríaco digital de Esdras: https://apostoliccodex.com/scripture/peshitta/ezra
+
+**Status:** auditoria crítica parcial; gramáticas, aparatos e verbetes CAL ainda não consultados diretamente; segunda sanção de Ed 7:26 indeterminada. Não é TE oficial.
