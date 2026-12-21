@@ -36,7 +36,7 @@ O texto conclui essa série com a finalidade de que a palavra de Deus não seja 
 ### 2.2 Vocabulário e observações
 
 - **ὑγιαίνω (*hygiainō*, 2:1):** estar saudável, ser são. A metáfora de saúde caracteriza o ensino que preserva e promove a vida comunitária. “Sã doutrina” não é apenas uma fórmula de ortodoxia abstrata; no contexto, relaciona verdade ensinada e conduta.
-- **πρεσβύτας / πρεσβύτιδας (*presbyt as / presbytidas*, 2:2–3):** homens idosos e mulheres idosas. A distinção é etária e social; não deve ser confundida automaticamente com cargos eclesiásticos.
+- **πρεσβύτας / πρεσβύτιδας (*presbytēs / presbytidas*, 2:2–3):** homens idosos e mulheres idosas. A distinção é etária e social; não deve ser confundida automaticamente com cargos eclesiásticos.
 - **σωφρονέω / σωφρονίζω (*sōphroneō / sōphronizō*):** agir com sensatez, moderação e autocontrole; orientar à sensatez. O campo semântico aparece repetidamente na carta e conecta maturidade interior e conduta prática.
 - **σεμνότης (*semnotēs*, 2:2):** dignidade, seriedade respeitável.
 - **ὑγιαίνω na fé (2:2):** a imagem de saúde é aplicada à fé, ao amor e à perseverança; não descreve saúde física.
