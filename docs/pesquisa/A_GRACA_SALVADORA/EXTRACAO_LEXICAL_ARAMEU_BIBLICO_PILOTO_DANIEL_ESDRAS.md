@@ -601,3 +601,109 @@ O versículo retoma a fórmula de notificação e apresenta uma condição: se a
 - Sefaria, *Sefer HaShorashim, Biblical Aramaic Lexicon*, Ezra 4:13:1: https://www.sefaria.org/Sefer_HaShorashim%2C_Biblical_Aramaic_Lexicon%2C_Ezra.4.13.1 (consulta em 21/12/2026).
 - NET Bible, Ezra 4:13 e notas lexicais: https://biblehub.com/lexicon/ezra/4-13.htm (consulta em 21/12/2026).
 - Greenspan, *An Introduction to Aramaic*, excerto de Ezra 4:12–16: https://hmisrael.com/wp-content/uploads/2020/07/greenspahn_-_an_introduction_to_aramaic_2nd_edn.pdf (consulta em 21/12/2026).
+
+
+## 14. Quinta rodada de auditoria — Esdras 6:3
+
+**Data:** 21/12/2026  
+**Escopo:** conferência do texto aramaico de Esdras 6:3, sua estrutura epistolar/administrativa, formas lexicais e questões de tradução textual. Foram consultados o capítulo de Esdras no CAL, a análise de Mova/Elamur, o comentário de tradução UBS Translation Commentary/TIPs, o NET Bible e dados morfológicos auxiliares do OET/STEPBible. Esta rodada não equivale à colação própria de BHS/BHQ com aparato nem à auditoria gramatical integral por Cook/Rosenthal.
+
+### 14.1 Texto aramaico examinado
+
+O CAL apresenta o versículo:
+
+בִּשְׁנַת חֲדָה לְכוֹרֶשׁ מַלְכָּא כּוֹרֶשׁ מַלְכָּא שָׂם טְעֵם בֵּית אֱלָהָא בִירוּשְׁלֶם בַּיְתָא יִתְבְּנֵא אֲתַר דִּי דָבְחִין דִּבְחִין וְאֻשּׁוֹהִי מְסוֹבְלִין רוּמֵהּ אַמִּין שִׁתִּין פְּתָיֵהּ אַמִּין שִׁתִּין.
+
+A grafia e a vocalização reproduzidas acima seguem a linha exibida pelo CAL; Mova/Elamur apresenta o mesmo conteúdo com pequenas diferenças de apresentação tipográfica. A sequência textual é: data do decreto; identificação do rei e do ato de emitir ordem; referência à casa de Deus em Jerusalém; ordem de reconstrução; função sacrificial do local; cláusula sobre as fundações; dimensões de altura e largura.
+
+### 14.2 Estrutura sintática e discursiva
+
+1. **Data:** בִּשְׁנַת חֲדָה לְכוֹרֶשׁ מַלְכָּא — literalmente “no ano um de Ciro, o rei”. חֲדָה concorda em gênero com שְׁנַת. A construção identifica o primeiro ano do reinado de Ciro.
+2. **Ato administrativo:** כּוֹרֶשׁ מַלְכָּא שָׂם טְעֵם — “Ciro, o rei, estabeleceu/expediu um decreto”. A repetição de “Ciro, o rei” não é duplicação acidental: a primeira ocorrência integra a data; a segunda é o sujeito da oração verbal.
+3. **Tópico retomado:** בֵּית־אֱלָהָא בִירוּשְׁלֶם (“a casa de Deus em Jerusalém”) funciona, na análise de Mova, como tópico destacado; בַּיְתָא retoma o referente como sujeito de יִתְבְּנֵא.
+4. **Ordem de reconstrução:** יִתְבְּנֵא é analisado por Mova como Hithpeel imperfeito 3ª masc. singular, com sentido passivo e força diretiva: “seja reconstruída”.
+5. **Lugar de sacrifícios:** אֲתַר דִּי־דָבְחִין דִּבְחִין — “lugar onde oferecem sacrifícios”. דִּי introduz a relativa de lugar; דָבְחִין é particípio ativo plural e דִּבְחִין funciona como objeto cognato, literalmente “sacrificar sacrifícios”.
+6. **Fundações e medidas:** וְאֻשּׁוֹהִי מְסוֹבְלִין — cláusula referente às fundações, seguida de רוּמֵהּ אַמִּין שִׁתִּין (“sua altura, sessenta côvados”) e פְּתָיֵהּ אַמִּין שִׁתִּין (“sua largura, sessenta côvados”).
+
+### 14.3 Formas lexicais e morfológicas
+
+| Forma | Lema/elementos de trabalho | Sentido/contexto | Estado |
+|---|---|---|---|
+| בִּשְׁנַת | ב + שְׁנָה | “No ano”; preposição mais substantivo feminino em estado construto. | Forma conferida no CAL; morfologia fina pendente |
+| חֲדָה | חַד | “Um/primeiro”; cardinal feminino concordando com “ano”. | Forma e função reportadas por Mova; revisão gramatical pendente |
+| לְכוֹרֶשׁ | לְ + כּוֹרֶשׁ | “De/para Ciro”; na fórmula, identifica o reinado que fornece a data. | Forma conferida; análise de לְ contextual |
+| מַלְכָּא | מֶלֶךְ | “O rei”; substantivo determinado. | Forma conferida no CAL |
+| כּוֹרֶשׁ מַלְכָּא | nome próprio + título | “Ciro, o rei”; sujeito da oração “estabeleceu um decreto”. | Função sintática reportada por Mova |
+| שָׂם | שום | “Pôs/estabeleceu”; Peal perfeito, 3ª masc. singular, segundo Mova. | Forma e análise reportadas; verbete CAL individual não recuperado |
+| טְעֵם | טְעֵם | “Decreto/ordem”; objeto de שָׂם na expressão “estabeleceu um decreto”. | Sentido contextual localizado; verbete lexical individual pendente |
+| בֵּית־אֱלָהָא | בית + אלה | “Casa de Deus”; cadeia construta. | Forma textual conferida; relação sintática reportada |
+| בִירוּשְׁלֶם | בְּ + ירושלם | “Em Jerusalém”. | Forma textual conferida |
+| בַּיְתָא | בית | “A casa/templo”; retoma o tópico בֵּית־אֱלָהָא בִירוּשְׁלֶם e funciona como sujeito de יִתְבְּנֵא. | Análise sintática reportada por Mova |
+| יִתְבְּנֵא | בנה | “Seja reconstruída”; Hithpeel imperfeito 3ª masc. singular, passivo e diretivo segundo Mova. | Forma e análise reportadas; gramática independente pendente |
+| אֲתַר | אתר | “Lugar”; introduz a relativa de lugar. | Forma localizada |
+| דִּי | דִּי | Relativo “que/onde”. | Função relativa contextual reportada |
+| דָבְחִין | דבח | “Oferecem sacrifícios”; particípio ativo Peal, masculino plural segundo Mova. | Forma e análise reportadas; revisão independente pendente |
+| דִּבְחִין | דבח | “Sacrifícios”; substantivo plural, objeto cognato do verbo anterior. | Função reportada por Mova |
+| וְאֻשּׁוֹהִי | וְ + אֻשּׁוֹהִי | “E suas fundações”; substantivo plural com sufixo possessivo 3ª masc. singular. | Forma textual conferida; lema e morfologia detalhada pendentes |
+| מְסוֹבְלִין | סבל (lema de trabalho) | Forma plural relacionada à condição das fundações; Mova verte “be retained”, NET nota “raised” ou “retained”. | Sentido discutido; conjugação e valor semântico não resolvidos |
+| רוּמֵהּ | רוּם + sufixo 3ª masc. singular | “Sua altura”. | Forma e segmentação corroboradas pelo OET/STEPBible |
+| אַמִּין | אַמָּה | “Côvados”; plural de unidade de medida. | Forma textual conferida; equivalência métrica é aproximada |
+| שִׁתִּין | שִׁתִּין | “Sessenta”. | Forma textual conferida |
+| פְּתָיֵהּ | פְּתָי + sufixo 3ª masc. singular | “Sua largura”. | Forma e segmentação corroboradas pelo OET/STEPBible |
+| אַמִּין שִׁתִּין | unidade + numeral | “Sessenta côvados”. | Sentido contextual conferido |
+
+### 14.4 Questão textual e de tradução: fundações
+
+A cláusula וְאֻשּׁוֹהִי מְסוֹבְלִין é um ponto relevante de tradução.
+
+- O NET apresenta “let its foundations be set in place” e registra em nota que o aramaico pode ser traduzido literalmente como “raised” ou talvez “retained”, referindo-se possivelmente às fundações originais do templo de Salomão.
+- O comentário de tradução TIPs observa que a leitura aramaica se refere à restauração das fundações e considera que ela faz sentido no contexto de Esdras 5:16. Também registra que a forma “burnt offerings are brought”, presente em algumas traduções, procede do paralelo de 1 Esdras 6:24, não da leitura aramaica deste versículo.
+- Portanto, não substituir a cláusula das fundações por “holocaustos são oferecidos” como se essa fosse a leitura simples do texto aramaico de Esdras 6:3.
+- A escolha entre “erguidas/levantadas”, “restauradas” ou “mantidas/conservadas” depende da avaliação lexical e textual ainda pendente. “Restauradas” é uma tradução contextual possível, mas não deve ser registrada como equivalência lexical definitiva sem estudo adicional.
+- O texto massorético apresentado pelo CAL traz sessenta côvados tanto para a altura quanto para a largura. A nota do NET informa que a Peshitta siríaca lê vinte côvados para a largura; o comentário entende essa leitura como provável harmonização com as dimensões do templo de Salomão em 1 Reis 6:2. Registrar a diferença como variante da tradição siríaca, sem substituir a leitura aramaica massorética por ela.
+
+### 14.5 Dimensões e contexto histórico
+
+O texto aramaico afirma altura de sessenta côvados e largura de sessenta côvados. Não acrescenta neste versículo uma medida de comprimento. O NET converte os sessenta côvados em aproximadamente noventa pés, dependendo do padrão de côvado adotado. A conversão é aproximativa e não deve apagar a unidade antiga do texto.
+
+O versículo integra a transcrição do decreto de Ciro recuperado nos arquivos durante o reinado de Dario. O enquadramento literário é documental: o narrador apresenta o registro encontrado e cita seu conteúdo. A auditoria lexical de 6:3, isoladamente, não resolve questões de autenticidade, datação, história administrativa persa ou relação documental com o cilindro de Ciro.
+
+### 14.6 Limites e pendências
+
+- O CAL foi consultado diretamente para a linha completa de Esdras 6:3. Os links individuais de análise lexical do CAL foram acionados, mas não ficaram acessíveis nesta consulta; por isso não se declara que os verbetes individuais foram confirmados.
+- Mova/Elamur forneceu texto, transliteração, glossas e análise sintática. É fonte auxiliar anotada, não edição crítica independente.
+- OET/STEPBible auxiliou na segmentação de רוּמֵהּ e פְּתָיֵהּ; não substitui léxico especializado.
+- A semântica de מְסוֹבְלִין e a relação entre “erguer”, “restaurar” e “reter” permanecem em aberto.
+- A leitura da Peshitta “vinte côvados” para a largura é registrada com base na nota do NET; não houve colação direta do manuscrito/edição siríaca nesta rodada.
+- A questão “fundações restauradas” versus “holocaustos oferecidos” deve ser avaliada por crítica textual, incluindo 1 Esdras 6:24, sem confundir testemunhos gregos com o texto aramaico.
+- BHS/BHQ, aparato, Cook/Rosenthal e léxicos especializados ainda precisam ser consultados.
+- Nenhuma conclusão teológica foi produzida.
+
+### 14.7 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Linha aramaica de Esdras 6:3 no CAL | CONFERIDA |
+| Texto e análise sintática em Mova/Elamur | CONFERIDOS COMO FONTE AUXILIAR |
+| Fórmula de datação e decreto | ESTRUTURA EXAMINADA |
+| יִתְבְּנֵא | FORMA E ANÁLISE REPORTADAS; GRAMÁTICA INDEPENDENTE PENDENTE |
+| דָבְחִין דִּבְחִין | OBJETO COGNATO IDENTIFICADO |
+| וְאֻשּׁוֹהִי מְסוֹבְלִין | CLÁUSULA IDENTIFICADA; GLOSSA E MORFOLOGIA PENDENTES |
+| רוּמֵהּ / פְּתָיֵהּ | SEGMENTAÇÃO CORROBORADA |
+| Sessenta côvados de altura e largura | LEITURA DO TEXTO ARAMAICO CONFERIDA |
+| Peshitta: vinte côvados na largura | VARIANTE REPORTADA POR NOTA SECUNDÁRIA; COLAÇÃO DIRETA PENDENTE |
+| Verbetes CAL individuais | NÃO RECUPERADOS NESTA CONSULTA |
+| BHS/BHQ e aparato | PENDENTES |
+| Cook/Rosenthal e léxicos especializados | PENDENTES |
+| Conclusão teológica | NÃO PRODUZIDA |
+
+### 14.8 Fontes da rodada
+
+- CAL, *Biblical Aramaic — Ezra 6*, linha 6:03: https://cal.huc.edu/showachapter.php?fullcoord=31000602 (consulta em 21/12/2026).
+- Mova/Elamur, “Biblical Aramaic texts, annotated”, §3.5 Ezra 6:3: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consulta em 21/12/2026).
+- UBS Translation Commentary/TIPs, “Translation commentary on Ezra 6:3”: https://tips.translation.bible/tip_verse/ezra-63/ (consulta em 21/12/2026).
+- NET Bible, Ezra 6:3 e notas textuais: https://classic.net.bible.org/passage.php?passage=ezr+6%3A1-12 (consulta em 21/12/2026).
+- Bible Gateway, NET Bible, Ezra 6:3, nota sobre a leitura da Peshitta: https://www.biblegateway.com/passage/?search=Ezra+6%3A3&version=NET%3BKJV%3BNIV (consulta em 21/12/2026).
+- OET/STEPBible, wordlink de יִתְבְּנֵא: https://freely-given.org/OBD/ref/HebWrd/EZRc6v3w13.htm (consulta em 21/12/2026).
+- OET/STEPBible, wordlink de רוּמֵהּ: https://freely-given.org/OBD/ref/HebWrd/EZRc6v3w20.htm (consulta em 21/12/2026).
+- OET/STEPBible, wordlink de פְּתָיֵהּ: https://freely-given.org/OBD/ref/HebWrd/EZRc6v3w23.htm (consulta em 21/12/2026).
