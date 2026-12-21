@@ -233,11 +233,11 @@ O FE oficial e o FE-NA têm content_id, versão, status, fontes, template e apro
 
 **Uso de “Deus” e “Poder Superior”:** preservar Deus ao citar e interpretar o texto bíblico. “Poder Superior” pode ser usado ao dialogar com a linguagem própria de NA, sem substituição mecânica no texto bíblico e sem afirmar equivalência universal entre os termos. Não atribuir a NA posições não verificadas em literatura oficial.
 
-A especificação e os templates permanecem com o status documental anterior (EM_REVISAO), salvo aprovação formal específica posterior. A aprovação da DEC-2026-12-20-005 aprova a segmentação conceitual e autoriza este aditivo, mas não converte automaticamente toda a especificação em norma integralmente aprovada.
+À época da inclusão deste aditivo, a especificação e os templates mantinham seus status documentais anteriores. Posteriormente, a especificação v0.1.2 foi aprovada pela DEC-2026-12-20-006. Os templates continuam identificados como artefatos-modelo (status TEMPLATE); isso não aprova estudos instanciados.
 
-## 15. Histórico da revisão operacional 0.1.2 — EM_REVISAO
+## 15. Histórico da revisão operacional 0.1.2 — minuta inicial EM_REVISAO
 
-Em 20/12/2026, após revisão de consistência com a DEC-2026-12-20-005, foram propostas e incorporadas nesta minuta as seguintes correções: (a) cadeia TE → TD → FE oficial; (b) pré-requisito de TD aprovada para início da FE oficial; (c) FE-NA como modalidade contextual opcional, derivada da TE e com registro próprio; (d) atualização do fluxo de produção e da tabela de estado das passagens-piloto; (e) distinção entre aprovação dos modelos-base e aprovação da modalidade contextual. A versão permanece **EM_REVISAO** e aguarda validação editorial explícita do responsável. A revisão não inicia estudos, não altera textos bíblicos aprovados e não declara templates/checklists independentes como atualizados sem identificação e revisão de seus arquivos próprios.
+Em 20/12/2026, após revisão de consistência com a DEC-2026-12-20-005, foram propostas e incorporadas nesta minuta as seguintes correções: (a) cadeia TE → TD → FE oficial; (b) pré-requisito de TD aprovada para início da FE oficial; (c) FE-NA como modalidade contextual opcional, derivada da TE e com registro próprio; (d) atualização do fluxo de produção e da tabela de estado das passagens-piloto; (e) distinção entre aprovação dos modelos-base e aprovação da modalidade contextual. Naquele momento, a versão permanecia **EM_REVISAO** e aguardava validação editorial explícita do responsável. A aprovação posterior foi registrada na DEC-2026-12-20-006. A revisão não inicia estudos, não altera textos bíblicos aprovados e não declara templates/checklists independentes como atualizados sem identificação e revisão de seus arquivos próprios.
 
 
 ## 16. Aprovação normativa — DEC-2026-12-20-006
