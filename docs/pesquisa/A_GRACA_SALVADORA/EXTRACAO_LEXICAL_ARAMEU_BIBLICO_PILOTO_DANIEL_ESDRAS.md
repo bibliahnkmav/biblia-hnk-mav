@@ -1567,3 +1567,137 @@ O versículo permanece dentro do rescrito atribuído a Artaxerxes, ainda na seç
 - Esdras 8:25–28 e comentários foram usados para contextualizar a identidade dos utensílios; a lista posterior não deve ser retrojetada como se estivesse expressa em 7:19.
 - BHS/BHQ e aparato, LXX crítica, Peshitta e revisão gramatical integral não foram colacionados nesta rodada.
 - Estado desta ficha: linha textual conferida; principais termos, função, destinatário, comando e relação contextual examinados; auditoria gramatical integral e textual crítica pendentes. Nenhuma conclusão teológica sistemática foi produzida.
+
+
+### 24. Ampliação integrada — Esdras 7:12–19: estrutura do rescrito, autorização, recursos e serviço do templo
+
+**Finalidade desta ampliação.** Esta seção complementa as fichas individuais 16–23. Não as substitui nem transforma suas conclusões provisórias em decisões editoriais ou teológicas. O objetivo é examinar a unidade documental como sequência argumentativa, explicitar relações sintáticas e pragmáticas que atravessam mais de um versículo e registrar questões históricas e textuais que não aparecem quando cada versículo é estudado isoladamente.
+
+#### A. Delimitação literária e voz documental
+
+Esdras 7:11 introduz a carta atribuída a Artaxerxes e identifica o documento como cópia da correspondência entregue a Ezra. Em 7:12 começa o texto aramaico do rescrito, que prossegue até 7:26; em 7:27, a narrativa retorna à voz de Ezra em primeira pessoa e à sua ação de graças. A mudança de língua e de voz deve ser respeitada: 7:12–26 não é fala direta do narrador bíblico, mas o documento imperial incorporado à narrativa. A narrativa, por sua vez, apresenta e enquadra o documento e, em 7:27–28, interpreta a benevolência real como ação da mão de YHWH.
+
+A distinção não diminui a importância canônica do rescrito. Ela impede, porém, que cada afirmação do rei seja atribuída sem mediação ao narrador ou convertida automaticamente em declaração doutrinária. O leitor deve observar simultaneamente o conteúdo administrativo do documento e a interpretação teológica que o narrador oferece depois.
+
+A unidade 7:12–19 tem progressão discernível:
+
+1. **7:12 — identificação e saudação:** remetente imperial, destinatário, cargos de Ezra e fórmula final incerta.
+2. **7:13 — autorização de deslocamento:** pessoas de Israel que voluntariamente desejarem subir podem acompanhar Ezra.
+3. **7:14 — comissão oficial:** Ezra é enviado pelo rei e pelos sete conselheiros para investigar Judá e Jerusalém segundo a lei de seu Deus, descrita como estando em sua mão.
+4. **7:15–16 — fontes de recursos:** metais oferecidos pelo rei e seus conselheiros; recursos que Ezra encontrar na província da Babilônia; contribuições voluntárias do povo e dos sacerdotes.
+5. **7:17 — destinação cultual específica:** compra de animais, ofertas de cereal e libações para apresentação no altar.
+6. **7:18 — margem de decisão regulada:** o restante da prata e do ouro poderá ser empregado segundo a vontade do Deus da comunidade.
+7. **7:19 — objetos destinados ao serviço:** utensílios entregues a Ezra deverão ser apresentados/entregues diante do Deus de Jerusalém.
+
+A unidade, portanto, não é apenas uma lista de favores. Ela articula mobilidade humana, comissão legal, financiamento, culto e responsabilidade de administração.
+
+#### B. O cabeçalho de 7:12 e a incerteza da fórmula final
+
+O cabeçalho identifica Artaxerxes como “rei dos reis”, fórmula régia conhecida em contextos imperiais do antigo Oriente Próximo. No documento, o título comunica a posição superior do soberano sobre reinos e territórios subordinados. Não é necessário tratá-lo como simples exagero retórico, mas tampouco como prova de autoridade absoluta sem limites administrativos.
+
+Ezra é designado sacerdote e escriba da דָּתָא do Deus do céu. O termo דָּתָא é um empréstimo iraniano antigo incorporado ao aramaico e significa lei, norma, decreto ou disposição, conforme o contexto. Em 7:12, o título associa o ofício de escriba à lei do Deus do céu; o contexto de 7:14 e 7:25–26 mostra que essa lei tem implicações comunitárias e jurídicas. A origem estrangeira do vocábulo não reduz nem altera por si só o referente religioso que o texto lhe atribui.
+
+A expressão גְּמִיר וּכְעֶנֶת permanece difícil. גְּמִיר tem relação com “completo/perfeito”, mas a função da sequência no cabeçalho é disputada: pode integrar uma saudação, uma fórmula de encerramento/continuação ou uma expressão abreviada equivalente a “e assim por diante”. A LXX, a tradição siríaca, 1 Esdras e traduções modernas oferecem soluções distintas. A JPS registra “and so forth” com nota de incerteza; o comentário UBS recomenda “saudações” ou “paz” como alternativas de tradução, não como certeza lexical. A tradução HNK-MAV não deve fixar “perfeita paz”, “perito” ou “e assim por diante” como solução indiscutível sem uma decisão textual/editorial específica. O melhor procedimento de pesquisa é conservar a incerteza no aparato e não deixar que a saudação determine o sentido do restante do rescrito.
+
+#### C. 7:13–14 — voluntariedade, autorização e comissão
+
+Em 7:13, a autorização é formulada em torno de מִתְנַדַּב, o campo de oferecer-se voluntariamente ou dispor-se por iniciativa própria. O mesmo campo de voluntariedade reaparece em 7:15–16, aplicado às contribuições materiais. A repetição cria uma ligação lexical importante: pessoas podem dispor-se a acompanhar Ezra; o rei e seus conselheiros oferecem recursos; povo e sacerdotes contribuem voluntariamente. O texto descreve diferentes atos de disposição voluntária, não uma única ação nem uma motivação interior uniforme.
+
+A forma verbal final de 7:13 permite entender que aquele que se oferece para ir “pode ir” ou “vá” com Ezra. O contexto da autorização favorece valor permissivo; não é necessário transformar a frase em convocação compulsória de todos os israelitas do império. A autorização abrange os que desejarem participar. A referência aos sacerdotes e levitas amplia a composição do grupo autorizado e prepara o contexto do serviço do templo, mas não afirma que todos os sacerdotes e levitas da diáspora retornaram.
+
+Em 7:14, o particípio passivo “enviado” identifica Ezra como destinatário da comissão. A expressão “da parte do rei e de seus sete conselheiros” situa a autoridade da missão no soberano e em seu conselho, não apenas numa iniciativa privada do escriba. O paralelo de Ester 1:14 para os sete conselheiros/príncipes é relevante como comparação institucional, sem provar identidade absoluta entre todos os arranjos administrativos dos livros.
+
+O verbo לְבַקָּרָא aponta para examinar, investigar ou averiguar. A comissão é “a respeito de Judá e Jerusalém”, segundo a lei do Deus de Ezra “que está em tua mão”. A imagem “em tua mão” deve ser preservada. Pode envolver posse, domínio, conhecimento e responsabilidade pelo texto legal, mas essas nuances são interpretações pragmáticas, não devem ser fundidas numa única definição lexical. O versículo não descreve sozinho todos os procedimentos da investigação nem define o alcance exato da jurisdição; 7:25–26 amplia posteriormente a dimensão de nomeação de juízes, ensino e sanções.
+
+Há uma relação literária entre a identificação de Ezra em 7:12 e sua comissão em 7:14: o homem apresentado como sacerdote e escriba da lei é precisamente aquele enviado para investigar a situação de Judá e Jerusalém segundo essa lei. A autoridade textual/interpretativa da lei é vinculada ao ofício de Ezra. Isso não autoriza afirmar que a expressão “em tua mão” signifique literalmente que ele possuía um códice específico, com formato ou conteúdo material que o versículo não descreve.
+
+#### D. 7:15–16 — três fluxos de recursos, não uma única arrecadação
+
+Os versículos distinguem fontes e formas de obtenção:
+
+- **7:15:** prata e ouro que o rei e seus conselheiros ofereceram voluntariamente ao Deus de Israel;
+- **7:16a:** prata e ouro que Ezra encontraria na província da Babilônia;
+- **7:16b:** contribuição voluntária do povo e dos sacerdotes para a casa de seu Deus em Jerusalém.
+
+Essa distinção é decisiva para a tradução. Em 7:16a, o verbo “encontrar” não deve ser convertido automaticamente em “arrecadar”, pois “arrecadar” pode sugerir cobrança fiscal compulsória. O documento não explica todos os mecanismos de obtenção dos recursos provinciais. O comentário de Cambridge entende que Ezra tinha permissão para solicitar contribuições na província, mas isso é explicação contextual do comentarista; não é uma glosa lexical indiscutível do verbo. A formulação HNK-MAV deve conservar a forma “encontrar/obter” e deixar a possível solicitação de contribuições na nota contextual.
+
+Em 7:16b, o substantivo הִתְנַדָּבוּת e a forma verbal מִתְנַדְּבִין reforçam a voluntariedade das ofertas do povo e dos sacerdotes. A repetição da raiz נדב é retoricamente relevante. Não se deve, contudo, concluir que todo o montante mencionado em 7:15–16 foi obtido por doação espontânea: a voluntariedade está expressa para as contribuições especificadas, enquanto a natureza jurídica da prata e do ouro encontrados na província permanece menos determinada.
+
+A expressão “casa de seu Deus” em 7:16 é diferente da formulação “cuja habitação está em Jerusalém” em 7:15. A primeira contém בֵּית, “casa”; a segunda usa מִשְׁכְּנֵהּ, “habitação/morada”. Uniformizar ambas como “templo” pode comunicar o referente, mas apaga uma distinção lexical do aramaico. Recomenda-se manter a diferença na tradução profunda e explicar que ambas se relacionam ao santuário de Jerusalém.
+
+#### E. 7:17–18 — destinação dos recursos e liberdade condicionada
+
+Em 7:17, a prata é destinada à compra de três categorias de animais — bois, carneiros e cordeiros — e de suas ofertas de cereal e libações. O texto distingue os elementos da oferta. “Oferecer” pode funcionar como verbo abrangente para o conjunto; “sacrificar” isoladamente não abrange a oferta vegetal e a libação. Números 15:1–16 oferece paralelo para ofertas de cereal, azeite e vinho que acompanham sacrifícios animais. Esse paralelo esclarece categorias cultuais, mas não autoriza importar para Esdras 7:17 quantidades, proporções ou detalhes que o rescrito não informa.
+
+A expressão אָסְפַּרְנָא foi examinada como advérbio de execução diligente, exata ou cuidadosa. “Rapidamente” aparece em traduções tradicionais, mas não deve ser tratado como único valor possível. A escolha final deverá considerar o uso do termo no aramaico administrativo e a comparação com Esdras 5:8, sem pressupor equivalência automática entre todos os contextos.
+
+Em 7:18, a autorização se estende ao restante da prata e do ouro. O texto não repete uma lista de despesas; concede a Ezra e aos seus companheiros a possibilidade de agir conforme a vontade de seu Deus. A expressão רְעוּת אֱלָהֲכֹם não contém o substantivo דָּתָא (“lei”) de 7:12 e 7:14. A relação entre vontade divina e lei é teologicamente plausível no contexto, mas é interpretação, não equivalência lexical. A tradução deve conservar “vontade”, “agrado” ou “desejo”, conforme a decisão de estilo e o contexto.
+
+A mudança do singular dirigido a Ezra para o plural תַּעַבְדוּן (“fareis”) é relevante: a decisão e sua execução envolvem Ezra e outros participantes. “Seus irmãos” pode referir-se aos companheiros sacerdotais, como propõe Noss/Thomas, mas o versículo não identifica nominalmente o grupo. A interpretação deve permanecer marcada como contextual.
+
+#### F. 7:19 — utensílios, serviço e apresentação
+
+O versículo introduz uma categoria de recursos distinta do dinheiro e dos produtos sacrificiais: utensílios destinados ao serviço da casa de Deus. מָאנַיָּא é termo amplo; não descreve material, quantidade, formato nem função individual. מִתְיַהֲבִין é passivo plural e não nomeia o agente da entrega. A ordem é dirigida a Ezra no singular, e הַשְׁלֵם funciona no contexto como “entrega/repassa/deposita”, apesar do campo básico da raiz שלם envolver completar ou tornar inteiro.
+
+A expressão קֳדָם אֱלָהּ יְרוּשְׁלֶם é literalmente “diante/perante o Deus de Jerusalém”. “Ao Deus de Jerusalém” é opção idiomática que explicita a destinação cultual; “diante do Deus de Jerusalém” preserva a imagem do texto. O comentário Cambridge entende a expressão como forma condensada de “diante do Deus de Israel, cuja habitação está em Jerusalém” (7:15). É uma explicação contextual plausível, não expansão a ser inserida na tradução sem marcação.
+
+A relação com Esdras 8:25–28 favorece a identificação dos utensílios como objetos destinados à missão e ao serviço do templo, e Cambridge distingue esses itens dos vasos do templo devolvidos por Ciro em 1:7. A identificação específica, entretanto, deve ser mantida como inferência contextual: 7:19 não oferece inventário nem informa que todos os utensílios vieram de um único doador.
+
+#### G. Contexto histórico e debate sobre o documento
+
+O rescrito se apresenta como autorização imperial e contém vocabulário administrativo, títulos, referências a conselheiros, tesoureiros, província e recursos. A Encyclopaedia Iranica observa paralelos entre documentos aramaicos de Esdras e correspondência administrativa antiga, incluindo fórmulas documentais e vocabulário de origem acádica/iraniana; também registra objeções acadêmicas, especialmente quanto à presença de expressões religiosas judaicas no documento e à possibilidade de adaptação do texto ao contexto de Judá. A autenticidade essencial do documento é defendida por parte da pesquisa, mas a discussão não deve ser encerrada por uma única fonte.
+
+O estudo de Lester L. Grabbe, em *Persia and Torah*, resume a sequência do rescrito e chama atenção para o problema de pressupor sem discussão que o texto seja uma cópia literal e transparente de um decreto persa arquivado. A pesquisa de Christopher M. Jones sobre poder, espaço e identidade em Esdras-Neemias descreve a missão como definida e autorizada por escrito, ao mesmo tempo em que distingue o apoio financeiro de Artaxerxes da ordem anterior de Ciro para reconstrução do templo. Essas leituras ajudam a enquadrar o texto, mas não substituem uma investigação própria da história persa nem permitem declarar que todos os detalhes da carta foram comprovados por fontes externas.
+
+Assim, o status histórico apropriado é: **rescrito apresentado pela narrativa como autorização de Artaxerxes; compatibilidade geral com práticas administrativas persas é discutida na bibliografia; autenticidade, forma documental e grau de adaptação literária permanecem questões acadêmicas debatidas.** Não rotular o documento sem ressalvas como “decreto original preservado literalmente”, nem descartá-lo como ficção sem apresentar argumentos.
+
+#### H. Relações canônicas e teológicas — observações com limites
+
+- **Esdras 1:2–11:** o decreto de Ciro e a devolução de objetos do templo constituem pano de fundo para a restauração. A distinção entre os vasos devolvidos por Ciro e os utensílios de 7:19 deve ser preservada, conforme a leitura de Cambridge e a relação narrativa com Esdras 8.
+- **Esdras 6:8–10:** apoio financeiro e provisão para o culto já aparecem no decreto de Dario. Isso mostra continuidade narrativa do apoio imperial ao funcionamento do templo, mas não torna idênticos os decretos nem seus contextos.
+- **Ester 1:14:** paralelo para os sete conselheiros/príncipes próximos do rei; comparação institucional, não identidade demonstrada.
+- **Números 15:1–16; Levítico 1–2:** ajudam a compreender ofertas animais, de cereal e libações. Não acrescentar ao texto de Esdras detalhes rituais não expressos.
+- **Esdras 8:25–28:** detalha pesagem, custódia e entrega de recursos e utensílios. É o paralelo narrativo mais próximo para 7:15–19, mas deve ser usado para contextualizar, não para reescrever retroativamente cada cláusula.
+- **Esdras 7:27–28:** a resposta do narrador em primeira pessoa atribui a iniciativa benevolente ao Senhor, que moveu o coração do rei e fortaleceu Ezra. A interpretação teológica explícita aparece depois do documento e deve ser distinguida do conteúdo administrativo da carta.
+
+Teologicamente, a unidade apresenta a providência divina operando no contexto de decisões políticas, recursos materiais, participação voluntária, serviço cultual e responsabilidade humana. Essa síntese é uma leitura canônica do conjunto, especialmente à luz de 7:27–28; não deve ser confundida com uma afirmação de que todo governante favorável a uma comunidade necessariamente compartilha sua fé ou age com motivação espiritual consciente.
+
+#### I. Quadro de segurança das conclusões
+
+| Questão | Estado nesta ampliação | Limite
+|---|---|---|
+| Delimitação 7:12–26 como rescrito aramaico | Confirmada por fontes textuais e comentários consultados | A história de composição do documento permanece debatida |
+| Estrutura funcional de 7:12–19 | Alta segurança como leitura literária | Subdivisões são organização analítica |
+| דָּתָא em 7:12/14 | Sentido “lei/norma” contextual bem apoiado | Origem lexical não determina o referente teológico |
+| גְּמִיר וּכְעֶנֶת | Questão aberta | Não fixar uma tradução sem nota de incerteza |
+| Voluntariedade em 7:13, 15 e 16 | Relação lexical e contextual bem apoiada | Não presumir motivação interior nem generalizar a todos os recursos |
+| לְבַקָּרָא em 7:14 | “Investigar/examinar” bem apoiado | Procedimentos concretos da missão não estão descritos em 7:14 |
+| Fontes de recursos em 7:15–16 | Distinção textual clara | Mecanismo de obtenção em 7:16a não totalmente definido |
+| Destinação cultual em 7:17 | Clara | Quantidades e ritos específicos não são detalhados |
+| Alcance de רְעוּת em 7:18 | “Vontade/agrado” apoiado | Relação com “lei” é interpretação contextual |
+| Identidade dos utensílios em 7:19 | Destinação ao serviço da casa de Deus clara | Origem e inventário exatos não são informados |
+| Autenticidade/formação do rescrito | Debate acadêmico documentado | Não há conclusão definitiva nesta pesquisa |
+
+#### J. Fontes consultadas nesta ampliação
+
+- CAL, *Biblical Aramaic*, Ezra 7, linha e contexto 7:12–26: https://cal.huc.edu/showachapter.php?fullcoord=31000715. Usado para o texto aramaico e leitura da linha; não se declara consulta independente bem-sucedida de todos os verbetes individuais.
+- Noss, Philip A.; Thomas, Kenneth J. *A Handbook on Ezra*. UBS Helps for Translators, 2005. Comentários disponibilizados em TIPs: https://tips.translation.bible/tip_verse/ezra-712/; https://tips.translation.bible/tip_verse/ezra-713/; https://tips.translation.bible/tip_verse/ezra-714/; https://tips.translation.bible/tip_verse/ezra-715/; https://tips.translation.bible/tip_verse/ezra-716/; https://tips.translation.bible/tip_verse/ezra-717/; https://tips.translation.bible/tip_verse/ezra-718/; https://tips.translation.bible/tip_verse/ezra-719/.
+- Cambridge Bible for Schools and Colleges, *Ezra 7*, comentários de 7:11–20 e relações com Esdras 8: https://biblehub.com/commentaries/cambridge/ezra/7.htm.
+- NET Bible, Esdras 7 e notas de tradução: https://classic.net.bible.org/bible.php/d/verse.php?book=Ezr&chapter=7&verse=12.
+- Sefaria, Esdras 7:12 e nota sobre o início da seção aramaica e a incerteza de גְּמִיר וּכְעֶנֶת: https://www.sefaria.org/Ezra.7.12?lang2=en&with=Translations.
+- OET/OSHB, דָּתָא em Esdras 7:12, forma, lema e morfologia reportada: https://freely-given.org/OBD/ref/HebWrd/EZRc7v12w7.htm. Recurso auxiliar, não substituto de edição crítica ou gramática independente.
+- Reeves, John C. “ʿEZRĀ, BOOK OF”, *Encyclopaedia Iranica*, vol. IX, fasc. 2, 1999, atualização 2013: https://www.iranicaonline.org/articles/ezra-book-of/. Resume a discussão sobre contexto persa, cargos, documentos aramaicos e debates sobre autenticidade/adaptação.
+- Grabbe, Lester L. “The Law of Moses in the Ezra Tradition: More Virtual Than Real?”, em James W. Watts (ed.), *Persia and Torah: The Theory of Imperial Authorization of the Pentateuch*, SBL Symposium Series 17, 2001, pp. 91ss. PDF: https://www.sbl-site.org/wp-content/uploads/2024/11/WattsPersia.pdf.
+- Jones, Christopher M. *Retrofitting Jerusalem: Conceptions of Space, Identity, and Power in Ezra-Nehemiah*. Tese de doutorado, University of Wisconsin–Madison, 2014, especialmente discussão de Esdras 7–10: https://asset.library.wisc.edu/1711.dl/RESUCIIMPT7758I/R/file-09d01.pdf.
+
+#### K. Pendências consolidadas para a próxima fase
+
+1. Consultar diretamente Cook, *Biblical Aramaic and Related Dialects* (2022), e Rosenthal, *A Grammar of Biblical Aramaic*, para revisar morfologia, estados nominais, construções relativas, particípios, formas verbais e sintaxe das cláusulas de 7:12–19.
+2. Recuperar e registrar verbetes CAL individuais para os lemas centrais, quando o sistema permitir, sem confundir a consulta à linha textual com a consulta integral ao verbete.
+3. Colacionar a seção aramaica com BHS/BHQ e aparato disponível; registrar separadamente Ketiv/Qere, variantes e decisões de vocalização. Não afirmar colação até sua execução.
+4. Examinar a LXX de Esdras/2 Esdras e testemunhos antigos para a saudação de 7:12, a expressão de habitação em 7:15 e a formulação de 7:19; distinguir variantes textuais de traduções interpretativas.
+5. Consultar diretamente a Peshitta siríaca como testemunho separado. Não usar “Peshitta” como sinônimo de aramaico bíblico nem inferir sua leitura a partir de notas secundárias.
+6. Expandir o exame histórico com documentação aramaica de Elefantina e estudos específicos sobre a administração aquemênida, mantendo separados paralelos formais, analogias institucionais e provas diretas.
+7. Só depois da auditoria lexical e textual aprofundada, consolidar uma tradução de trabalho definitiva para 7:12–19. Esta ampliação não altera o texto canônico HNK-MAV.
+
+**Estado:** ampliação contextual e intertextual preliminar concluída; revisão gramatical integral, crítica textual e investigação histórica especializada permanecem em aberto. Não constitui TE oficial e não aprova tese teológica da pesquisa A Graça Salvadora.
