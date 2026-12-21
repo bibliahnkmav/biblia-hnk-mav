@@ -105,3 +105,18 @@ Em 21/12/2026 foi registrada uma segunda rodada de auditoria no documento piloto
 - Colação BHS/BHQ, aparato crítico e revisão gramatical com Cook/Rosenthal continuam pendentes.
 
 Documento de auditoria: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 11.
+
+
+## 10. Atualização de auditoria — Esdras 4:8
+
+Em 21/12/2026 foi registrada no documento piloto uma terceira rodada de auditoria, referente ao cabeçalho da carta em Esdras 4:8.
+
+- O texto vocalizado foi confrontado em Mova/Elamur e Sefaria; a transcrição de Oxford foi consultada como testemunho textual auxiliar.
+- A estrutura do versículo identifica Reum e Sinsai como sujeitos coordenados, כְּתַבוּ como verbo plural, אִגְּרָה חֲדָה como objeto (“uma carta”) e כְּנֵמָא como marcador “assim/deste modo”.
+- בְּעֵל־טְעֵם é título administrativo cuja composição literal se aproxima de “senhor/mestre do decreto”; equivalentes como “comandante”, “chanceler” ou “comissário” são funcionais e não devem ser tratados como tradução lexical exata.
+- סָפְרָא significa “escriba”, possivelmente com função administrativa elevada no contexto persa.
+- A etimologia de אִגְּרָה permanece divergente entre fontes auxiliares (acádica ou persa); o sentido contextual “carta” é mais seguro que a origem do empréstimo.
+- עַל־יְרוּשְׁלֶם admite nuance “a respeito de/contra Jerusalém”; a decisão exige contexto discursivo.
+- A consulta individual CAL dos lemas, a colação BHS/BHQ e a revisão gramatical com Cook/Rosenthal permanecem pendentes.
+
+Documento detalhado: [EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md](EXTRACAO_LEXICAL_ARAMEU_BIBLICO_PILOTO_DANIEL_ESDRAS.md), seção 12.
