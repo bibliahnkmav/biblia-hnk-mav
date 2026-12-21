@@ -28,7 +28,7 @@ Foram examinados o texto integral da especificação, a DEC-2026-12-20-005, os q
 
 | Documento | Estado após auditoria |
 |---|---|
-| `ESPECIFICACAO_OPERACIONAL_TE_TD_FE.md` | v0.1.2 — EM_REVISAO |
+| `ESPECIFICACAO_OPERACIONAL_TE_TD_FE.md` | v0.1.2 — APROVADA pela DEC-2026-12-20-006 |
 | `TEMPLATE_TE.md` | TEMPLATE — auditado, sem alteração necessária nesta etapa |
 | `TEMPLATE_TD.md` | TEMPLATE — auditado, sem alteração necessária nesta etapa |
 | `TEMPLATE_FE.md` | TEMPLATE — auditado; dependência TD e linhagem TE já explícitas |
@@ -78,7 +78,7 @@ Os templates utilizam `status: TEMPLATE`, enquanto a política editorial lista e
 
 ### 4.4. Referência normativa entre protocolo e especificação
 
-O protocolo v1.0.1 está aprovado pelo responsável e publicado tecnicamente. A especificação detalhada permanece EM_REVISAO. Até a aprovação explícita da especificação, conflitos residuais devem ser registrados e submetidos ao responsável; a publicação técnica dos arquivos não muda seus estados editoriais.
+O protocolo v1.0.1 está aprovado pelo responsável e publicado tecnicamente. A especificação detalhada v0.1.2 também foi aprovada explicitamente pela DEC-2026-12-20-006. A publicação técnica dos arquivos, isoladamente, não altera seus estados editoriais.
 
 ## 5. Situação das passagens-piloto
 
@@ -108,7 +108,7 @@ A especificação v0.1.2 está aprovada conforme DEC-2026-12-20-006. Nenhuma pro
 
 | Data | Registro |
 |---|---|
-| 2026-12-20 | Consolidação após auditoria dos templates, checklist, protocolo, README, fluxo e modelos de referência. Status: AGUARDANDO_DECISAO_DO_RESPONSAVEL. |
+| 2026-12-20 | Consolidação inicial após auditoria dos templates, checklist, protocolo, README, fluxo e modelos de referência. Status inicial: AGUARDANDO_DECISAO_DO_RESPONSAVEL; posteriormente aprovado pela DEC-2026-12-20-006. |
 
 
 ## 9. Decisão e aprovação — 2026-12-20
