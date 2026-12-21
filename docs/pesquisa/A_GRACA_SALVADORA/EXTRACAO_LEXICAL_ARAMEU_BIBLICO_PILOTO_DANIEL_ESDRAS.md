@@ -332,3 +332,81 @@ O CAL, em “32000: BA Daniel chapter 3”, confirma:
 - Comprehensive Aramaic Lexicon. “32000: BA Daniel chapter 2” e “32000: BA Daniel chapter 3”, páginas consultadas em 21/12/2026: https://cal.huc.edu/get_a_chapter.php?cset=H&file=32000&sub=2 ; https://cal.huc.edu/get_a_chapter.php?clen=5&cset=H&file=32000&sub=3. “Getting Started”; “Lexicon Browser”; “Search for Dialects and Texts”. https://cal.huc.edu/cal_new_user_guide.html ; https://cal.huc.edu/searching/fullbrowser.html ; https://cal.huc.edu/newtextmenu.html (consultados em 20/12/2026).
 - Brown, Driver e Briggs. Verbete aramaico פְּלַח (BDB H6399) e שֵׁיזִב (BDB H7804), reproduzidos em Blue Letter Bible: https://www.blueletterbible.org/lexicon/h6399/lxx/wlc/0-1/ ; https://www.blueletterbible.org/lexicon/h7804/nasb95/wlc/0-1/ (consultados em 21/12/2026).\n- Aramaic Archive. “Biblical Aramaic — Ezra 4:8–6:18; 7:12–26”. https://www.aramaicarchive.org/archive/ezra (consultado em 20/12/2026).
 
+
+
+## 11. Segunda rodada de auditoria — Esdras 5:11
+
+**Data:** 21/12/2026  
+**Escopo:** conferência do texto e da análise linguística publicada para Esdras 5:11, com consulta ao CAL para ocorrências específicas. Esta rodada não equivale à auditoria integral de todos os lemas do versículo nem à colação do aparato de BHS/BHQ.
+
+### 11.1 Texto e estrutura do enunciado
+
+A forma aramaica apresentada pelo recurso Mova/Elamur é:
+
+וּכְנֵמָא פִתְגָמָא הֲתִיבוּנָא לְמֵמַר אֲנַחְנָא הִמּוֹ עַבְדוֹהִי דִּי־אֱלָהּ שְׁמַיָּא וְאַרְעָא
+
+A tradução de trabalho, preservando a estrutura, é: “E assim, a resposta que nos deram foi: ‘Nós somos servos do Deus dos céus e da terra’”. A redação exata em português deve ser decidida no trabalho de tradução, não nesta auditoria lexical.
+
+A análise sintática publicada identifica פִתְגָמָא como objeto antecipado de הֲתִיבוּנָא; o verbo הֲתִיבוּנָא tem como sujeito o grupo que responde e sufixo de primeira pessoa plural referente aos destinatários (“a nós”). לְמֵמַר introduz o conteúdo da resposta. Dentro da citação, אֲנַחְנָא é o sujeito, הִמּוֹ recebe função copular na análise do recurso e עַבְדוֹהִי é o predicativo nominal com sufixo possessivo de terceira pessoa masculina singular.
+
+### 11.2 Conferência das formas e dos lemas
+
+| Forma | Resultado desta rodada | Estado |
+|---|---|---|
+| וּכְנֵמָא | A forma e a glossa “assim/deste modo” são apresentadas pelo recurso anotado. Não foi recuperado nesta rodada verbete CAL específico para esta forma exata; não promover o lema a confirmado. | Forma localizada; verbete CAL pendente |
+| פִתְגָמָא | O recurso anotado identifica “resposta/declaração” e empréstimo persa. A análise de substantivo determinado é reportada, mas ainda requer conferência gramatical independente. | Forma localizada; origem e morfologia pendentes |
+| הֲתִיבוּנָא | O recurso anota Haphel perfeito, terceira pessoa masculina plural, com sufixo de primeira pessoa plural. A segmentação é coerente com “responderam-nos”, mas não foi localizada nesta rodada entrada CAL individual que permita certificar a análise completa. | Forma e análise reportadas; auditoria gramatical pendente |
+| לְמֵמַר | O recurso anota preposição לְ־ mais infinitivo Peal de אמר. O OET/OSHB também identifica a forma como infinitivo construto com a preposição לְ־. | Forma e análise morfológica corroboradas por recurso lexical/morfológico; revisão gramatical especializada pendente |
+| אֲנַחְנָא | Pronome independente de primeira pessoa plural (“nós”), conforme o recurso anotado. | Forma localizada; verbete CAL individual pendente |
+| הִמּוֹ | O Mova/Elamur analisa como pronome de terceira pessoa plural empregado copularmente; o OET/OSHB o classifica como partícula de afirmação e registra “they” na segmentação. A divergência de classificação impede fixar a função como resolvida. | Forma localizada; classe/função sintática em disputa |
+| עַבְדוֹהִי | O recurso analisa עַבְד־ como “servos” com sufixo possessivo de terceira pessoa masculina singular (“seus servos”). A tradução “seus” é uma relação gramatical; o referente contextual é Deus. | Forma localizada; morfologia do nome e sufixo pendente de gramática independente |
+| דִּי־ | Partícula relacional/genitiva que introduz a relação entre “servos” e “Deus”; o OET/OSHB registra a forma e a função relacional. | Forma localizada; análise funcional corroborada, verbete CAL individual pendente |
+| אֱלָהּ | O OET/OSHB identifica substantivo masculino singular em estado construto; a forma integra a cadeia “Deus dos céus e da terra”. | Forma e análise morfológica corroboradas por recurso lexical/morfológico; verbete CAL individual pendente |
+| שְׁמַיָּא | “Céus”, forma determinada no enunciado; sua relação com אֱלָהּ é genitiva na análise publicada. | Forma localizada; morfologia independente pendente |
+| וְאַרְעָא | “E terra”; coordena “terra” com “céus”. | Forma localizada; morfologia independente pendente |
+| מִקַּדְמַת דְּנָה | O CAL apresenta a expressão em Esdras 5:11 e a glosa “previously” (“anteriormente”), no contexto da descrição da construção antiga. | Expressão contextual confirmada no CAL |
+| שְׁכַלְלֵהּ | O CAL apresenta a ocorrência de Esdras 5:11 e o lema verbal škll, “completar/perfeiçoar um projeto de construção”, na frase sobre o grande rei que construiu e concluiu o edifício. | Lema e ocorrência contextual localizados no CAL; morfologia detalhada pendente |
+
+### 11.3 Observações sintáticas e semânticas
+
+1. **A resposta é uma autodeclaração coletiva.** אֲנַחְנָא (“nós”) abre a citação e identifica os falantes como servos de Deus. O texto não apresenta aqui uma definição abstrata de identidade humana; trata-se de uma declaração situada numa resposta oficial sobre a reconstrução do templo.
+2. **“Seus servos” não deve ser isolado do contexto.** O sufixo possessivo em עַבְדוֹהִי remete ao Deus mencionado na sequência. A declaração expressa a identidade e a lealdade religiosa dos que respondem.
+3. **“Deus dos céus e da terra” é a designação presente no texto.** A construção genitiva liga אֱלָהּ a שְׁמַיָּא וְאַרְעָא. Não se deve acrescentar à expressão uma tese cosmológica ou uma formulação doutrinária que exceda o enunciado.
+4. **A função de הִמּוֹ permanece aberta.** Mova/Elamur descreve um pronome de terceira pessoa plural funcionando como cópula; OET/OSHB o etiqueta como partícula de afirmação. A tradução portuguesa pode exigir “somos”, mas essa solução de tradução não resolve por si só a classificação morfológica.
+5. **O versículo prossegue com a descrição do templo.** O CAL registra em Esdras 5:11 a expressão מִקַּדְמַת דְּנָה (“anteriormente”) e o verbo שְׁכַלְלֵהּ, “completou/perfeiçoou”, aplicado à obra do grande rei de Israel. Isso confirma que a resposta inclui tanto a identidade dos construtores quanto a memória da construção anterior.
+6. **Não inferir autoria ou identificação histórica além do texto.** O versículo situa a resposta no contexto administrativo persa e menciona um grande rei de Israel; a identificação histórica do rei deve ser tratada na exegese histórico-literária, não resolvida pela análise lexical isolada.
+
+### 11.4 Limites desta auditoria
+
+- A página CAL de capítulo de Esdras 5:11 não foi recuperada integralmente nesta consulta. Foram localizadas entradas CAL que citam expressamente Esdras 5:11 para מִקַּדְמַת דְּנָה e שְׁכַלְלֵהּ.
+- A análise detalhada das primeiras palavras e da sintaxe da declaração deriva principalmente do recurso Mova/Elamur, com confronto pontual com OET/OSHB. Esses recursos não substituem BHS/BHQ, Cook e Rosenthal.
+- Não foi realizada colação do aparato crítico de BHS/BHQ nesta rodada.
+- Não se certificam empréstimo persa, morfologia completa ou classe gramatical de cada forma sem consulta individual a léxicos e gramáticas.
+- A diferença de análise de הִמּוֹ deve permanecer explicitamente registrada; não escolher silenciosamente uma das etiquetas.
+- A auditoria não produz conclusão teológica nem altera texto canônico da HNK-MAV.
+
+### 11.5 Estado após a rodada
+
+| Item | Estado |
+|---|---|
+| Texto aramaico de Esdras 5:11 no recurso anotado | CONFERIDO NO RECURSO |
+| Estrutura geral da resposta e da citação | ANALISADA; dependente de revisão gramatical |
+| הִמּוֹ — classificação/função | DIVERGÊNCIA ENTRE RECURSOS; PENDENTE |
+| לְמֵמַר e אֱלָהּ — apoio morfológico OET/OSHB | LOCALIZADO |
+| מִקַּדְמַת דְּנָה — ocorrência e glossa CAL | LOCALIZADAS NO CAL |
+| שְׁכַלְלֵהּ — ocorrência e lema CAL | LOCALIZADOS NO CAL |
+| Demais verbetes individuais CAL | PENDENTES |
+| Colação BHS/BHQ e aparato | PENDENTE |
+| Auditoria gramatical com Cook/Rosenthal | PENDENTE |
+| Conclusão teológica | NÃO PRODUZIDA |
+
+### 11.6 Fontes da rodada
+
+- Elamur/Mova, “Biblical Aramaic texts, annotated”, seção 3.4, Ezra 5:11: https://mova.elamur.ai/free/en/docs/languages/afro-asiatic/arc/arc/texts/ (consulta em 21/12/2026).
+- Comprehensive Aramaic Lexicon, entrada “mn qdmt dnh”, com citação de Esdras 5:11: https://cal.huc.edu/oneentry.php?cits=all&lemma=mn%40qdmt%40dnh+X (consulta em 21/12/2026).
+- Comprehensive Aramaic Lexicon, entrada “škll”, com citação de Esdras 5:11: https://cal.huc.edu/oneentry.php?cits=all&lemma=%24kll+V (consulta em 21/12/2026).
+- Open English Translation / OSHB, לְמֵמַר: https://freely-given.org/OBD/ref/HebWrd/EZRc5v11w4.htm (consulta em 21/12/2026).
+- Open English Translation / OSHB, הִמּוֹ: https://freely-given.org/OBD/ref/HebWrd/EZRc5v11w6.htm (consulta em 21/12/2026).
+- Open English Translation / OSHB, אֱלָהּ: https://freely-given.org/OBD/ref/HebWrd/EZRc5v11w9.htm (consulta em 21/12/2026).
+- Open English Translation / OSHB, פִתְגָמָא: https://freely-given.org/OBD/ref/HebWrd/EZRc5v11w2.htm (consulta em 21/12/2026).
+- Open English Translation / OSHB, הֲתִיבוּנָא: https://freely-given.org/OBD/ref/HebWrd/EZRc5v11w3.htm (consulta em 21/12/2026).
