@@ -1894,3 +1894,135 @@ A distinção entre as duas referências normativas é textual. A forma de sua a
 - **Comparação textual relevante:** NET registra que, para o texto massorético שָׁפְטִין (“juízes”), a LXX traz γραμματεῖς (“escribas”). A variante deve ser mantida no aparato de pesquisa; não substituir silenciosamente “juízes” por “escribas”.
 - **Pendências:** consulta direta aos verbetes CAL individuais; revisão gramatical independente em Cook e Rosenthal; colação BHS/BHQ com aparato; exame crítico da LXX e de 1 Esdras para a segunda penalidade; consulta direta à Peshitta siríaca; pesquisa documental sobre a prática de jurisdição local e sanções no período aquemênida.
 - **Limite metodológico:** esta auditoria não certifica morfologia palavra por palavra nem resolve a história jurídica do decreto. As interpretações alternativas foram registradas em vez de harmonizadas artificialmente. Não constitui TE oficial, não aprova tese teológica e não altera o texto canônico HNK-MAV.
+
+
+## 27. Síntese integrada do rescrito aramaico — Esdras 7:12–26
+
+**Objeto:** leitura literária, administrativa, lexical e histórico-teológica do rescrito atribuído a Artaxerxes, apresentado em Esdras 7:11–26.  
+**Base:** auditorias contextuais das seções 11–26 deste documento, com destaque para as ampliações integradas de 7:12–19, 7:20–24 e 7:25–26.  
+**Status:** síntese de pesquisa preliminar. Não constitui TE oficial, não aprova tese teológica e não altera texto canônico.
+
+### 27.1 Delimitação e vozes narrativas
+
+Esdras 7:11 introduz o documento como cópia do escrito/decreto que Artaxerxes teria concedido a Ezra. O rescrito propriamente dito ocupa 7:12–26 e está em aramaico. Em 7:27–28, a narrativa retorna à primeira pessoa de Ezra e passa a interpretar a benevolência real como ação do Senhor.
+
+Essa mudança de voz é metodologicamente importante:
+- 7:12–26: linguagem documental atribuída ao rei, com títulos, ordens, destinatários, recursos, competências e sanções.
+- 7:27–28: avaliação teológica de Ezra sobre a ação de Deus por meio do rei e sobre o fortalecimento recebido.
+
+Não se deve atribuir automaticamente ao rei cada afirmação teológica da narrativa de Ezra, nem tratar a interpretação de Ezra como se fosse parte literal do rescrito.
+
+### 27.2 Arquitetura literária e administrativa
+
+| Unidade | Conteúdo | Função no documento |
+|---|---|---|
+| 7:12 | Remetente, título real e destinatário | Identificação formal do rescrito. |
+| 7:13 | Autorização de retorno | Permissão para que voluntários do povo e sacerdotes acompanhem Ezra a Jerusalém. |
+| 7:14 | Comissão real | Ezra e os conselheiros são enviados para examinar Judá e Jerusalém segundo a lei de seu Deus. |
+| 7:15–16 | Recursos oferecidos | Prata e ouro do rei/conselheiros, recursos encontrados na província e contribuições voluntárias. |
+| 7:17–19 | Destinação cultual | Compra de animais e materiais para ofertas; uso do restante conforme a vontade de Deus; entrega de utensílios. |
+| 7:20 | Provisão complementar | Acesso ao tesouro real para necessidades adicionais da casa de Deus. |
+| 7:21–23 | Execução financeira | Ordem aos tesoureiros, limites de suprimentos e justificativa para cumprimento diligente. |
+| 7:24 | Proteção fiscal | Proibição de impor categorias de encargos aos grupos vinculados à casa de Deus. |
+| 7:25–26 | Organização judicial e normativa | Nomeação de autoridades, instrução dos que não conhecem as leis e sanções previstas pelo decreto. |
+
+A progressão não é apenas uma lista de benefícios. O documento passa da autorização de deslocamento à comissão de investigação; desta, à provisão material e cultual; em seguida, à execução financeira e proteção fiscal; por fim, à organização judicial e à observância normativa.
+
+### 27.3 Eixos de coesão
+
+**A. Casa de Deus como centro de finalidade**
+
+A expressão “casa de Deus” organiza boa parte do rescrito. Os recursos, os animais, as ofertas, os utensílios, a provisão complementar e as isenções fiscais são relacionados ao funcionamento da instituição cultual em Jerusalém. Isso não significa que toda cláusula tenha apenas finalidade litúrgica: 7:14 e 7:25–26 também tratam de investigação, julgamento e instrução.
+
+**B. Lei de Deus e lei do rei**
+
+O documento emprega o termo aramaico דָּתָא em contextos de decreto/lei. Em 7:12 aparece no título de Ezra como escriba da lei do Deus do céu; em 7:14, a investigação é relacionada à lei de seu Deus; em 7:25, aparecem as leis de Deus e sua instrução; em 7:26, a lei de Deus e a lei do rei são nomeadas separadamente.
+
+A repetição do mesmo termo não elimina a distinção entre as duas fontes normativas. O rescrito as articula dentro da administração imperial, mas não explica como resolveria todos os conflitos possíveis entre elas. A natureza dessa articulação exige estudo jurídico-histórico adicional.
+
+**C. Sabedoria, conhecimento e instrução**
+
+A qualificação de Ezra como escriba da lei, a expressão “a lei que está em tua mão” em 7:14 e “a sabedoria de teu Deus que está em tua mão” em 7:25 formam um campo de continuidade. O documento pressupõe que Ezra possui competência relacionada à lei de seu Deus e lhe atribui a tarefa de organizar julgamento e instrução. Não é necessário interpretar “em tua mão” como referência física a um rolo; a leitura idiomática de competência/conhecimento é plausível e deve ser mantida como tal.
+
+**D. Voluntariedade e administração**
+
+A raiz נדב aparece nos contextos de disposição voluntária de pessoas e ofertas em 7:13, 15 e 16. Isso não torna voluntários todos os recursos descritos no documento: há recursos do rei, valores encontrados na província, solicitações atendidas pelos tesoureiros e isenções ordenadas por autoridade imperial. As fontes e modalidades de provisão precisam permanecer diferenciadas.
+
+**E. Execução e diligência**
+
+As fórmulas de decreto e os empréstimos persas אָסְפַּרְנָא/אַדְרַזְדָּא reforçam a exigência de execução cuidadosa ou rigorosa. A tradução “rapidamente” é possível em certas tradições, mas não deve ser tratada como única nuance. O vocabulário evidencia a natureza administrativa do texto e sua preocupação com cumprimento efetivo.
+
+### 27.4 Autoridade e limites do mandato de Ezra
+
+O rescrito atribui a Ezra diferentes competências:
+1. conduzir o retorno de pessoas que se dispõem a acompanhá-lo;
+2. examinar Judá e Jerusalém segundo a lei de Deus;
+3. administrar e destinar recursos ao serviço da casa de Deus;
+4. solicitar recursos adicionais dentro do mecanismo autorizado;
+5. designar magistrados e juízes;
+6. instruir os que não conhecem as leis de Deus, em articulação com os juízes.
+
+Essas competências são significativas, mas o documento não define todos os seus limites institucionais, geográficos e processuais. A expressão “todo o povo em Além do Rio” não deve ser convertida sem qualificação em soberania plena de Ezra sobre toda a satrapia. O escopo pode estar relacionado às comunidades e pessoas abrangidas pela missão, mas essa delimitação precisa ser tratada como questão interpretativa.
+
+A presença de juízes, magistrados e sanções demonstra uma dimensão jurídico-administrativa do mandato. Não basta, porém, para reconstruir sozinho o sistema judicial persa ou a extensão da autonomia judaica.
+
+### 27.5 Recursos, tributos e assimetria das disposições
+
+O rescrito contempla mecanismos distintos:
+- ofertas voluntárias do rei, conselheiros, povo e sacerdotes;
+- recursos encontrados na província;
+- requisições de Ezra atendidas pelos tesoureiros dentro dos limites prescritos;
+- provisão complementar do tesouro real;
+- isenção de categorias fiscais para grupos vinculados à casa de Deus.
+
+Não se deve fundir essas modalidades sob a designação genérica de “doação”. O documento combina patronato real, arrecadação/tesouraria imperial, contribuições voluntárias e privilégios fiscais. A aplicação concreta de cada cláusula é uma questão histórica distinta da redação normativa do decreto.
+
+### 27.6 Tensões textuais e interpretativas que permanecem abertas
+
+1. **Esdras 7:12:** a fórmula גְּמִיר וּכְעֶנֶת permanece controversa; não fixar uma tradução definitiva sem aparato e discussão linguística adicionais.
+2. **Esdras 7:22:** medidas antigas e suas conversões modernas variam; os números aproximados não devem ser apresentados como equivalências exatas.
+3. **Esdras 7:24:** as fronteiras semânticas de מִנְדָּה, בְלוֹ e הֲלָךְ não estão inteiramente resolvidas.
+4. **Esdras 7:25:** a forma massorética שָׁפְטִין (“juízes”) contrasta com γραμματεῖς (“escribas”) na LXX; é necessária avaliação textual, sem harmonização silenciosa.
+5. **Esdras 7:25:** a distinção funcional entre שָׁפְטִין e דַיָּנִין não está definitivamente estabelecida.
+6. **Esdras 7:26:** לִשְׁרֹשִׁי admite discussão entre banimento/exílio e punição corporal, exigindo exame de testemunhos e versões antigas.
+7. **Esdras 7:26:** a relação entre lei divina e lei real é explicitada, mas os procedimentos para eventuais conflitos normativos não são descritos.
+8. **História do documento:** a redação do rescrito, sua formação literária, sua autenticidade documental e a extensão de sua implementação são questões relacionadas, mas distintas. A plausibilidade de práticas administrativas persas não prova, por si só, a autenticidade integral ou a execução uniforme do texto.
+
+### 27.7 Leitura histórico-teológica controlada
+
+No plano documental, o rescrito representa o rei como autoridade que permite o retorno, patrocina o culto, mobiliza a administração provincial, concede proteção fiscal e delega competências judiciais e instrutivas a Ezra. No plano narrativo, Ezra interpreta a benevolência real como ação do Senhor.
+
+A teologia do livro não exige que se confunda a intenção política do monarca com a interpretação de fé do narrador. Em 7:23, o decreto menciona o receio de ira do Deus do céu contra o reino e os filhos do rei; em 7:27–28, Ezra louva o Senhor por ter inclinado o coração do rei. São perspectivas presentes em partes diferentes do texto e devem ser preservadas.
+
+A unidade pode contribuir para uma reflexão posterior sobre providência, autoridade, instrução, responsabilidade e vida comunitária. Entretanto, tais aplicações não devem anteceder a exegese nem transformar medidas administrativas específicas em promessas universais.
+
+### 27.8 Conclusões provisórias e limites de inferência
+
+**Conclusões com apoio textual razoável:**
+- O rescrito tem estrutura progressiva, do retorno e comissão à provisão cultual, administração financeira, proteção fiscal e organização judicial.
+- A casa de Deus em Jerusalém é eixo central de várias disposições.
+- Ezra recebe autoridade real delegada para tarefas religiosas, administrativas e judiciais.
+- O documento distingue a lei de Deus da lei do rei, embora as articule no exercício do mandato.
+- O texto apresenta contribuições voluntárias, recursos públicos e isenções como modalidades diferentes.
+- A narrativa de 7:27–28 interpreta teologicamente a ação do rei como providência divina.
+
+**Conclusões que ainda não podem ser afirmadas como demonstradas:**
+- que o rescrito seja, em todos os seus detalhes, uma transcrição diplomática integral e contemporânea;
+- que todas as cláusulas tenham sido executadas integralmente e de maneira uniforme;
+- que Ezra possuísse soberania política plena sobre toda a região de Além do Rio;
+- que as duas categorias judiciais correspondam com certeza a cargos persas específicos;
+- que o decreto resolva todos os conflitos entre a lei de Deus e a lei do rei;
+- que as sanções do v. 26 devam ser aplicadas como norma universal fora do contexto jurídico do decreto;
+- que a benevolência do rei constitua conversão pessoal comprovada.
+
+### 27.9 Plano de auditoria remanescente
+
+1. Colacionar o texto aramaico de 7:12–26 em edição crítica e registrar variantes relevantes.
+2. Consultar diretamente CAL para os lemas e expressões ainda discutidos, sem tratar glossas isoladas como decisão contextual.
+3. Fazer revisão gramatical independente com Cook e Rosenthal, registrando páginas e observações efetivamente consultadas.
+4. Examinar a LXX de Esdras e 1 Esdras, especialmente 7:25–26 e a segunda sanção.
+5. Consultar diretamente a Peshitta siríaca em coluna separada, sem confundi-la com o aramaico bíblico.
+6. Investigar documentação aquemênida e paralelos administrativos/fiscais/judiciais, distinguindo analogia institucional de prova direta.
+7. Só então atualizar os graus de confiança por versículo e decidir quais questões permanecem abertas para futura exegese.
+
+**Conclusão de status:** a primeira síntese literária e contextual de Esdras 7:12–26 está organizada. A auditoria lexical e histórico-documental permanece aberta. Nenhum TE oficial foi iniciado ou aprovado por esta síntese.
