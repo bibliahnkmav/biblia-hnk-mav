@@ -2,8 +2,8 @@
 ## Revisão cruzada, síntese e encerramento da pesquisa preliminar
 
 **Projeto:** Bíblia HNK-MAV — Ministério Amor e Verdade  
-**Status:** PESQUISA PRELIMINAR DO CADERNO 4 CONCLUÍDA; NÃO É TE OFICIAL  
-**Versão:** 0.1.0  
+**Status:** PESQUISA PRELIMINAR CONCLUÍDA; AVALIAÇÃO EDITORIAL REGISTRADA; NÃO É TE OFICIAL  
+**Versão:** 0.2.0  
 **Data:** 2026-12-22  
 **Base documental:** Sessão A (PR #120) e Sessão B (PR #121), ambas integradas tecnicamente à `main`.
 
@@ -98,17 +98,17 @@ A leitura conjunta das unidades delimitadas permite formular as seguintes conclu
 - Que a expressão “corpo espiritual” signifique corpo imaterial ou ausência de corporeidade.
 - Que uma das escolas filosófico-teológicas sobre dicotomia/tricotomia esteja definitivamente demonstrada por este conjunto delimitado.
 
-## 5. Pontos de revisão editorial recomendados nos documentos da Sessão B
+## 5. Correções editoriais executadas nos documentos da Sessão B
 
-A revisão cruzada identificou pequenos pontos que merecem correção textual em futura revisão dos arquivos, sem alterar o conteúdo canônico:
+A avaliação editorial posterior autorizou e executou os ajustes abaixo, sem alterar o conteúdo canônico:
 
-1. **Parte 1, seção 1:** o texto diz “quatro unidades do AT”, mas enumera Gênesis, Salmo 63, Eclesiastes e Ezequiel, sendo Gênesis apresentado em duas subunidades. Recomenda-se “quatro blocos de análise, abrangendo cinco recortes textuais” ou formulação equivalente.
-2. **Parte 1, seção 3.2:** a expressão “desfalece/anseia” para *bāśār* no Sl 63:1 precisa ser vinculada à tradução adotada ou substituída por descrição mais neutra da imagem poética, sem atribuir ao verbo hebraico uma nuance não demonstrada.
-3. **Parte 1, seção 4.2:** manter a leitura de *rûaḥ* em Ec 12:7 como sopro/espírito recebido e devolvido ao Criador, mas assinalar que a formulação é interpretação contextual, não equivalência lexical automática nem solução de toda a doutrina do estado intermediário.
-4. **Parte 2, seção 5.2:** ao explicar *psychikón* e *pneumatikón*, preservar a relação com o argumento de Adão/Cristo e a ressurreição; evitar que a descrição de *psychikón* pareça uma definição lexical isolada.
-5. **Parte 2, seção 7.2:** explicitar que a construção de Hb 4:12 é uma imagem retórica de penetração e discernimento, sem afirmar que o texto descreva literalmente a separação ontológica de duas substâncias.
+1. **Parte 1, escopo:** corrigida a descrição para “quatro blocos de análise, abrangendo cinco recortes textuais”.
+2. **Parte 1, Salmo 63:1:** removida a apresentação não qualificada de “desfalece/anseia”; a redação agora vincula a escolha à tradução adotada e preserva a imagem poética sem fixar nuance verbal não demonstrada.
+3. **Parte 1, Eclesiastes 12:7:** explicitado que a leitura de *rûaḥ* como sopro/espírito devolvido ao Criador é interpretação contextual, não equivalência lexical automática nem solução do estado intermediário.
+4. **Parte 2, 1 Coríntios 15:** reforçada a leitura de *psychikón/pneumatikón* à luz do argumento Adão/Cristo e da ressurreição.
+5. **Parte 2, Hebreus 4:12:** explicitada a natureza retórica da imagem de penetração e discernimento, sem inferir separação anatômica ou ontológica literal.
 
-Esses ajustes são recomendações de precisão e clareza. Não alteram o status preliminar nem autorizam revisão do texto bíblico canônico.
+As correções são de precisão e clareza. Não alteram o texto bíblico canônico HNK-MAV nem ampliam o corpus pesquisado.
 
 ## 6. Limites documentais e pendências
 
@@ -135,7 +135,7 @@ O conjunto de textos selecionados permite afirmar que a Escritura apresenta a pe
 - autorização para alterar qualquer texto canônico HNK-MAV;
 - aprovação editorial definitiva desta síntese.
 
-**Próxima etapa possível:** após revisão e aprovação editorial específica desta pesquisa preliminar, o projeto poderá decidir se e como converter o material em plano de pesquisa para um futuro TE oficial. Não há avanço automático.
+**Decisão editorial posterior:** a pesquisa preliminar foi aceita como concluída e a síntese foi aceita como provisória, conforme `AVALIACAO_EDITORIAL_CADERNO_4_NATUREZA_HUMANA.md`. O TE oficial não foi aprovado nem iniciado; TD, FE e FE-NA permanecem não autorizados.
 
 ## 8. Proveniência
 
@@ -145,3 +145,8 @@ O conjunto de textos selecionados permite afirmar que a Escritura apresenta a pe
 - Auditoria preliminar Fase 2, Lote 2 — natureza humana: auditoria parcial, não validação integral.
 
 **Registro de governança:** os PRs #120 e #121 foram integrados tecnicamente à `main`. A integração técnica não equivale a aprovação editorial, teológica ou canônica.
+
+
+## 9. Registro da avaliação editorial
+
+A avaliação editorial e as correções executadas estão documentadas em `AVALIACAO_EDITORIAL_CADERNO_4_NATUREZA_HUMANA.md`. O registro aceita o encerramento preliminar e a síntese como provisória, sem aprovar dicotomia/tricotomia, TE oficial, TD, FE, FE-NA ou alteração canônica.
