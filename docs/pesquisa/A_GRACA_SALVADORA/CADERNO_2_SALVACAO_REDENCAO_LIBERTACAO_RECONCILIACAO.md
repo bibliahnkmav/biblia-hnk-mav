@@ -1,8 +1,8 @@
 # CADERNO 2 — SALVAÇÃO, REDENÇÃO, LIBERTAÇÃO E RECONCILIAÇÃO
 
 **Projeto:** Bíblia HNK-MAV — Ministério Amor e Verdade  
-**Status:** SESSÃO A — MAPA BÍBLICO DELIMITADO; PESQUISA PRELIMINAR EM ANDAMENTO — NÃO É TE OFICIAL  
-**Versão:** 0.1.0  
+**Status:** PESQUISA PRELIMINAR CONCLUÍDA — NÃO É TE OFICIAL; NÃO CONSTITUI DOUTRINA APROVADA  
+**Versão:** 0.2.0  
 **Data:** 2026-12-22  
 **Branch:** `pesquisa/caderno-2-mapa-salvacao-2026-12-22`  
 **Proveniência:** mapa elaborado a partir do plano enxuto, do inventário bíblico mestre e dos resultados recuperáveis do Caderno 1. Não é transcrição integral dos chats nem afirma auditoria de todas as referências.
@@ -132,4 +132,79 @@ O caderno só poderá ser marcado como **PESQUISA PRELIMINAR CONCLUÍDA** quando
 - a síntese responder à pergunta central sem ultrapassar a evidência;
 - fontes e proveniência estiverem documentadas.
 
-**Este documento registra somente a Sessão A.** A análise concentrada, a síntese final e o fechamento ainda não foram realizados. Não constitui TE oficial, formulação doutrinária aprovada ou alteração de texto canônico.
+**Registro histórico da Sessão A:** o texto acima documenta o mapa inicial. A conclusão da Sessão C, registrada abaixo, atualiza o status do caderno. O fechamento é apenas de pesquisa preliminar; não constitui TE oficial, formulação doutrinária aprovada ou alteração de texto canônico.
+
+
+---
+
+## 10. Sessão C — revisão cruzada, síntese integrada e encerramento preliminar
+
+**Data:** 2026-12-22  
+**Status:** PESQUISA PRELIMINAR CONCLUÍDA — NÃO É TE OFICIAL  
+**Versão:** 0.2.0
+
+### 10.1. Revisão cruzada das partes A e B
+
+A revisão das dez unidades centrais e das duas partes da Sessão B confirma que a pesquisa respondeu à pergunta central — **do que a Escritura diz que Deus salva e para que conduz a pessoa?** — com distinções suficientes para o nível preliminar.
+
+- **Êxodo 6; 12–15:** a salvação aparece como intervenção histórica de YHWH contra a opressão, preservação do povo e formação de identidade comunitária e de aliança. O êxodo não é reduzido a metáfora de uma experiência interior.
+- **Levítico 16–17:** expiação/purificação está ligada ao santuário, à comunidade, à impureza e à remoção das transgressões. Os dois bodes desempenham funções distintas. A etimologia de *kipper* não foi tratada como definição conclusiva, e Azazel permanece questão aberta.
+- **Rute 4:** o resgatador atua em contexto jurídico-familiar concreto. O procedimento não foi equiparado mecanicamente ao levirato de Deuteronômio 25 nem transformado em teoria abstrata de expiação.
+- **Salmos 49 e 130:** a riqueza humana não resgata da morte; Deus é apresentado como capaz de redimir. Perdão, *ḥesed* e redenção aparecem relacionados, mas não como sinônimos. O Salmo 49 não foi usado para formular sozinho uma doutrina completa do estado intermediário.
+- **Isaías 52–53:** salvação inclui restauração de Sião e manifestação do reinado de YHWH. O Servo carrega sofrimento e iniquidade e é associado à justificação de muitos. A análise distinguiu o contexto literário de Isaías da recepção cristológica no Novo Testamento.
+- **Marcos 10:35–45:** a entrega do Filho do Homem é descrita como resgate em favor de muitos, dentro de um ensino sobre serviço e autoridade. A passagem não identifica explicitamente um destinatário de pagamento nem resolve, isoladamente, uma teoria completa da expiação.
+- **Romanos 3 e 5:** justificação, redenção e reconciliação são dimensões conectadas, mas distintas. A justificação é apresentada como gratuita pela graça; a reconciliação decorre da ação de Deus por meio de Cristo; a salvação futura permanece no horizonte.
+- **Colossenses 1:12–23:** libertação, transferência de domínio, redenção e perdão são articulados com a reconciliação de alcance cósmico. O texto não autoriza ignorar o alcance cósmico nem concluir automaticamente universalismo individual; a exortação de 1:23 permanece relevante.
+- **Hebreus 9–10:** a carta interpreta o culto da antiga aliança a partir do sacerdócio e da oferta única de Cristo. Purificação da consciência, redenção, perdão e acesso a Deus são relacionados sem apagar a função histórica do culto levítico ou as exortações à perseverança.
+
+### 10.2. Síntese integrada do Caderno 2
+
+No conjunto das unidades examinadas, a salvação bíblica não é uma palavra de sentido único nem uma experiência exclusivamente interior. Ela pode designar livramento de opressão e perigo, preservação, resgate, restauração, perdão, purificação, justificação, reconciliação e esperança diante da morte. O sentido de cada dimensão é determinado pelo contexto.
+
+A iniciativa salvadora pertence a Deus. No Êxodo, YHWH liberta Israel e o toma como povo; nos Salmos, Deus é aquele em quem se espera para perdão e redenção; em Isaías, sua salvação restaura Sião e se manifesta às nações. No Novo Testamento, essas linhas são relidas em torno de Jesus Cristo: sua entrega é proclamada como resgate por muitos; sua morte fundamenta justificação e reconciliação; sua oferta sacerdotal é apresentada em Hebreus como única e decisiva.
+
+A salvação também conduz a uma nova condição de pertencimento e relação com Deus. Não termina apenas na remoção de uma situação anterior: o êxodo conduz à aliança; Colossenses fala de transferência para o Reino do Filho; Romanos associa justificação a paz e reconciliação; Hebreus associa a obra de Cristo a purificação da consciência e acesso a Deus.
+
+As dimensões presente e futura devem permanecer juntas. Há libertação, perdão e reconciliação anunciados como realidades recebidas; há também perseverança, esperança, salvação futura e consumação ainda aguardadas. O alcance cósmico da reconciliação em Colossenses não deve ser reduzido, mas tampouco convertido, sem argumentação canônica adicional, em garantia automática do destino final de cada indivíduo.
+
+### 10.3. Formulação de trabalho integrada — continua não aprovada
+
+A Escritura apresenta a salvação como a ação misericordiosa e justa de Deus que liberta da opressão e do poder do pecado, trata a culpa e a impureza, perdoa, resgata e restaura a relação com Ele. No Novo Testamento, essas dimensões convergem na obra de Jesus Cristo: sua entrega é descrita como resgate em favor de muitos; sua morte fundamenta a justificação e a reconciliação; sua oferta única purifica e assegura acesso a Deus. A salvação recebida inaugura nova vida e pertencimento, chama à perseverança e aponta para a restauração final conforme o propósito de Deus.
+
+**Esta formulação é síntese de pesquisa preliminar. Não é declaração doutrinária aprovada, não substitui futura exegese de TE e não deve ser inserida no texto bíblico canônico.**
+
+### 10.4. Auditoria lexical e textual — alcance real
+
+Foram observados, no contexto das unidades selecionadas, os seguintes campos e termos: יָצָא (*yāṣāʾ*), נָצַל (*nāṣal*), גָּאַל (*gāʾal*), לָקַח (*lāqaḥ*), יָשַׁע (*yāšaʿ*), יְשׁוּעָה (*yešûʿāh*), כִּפֶּר (*kipper*), גֹּאֵל (*gōʾēl*), פָּדָה (*pādāh*), חֶסֶד (*ḥesed*), פְּדוּת (*pedût*), נָשָׂא (*nāśāʾ*), אָשָׁם (*ʾāšām*), צַדִּיק (*ṣaddîq*), λύτρον (*lýtron*), ἀντί (*antí*), δικαιόω (*dikaióō*), δικαιοσύνη (*dikaiosýnē*), ἀπολύτρωσις (*apolýtrōsis*), ἱλαστήριον (*hilastḗrion*), καταλλάσσω (*katallássō*) e καταλλαγή (*katallagḗ*).
+
+Esta conferência é **contextual e seletiva**, não uma auditoria exaustiva de todas as ocorrências, formas, variantes textuais ou usos na Septuaginta. A relação entre *hilastḗrion* e o propiciatório da LXX foi considerada, mas a interpretação de Romanos 3:25 continua debatida. Em Marcos 10:45, a força de *antí* e a relação entre substituição, benefício em favor de muitos e dimensão exemplar não foram encerradas por consenso. Não foi realizada colação integral da Peshitta.
+
+### 10.5. Correção bibliográfica registrada
+
+A referência de Daniel P. Bailey foi corrigida na Parte 2 da Sessão B para: “Jesus as the Mercy Seat: The Semantics and Theology of Paul’s Use of Hilasterion in Romans 3:25”, *Tyndale Bulletin* 51.1 (2000), pp. 155–158. O texto consultado é um resumo de dissertação; não deve ser confundido com a dissertação integral.
+
+### 10.6. Limites e pendências preservados
+
+1. Não foi feita colação integral da Peshitta nem comparação sistemática de todas as variantes textuais relevantes.
+2. Não foi feita auditoria exaustiva dos termos nos corpora hebraico, aramaico, grego ou na Septuaginta.
+3. As referências complementares do mapa não foram todas submetidas a análise concentrada; funcionam como controles e trilhas para cadernos posteriores.
+4. A bibliografia herdada do histórico e algumas referências das partes A/B ainda requerem conferência bibliográfica completa.
+5. Permanecem abertas as questões de *hilastḗrion* em Romanos 3:25, *antí* em Marcos 10:45 e do alcance da reconciliação cósmica em Colossenses 1:20–23.
+6. Não foi escolhida uma teoria única da expiação. Categorias como sacrifício, substituição, representação, libertação/vitória, purificação e reconciliação devem continuar sendo avaliadas conforme cada texto.
+7. A integração com fé, arrependimento, novo nascimento, natureza humana, santificação, perseverança, obras, juízo e consumação pertence também aos cadernos seguintes; não deve ser antecipada como se estivesse resolvida aqui.
+
+### 10.7. Decisão de encerramento
+
+Os critérios de encerramento preliminar foram atendidos: as dez unidades centrais foram examinadas; as distinções conceituais principais foram sustentadas contextualmente; tensões interpretativas relevantes foram registradas; os termos originais decisivos foram observados de modo seletivo; a síntese responde à pergunta central com limites explícitos; e as fontes/proveniência estão documentadas nos arquivos da Sessão A e da Sessão B.
+
+**STATUS FINAL: PESQUISA PRELIMINAR DO CADERNO 2 CONCLUÍDA.**
+
+Este status não significa:
+- TE oficial aprovado;
+- doutrina final aprovada;
+- validação exaustiva de todos os índices lexicais;
+- colação integral da Peshitta;
+- autorização para produzir TD, FE ou FE-NA;
+- autorização para alterar qualquer texto bíblico canônico.
+
+A próxima etapa na sequência de pesquisa é o **Caderno 3 — fé, arrependimento, conversão e novo nascimento**, conforme o plano enxuto e mediante autorização própria.
