@@ -81,7 +81,7 @@ Paulo responde à pergunta sobre como os mortos ressuscitam e com que tipo de co
 
 - Paulo fala de corpo semeado em corrupção e ressuscitado em incorrupção; semeado em desonra e ressuscitado em glória; semeado em fraqueza e ressuscitado em poder.
 - **σῶμα ψυχικόν (*sôma psychikón*)** e **σῶμα πνευματικόν (*sôma pneumatikón*)** continuam sendo “corpo”. O contraste não é simplesmente entre corpo material e ausência de corpo.
-- *Psychikón* qualifica o corpo na condição da vida humana presente, sujeita à corrupção; *pneumatikón* descreve o corpo ressuscitado, plenamente adequado à vida do Espírito. A expressão não significa “corpo feito de espírito” como matéria não corporal.
+- No argumento que contrapõe o primeiro Adão ao último Adão (vv. 45–49), *psychikón* caracteriza o corpo pertencente à ordem da vida humana presente, marcada pela mortalidade; *pneumatikón* caracteriza o corpo da ressurreição, vivificado e plenamente adequado à existência sob a ação do Espírito. O contraste é definido pelo movimento do argumento — criação, mortalidade, Cristo e ressurreição — e não por uma definição lexical isolada dos adjetivos. A expressão não significa “corpo feito de espírito” como matéria não corporal.
 - A imagem da semente comunica continuidade e transformação: há relação entre o que é semeado e o que Deus ressuscita, mas não identidade de condição.
 - Em vv. 45–49, o primeiro Adão torna-se ser vivente (**ψυχὴ ζῶσα, *psychḗ zôsa***, ecoando Gn 2:7 na forma grega); o último Adão é espírito vivificante (**πνεῦμα ζωοποιοῦν, *pneûma zōopoioun***). Paulo desenvolve uma tipologia cristológica: a vida ressuscitada vem por Cristo.
 - “Carne e sangue” (v. 50) não herdam o Reino no sentido de que a condição mortal e corruptível não pode permanecer como está. O argumento prossegue afirmando transformação, não descarte da corporeidade.
@@ -117,7 +117,7 @@ Hebreus adverte os ouvintes a não repetirem a desobediência da geração do de
 - **ψυχή (*psychḗ*)** e **πνεῦμα (*pneûma*)** aparecem na imagem da divisão/alcançar até a separação entre alma e espírito.
 - “Juntas e medulas” (**ἁρμῶν τε καὶ μυελῶν**) prolonga a linguagem de penetração até o mais profundo.
 - A sequência culmina no discernimento dos pensamentos e intenções do coração (**ἐνθυμήσεων καὶ ἐννοιῶν καρδίας**).
-- A imagem da espada não é uma descrição anatômica ou um método de dissecação metafísica. O efeito retórico é mostrar que a Palavra de Deus alcança o interior e expõe a pessoa diante daquele a quem prestará contas.
+- A imagem da espada é uma figura retórica de penetração e discernimento, não uma descrição anatômica nem um método de dissecação metafísica. A sequência de pares — alma/espírito, juntas/medulas e pensamentos/intenções — intensifica a ideia de alcance profundo e total. O efeito retórico é mostrar que a Palavra de Deus alcança o interior e expõe a pessoa diante daquele a quem prestará contas.
 
 O texto distingue termos e usa uma imagem de profundidade extrema. Isso não deve ser apagado; porém, a metáfora não fornece, sem argumento adicional, uma teoria da composição humana.
 
@@ -157,4 +157,4 @@ Hebreus 4:12–13 afirma a capacidade penetrante e discernidora da Palavra de De
 
 ## 11. Status
 
-**PARTE 2 — ANÁLISE PRELIMINAR DO NOVO TESTAMENTO REDIGIDA.** Aguarda revisão cruzada com a Parte 1 do AT. Não é TE oficial, não aprova dicotomia/tricotomia, não autoriza TD, FE ou FE-NA e não altera texto canônico.
+**PARTE 2 — ANÁLISE PRELIMINAR DO NOVO TESTAMENTO REDIGIDA E AJUSTADA EM REVISÃO EDITORIAL.** As correções de precisão foram registradas na avaliação editorial do Caderno 4. Não é TE oficial, não aprova dicotomia/tricotomia, não autoriza TD, FE ou FE-NA e não altera texto canônico.
