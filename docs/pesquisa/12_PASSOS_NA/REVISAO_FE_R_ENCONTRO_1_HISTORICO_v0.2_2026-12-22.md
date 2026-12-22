@@ -51,3 +51,14 @@ Avaliar o roteiro em leitura simulada de até 20 minutos, verificando:
 6. se a síntese final realmente integra os três pontos.
 
 Após avaliação e eventuais correções, submeter metodologia e Encontro 1 à aprovação explícita. Só então preparar os demais encontros seguindo o padrão aprovado.
+
+
+## 6. Decisão do responsável — seleção bíblica do Passo 1
+
+Em 22/12/2026, o responsável concedeu **AS** à proposta de manter:
+- **2 Coríntios 1:8–10** como passagem bíblica principal proposta para o Passo 1;
+- **João 15:1–5** como passagem complementar de apoio teológico.
+
+A decisão confirma a organização apresentada na versão 0.2. Não transforma as passagens em texto canônico HNK-MAV, não constitui TE aprovado e não aprova automaticamente o roteiro completo nem a metodologia FE-R. A justificativa permanece: 2Co 1:8–10 relata a aflição vivida por Paulo e oferece uma aproximação parcial ao reconhecimento dos limites; Jo 15:1–5 trata da dependência dos discípulos em Cristo para frutificar, não da adicção nem de incapacidade humana absoluta.
+
+O Encontro 1 e o padrão FE-R continuam em avaliação até validação integral e aprovação explícita.
