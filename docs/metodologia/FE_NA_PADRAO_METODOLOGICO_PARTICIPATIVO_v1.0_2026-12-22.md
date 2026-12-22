@@ -2,9 +2,10 @@
 ## Estudo Focado para Espiritualidade em contexto de recuperação
 ### Bíblia HNK-MAV — Ministério Amor e Verdade
 
-**Versão:** 1.0  
-**Data:** 22/12/2026  
-**Status:** aprovado pelo responsável do projeto para registro metodológico, sujeito à revisão documental no Pull Request.  
+**Versão:** 1.1 (proposta de revisão operacional)  
+**Data-base:** 22/12/2026  
+**Revisão operacional proposta:** 22/12/2026  
+**Status:** v1.0 aprovada; revisão operacional v1.1 proposta em branch e submetida à avaliação do responsável.  
 **Modelo-piloto:** A Graça Salvadora  
 **Escopo:** reuniões em clínicas e ambientes de recuperação; não se aplica automaticamente ao FE oficial destinado ao público geral.
 
@@ -42,13 +43,14 @@ O responsável não precisa monopolizar a fala. Sua autoridade de ensino se mani
 
 Os pacientes serão os primeiros expositores dos versículos. A participação ocorrerá em todos os pontos, não apenas em uma seção específica.
 
-Procedimento:
-1. Um participante lê o versículo.
-2. O mesmo participante explica, com suas próprias palavras, o que entendeu.
+Procedimento preferencial:
+1. O responsável convida um participante a ler o versículo.
+2. Quem leu é convidado a dizer, com suas próprias palavras, o que compreendeu.
 3. Outros podem complementar voluntariamente.
-4. O responsável escuta sem interromper prematuramente.
-5. O responsável organiza as contribuições, confirma o que está adequado e esclarece o que precisa de correção.
-6. O grupo é conduzido à aplicação e à reflexão.
+4. O responsável escuta, organiza as contribuições, confirma o que está adequado e esclarece o que precisa de correção.
+5. O grupo é conduzido à aplicação e à reflexão.
+
+A participação é estimulada em todos os pontos, mas nunca imposta. Se a pessoa não quiser ler ou falar, o responsável acolhe a decisão sem insistência e oferece outra forma de participação: outro participante pode ler, o responsável pode fazer a leitura, ou a pessoa pode apenas acompanhar e refletir. Se alguém tiver dificuldade de leitura, o responsável ou outro participante pode ler o versículo, e a pessoa poderá contribuir oralmente se desejar. Não se deve expor nem constranger quem tem dificuldade de leitura.
 
 Não se exige conhecimento bíblico prévio nem uma exposição perfeita. A participação não é prova, interrogatório ou obrigação.
 
@@ -140,12 +142,12 @@ A conclusão deve ser marcante, mas não manipulativa. A oração final é opcio
 
 O material FE-NA deve ser preparado para exposição de até **20 minutos**. A participação precisa ser administrada para não tornar a reunião corrida.
 
-Distribuição indicativa:
-- abertura e conexão: 2 min;
-- desenvolvimento dos pontos: 14–16 min;
-- síntese, conclusão e oração: 2–4 min.
+Distribuição operacional de referência, com teto total de 20 minutos:
+- abertura e conexão: até 2 min;
+- desenvolvimento participativo dos pontos: até 14 min;
+- síntese, conclusão e oração: até 4 min.
 
-A distribuição pode variar conforme a passagem. Se o tempo for insuficiente, selecionar previamente as perguntas e unidades prioritárias; não sacrificar a compreensão nem apressar participantes.
+A soma planejada não pode ultrapassar 20 minutos. O responsável deve reservar o tempo de encerramento e controlar a duração das participações. Se a conversa se estender, deve acolher a contribuição, resumir com respeito e conduzir ao próximo momento. Se o conteúdo for extenso, selecionar previamente os versículos e perguntas prioritários; não acelerar a leitura nem sacrificar a compreensão. O limite refere-se à exposição FE-NA; eventual programação adicional da instituição deve ser contabilizada separadamente.
 
 ## 11. Integração responsável com Narcóticos Anônimos
 
@@ -239,3 +241,43 @@ A Palavra é lida pelos participantes, compreendida com a orientação do respon
 
 **BÍBLIA HNK-MAV — MINISTÉRIO AMOR E VERDADE**  
 *Profundidade nas Escrituras. Clareza no ensino. Esperança e transformação na vida.*
+
+
+## 16. Participação acessível e não coercitiva
+
+A participação é uma oportunidade pedagógica e comunitária, não uma exigência. O objetivo é incluir, não testar habilidades.
+
+Condutas:
+- Se ninguém se oferecer para ler, o responsável lê e faz um convite simples à compreensão: “O que chamou sua atenção?”.
+- Se a pessoa não souber ler, o texto é lido por outra pessoa sem destacar a dificuldade; ela pode comentar oralmente ou apenas acompanhar.
+- Se alguém preferir não falar, sua escolha é respeitada, sem insistência, ironia ou exposição.
+- Se houver silêncio, aguardar alguns segundos, reformular a pergunta uma vez ou oferecer uma resposta-modelo curta; não preencher todo silêncio com pressão.
+- Se uma pessoa falar longamente, agradecer, resumir o ponto central e explicar que outras pessoas também precisam ter oportunidade.
+- Se houver divergência, retornar ao versículo e ao contexto; distinguir opinião pessoal de sentido sustentado pelo texto. Corrigir com respeito, sem ridicularizar.
+- Se surgir relato íntimo, traumático ou de risco, não investigar diante do grupo. Acolher com discrição e seguir os protocolos da instituição e os encaminhamentos profissionais adequados.
+- Se houver comentário ofensivo ou julgamento de outro participante, interromper com serenidade e reafirmar o respeito e a confidencialidade compatível com as regras institucionais.
+
+Frases úteis ao responsável:
+- “Obrigado por compartilhar. Vamos voltar ao que o versículo está dizendo.”
+- “Você não precisa responder se não quiser.”
+- “Alguém gostaria de complementar, sem obrigação?”
+- “Vou resumir sua contribuição para conseguirmos ouvir outras pessoas.”
+- “Podemos discordar da ideia sem desrespeitar a pessoa.”
+
+## 17. Controle de tempo e condução
+
+O responsável deve preparar previamente a duração de cada ponto e não depender de improvisação para cumprir os 20 minutos.
+
+Orientação prática:
+1. Informar brevemente que a participação é voluntária.
+2. Fazer uma pergunta de abertura, sem permitir que ela se transforme em debate longo.
+3. Trabalhar um versículo por vez, com uma contribuição breve e uma explicação objetiva.
+4. Limitar complementações quando já houver material suficiente para ensinar.
+5. Fazer a síntese da unidade e avançar.
+6. Encerrar no horário previsto, mesmo que algumas contribuições precisem ficar para conversa posterior apropriada.
+
+A prioridade é a compreensão bíblica. Não é necessário ouvir todos os participantes em todos os versículos; é necessário oferecer oportunidade real e respeitosa de participação ao longo de todos os pontos.
+
+## 18. Regra de revisão desta versão
+
+A v1.0 permanece como versão metodológica aprovada e histórico preservado. As disposições operacionais acrescentadas nesta proposta v1.1 somente passam a integrar o padrão vigente após avaliação e aprovação explícita do responsável e conclusão do processo documental correspondente. Até lá, são orientações propostas para revisão, não decisões canônicas já incorporadas.
