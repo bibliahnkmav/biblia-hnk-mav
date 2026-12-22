@@ -1,7 +1,7 @@
 # CADERNO 3 — FÉ, ARREPENDIMENTO, CONVERSÃO E NOVO NASCIMENTO
 
 **Projeto:** Bíblia HNK-MAV — Ministério Amor e Verdade  
-**Status:** SESSÃO A — MAPA BÍBLICO DELIMITADO; PESQUISA PRELIMINAR EM ANDAMENTO — NÃO É TE OFICIAL  
+**Status:** PESQUISA PRELIMINAR CONCLUÍDA — NÃO É TE OFICIAL  
 **Versão:** 0.1.0  
 **Data:** 2026-12-22  
 **Branch:** `pesquisa/caderno-3-mapa-fe-arrependimento-2026-12-22`  
@@ -115,11 +115,10 @@ A conclusão não precisa resolver artificialmente toda controvérsia sobre orde
 
 **Mapa bíblico delimitado:** dez unidades centrais, cinco no AT e cinco no NT, com referências complementares explicitamente identificadas para reaproveitamento.
 
-**Atualização de andamento — Sessão B, Parte 1 (AT):** análise concentrada concluída no nível preliminar e registrada em `SESSAO_B_PARTE_1_ANALISE_AT_CADERNO_3.md`, na branch `pesquisa/caderno-3-sessao-b-parte-1-at-2026-12-22` e PR próprio. A Parte 2 (NT) permanece pendente.
+**Sessão B — Parte 1 (AT):** análise registrada em `SESSAO_B_PARTE_1_ANALISE_AT_CADERNO_3.md`; incorporada à `main` pelo PR #116, merged em 22/12/2026.
 
-**Próxima etapa:** Sessão B — Parte 2, análise concentrada do Novo Testamento, conforme autorização própria.
+**Sessão B — Parte 2 (NT):** análise registrada em `SESSAO_B_PARTE_2_ANALISE_NT_CADERNO_3.md`; incorporada à `main` pelo PR #117, merged em 22/12/2026.
 
+**Sessão C:** revisão cruzada, síntese integrada, ajustes de precisão, limites e encerramento preliminar registrados em `SESSAO_C_REVISAO_CRUZADA_SINTESE_ENCERRAMENTO_CADERNO_3.md`, PR #118 (aberto/draft).
 
-**Atualização complementar — Sessão B, Parte 2 (NT):** análise concentrada registrada em `SESSAO_B_PARTE_2_ANALISE_NT_CADERNO_3.md`, na branch `pesquisa/caderno-3-sessao-b-parte-2-nt-2026-12-22` e PR #117 (aberto/draft). Esta referência é informativa; a Parte 2 tramita em PR separado.
-
-**Próxima etapa:** Sessão C — revisão cruzada, síntese integrada e encerramento preliminar do Caderno 3. A conclusão das duas partes da Sessão B não encerra o caderno.
+**Status da pesquisa:** PESQUISA PRELIMINAR DO CADERNO 3 CONCLUÍDA. Este status não equivale a TE oficial, aprovação doutrinária/editorial final, nem autoriza TD, FE, FE-NA ou alteração de texto canônico. A incorporação da Sessão C à `main` depende da revisão e aprovação do PR #118.
