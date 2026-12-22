@@ -156,3 +156,10 @@ Foi realizada uma primeira classificação contextual das ocorrências dos quatr
 - **Livros proféticos — Isaías a Malaquias:** [MATRIZ_CONTEXTUAL_LIVROS_PROFETICOS_ISAIAS_A_MALAQUIAS_NEFESH_RUACH_LEV_LEVAV.md](./MATRIZ_CONTEXTUAL_LIVROS_PROFETICOS_ISAIAS_A_MALAQUIAS_NEFESH_RUACH_LEV_LEVAV.md). OSHB/WLC v2.2; extração automatizada concluída; trilhas contextuais preliminares; auditoria crítica pendente.
 
 **Totais do lote profético:** H5315 (*nephesh*), 158 tokens em 141 versículos; H7307 (*ruach*), 158 tokens em 141 versículos; H3820 (*lev*), 154 tokens em 133 versículos; H3824 (*levav*), 51 tokens em 48 versículos. Daniel foi pesquisado somente pelos identificadores hebraicos; a porção aramaica permanece fora desta matriz.
+
+
+## Atualização de conferência — Caderno 1 (2026-12-22)
+
+A análise lexical contextual concentrada dos lemas `ḥēn`, `ḥesed`, `ʾemet` e da família `raḥam/raḥamîm/raḥûm` foi concluída para o escopo do Caderno 1. Ver `FECHAMENTO_LEXICAL_CADERNO_1_2026-12-22.md`.
+
+**Importante:** esta atualização não certifica todas as ocorrências do índice geral. As referências listadas permanecem candidatas até auditoria individual. O status global do índice continua **PESQUISA PRELIMINAR — ÍNDICE INICIAL EM TRIAGEM**.
