@@ -3,7 +3,7 @@
 
 **Projeto:** Bíblia HNK-MAV — Ministério Amor e Verdade  
 **Status:** PESQUISA PRELIMINAR CONCLUÍDA; NÃO É TE OFICIAL  
-**Versão:** 0.1.0  
+**Versão:** 0.2.0  
 **Data:** 2026-12-22
 
 ## 1. Pergunta central
@@ -63,25 +63,26 @@ Referências complementares foram delimitadas na Sessão A e não foram transfor
 - Não houve revisão bibliográfica integral com conferência de todas as edições, páginas e metadados.
 - Estado intermediário, imagem de Deus e relação ontológica entre dimensões humanas permanecem questões que poderão exigir estudos específicos.
 
-## 6. Recomendações de precisão para os documentos da Sessão B
+## 6. Correções de precisão executadas nos documentos da Sessão B
 
-A Sessão C recomenda ajustes de redação nos documentos da Sessão B:
-- Corrigir a descrição quantitativa do escopo da Parte 1 (quatro blocos, cinco recortes textuais).
-- Precisar a formulação sobre *bāśār* em Salmo 63:1, vinculando-a à tradução adotada.
-- Qualificar a interpretação de *rûaḥ* em Eclesiastes 12:7.
-- Explicar *psychikón/pneumatikón* em 1Co 15 à luz do argumento Adão/Cristo.
-- Explicitar a natureza retórica da imagem em Hebreus 4:12.
+A avaliação editorial posterior autorizou e executou os ajustes de redação nos documentos da Sessão B:
 
-As recomendações não alteram o texto canônico nem o status dos documentos. Qualquer correção nos arquivos já integrados deverá ocorrer em branch/PR próprio.
+- Corrigida a descrição quantitativa do escopo da Parte 1 (quatro blocos, cinco recortes textuais).
+- Precisada a formulação sobre *bāśār* em Salmo 63:1, vinculando a escolha verbal à tradução adotada.
+- Qualificada a interpretação de *rûaḥ* em Eclesiastes 12:7 como leitura contextual.
+- Explicado *psychikón/pneumatikón* em 1 Coríntios 15 à luz do argumento Adão/Cristo.
+- Explicitada a natureza retórica da imagem em Hebreus 4:12.
 
-## 7. Status e governança
+As correções não alteram o texto canônico nem ampliam a pesquisa. O registro completo da decisão consta em `AVALIACAO_EDITORIAL_CADERNO_4_NATUREZA_HUMANA.md`.
 
-**PESQUISA PRELIMINAR CONCLUÍDA — NÃO É TE OFICIAL.**
+## 7. Decisão editorial, status e governança
+
+**PESQUISA PRELIMINAR ACEITA COMO CONCLUÍDA — SÍNTESE ACEITA COMO PROVISÓRIA — NÃO É TE OFICIAL.**
 
 Este dossiê não constitui aprovação doutrinária/editorial, não aprova dicotomia ou tricotomia, não autoriza TD, FE ou FE-NA e não altera texto canônico HNK-MAV.
 
-O encerramento da pesquisa preliminar não inicia automaticamente um TE. Qualquer conversão em projeto de TE exige decisão editorial e autorização específicas. A integração dos PRs #120 e #121 à `main` é registro técnico, não aprovação teológica.
+A avaliação editorial aceitou o encerramento preliminar e a síntese provisória, conforme `AVALIACAO_EDITORIAL_CADERNO_4_NATUREZA_HUMANA.md`. Não houve aprovação doutrinária de dicotomia ou tricotomia. O TE oficial não foi aprovado nem iniciado; TD, FE e FE-NA permanecem não autorizados. A integração dos PRs #120, #121 e #122 à `main` é registro técnico, não aprovação teológica.
 
 ## 8. Próximo passo condicionado
 
-Aguardar avaliação editorial desta pesquisa preliminar. Somente após decisão explícita poderá ser elaborado um plano de TE oficial, com fontes primárias, testemunhos textuais, bibliografia verificável e aprovação por etapa.
+Aguardar decisão específica sobre eventual conversão em projeto de TE oficial. Se autorizada, deverá haver plano próprio, fontes primárias e testemunhos textuais identificados, bibliografia verificável e aprovação por etapa. Não há avanço automático.

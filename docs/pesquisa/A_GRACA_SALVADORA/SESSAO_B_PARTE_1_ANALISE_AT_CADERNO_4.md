@@ -9,7 +9,7 @@
 
 ## 1. Escopo e método
 
-Esta parte analisa as quatro unidades do Antigo Testamento delimitadas na Sessão A: Gênesis 1:26–28; 2:7,18–25; Salmo 63:1–8; Eclesiastes 12:1–7; e Ezequiel 37:1–14. O foco é a pergunta: **como a Bíblia descreve a pessoa humana em sua unidade e em suas dimensões?**
+Esta parte analisa quatro blocos do Antigo Testamento delimitados na Sessão A, abrangendo cinco recortes textuais: Gênesis 1:26–28; Gênesis 2:7,18–25; Salmo 63:1–8; Eclesiastes 12:1–7; e Ezequiel 37:1–14. O foco é a pergunta: **como a Bíblia descreve a pessoa humana em sua unidade e em suas dimensões?**
 
 A análise distingue observação textual, campo lexical, interpretação contextual e limite inferencial. Não pretende estabelecer antecipadamente dicotomia ou tricotomia. O inventário lexical do lote 2 e sua auditoria parcial foram usados como mapa de candidatos e cautelas, não como validação automática de ocorrências.
 
@@ -52,7 +52,7 @@ O salmo articula busca intensa por Deus em ambiente de aridez. A sede e a terra 
 ### 3.2. Vocabulário e função
 
 - **נֶפֶשׁ (*nefeš*, v. 1):** “minha alma/vida” busca e tem sede de Deus. O termo representa o próprio salmista em sua necessidade e desejo; não exige a ideia de uma parte imaterial isolada.
-- **בָּשָׂר (*bāśār*, v. 1):** “minha carne” desfalece/anseia por Deus, em paralelismo com *nefeš*. A imagem envolve a pessoa concreta, inclusive sua condição corporal e vulnerável.
+- **בָּשָׂר (*bāśār*, v. 1):** “minha carne” aparece em paralelismo com *nefeš* na imagem da busca por Deus. A formulação exata — por exemplo, “desfalece” ou “anseia” — depende da tradução adotada; sem fixar aqui uma nuance verbal específica, a imagem envolve a pessoa concreta, inclusive sua condição corporal e vulnerável.
 - O paralelismo entre *nefeš* e *bāśār* não apaga a distinção das palavras; mostra que a busca por Deus envolve a pessoa em sua totalidade poética.
 - A lembrança de Deus no leito (v. 6), a satisfação da vida como por alimento abundante (v. 5) e o abrigo sob as asas (v. 7) ampliam a imagem de dependência, memória, satisfação e proteção.
 - “Minha alma se apega a ti” (v. 8) e “tua mão direita me sustenta” colocam desejo e confiança em relação com a ação sustentadora de Deus.
@@ -72,7 +72,7 @@ Eclesiastes 12:1–7 conclui a exortação para lembrar o Criador nos dias da ju
 No v. 7, o pó retorna à terra como era, e o espírito (**רוּחַ, *rûaḥ*** ) retorna a Deus que o deu.
 
 Observações:
-- **רוּחַ (*rûaḥ*)** possui campo semântico que inclui vento, sopro, respiração, espírito e disposição. Aqui, a referência ao retorno a Deus, em paralelo ao retorno do pó à terra, aponta para a vida/sopro recebido e sua devolução ao Criador na morte.
+- **רוּחַ (*rûaḥ*)** possui campo semântico que inclui vento, sopro, respiração, espírito e disposição. Aqui, a referência ao retorno a Deus, em paralelo ao retorno do pó à terra, é interpretada contextualmente como referência ao sopro/espírito recebido e devolvido ao Criador na morte. Essa leitura considera o paralelismo e o argumento sapiencial; não constitui equivalência lexical automática nem resolve, por si só, a condição da pessoa após a morte.
 - A construção ecoa a dependência da criatura em relação ao Criador. Há afinidade temática com Gn 2:7, mas isso não autoriza afirmar que Eclesiastes esteja oferecendo uma explicação técnica de cada componente da pessoa.
 - O texto não descreve detalhadamente o estado intermediário, nem resolve sozinho todas as questões sobre consciência após a morte. Essas conclusões excederiam o que a unidade afirma diretamente.
 
@@ -132,4 +132,4 @@ A visão associa vida à ação soberana de Deus e anuncia restauração coletiv
 
 ## 9. Status
 
-**PARTE 1 — ANÁLISE PRELIMINAR DO ANTIGO TESTAMENTO REDIGIDA.** Aguarda revisão cruzada com a Parte 2 do NT. Não é TE oficial, não aprova dicotomia/tricotomia, não autoriza TD, FE ou FE-NA e não altera texto canônico.
+**PARTE 1 — ANÁLISE PRELIMINAR DO ANTIGO TESTAMENTO REDIGIDA E AJUSTADA EM REVISÃO EDITORIAL.** As correções de precisão foram registradas na avaliação editorial do Caderno 4. Não é TE oficial, não aprova dicotomia/tricotomia, não autoriza TD, FE ou FE-NA e não altera texto canônico.
