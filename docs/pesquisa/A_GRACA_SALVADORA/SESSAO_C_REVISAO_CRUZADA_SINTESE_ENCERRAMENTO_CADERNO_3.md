@@ -184,12 +184,18 @@ Este encerramento não significa:
 - autorização para produzir TD, FE ou FE-NA;
 - autorização para alterar texto bíblico canônico.
 
-## 9. Próximas etapas — sem execução automática
+## 9. Situação documental após a integração
 
-1. Revisar e, se aprovado, mesclar os PRs da Sessão B (#116 e #117), observando conflitos e mantendo a documentação íntegra.
-2. Incorporar a Sessão C por PR próprio.
-3. Atualizar o documento-mestre do Caderno 3 após a integração técnica dos PRs.
-4. Submeter a síntese preliminar à avaliação editorial/teológica própria, caso o projeto decida fazê-lo.
-5. Somente mediante autorização e protocolo específicos, planejar eventual TE oficial por passagem.
+- As análises da Sessão B — Parte 1 (AT) e Parte 2 (NT) foram incorporadas à `main` pelos PRs #116 e #117.
+- Esta Sessão C foi incorporada à `main` pelo PR #118, merged em 22/12/2026, commit `f539933c5b571c4b39cb9e4c2b36873b4a920b73`.
+- O documento-mestre do Caderno 3 permanece identificado como pesquisa preliminar concluída, não TE oficial. A correção de seu registro de andamento será proposta em PR próprio.
+- A integração técnica dos documentos não equivale a aprovação editorial, teológica ou doutrinária.
 
-**A pesquisa preliminar do Caderno 3 está encerrada; o próximo caderno na sequência do plano é o Caderno 4 — natureza humana.** A passagem para esse caderno depende de autorização própria.
+## 10. Próximas etapas — sem execução automática
+
+1. Corrigir os registros de andamento desatualizados no documento-mestre por PR próprio.
+2. Submeter a síntese preliminar à avaliação editorial/teológica própria, caso o projeto decida fazê-lo.
+3. Somente mediante autorização e protocolo específicos, planejar eventual TE oficial por passagem.
+4. O próximo caderno na sequência do plano é o Caderno 4 — natureza humana; sua Sessão A depende de autorização própria.
+
+**A pesquisa preliminar do Caderno 3 está encerrada.** O merge técnico não aprova a formulação de trabalho nem autoriza TD, FE, FE-NA ou alterações do texto canônico.
