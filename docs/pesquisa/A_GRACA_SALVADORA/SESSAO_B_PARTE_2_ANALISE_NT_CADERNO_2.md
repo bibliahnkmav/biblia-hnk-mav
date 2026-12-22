@@ -43,7 +43,7 @@ Uma leitura responsável não deve:
 
 ### 2.4. Resultado provisório
 
-Marcos apresenta a vida de Jesus como entrega que serve e beneficia muitos, em contraste com a busca de posição e domínio. O resgate possui dimensão eficaz e representativa; a entrega de Jesus também funda o padrão de serviço dos discípulos. A relação exata entre esses aspectos deve ser lida no conjunto do Evangelho e em diálogo com Isaías e outras tradições bíblicas, sem alegar uma alusão verbal exclusiva quando ela não estiver demonstrada.
+Marcos apresenta a vida de Jesus como entrega que serve e beneficia muitos, em contraste com a busca de posição e domínio. A imagem de resgate afirma que sua entrega realiza algo em favor de muitos; a extensão e a natureza precisa da dimensão substitutiva, bem como sua relação com o exemplo de serviço, permanecem debatidas. A passagem deve ser lida no conjunto do Evangelho e em diálogo com Isaías e outras tradições bíblicas, sem alegar uma alusão verbal exclusiva quando ela não estiver demonstrada.
 
 ## 3. Romanos 3:21–26 e 5:1–11 — justificação, redenção e reconciliação
 
@@ -217,7 +217,7 @@ Esta formulação permanece **PROVISÓRIA — NÃO É TE OFICIAL E NÃO ESTÁ AP
 
 - Duncan Reid, “The Significance of the ‘Ransom Saying’ in Mark 10:45”, *Catholic Biblical Quarterly* 84.3 (2022), p. 424 em diante, DOI 10.1353/cbq.2022.0088. O resumo registra três leituras principais e favorece, no contexto marcano, a interpretação exemplar; é uma proposta acadêmica, não consenso.
 - Nathan Porter, “Between the Cherubim: The ‘Mercy Seat’ as Site of Divine Revelation in Romans 3.25”, *Journal for the Study of the New Testament* 44.2 (2021), pp. 284–309, DOI 10.1177/0142064X211049101. Apresenta proposta alternativa para `hilastḗrion` e reconhece o debate.
-- Daniel P. Bailey, “Jesus as the Mercy Seat: The Semantics and Theology of Paul’s Use of Hilastērion in Romans 3:25”, *Tyndale Bulletin* 51.1 (2000), pp. 155–?; texto consultado: https://www.tyndalebulletin.org/api/v1/articles/30287-jesus-as-the-mercy-seat-the-semantics-and-theology-of-paul-s-use-of-_hilasterion_-in-romans-3-25.pdf. A paginação final deverá ser conferida na edição integral antes da bibliografia definitiva.
+- Daniel P. Bailey, “Jesus as the Mercy Seat: The Semantics and Theology of Paul’s Use of Hilasterion in Romans 3:25”, *Tyndale Bulletin* 51.1 (2000), pp. 155–158. Trata-se de resumo de dissertação, não da dissertação integral. Registro bibliográfico conferido no índice da revista: https://www.biblicalstudies.gospelstudies.org.uk/articles_tyndale-bulletin_04.php; página do artigo: https://www.tyndalebulletin.org/article/30287-jesus-as-the-mercy-seat-the-semantics-and-theology-of-paul-s-use-of-_hilasterion_-in-romans-3-25.
 - NET Bible, notas de Romanos 3:25–31, especialmente a discussão de `hilastḗrion`, sangue e justiça: https://classic.net.bible.org/passage.php?passage=Rom+3%3A25-31
 - Adela Yarbro Collins, “The Signification of Mark 10:45 among Gentile Christians”, *Harvard Theological Review* 90.4 (1997), pp. 371–382, DOI 10.1017/S0017816000030923.
 - Working Preacher, comentário de Marcos 10:35–45, Luther Seminary, utilizado como apresentação de uma leitura contextual específica, não como autoridade conclusiva: https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-29-2/commentary-on-mark-1035-45-2
@@ -229,4 +229,4 @@ A análise concentrada das dez unidades centrais do Caderno 2 foi realizada em d
 - Parte 1: Êxodo, Levítico, Rute, Salmos e Isaías.
 - Parte 2: Marcos, Romanos, Colossenses e Hebreus.
 
-**Ainda não está encerrado o Caderno 2.** Falta uma revisão cruzada final, auditoria de questões lexicais decisivas, síntese integrada com as tensões e limites, e registro final do caderno. A pesquisa continua preliminar. Não é TE oficial, não altera texto canônico e não autoriza a produção de TD, FE ou FE-NA.
+**Atualização posterior — Sessão C:** a revisão cruzada e a síntese integrada foram concluídas e registradas no documento mestre do Caderno 2 (versão 0.2.0). A pesquisa preliminar está encerrada, mas não é TE oficial, não altera texto canônico e não autoriza a produção de TD, FE ou FE-NA.
