@@ -1,8 +1,8 @@
 # CADERNO 1 — GRAÇA, MISERICÓRDIA E INICIATIVA DIVINA
 
 **Projeto:** Bíblia HNK-MAV — Ministério Amor e Verdade  
-**Status:** PESQUISA PRELIMINAR AMPLIADA — NÃO É TE OFICIAL  
-**Versão:** 0.1.0  
+**Status:** PESQUISA PRELIMINAR CONSOLIDADA — NÃO É TE OFICIAL  
+**Versão:** 0.2.0  
 **Data de consolidação:** 2026-12-22  
 **Proveniência:** análises e sínteses desenvolvidas nas conversas do projeto; reconstrução documental a partir do contexto recuperável, não transcrição integral.  
 **Dependências:** `PLANO_PESQUISA_PRELIMINAR.md`, inventário bíblico mestre, inventários lexicais e respectivos índices e auditorias.
@@ -297,17 +297,47 @@ A correspondência não é mecânica. A LXX não fornece um dicionário de equiv
 
 Preservar “compaixão”, “misericórdia” e “compassivo/misericordioso” conforme o contexto. Não substituir automaticamente misericórdia por amor, bondade ou compaixão. A explicação expositiva pode esclarecer a manifestação prática da misericórdia sem apagar o termo bíblico.
 
-**Estado lexical:** preliminar; formas, ocorrências, morfologia e correspondências devem ser conferidas em edições identificadas e léxicos críticos. Não declarar índice validado.
+**Estado lexical:** análise contextual concentrada concluída para os lemas centrais do Caderno 1. O índice geral continua sendo instrumento de triagem; não se declara auditada cada ocorrência do corpus nem validado todo o índice.
 
-## 7. Questões abertas e pendências do Caderno 1
+## 7. Fechamento da auditoria lexical concentrada
 
-1. Conferir a família `raḥam/raḥamîm/raḥûm` ocorrência por ocorrência, sem fazer varredura ilimitada.
-2. Completar o exame contextual de `ḥēn`, `ḥānan`, `ḥesed` e `ʾemet`, aproveitando o índice hebraico existente.
-3. Comparar passagens-chave no Texto Massorético e na LXX; incluir Peshitta siríaca apenas como testemunho comparativo identificado.
-4. Distinguir o corpus de aramaico bíblico (Daniel/Esdras e ocorrências delimitadas) da Peshitta siríaca.
-5. Registrar referências bibliográficas completas para estudos acadêmicos mencionados nas conversas antes de tratá-los como bibliografia final.
-6. Fazer síntese integrada entre promessa, aliança, expiação, perdão, justificação, reconciliação, regeneração e consumação.
-7. Verificar se as conclusões resistem aos textos de tensão e às interpretações alternativas já registradas.
+A conferência lexical dirigida foi concluída para os termos diretamente ligados à pergunta central deste caderno. O registro detalhado, com passagens representativas, comparação com a LXX, decisões semânticas e fontes consultadas, encontra-se em `FECHAMENTO_LEXICAL_CADERNO_1_2026-12-22.md`.
+
+Resultados centrais:
+- `ḥēn`: favor, graça ou aceitação concedida/obtida; em outros contextos, encanto ou beleza. Não significa automaticamente salvação nem implica, por si só, mérito ou ausência de resposta humana.
+- `ḥesed`: bondade leal, benevolência, misericórdia ou fidelidade relacional; pode aparecer em relações humanas e divinas. “Amor leal” é uma solução contextual útil, não tradução universal.
+- `ʾemet`: firmeza, confiabilidade, fidelidade e verdade. Em Êx 34:6 caracteriza a confiabilidade do próprio Deus; não deve ser reduzida a veracidade proposicional.
+- `raḥam/raḥamîm/raḥûm`: campo de compaixão/misericórdia. A associação histórica com `reḥem` não autoriza impor imagem uterina a todas as ocorrências.
+- A LXX confirma diversidade de escolhas: Êx 34:6 usa `oiktírmōn`, `eleḗmōn`, `polyéleos` e `alēthinós`; em Êx 34:9 traduz `ḥēn` por `cháris`; `ḥesed` aparece frequentemente como `éleos` em contextos como Sl 136. Não há equivalência mecânica entre os corpora.
+
+### Limites que permanecem
+
+1. O índice hebraico geral continua em triagem; não foi realizada auditoria morfológica de todas as ocorrências dos lemas.
+2. A Peshitta siríaca e o corpus de aramaico bíblico não foram colacionados nesta etapa concentrada. Permanecem testemunhos comparativos para estudos específicos, não pendência que impeça o fechamento temático do Caderno 1.
+3. A bibliografia acadêmica herdada do histórico ainda exige conferência individual de metadados antes de ser tratada como bibliografia final.
+4. Questões interpretativas maiores já registradas — eleição, perseverança, expiação, juízo e escatologia — permanecem com suas ressalvas; o fechamento não as declara resolvidas.
+
+## 8. Síntese geral consolidada — pesquisa preliminar
+
+A graça salvadora nasce do caráter de Deus, revelado nas Escrituras como compassivo, gracioso, longânimo, abundante em amor leal e fiel, sem que sua misericórdia anule sua justiça. Deus toma a iniciativa de chamar, prometer, estabelecer aliança, libertar, perdoar, resgatar e restaurar. Essa iniciativa não é apresentada como recompensa que o ser humano compra por mérito.
+
+No Antigo Testamento, a graça se manifesta em acontecimentos concretos da história de Israel: promessas aos patriarcas, libertação do Egito, provisão de expiação, perdão, restauração e promessa de nova aliança. Os termos hebraicos não são intercambiáveis: `ḥēn` destaca favor; `raḥam` e sua família expressam compaixão; `ḥesed` destaca benevolência leal e fidelidade relacional; `ʾemet` comunica firmeza, confiabilidade e verdade. O contexto determina a melhor tradução.
+
+No Novo Testamento, a iniciativa salvadora de Deus se manifesta decisivamente em Jesus Cristo. Sua obra é descrita por imagens e conceitos relacionados, mas distintos: redenção, justificação, reconciliação, perdão, adoção e nova vida. A salvação é recebida pela fé, não conquistada por obras; as boas obras aparecem como finalidade e fruto da nova vida, e não como preço da graça.
+
+A nova vida é obra de Deus pelo Espírito e alcança a pessoa integralmente. Ela chama à fé, ao arrependimento, à permanência em Cristo, à santidade, ao amor, à obediência e ao serviço. A graça não torna o pecado irrelevante, não elimina automaticamente toda luta e não autoriza ignorar as advertências bíblicas. Promessas, responsabilidade, perseverança e juízo devem permanecer em diálogo.
+
+A esperança da salvação não termina na experiência presente: inclui ressurreição, redenção do corpo, vitória sobre a morte e nova criação. Portanto, a graça salvadora pode ser descrita, em síntese, como a iniciativa misericordiosa e fiel de Deus que, realizada em Cristo e recebida pela fé, perdoa, reconcilia, concede nova vida, transforma e conduz à consumação da redenção.
+
+**Status da síntese:** CONSOLIDADA COMO RESULTADO DE PESQUISA PRELIMINAR; NÃO APROVADA COMO TE OFICIAL OU FORMULAÇÃO DOUTRINÁRIA FINAL.
+
+## 9. Pendências e limites finais do Caderno 1
+
+- Conferência bibliográfica completa de estudos acadêmicos citados no histórico: pendente, sem impedir a síntese bíblica preliminar.
+- Colação da Peshitta em passagens selecionadas: não realizada nesta etapa; poderá ser feita quando houver questão textual/interpretativa específica.
+- Auditoria ocorrência por ocorrência de todos os lemas do índice: fora do escopo enxuto; não necessária para a conclusão temática atual.
+- Integração final dos dez cadernos: pendente, pois os demais cadernos ainda serão executados.
+- TE oficial, TD, FE e FE-NA: não iniciados; dependem de etapas e aprovações próprias.
 
 ## 8. Fontes e proveniência
 
@@ -337,13 +367,13 @@ Preservar “compaixão”, “misericórdia” e “compassivo/misericordioso�
 
 Os dados acima foram recuperados do contexto das conversas, mas a conferência bibliográfica integral ainda é pendente. Não usar como referência final sem verificar título, periódico, volume, páginas e DOI/URL.
 
-## 9. Status e limites
+## 10. Status e limites
 
-- Caderno 1: **PESQUISA PRELIMINAR AMPLIADA**.
-- Auditoria temática: realizada em nível de síntese integrada; não substitui validação textual e bibliográfica.
+- Caderno 1: **PESQUISA PRELIMINAR CONSOLIDADA**.
+- Auditoria temática: concluída em nível de síntese integrada.
 - Complementação veterotestamentária: examinada em nível preliminar.
-- Auditoria lexical: iniciada pela família `R-Ḥ-M`; não concluída.
-- Síntese geral: provisória, não aprovada.
+- Auditoria lexical concentrada: concluída para `raḥam`, `ḥēn`, `ḥesed` e `ʾemet`, nos limites registrados.
+- Síntese geral: consolidada como resultado preliminar, não aprovada como TE.
 - TE oficial: não iniciado.
 - TD, FE e FE-NA: não iniciados.
 - Texto canônico HNK-MAV: não alterado.
