@@ -43,7 +43,7 @@ Uma leitura responsável não deve:
 
 ### 2.4. Resultado provisório
 
-Marcos apresenta a vida de Jesus como entrega que serve e beneficia muitos, em contraste com a busca de posição e domínio. O resgate possui dimensão eficaz e representativa; a entrega de Jesus também funda o padrão de serviço dos discípulos. A relação exata entre esses aspectos deve ser lida no conjunto do Evangelho e em diálogo com Isaías e outras tradições bíblicas, sem alegar uma alusão verbal exclusiva quando ela não estiver demonstrada.
+Marcos apresenta a vida de Jesus como entrega que serve e beneficia muitos, em contraste com a busca de posição e domínio. A imagem de resgate afirma que sua entrega realiza algo em favor de muitos; a extensão e a natureza precisa da dimensão substitutiva, bem como sua relação com o exemplo de serviço, permanecem debatidas. A passagem deve ser lida no conjunto do Evangelho e em diálogo com Isaías e outras tradições bíblicas, sem alegar uma alusão verbal exclusiva quando ela não estiver demonstrada.
 
 ## 3. Romanos 3:21–26 e 5:1–11 — justificação, redenção e reconciliação
 
@@ -229,4 +229,4 @@ A análise concentrada das dez unidades centrais do Caderno 2 foi realizada em d
 - Parte 1: Êxodo, Levítico, Rute, Salmos e Isaías.
 - Parte 2: Marcos, Romanos, Colossenses e Hebreus.
 
-**Ainda não está encerrado o Caderno 2.** Falta uma revisão cruzada final, auditoria de questões lexicais decisivas, síntese integrada com as tensões e limites, e registro final do caderno. A pesquisa continua preliminar. Não é TE oficial, não altera texto canônico e não autoriza a produção de TD, FE ou FE-NA.
+**Atualização posterior — Sessão C:** a revisão cruzada e a síntese integrada foram concluídas e registradas no documento mestre do Caderno 2 (versão 0.2.0). A pesquisa preliminar está encerrada, mas não é TE oficial, não altera texto canônico e não autoriza a produção de TD, FE ou FE-NA.
