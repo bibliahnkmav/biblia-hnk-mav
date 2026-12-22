@@ -116,3 +116,16 @@ A conclusão não precisa resolver artificialmente toda controvérsia sobre orde
 **Mapa bíblico delimitado:** dez unidades centrais, cinco no AT e cinco no NT, com referências complementares explicitamente identificadas para reaproveitamento.
 
 **Próxima etapa:** Sessão B — análise concentrada, em duas partes (AT e NT), conforme autorização própria para prosseguir.
+
+
+---
+
+## 10. Andamento da pesquisa — atualização da Sessão B
+
+**Sessão B, Parte 1 (AT):** análise concentrada registrada em `SESSAO_B_PARTE_1_ANALISE_AT_CADERNO_3.md`, na branch `pesquisa/caderno-3-sessao-b-parte-1-at-2026-12-22` e PR #116 (aberto/draft no momento desta atualização).
+
+**Sessão B, Parte 2 (NT):** análise concentrada registrada em `SESSAO_B_PARTE_2_ANALISE_NT_CADERNO_3.md`, na branch `pesquisa/caderno-3-sessao-b-parte-2-nt-2026-12-22` e PR #117 (aberto/draft).
+
+**Próxima etapa:** Sessão C — revisão cruzada, síntese integrada, resolução do que for possível e encerramento preliminar do Caderno 3. A conclusão das duas partes da Sessão B não encerra o caderno.
+
+As análises permanecem preliminares, não são TE oficial, não aprovam doutrina final, não alteram texto canônico e não autorizam TD, FE ou FE-NA.
