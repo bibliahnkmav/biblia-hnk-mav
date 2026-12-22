@@ -118,3 +118,8 @@ A conclusão não precisa resolver artificialmente toda controvérsia sobre orde
 **Atualização de andamento — Sessão B, Parte 1 (AT):** análise concentrada concluída no nível preliminar e registrada em `SESSAO_B_PARTE_1_ANALISE_AT_CADERNO_3.md`, na branch `pesquisa/caderno-3-sessao-b-parte-1-at-2026-12-22` e PR próprio. A Parte 2 (NT) permanece pendente.
 
 **Próxima etapa:** Sessão B — Parte 2, análise concentrada do Novo Testamento, conforme autorização própria.
+
+
+**Atualização complementar — Sessão B, Parte 2 (NT):** análise concentrada registrada em `SESSAO_B_PARTE_2_ANALISE_NT_CADERNO_3.md`, na branch `pesquisa/caderno-3-sessao-b-parte-2-nt-2026-12-22` e PR #117 (aberto/draft). Esta referência é informativa; a Parte 2 tramita em PR separado.
+
+**Próxima etapa:** Sessão C — revisão cruzada, síntese integrada e encerramento preliminar do Caderno 3. A conclusão das duas partes da Sessão B não encerra o caderno.
