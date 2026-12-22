@@ -119,6 +119,6 @@ A conclusão não precisa resolver artificialmente toda controvérsia sobre orde
 
 **Sessão B — Parte 2 (NT):** análise registrada em `SESSAO_B_PARTE_2_ANALISE_NT_CADERNO_3.md`; incorporada à `main` pelo PR #117, merged em 22/12/2026.
 
-**Sessão C:** revisão cruzada, síntese integrada, ajustes de precisão, limites e encerramento preliminar registrados em `SESSAO_C_REVISAO_CRUZADA_SINTESE_ENCERRAMENTO_CADERNO_3.md`, PR #118 (aberto/draft).
+**Sessão C:** revisão cruzada, síntese integrada, ajustes de precisão, limites e encerramento preliminar registrados em `SESSAO_C_REVISAO_CRUZADA_SINTESE_ENCERRAMENTO_CADERNO_3.md`, incorporada à `main` pelo PR #118, merged em 22/12/2026 (commit `f539933c5b571c4b39cb9e4c2b36873b4a920b73`).
 
-**Status da pesquisa:** PESQUISA PRELIMINAR DO CADERNO 3 CONCLUÍDA. Este status não equivale a TE oficial, aprovação doutrinária/editorial final, nem autoriza TD, FE, FE-NA ou alteração de texto canônico. A incorporação da Sessão C à `main` depende da revisão e aprovação do PR #118.
+**Status da pesquisa:** PESQUISA PRELIMINAR DO CADERNO 3 CONCLUÍDA. Este status não equivale a TE oficial, aprovação doutrinária/editorial final, nem autoriza TD, FE, FE-NA ou alteração de texto canônico. A Sessão C foi incorporada tecnicamente à `main` pelo PR #118; o merge não representa aprovação editorial ou teológica.
