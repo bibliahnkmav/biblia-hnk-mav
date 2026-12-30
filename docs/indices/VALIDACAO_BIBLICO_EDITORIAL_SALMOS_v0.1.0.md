@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 2.1.0  
-**Versão deste relatório:** 1.3.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–120 conferidos em nível inicial; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50, 51–60, 61–70, 71–80, 81–90, 91–100, 101–110 e 111–120 com base em estudos de referência e conteúdo bíblico.
+**Versão do sumário examinada:** 2.2.0  
+**Versão deste relatório:** 1.4.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–130 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50, 51–60, 61–70, 71–80, 81–90, 91–100, 101–110, 111–120 e 121–130 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
