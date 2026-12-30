@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.6.2  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial iniciada.  
+**Versão:** 1.6.3  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento.  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -2681,6 +2681,8 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 7. Manter os títulos editoriais identificados como títulos de navegação, sem inseri-los no texto canônico.
 8. Atualizar o índice temático cumulativamente, preservando referências e histórico de versões.
 
+**Nota de numeração — Salmos 9–10:** o sumário mantém a numeração hebraica tradicional (Texto Massorético), que apresenta os Salmos 9 e 10 como composições numeradas separadamente. Há testemunhos antigos, especialmente a Septuaginta, que os contam como uma unidade (Salmo 9 na numeração grega), em razão de sua continuidade temática e de características de acróstico alfabético. A divisão adotada no sumário não nega essa relação literária; referências em fontes que seguem a numeração grega/latina podem exigir conversão.
+
 ## 5. Próximas entregas previstas
 
 - **Entrega 1:** Salmos 1–10 — registrada na versão 0.1.0.
@@ -2700,12 +2702,12 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Entrega 15:** Salmos 133–142 — registrada nesta versão 1.5.0.
 - **Entrega 16:** Salmos 143–150 — registrada nesta versão 1.6.0; conteúdo dos 150 Salmos concluído.
 - **Auditoria estrutural:** concluída na versão 1.6.1 — 150 títulos únicos, campos padronizados em todas as entradas, índice com referências aos 150 Salmos e tabela sem interrupções de formatação.
-- **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 registrado em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
-- **Próxima etapa:** continuidade da validação por blocos, localizando os textos-base e distinguindo texto HNK-MAV aprovado de testemunhos bíblicos de comparação.
+- **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 e validação do bloco 1–10 registrados em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
+- **Próxima etapa:** validação dos Salmos 11–20, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.6.2 contém o sumário dos 150 Salmos e o índice temático cumulativo. A auditoria estrutural confirmou 150 títulos sem duplicação ou ausência; as sete categorias obrigatórias estão presentes em todas as entradas; o índice contém 233 linhas temáticas e referências que cobrem os 150 Salmos, e sua tabela foi normalizada para não sofrer interrupções de formatação. Essa auditoria não equivale à validação exegética de cada síntese ou referência. A validação bíblico-editorial foi iniciada e permanece parcial; seu relatório registra o cotejo inicial dos Salmos 23 e 91, as limitações documentais e propostas ainda não aplicadas. O relatório está em `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.6.3 contém o sumário dos 150 Salmos e o índice temático cumulativo. A auditoria estrutural confirmou 150 títulos sem duplicação ou ausência; as sete categorias obrigatórias estão presentes em todas as entradas; o índice contém 233 linhas temáticas e referências que cobrem os 150 Salmos, e sua tabela foi normalizada para não sofrer interrupções de formatação. Essa auditoria não equivale à validação exegética de cada síntese ou referência. A validação bíblico-editorial foi iniciada e permanece parcial; seu relatório registra o cotejo inicial dos Salmos 23 e 91, as limitações documentais e propostas ainda não aplicadas. O relatório está em `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`. A versão 1.6.3 também registra a nota de numeração e unidade literária dos Salmos 9–10. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
 
 ## 6. Registro da auditoria estrutural — versão 1.6.1
 
@@ -2734,3 +2736,31 @@ A validação bíblico-editorial foi iniciada com conferência dos textos HNK-MA
 
 ---
 
+
+
+## 8. Registro da validação bíblico-editorial — versão 1.6.3
+
+A validação do primeiro bloco do sumário foi concluída em nível inicial, com cotejo do conteúdo das entradas 1–10 e consulta a estudos de estrutura canônica, comentários e ao texto hebraico disponível.
+
+- **Salmo 1:** síntese coerente com o contraste entre os dois caminhos e com a centralidade da Torá/instrução do Senhor. A expressão “instrução” é adequada; “Torá” pode ser mantida como termo explicativo em materiais de estudo para preservar a referência lexical de `torat YHWH` (1:2).
+- **Salmo 2:** síntese coerente com a oposição das nações, a entronização do Rei/Ungido e o chamado final à sabedoria, reverência e refúgio. A leitura messiânica no Novo Testamento deve ser desenvolvida sem apagar o horizonte régio do Salmo.
+- **Salmo 3:** síntese coerente com o lamento diante dos adversários, a confiança em Deus como escudo e sustentador e a oração pelo povo.
+- **Salmo 4:** síntese coerente com a oração, a confiança, a exortação ética e o descanso. A ressalva sobre não culpabilizar quem sofre de insônia é aplicação pastoral responsável, não afirmação lexical do Salmo.
+- **Salmo 5:** síntese coerente com a oração da manhã, o pedido de direção e a oposição entre maldade e justiça.
+- **Salmo 6:** síntese coerente com o lamento corporal e emocional, o pedido de misericórdia e a passagem da súplica à confiança de que Deus ouviu. Não atribui causa clínica ou culpa ao sofrimento.
+- **Salmo 7:** síntese coerente com o apelo por justiça, a declaração condicional de integridade e a apresentação de Deus como juiz justo. A ressalva contra vingança privada é aplicação ética legítima, sem ser apresentada como tradução.
+- **Salmo 8:** síntese coerente com a majestade do Criador, a dignidade humana recebida e a responsabilidade sobre as criaturas. O tema da responsabilidade humana não deve ser convertido em domínio autônomo ou ilimitado.
+- **Salmo 9:** síntese coerente com o louvor pela justiça divina, o juízo e o refúgio para os aflitos e necessitados.
+- **Salmo 10:** síntese coerente com a descrição da arrogância e exploração dos vulneráveis, o aparente silêncio divino e a confiança de que Deus vê, ouve e julga.
+
+### Observação textual e canônica sobre Salmos 9–10
+
+O sumário preserva a numeração do Texto Massorético, na qual Salmos 9 e 10 aparecem como dois Salmos. A Septuaginta e a Vulgata os apresentam como uma única unidade numerada como Salmo 9. A relação literária entre eles é reforçada por continuidade temática e pelo padrão alfabético/acróstico, embora a extensão e regularidade desse acróstico sejam discutidas. Portanto, não se deve fundir silenciosamente as duas entradas; deve-se apenas alertar que referências em fontes que seguem a numeração grega/latina podem divergir.
+
+### Resultado do bloco 1–10
+
+**Sem divergência material que exija correção imediata** nas sínteses examinadas. A conferência é uma validação inicial do sumário, não uma exegese exaustiva de cada Salmo nem uma validação dos textos canônicos HNK-MAV. A pasta canônica consultada ainda não contém arquivos individuais aprovados para esses dez Salmos; assim, o cotejo foi feito com o conteúdo bíblico e estudos de referência, sem atribuir status de texto HNK-MAV aprovado.
+
+**Status:** bloco 1–10 — CONFERIDO EM NÍVEL INICIAL; validação integral dos 150 Salmos permanece pendente.
+
+---
