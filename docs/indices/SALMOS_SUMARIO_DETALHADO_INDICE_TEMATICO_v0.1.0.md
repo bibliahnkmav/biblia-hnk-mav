@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.9.0  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–100 conferidos em nível inicial).  
+**Versão:** 2.0.0  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–110 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -1770,7 +1770,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 **Tema central:** Lamento e imprecação diante de acusações, hostilidade e injustiça persistentes.
 
-**Tema teológico:** O salmista entrega a Deus sua causa contra acusadores e adversários; as imprecações expressam a intensidade do clamor por justiça. Não são autorização para maldição, abuso ou vingança praticada pelo leitor.
+**Tema teológico:** O salmista apresenta a Deus sua causa diante de acusações e hostilidade; as imprecações expressam a intensidade do clamor por justiça. A interpretação da voz que pronuncia as palavras de 109:6–20 é discutida: podem ser lidas como imprecações do orante ou como palavras hostis citadas por ele. Em nenhuma hipótese o poema autoriza maldição, abuso ou vingança praticada pelo leitor.
 
 **Tema terapêutico-humano:** Dor causada por acusações e hostilidade, desejo de justiça e necessidade de proteção. As palavras extremas devem ser lidas no gênero de lamento e não convertidas em instrução para ferir pessoas.
 
@@ -2625,7 +2625,7 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Confissão comunitária e misericórdia | Sl 106:1–48 | Israel confessa sua infidelidade e recorda a persistência da misericórdia divina. |
 | Livramento e gratidão em experiências diversas | Sl 107:1–43 | Diferentes situações de aflição e socorro são reunidas em ação de graças. |
 | Louvor e confiança em meio à necessidade | Sl 108:1–13 | A confiança em Deus convive com o reconhecimento da necessidade de auxílio. |
-| Imprecação e entrega da justiça a Deus | Sl 109:1–31 | A linguagem intensa de lamento e juízo é dirigida a Deus, não uma licença para vingança. |
+| Imprecação, acusação e entrega da justiça a Deus | Sl 109:1–31 | A linguagem intensa de lamento e juízo é dirigida a Deus; a voz de 109:6–20 é discutida, e o poema não licencia vingança. |
 | Realeza e esperança messiânica | Sl 110:1–7 | O poema real recebe releituras messiânicas no Novo Testamento, preservando seu contexto. |
 | Obras de Deus e sabedoria | Sl 111:1–10 | As obras do Senhor são celebradas como grandes, justas e dignas de memória. |
 | Generosidade e firmeza do justo | Sl 112:1–10 | O justo é retratado como reverente, generoso e firme, sem fórmula universal de riqueza. |
@@ -2719,8 +2719,8 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 e validação do bloco 1–10 registrados em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
 - **Validação bíblico-editorial:** blocos 1–60 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 41–60 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
 - **Validação bíblico-editorial:** blocos 1–70 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 61–70 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
-- **Validação bíblico-editorial:** blocos 1–100 conferidos em nível inicial; permanecem pendentes os blocos 101–150. A conferência não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
-- **Próxima etapa:** validação dos Salmos 101–110, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
+- **Validação bíblico-editorial:** blocos 1–110 conferidos em nível inicial; permanecem pendentes os blocos 111–150. A conferência não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
+- **Próxima etapa:** validação dos Salmos 111–120, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
 
 ---
 
@@ -2861,3 +2861,21 @@ A validação inicial do bloco **Salmos 91–100** foi concluída e registrada n
 - **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 1.1.0.
 
 **Próxima etapa:** validação inicial de Salmos 101–110.
+
+
+---
+
+## 14. Registro da validação bíblico-editorial — versão 2.0.0
+
+A validação inicial do bloco **Salmos 101–110** foi concluída e registrada no relatório relacionado.
+
+- **Resultado:** os dez Salmos foram conferidos em nível inicial. Os títulos editoriais, subtítulos, versículos-chave e sínteses representam adequadamente os movimentos centrais dos poemas. Foi refinada a entrada do Salmo 109 para registrar a controvérsia sobre a voz de 109:6–20, sem impor uma solução.
+- **Índice temático:** as dez entradas já constavam do índice cumulativo e foram verificadas. A linha do Salmo 109 foi refinada para tornar explícita a questão interpretativa de 109:6–20. Permanecem os eixos de integridade no exercício da autoridade (Sl 101), lamento e esperança diante da fragilidade (Sl 102), misericórdia e compaixão (Sl 103), criação e sustento (Sl 104), memória da aliança (Sl 105), confissão histórica (Sl 106), livramento e gratidão (Sl 107), confiança e auxílio (Sl 108), clamor por justiça (Sl 109) e realeza/sacerdócio na recepção messiânica (Sl 110).
+- **Ressalvas exegéticas:** Salmo 101 é um poema real cuja ocasião concreta e função cultual são discutidas; não se deve transformar a linguagem de purificação do governo em autorização para abuso ou perseguição. Salmo 102 apresenta uma oração individual de aflição que se amplia para a esperança de Sião e termina reafirmando a permanência divina; há diferença de numeração entre edições que contam a superscrição como primeiro versículo e edições que a deixam fora da contagem. Salmo 103 articula louvor individual e comunitário, misericórdia, perdão e conhecimento da fragilidade humana, sem prometer saúde ou juventude permanentes. Salmo 104 é um poema de criação e sustento; a superscrição davídica aparece em testemunhos antigos como a Septuaginta e material de Qumran, mas não no Texto Massorético. Salmos 105 e 106 são poemas históricos complementares, mas de perspectiva distinta: o primeiro enfatiza a fidelidade de Deus à aliança e seus atos salvadores; o segundo confessa a infidelidade de Israel e pede misericórdia. O Salmo 106:48 funciona como doxologia de encerramento do Livro IV.
+- **Salmo 107:** os refrões de clamor e gratidão organizam relatos de diferentes situações de aflição e livramento. A relação com o retorno do exílio é uma leitura importante, mas o alcance do poema não deve ser reduzido a uma reconstrução histórica única; a linguagem também permite uma convocação ampla dos resgatados.
+- **Salmos 108–110:** Salmo 108 reutiliza, com adaptação editorial, material de Salmos 57 e 60. A relação entre os três poemas pode ser lida como uma sequência literária de confiança e pedido de intervenção (108), acusação/lamento e pedido de socorro (109), e oráculo de realeza e vitória (110); essa proposta estrutural é uma leitura acadêmica, não a única possível. Em Salmo 109, a identidade da voz em 109:6–20 é debatida: alguns intérpretes entendem o trecho como imprecação do salmista contra o adversário; outros como citação das palavras hostis dirigidas contra o orante. O relatório não resolve a questão. Salmo 110 contém dificuldades linguísticas e textuais significativas, com divergências entre o Texto Massorético e versões antigas; a identidade do destinatário, a tradução de 110:3–4 e o contexto histórico do oráculo real/sacerdotal permanecem discutidos. A leitura cristológica do Novo Testamento é parte fundamental da recepção canônica cristã, mas deve ser distinguida da reconstrução de seu contexto histórico-literário inicial.
+- **Organização do Saltério:** Salmos 101–106 pertencem ao encerramento do Livro IV; Salmo 106:48 encerra esse livro. Salmo 107 abre o Livro V. A passagem não deve ser descrita como se o Livro V começasse no Salmo 101.
+- **Proveniência e limite:** conferência do sumário e do índice com o texto bíblico de referência e comentários/estudos acadêmicos. Não constitui cotejo de redações canônicas HNK-MAV aprovadas individuais para Salmos 101–110, nem exegese exaustiva. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
+- **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 1.2.0.
+
+**Próxima etapa:** validação inicial de Salmos 111–120.
