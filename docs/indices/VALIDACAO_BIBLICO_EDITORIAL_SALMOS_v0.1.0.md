@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 2.0.0  
-**Versão deste relatório:** 1.2.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–110 conferidos em nível inicial; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50, 51–60, 61–70, 71–80, 81–90, 91–100 e 101–110 com base em estudos de referência e conteúdo bíblico.
+**Versão do sumário examinada:** 2.1.0  
+**Versão deste relatório:** 1.3.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–120 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50, 51–60, 61–70, 71–80, 81–90, 91–100, 101–110 e 111–120 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
@@ -816,3 +816,69 @@ Esta validação não equivale a exegese exaustiva, não certifica correspondên
 ---
 
 **Atualização de governança:** versão 1.2.0. Os blocos 1–110 foram conferidos em nível inicial (110 de 150); permanecem pendentes os blocos 111–150. A próxima etapa é a validação de Salmos 111–120. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
+
+
+---
+
+## 19. Validação inicial do bloco — Salmos 111–120
+
+**Base documental:** sumário detalhado e índice temático cumulativo, conferidos com os textos dos Salmos na numeração hebraica/masorética normalmente adotada nas Bíblias em português e com comentários acadêmicos e estudos especializados. A pesquisa considerou também a história da transmissão e da segmentação do Saltério quando pertinente. Esta conferência inicial não certifica correspondência com redações canônicas HNK-MAV aprovadas individuais.
+
+### 19.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 111 | Coerente | Hino de louvor em acróstico alfabético; celebra as obras do Senhor, sua justiça, aliança e fidelidade. Forma par literário com o Salmo 112. |
+| 112 | Coerente, com cautela sapiencial já preservada | Acróstico que descreve a vida de quem teme ao Senhor, com generosidade e firmeza. As imagens de prosperidade não devem ser convertidas em garantia individual de riqueza ou ausência de sofrimento. |
+| 113 | Coerente | Hino que une a exaltação universal do Senhor ao cuidado com pobres e necessitados. |
+| 114 | Coerente, com observação de delimitação textual | Poema do êxodo em que a criação reage à presença do Deus libertador. A tradição manuscrita antiga apresenta variações na delimitação e na numeração de partes do Hallel. |
+| 115 | Coerente, com observação de forma litúrgica | Contraste entre o Deus vivo e os ídolos, seguido de convocações à confiança e bênção. A composição reúne elementos cuja distribuição entre vozes ou participantes é debatida. |
+| 116 | Coerente, com observação de numeração | Ação de graças pessoal que combina lamento, súplica, confiança e gratidão. A Septuaginta divide o texto correspondente ao Salmo 116 hebraico em dois salmos. |
+| 117 | Coerente | Brevíssimo hino que convoca todos os povos a louvar o Senhor por seu amor fiel e fidelidade. |
+| 118 | Coerente, com cautela histórico-litúrgica e canônica | Ação de graças com linguagem comunitária, testemunho de livramento e entrada de adoração. A imagem da pedra rejeitada é retomada no Novo Testamento; a recepção cristológica deve ser distinguida da identificação de seu referente inicial. |
+| 119 | Coerente | Grande poema sapiencial em acróstico de 22 estrofes de oito versículos, dedicado à instrução do Senhor e à vida de fidelidade. |
+| 120 | Coerente, com ressalva histórico-literária | Lamento que abre os Cânticos de Subida (120–134) na forma final do Saltério. Sua função introdutória é observável; a hipótese de composição original especificamente para abrir toda a coleção permanece discutida. |
+
+### 19.2. Observações textuais, literárias e teológicas
+
+**Salmos 111 e 112 — poemas gêmeos e sabedoria.** Ambos apresentam acróstico alfabético de 22 linhas e compartilham vocabulário, fórmulas e temas. O Salmo 111 concentra-se nas obras do Senhor, em sua justiça, aliança e redenção; o Salmo 112 descreve a vida da pessoa que teme ao Senhor e manifesta generosidade e justiça. A relação entre os poemas é mais forte do que uma simples proximidade temática: o caráter justo, compassivo e fiel atribuído a Deus no primeiro poema encontra reflexo ético na pessoa reverente do segundo. A classificação isolada de um como hino e do outro como poema sapiencial não deve apagar sua leitura conjunta. As afirmações de prosperidade do Salmo 112 pertencem ao retrato sapiencial e não constituem fórmula automática para medir a fidelidade de alguém por sua condição econômica.
+
+**Salmos 113–118 — Hallel egípcio ou Hallel pascal.** A sequência é tradicionalmente conhecida como Hallel egípcio/Pessach e possui uso litúrgico judaico em festas específicas. O conjunto não deve ser tratado como se todos os poemas tivessem sido escritos na mesma ocasião ou apresentassem uma única forma literária: há hinos, convites ao louvor, lamento, ação de graças e linguagem litúrgica. A associação do conjunto com a celebração da Páscoa judaica é importante para a história de recepção, mas não autoriza reconstruir sem evidência todos os detalhes de seu uso original.
+
+**Salmo 113 — transcendência e cuidado.** A estrutura do poema liga o louvor ao nome do Senhor, cuja glória excede as nações e os céus, à imagem de Deus que se inclina para levantar o pobre e o necessitado. A síntese do sumário preserva corretamente esse contraste entre majestade e cuidado. A imagem da mulher estéril que recebe lugar de alegria na família pertence ao movimento poético do v. 9 e não deve ser transformada em promessa universal de maternidade biológica.
+
+**Salmo 114 — êxodo em poesia e variações de segmentação.** O poema evoca a saída do Egito, a travessia do mar e do Jordão e a presença divina diante da qual a criação parece estremecer. A linguagem é poética e teológica, não descrição científica dos fenômenos naturais. A tradição textual e manuscrita registra diferentes formas de delimitar e numerar os poemas do Hallel; por isso, a divisão adotada pelo Saltério hebraico/masorético deve ser identificada como convenção editorial seguida pelo sumário, não como a única segmentação encontrada em toda a história manuscrita.
+
+**Salmo 115 — o Deus vivo e os ídolos.** O contraste entre o Senhor e os ídolos é expresso por meio da incapacidade destes de falar, ver, ouvir, cheirar, tocar, andar ou emitir som. O poema convoca diferentes grupos — Israel, casa de Arão e os que temem o Senhor — a confiar no Senhor e termina com bênção e louvor. Comentários identificam mudanças de voz e elementos de lamento, hino, instrução sacerdotal, exortação e bênção; não há consenso que permita reconstruir com segurança uma ordem litúrgica detalhada. A aplicação do sumário sobre falsas seguranças é pertinente desde que não reduza a crítica bíblica a um rótulo simplista contra pessoas ou culturas.
+
+**Salmo 116 — testemunho pessoal, oração e variação entre tradições.** O poema reúne elementos de lamento, súplica, confiança e ação de graças, sem seguir uma sequência rígida de gênero. O orante recorda que invocou o Senhor em perigo, reconhece sua compaixão e pergunta como responderá aos benefícios recebidos, culminando em votos e louvor público. Na numeração da Septuaginta, o texto correspondente ao Salmo 116 do Texto Massorético é dividido em dois salmos: aproximadamente 116:1–9 corresponde ao Salmo 114 grego e 116:10–19 ao Salmo 115 grego. Essa diferença resulta também do modo como as tradições antigas dividiram outros salmos; não representa, por si só, conteúdo bíblico ausente. O índice foi ajustado para alertar o leitor sobre a divisão na tradição grega.
+
+**Salmo 117 — brevidade e alcance universal.** O poema contém apenas dois versículos na numeração hebraica e funciona como hino de convocação: todos os povos são chamados a louvar o Senhor, tendo como fundamento o amor leal de Deus e sua fidelidade. Sua brevidade não deve levar a tratá-lo como apêndice sem autonomia.
+
+**Salmo 118 — ação de graças e pedra rejeitada.** O texto articula refrão comunitário sobre a bondade permanente do Senhor, relato de aflição e socorro, linguagem de vitória e imagens de entrada/adoração. A reconstrução de uma cerimônia específica é discutida; o poema pode ser lido como texto litúrgico de ação de graças, mas os detalhes de seus participantes e movimentos não devem ser afirmados como fatos certos. A pedra rejeitada que se torna principal é retomada em passagens do Novo Testamento na aplicação a Jesus. Essa recepção canônica cristã é fundamental para a leitura cristã, mas deve ser distinguida da reconstrução histórico-literária do primeiro contexto do Salmo.
+
+**Salmo 119 — acróstico, Torá e formação da vida.** O poema possui 176 versículos organizados em 22 estrofes de oito versículos, cada estrofe associada a uma letra sucessiva do alfabeto hebraico. A estrutura é uma realização literária deliberada e abrangente. O vocabulário utiliza diferentes termos para a instrução divina — entre eles Torá, palavra, mandamentos, estatutos, preceitos, testemunhos e juízos —, não apenas uma repetição mecânica de “lei”. O tema é a instrução do Senhor como orientação para uma vida fiel, aprendida, praticada e buscada em oração. A síntese atual preserva esse eixo e evita reduzir a Torá a mero legalismo ou a leitura bíblica a técnica de controle emocional.
+
+**Salmo 120 — lamento e abertura dos Cânticos de Subida.** O poema começa com a memória de que o Senhor ouviu o clamor e passa ao pedido de livramento de lábios mentirosos; termina com a tensão entre o desejo de paz do orante e a disposição belicosa daqueles com quem habita. O título hebraico o insere nos Cânticos de Subida (Salmos 120–134). Na forma final do Saltério, ele funciona como abertura adequada de uma coleção marcada por tensão, deslocamento, busca de Sião e esperança. Há propostas de que tenha sido composto especificamente para essa posição, mas essa reconstrução é hipótese, não dado demonstrado. “Peregrino” é uma leitura contextual plausível, mas não identifica com certeza a situação biográfica do orante.
+
+### 19.3. Resultado do bloco 111–120
+
+**Salmos 111–120: CONFERIDOS EM NÍVEL INICIAL.** Os títulos editoriais, subtítulos, versículos-chave, temas e palavras-chave representam adequadamente os movimentos centrais dos dez poemas. Não foi identificada divergência material que exigisse reescrita das sínteses principais. O índice temático recebeu uma nota sobre a divisão do Salmo 116 na tradição da Septuaginta.
+
+As principais cautelas registradas são: ler Salmos 111–112 em conjunto; não converter a linguagem sapiencial de Salmo 112 em promessa de prosperidade individual; reconhecer o Hallel como conjunto litúrgico sem presumir uma única ocasião original; considerar as variações antigas de segmentação em Salmos 114–116; não fixar uma reconstrução litúrgica detalhada para Salmo 115 ou 118; distinguir a recepção cristológica da pedra de Salmo 118 do contexto inicial; respeitar a forma acróstica e o vocabulário da Torá em Salmo 119; e tratar a função introdutória de Salmo 120 como observação literária, não como certeza sobre sua composição original.
+
+Esta validação não equivale a exegese exaustiva, não certifica correspondência com textos HNK-MAV aprovados individuais e não inicia TE, TD, FE ou FE-NA.
+
+### 19.4. Fontes externas consultadas
+
+- Frank-Lothar Hossfeld e Erich Zenger, *Psalms 3: A Commentary on Psalms 101–150*, Hermeneia (Augsburg Fortress, 2011), comentários de Salmos 111–120 e excursus sobre os acrósticos, o Hallel egípcio (Salmos 113–118) e os Cânticos de Subida (Salmos 120–134), pp. 157–314. A obra oferece tradução, análise textual e filológica, estrutura, contexto histórico, teologia e recepção: https://www.jstor.org/stable/j.ctvb936cb
+- Jack Collins, “Psalms 111–112: Big Story, Little Story,” *Religions* 7/9 (2016), artigo de acesso aberto sobre a relação literária e sapiencial dos dois poemas: https://doi.org/10.3390/rel7090115
+- Gert T. M. Prinsloo, “Reading Psalm 112 as a ‘Midrash’ on Psalm 111,” *Old Testament Essays* 32/2 (2019), sobre os Salmos 111–112 como poemas gêmeos e sua leitura intertextual: https://doi.org/10.17159/2312-3621/2019/v32n2a19
+- Eric J. Harvey, “Hallel: How Many Psalms?”, *TheTorah.com* (21 out. 2024), pesquisa sobre as diferenças de segmentação do Hallel em manuscritos hebraicos, na Septuaginta e em tradições litúrgicas: https://thetorah.com/article/hallel-how-many-psalms
+- W. Dennis Tucker Jr., *Constructing and Deconstructing Power in Psalms 107–150*, Society of Biblical Literature, Ancient Israel and Its Literature 19 (2014), especialmente o estudo dos Cânticos de Subida e de Salmo 120, pp. 95–118: https://www.sbl-site.org/wp-content/uploads/2024/12/Tucker_ConstructingandDeconstructing_SBL.pdf
+- Nancy deClaissé-Walford, “Commentary on Psalm 119:1–8,” *Working Preacher*, sobre o acróstico, as 22 estrofes de oito versículos e a relação de Salmo 119 com a Torá: https://www.workingpreacher.org/commentaries/revised-common-lectionary/sixth-sunday-after-epiphany/commentary-on-psalm-1191-8-2
+- Mark Throntveit, “Commentary on Psalm 119:1–8,” *Working Preacher*, sobre a estrutura de 22 estrofes, o caráter abrangente do acróstico e os termos recorrentes para a instrução divina: https://www.workingpreacher.org/?print-all=56805%2C56806%2C56808%2C56809%2C56807
+
+---
+
+**Atualização de governança:** versão 1.3.0. Os blocos 1–120 foram conferidos em nível inicial (120 de 150); permanecem pendentes os blocos 121–150. A próxima etapa é a validação de Salmos 121–130. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
