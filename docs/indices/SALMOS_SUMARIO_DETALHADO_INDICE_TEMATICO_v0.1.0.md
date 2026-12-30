@@ -1,7 +1,7 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.6.4  
+**Versão:** 1.6.5  
 **Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento.  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
@@ -2703,7 +2703,7 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Entrega 16:** Salmos 143–150 — registrada nesta versão 1.6.0; conteúdo dos 150 Salmos concluído.
 - **Auditoria estrutural:** concluída na versão 1.6.1 — 150 títulos únicos, campos padronizados em todas as entradas, índice com referências aos 150 Salmos e tabela sem interrupções de formatação.
 - **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 e validação do bloco 1–10 registrados em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
-- **Próxima etapa:** validação dos Salmos 21–30, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
+- **Próxima etapa:** validação dos Salmos 31–40, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
 
 ---
 
@@ -2780,4 +2780,20 @@ A validação inicial do bloco 11–20 foi concluída e registrada no relatório
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação, não texto bíblico canônico nem estudo oficial. A versão 1.6.4 contém as entradas dos 150 Salmos e o índice temático cumulativo; a auditoria estrutural anterior confirmou cobertura e padronização. A validação bíblico-editorial é parcial e está documentada no relatório relacionado. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação, não texto bíblico canônico nem estudo oficial. A versão 1.6.5 contém as entradas dos 150 Salmos e o índice temático cumulativo; a auditoria estrutural anterior confirmou cobertura e padronização. A validação bíblico-editorial é parcial e está documentada no relatório relacionado. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+
+
+## 10. Registro da validação bíblico-editorial — versão 1.6.5
+
+A validação inicial do bloco 21–30 foi concluída. As sínteses e referências foram conferidas com o texto bíblico e fontes de comentário e estudo. O índice temático já contemplava os temas centrais do bloco, não sendo necessária alteração de suas linhas nesta entrega.
+
+- **Resultado:** Salmos 21–30 conferidos em nível inicial; sem divergência material que exija correção imediata.
+- **Ressalvas exegéticas:** relação entre Salmos 20–21 como oração régia e ação de graças; contexto próprio do lamento de Salmo 22 e sua recepção cristológica no Novo Testamento; leitura conjunta possível, mas não obrigatória, de Salmos 22–24; caráter criacional e régio de Salmo 24; estrutura acróstica de Salmo 25; integridade reivindicada em Salmo 26 sem alegação de impecabilidade; coexistência de confiança e súplica em Salmo 27; passagem do clamor individual à intercessão comunitária em Salmo 28; imagens de tempestade e soberania em Salmo 29; e linguagem de livramento/restauração em Salmo 30 sem cronograma universal de recuperação.
+- **Proveniência:** não foram localizados textos individuais HNK-MAV aprovados para esses dez Salmos na pasta canônica consultada. A conferência não certifica a redação canônica.
+- **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 0.4.0.
+
+**Limite:** a conferência inicial não equivale a exegese exaustiva, não altera textos canônicos e não aprova nem inicia TE, TD, FE ou FE-NA.
+
+---
+
+**Registro de governança:** esta minuta é instrumento de sumário e indexação, não texto bíblico canônico nem estudo oficial. A versão 1.6.5 contém as entradas dos 150 Salmos e o índice temático cumulativo; a auditoria estrutural anterior confirmou cobertura e padronização. A validação bíblico-editorial é parcial e está documentada no relatório relacionado. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
