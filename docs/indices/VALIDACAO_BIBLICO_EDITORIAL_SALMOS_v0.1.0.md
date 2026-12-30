@@ -2,9 +2,9 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 2.3.0  
-**Versão deste relatório:** 1.5.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–140 conferidos em nível inicial; validação integral pendente.  
+**Versão do sumário examinada:** 2.4.0  
+**Versão deste relatório:** 1.6.0  
+**Status:** VALIDAÇÃO INICIAL DOS 150 SALMOS CONCLUÍDA; não equivale a exegese exaustiva nem a validação dos textos canônicos HNK-MAV individuais.  
 **Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50, 51–60, 61–70, 71–80, 81–90, 91–100, 101–110, 111–120, 121–130 e 131–140 com base em estudos de referência e conteúdo bíblico.
 
 ---
@@ -985,3 +985,48 @@ Esta validação não equivale a exegese exaustiva, não certifica correspondên
 ---
 
 **Atualização de governança:** versão 1.5.0. Os blocos 1–140 foram conferidos em nível inicial (140 de 150); permanecem pendentes os Salmos 141–150. A próxima e última etapa desta rodada é a validação de Salmos 141–150. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
+
+
+---
+
+## 22. Validação inicial do bloco — Salmos 141–150
+
+**Resultado:** os dez Salmos foram conferidos em nível inicial. Títulos editoriais, subtítulos, versículos-chave, temas e palavras-chave representam adequadamente os movimentos centrais. Não foi identificada divergência material que exigisse reescrita das sínteses principais. O índice foi complementado para explicitar a linguagem de juízo e poder contra as nações em Salmo 149:5–9, com ressalva contra aplicações violentas ou persecutórias.
+
+### 22.1. Conferência por Salmo
+
+- **Salmo 141 — oração, fala e integridade:** a súplica por guarda da boca e do coração é central (vv. 3–4). O pedido para que o justo o corrija (v. 5) é textual e teologicamente delicado; a leitura deve manter a ideia de correção justa, sem legitimar humilhação, coerção ou abuso. Os vv. 8–10 retomam a confiança em Deus diante de armadilhas.
+- **Salmo 142 — lamento e isolamento:** a superscrição relaciona o poema à caverna e a Davi, mas não permite identificar com certeza um episódio biográfico. O orante declara que não encontra refúgio humano e chama o Senhor de sua porção. A aplicação acolhe a solidão sem desestimular apoio humano e proteção concreta.
+- **Salmo 143 — misericórdia e direção:** o poema se divide amplamente entre vv. 1–6 e 7–12, com nova súplica por resposta no v. 7. O orante reconhece que nenhum vivente é justo diante de Deus (v. 2), recorda as obras antigas e pede ensino para fazer a vontade divina. A linguagem de abatimento não é diagnóstico nem prova de falha espiritual.
+- **Salmo 144 — oração régia e bênção comunitária:** reutiliza linguagem e imagens associadas ao Salmo 18, mas as reorganiza em novo contexto. O poema reúne pedido de livramento, fragilidade humana e retrato de bênçãos para o povo. As imagens militares pertencem ao horizonte régio do texto e não autorizam guerra religiosa ou promessa de triunfo bélico a projetos atuais.
+- **Salmo 145 — louvor alfabético:** hino de louvor e poema acróstico, com uma letra do alfabeto hebraico iniciando cada verso na forma massorética, mas com ausência da linha iniciada por *nun* no Texto Massorético. Testemunhos antigos, incluindo a Septuaginta e manuscritos de Qumran, preservam evidência de uma linha correspondente. A ausência deve ser registrada como questão textual, não corrigida silenciosamente. O poema celebra o reino, a compaixão, o sustento e a proximidade de Deus; seu v. 21 abre a passagem para a convocação universal ao louvor.
+- **Salmo 146 — confiança e justiça:** contrapõe a mortalidade dos governantes humanos à permanência do Senhor. A confiança em Deus se expressa concretamente em sua ação em favor dos oprimidos, famintos, prisioneiros, cegos, abatidos, estrangeiros, órfãos e viúvas. Não ensina desprezo por toda autoridade ou recusa de ajuda humana.
+- **Salmo 147 — restauração e criação:** reúne a restauração de Jerusalém e a reunião dos dispersos com a grandeza do Criador, que conta as estrelas e governa a natureza. O texto massorético apresenta o poema como uma unidade; a Septuaginta o divide em dois Salmos (146 e 147), razão de diferenças de numeração em algumas fontes. A linguagem de cura dos quebrantados comunica cuidado divino, não garantia de recuperação clínica imediata.
+- **Salmo 148 — louvor cósmico:** convoca céus, astros, águas, elementos, animais, governantes e povos ao louvor. A sequência poética vai do céu à terra e culmina na exaltação do povo próximo de Deus. As aplicações ecológicas e de pertencimento à criação são diálogos possíveis, não o sentido exclusivo do poema.
+- **Salmo 149 — louvor e juízo:** começa com convocação festiva ao louvor e à alegria de Israel, mas termina com linguagem de juízo, vingança e espada contra as nações e seus governantes. A tensão deve permanecer visível na interpretação. O texto pertence a um horizonte poético e comunitário específico; não autoriza violência privada, perseguição religiosa, hostilidade étnica ou agressão contemporânea.
+- **Salmo 150 — doxologia final:** convoca ao louvor no santuário e no firmamento, por causa dos atos poderosos e da grandeza de Deus, com instrumentos, dança e tudo o que tem fôlego. Na forma canônica massorética, encerra o Saltério com uma convocação abrangente. A descrição de instrumentos e dança não deve ser convertida, sem argumento adicional, em regra litúrgica universal nem em obrigação de louvar que silencie o luto.
+
+### 22.2. Organização final do Saltério
+
+Na forma massorética, Salmos 146–150 compõem a sequência conclusiva do Livro V e do Saltério, cada um começando e terminando com *Hallelu-Yah* (“Louvai ao Senhor”). O Salmo 145 funciona como eixo de transição: seu encerramento convoca toda a humanidade ao louvor e os cinco poemas seguintes ampliam as vozes que respondem a esse chamado. A progressão pode ser descrita, de modo sintético, como louvor pessoal, cuidado e justiça divinos, restauração de Sião, louvor dos céus e da terra, louvor do povo e, por fim, louvor de tudo o que tem fôlego.
+
+Essa leitura da forma final não deve ser confundida com uma afirmação sobre a origem composicional dos cinco poemas. Estudos que os consideram uma subcoleção planejada convivem com pesquisas que questionam se foram originalmente compostos como conjunto ou para servir de conclusão ao Saltério. A ordem do Texto Massorético, a moldura *Hallelu-Yah* e os vínculos literários sustentam sua função conclusiva na forma recebida; manuscritos antigos, como 11QPsᵃ, mostram que a ordem e a disposição de salmos podiam diferir.
+
+### 22.3. Resultado e limites
+
+**Salmos 141–150: CONFERIDOS EM NÍVEL INICIAL.** Com este bloco, os 150 Salmos estão conferidos em nível inicial para fins de sumário e indexação. Isso significa revisão preliminar de títulos editoriais, subtítulos, referências-chave, sínteses temáticas e indexação cumulativa; não significa que cada Salmo tenha recebido exegese integral, auditoria textual aprofundada ou validação de sua redação canônica HNK-MAV.
+
+Não foram localizados, nesta etapa, textos canônicos individuais aprovados para todos os Salmos 141–150. Portanto, não se declara cotejo integral com uma redação HNK-MAV aprovada. Nenhum texto canônico foi alterado. Nenhum estudo TE, TD, FE ou FE-NA foi iniciado ou aprovado por esta validação.
+
+### 22.4. Fontes externas consultadas
+
+- Frank-Lothar Hossfeld e Erich Zenger, *Psalms 3: A Commentary on Psalms 101–150*, Hermeneia (Augsburg Fortress, 2011), comentários de Salmos 141–145 e excursus sobre a composição dos Salmos 146–150: https://www.jstor.org/stable/j.ctvb936cb
+- Adele Berlin, Avigdor Shinan e Benjamin D. Sommer, *The JPS Bible Commentary: Psalms 120–150* (Jewish Publication Society, 2022), comentários de Salmos 145–147 e discussão sobre a sequência dos Salmos 146–150 no Texto Massorético e em 11QPsᵃ: https://www.jstor.org/stable/jj.5699269
+- Howard N. Wallace, *Psalms*, Readings: A New Biblical Commentary (Sheffield Phoenix Press, 2009), seção sobre Salmos 146–150 e sua função como grande doxologia do Saltério: https://www.sbl-site.org/wp-content/uploads/2025/01/WallacePsalms.pdf
+- Nancy deClaissé-Walford, “Commentary on Psalm 145:1–8,” *Working Preacher*, sobre a posição do Salmo 145 antes da conclusão em Salmos 146–150 e sua forma acróstica: https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-25/commentary-on-psalm-1451-8-4
+- Paul K.-K. Cho, “Commentary on Psalm 145:8–14,” *Working Preacher*, sobre o Salmo 145 como transição para os cinco salmos finais: https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-14/commentary-on-psalm-1458-14-3
+- Alma Brodersen, *The End of the Psalter: Psalms 146–150 in the Masoretic Text, the Dead Sea Scrolls, and the Septuagint*, estudo sobre a questão da formação e posição dos cinco salmos finais: https://api.pageplace.de/preview/DT0400.9783110536096_A30248333/preview-9783110536096_A30248333.pdf
+
+---
+
+**Atualização de governança:** versão 1.6.0. A validação inicial dos 150 Salmos está concluída (150 de 150). O sumário e o índice permanecem instrumentos editoriais de navegação, não textos canônicos nem estudos oficiais. A etapa seguinte, caso autorizada, deverá ser definida como auditoria aprofundada ou seleção de passagens para o protocolo TE; esta conclusão não inicia automaticamente TE, TD, FE ou FE-NA.
