@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.6.9  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–70 conferidos em nível inicial).  
+**Versão:** 1.7.0  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–80 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -1312,20 +1312,20 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 **Palavras-chave:** libertação, êxodo, celebração, escuta, obediência, aliança, resistência, provisão, fidelidade.
 
-### SALMO 82 — Deus julga os juízes e defende os vulneráveis
-**Subtítulo:** Denúncia da injustiça das autoridades e chamado à defesa dos fracos.
+### SALMO 82 — O Senhor confronta os poderes que pervertem a justiça
+**Subtítulo:** Cena de julgamento divino e denúncia daqueles que deixam de defender os vulneráveis.
 
 **Versículos-chave:** 82:1–4; 82:5–8.
 
-**Tema central:** Deus se apresenta julgando aqueles que exercem autoridade e deveriam promover justiça. Eles são confrontados por favorecerem os ímpios e deixarem de defender pobres, órfãos, aflitos e necessitados.
+**Tema central:** O Senhor se levanta em uma cena de julgamento e confronta os chamados “elohim” por não promoverem justiça nem defenderem pobres, órfãos, aflitos e necessitados. A identidade desses destinatários é debatida: as interpretações incluem seres da assembleia divina e autoridades ou juízes humanos.
 
-**Tema teológico:** O Senhor é o juiz supremo e exige que toda autoridade humana pratique justiça. A linguagem de “deuses” no cenário do Salmo está ligada aos destinatários da repreensão e ao exercício de autoridade; sua interpretação exige atenção ao contexto e não deve ser usada para afirmar que governantes humanos possuem divindade.
+**Tema teológico:** O Senhor é o juiz supremo e exige justiça. A expressão hebraica *elohim* e a cena da assembleia admitem interpretações distintas — seres divinos, autoridades humanas ou juízes — e não devem ser reduzidas a uma identificação indiscutível. Em qualquer leitura, a denúncia central é a perversão do julgamento e o abandono dos vulneráveis.
 
 **Tema terapêutico-humano:** Abuso institucional, negligência, desigualdade e vulnerabilidade diante de autoridades. O texto oferece fundamento para defender os desamparados e denunciar a injustiça, sem incitar violência.
 
 **Tema espiritual-devocional:** Avaliar o exercício da autoridade à luz da justiça de Deus, proteger os vulneráveis e pedir que o Senhor julgue retamente a terra.
 
-**Palavras-chave:** juízo, autoridades, justiça, pobres, órfãos, necessitados, abuso de poder, defesa, soberania.
+**Palavras-chave:** juízo divino, elohim, assembleia, autoridades, juízes, justiça, pobres, órfãos, necessitados, abuso de poder, soberania.
 
 
 | Ameaça coletiva e pedido de proteção | Sl 83:1–18 | A comunidade pede intervenção diante de uma coalizão ameaçadora. |
@@ -2586,9 +2586,12 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Videira e história de Israel | Sl 80:8–16 | A imagem da videira representa o povo plantado e cuidado por Deus. |
 | Libertação e memória do êxodo | Sl 81:1–10 | A celebração recorda a libertação e fundamenta o chamado à fidelidade. |
 | Escuta e resistência à voz de Deus | Sl 81:11–16 | A recusa em ouvir é contrastada com o bem que Deus desejava conceder. |
-| Justiça no exercício da autoridade | Sl 82:1–4 | Os juízes são responsabilizados por não defenderem os vulneráveis. |
+| Justiça no exercício da autoridade | Sl 82:1–4 | Os destinatários da repreensão são identificados de modos distintos na pesquisa; o eixo ético é a defesa dos vulneráveis. |
 | Defesa de pobres, órfãos e necessitados | Sl 82:3–4 | A justiça divina exige proteção concreta dos desamparados. |
 | Deus como juiz supremo das nações | Sl 82:8 | O Salmo encerra pedindo que Deus julgue a terra. |
+| Restauração e refrão comunitário | Sl 80:3, 7, 19 | A repetição do pedido para que Deus restaure o povo e faça brilhar sua face estrutura o lamento. |
+| Festas, calendário lunar e memória da libertação | Sl 81:1–5 | Lua nova e lua cheia aparecem no chamado festivo; a identificação com as festas do sétimo mês é provável, mas não deve ser tratada como certeza absoluta. |
+| Assembleia divina e identidade dos “elohim” | Sl 82:1–8 | A identidade dos destinatários do julgamento é debatida; as leituras incluem seres divinos e autoridades humanas. |
 | Conflito e oração por proteção | Sl 83:1–18 | A comunidade clama diante de ameaças e pede que Deus aja com justiça. |
 | Peregrinação e desejo pela presença | Sl 84:1–12 | O salmista expressa anseio pela casa e pelos átrios do Senhor. |
 | Misericórdia e restauração | Sl 85:1–13 | A memória do perdão conduz ao pedido por renovação e paz. |
