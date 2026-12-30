@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 1.6.1  
-**Versão deste relatório:** 0.1.0  
-**Status:** VALIDAÇÃO PARCIAL — etapa inicial concluída; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório e cotejo editorial inicial das entradas correspondentes aos Salmos 23 e 91.
+**Versão do sumário examinada:** 1.6.3  
+**Versão deste relatório:** 0.2.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–10 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial das entradas 1–10 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
@@ -123,3 +123,42 @@ A validação seguirá por blocos, sem alterar silenciosamente o conteúdo:
 ---
 
 **Registro de governança:** validação parcial não deve ser apresentada como validação integral. Propostas editoriais não aplicadas não alteram o documento de sumário nem qualquer texto canônico. A conclusão desta validação exige evidência suficiente para cada passagem e rastreabilidade das fontes efetivamente examinadas.
+
+
+## 8. Validação inicial do bloco — Salmos 1–10
+
+**Base documental:** entradas do sumário versão 1.6.3, conferidas com consulta ao Texto Massorético hebraico e a comentários e estudos acadêmicos sobre Salmos 1–14 e 9–10. Não foram localizados arquivos individuais de texto HNK-MAV aprovado para os Salmos 1–10 na pasta canônica consultada; portanto, esta etapa não certifica correspondência com uma redação HNK-MAV aprovada.
+
+### 8.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 1 | Coerente | Contraste dos caminhos e centralidade da Torá/instrução; “instrução” é adequada, podendo-se explicitar Torá em materiais de estudo. |
+| 2 | Coerente | Realeza, Ungido, oposição das nações e chamado à reverência; a leitura messiânica posterior não deve apagar o contexto régio. |
+| 3 | Coerente | Clamor diante de adversários, confiança no Senhor e pedido final pelo povo. |
+| 4 | Coerente | Oração, retidão, confiança e descanso; a ressalva sobre insônia é aplicação pastoral responsável. |
+| 5 | Coerente | Oração matinal, pedido de direção e contraste entre maldade e justiça. |
+| 6 | Coerente | Lamento intenso, sofrimento corporal, pedido de misericórdia e confiança na escuta divina. |
+| 7 | Coerente | Refúgio, apelo por julgamento justo e integridade examinada diante de Deus. |
+| 8 | Coerente | Majestade do Criador, dignidade humana recebida e responsabilidade sobre a criação. |
+| 9 | Coerente | Louvor pela justiça divina, juízo e refúgio dos aflitos. |
+| 10 | Coerente | Denúncia da arrogância e exploração dos vulneráveis; Deus vê, ouve e julga. |
+
+### 8.2. Nota textual sobre Salmos 9–10
+
+O sumário utiliza a numeração do Texto Massorético, que apresenta os Salmos 9 e 10 separadamente. A Septuaginta e a Vulgata os unem em uma única unidade, numerada como Salmo 9. Comentários acadêmicos observam a continuidade temática e a estrutura de acróstico alfabético parcial/imperfeito, embora a extensão e a regularidade do padrão sejam debatidas. A separação em duas entradas no sumário é, portanto, compatível com a numeração hebraica adotada, desde que a diferença de numeração seja informada ao leitor.
+
+### 8.3. Resultado
+
+**Salmos 1–10: CONFERIDOS EM NÍVEL INICIAL, sem divergência material que exija correção imediata.** A conferência não substitui exegese detalhada, não aprova textos canônicos HNK-MAV e não inicia TE, TD ou FE. As aplicações terapêutico-humanas foram avaliadas como aplicações contemporâneas, subordinadas ao sentido bíblico, e não como definições lexicais ou diagnósticos.
+
+### 8.4. Fontes externas consultadas
+
+- Philip Sumpter, “The Canonical Shape of Psalms 1–14”, *Old Testament Essays* 32/2 (2019). O estudo analisa a relação programática de Salmos 1–2 e a sequência canônica dos Salmos 3–14. DOI: https://doi.org/10.17159/2312-3621/2019/v32n2a14.
+- Nancy L. deClaissé-Walford, Rolf A. Jacobson e Beth LaNeel Tanner, *The Book of Psalms*, New International Commentary on the Old Testament (2014), especialmente a seção “Psalm 9/10: The Power and Presence of God”, que discute a unidade literária, a numeração e o acróstico parcial.
+- Bruce K. Waltke, comentário sobre Salmos 1–41, especialmente a estrutura e as imagens de Salmos 7–10.
+- Sefaria, texto hebraico de Salmo 1, utilizado como apoio de conferência lexical para `torat YHWH` e `yehgeh` em 1:2.
+
+---
+
+**Atualização de governança:** versão 0.2.0. O bloco 1–10 foi conferido em nível inicial; não foi localizado texto HNK-MAV aprovado individual para essas dez passagens no diretório canônico consultado. A validação integral permanece pendente.
