@@ -2719,7 +2719,7 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 e validação do bloco 1–10 registrados em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
 - **Validação bíblico-editorial:** blocos 1–60 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 41–60 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
 - **Validação bíblico-editorial:** blocos 1–70 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 61–70 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
-- **Próxima etapa:** validação dos Salmos 71–80, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
+- **Próxima etapa:** validação dos Salmos 91–100, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
 
 ---
 
