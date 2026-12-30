@@ -1998,7 +1998,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 | Paz, justiça e bem comum | Sl 122:6–9 | A oração pela paz de Jerusalém expressa compromisso com o bem da comunidade. |
 
 
-## 2.14. Sumário detalhado — Salmos 123–132
+## 2.13. Sumário detalhado — Salmos 123–132
 
 ### SALMO 123 — Para ti levanto os meus olhos
 **Subtítulo:** O povo espera pela misericórdia do Senhor em meio ao desprezo.
@@ -2299,6 +2299,46 @@ Este índice reúne temas identificados nos Salmos 1–132. As referências indi
 | Justiça no exercício da autoridade | Sl 82:1–4 | Os juízes são responsabilizados por não defenderem os vulneráveis. |
 | Defesa de pobres, órfãos e necessitados | Sl 82:3–4 | A justiça divina exige proteção concreta dos desamparados. |
 | Deus como juiz supremo das nações | Sl 82:8 | O Salmo encerra pedindo que Deus julgue a terra. |
+
+| Conflito e oração por proteção | Sl 83:1–18 | A comunidade clama diante de ameaças e pede que Deus aja com justiça. |
+| Peregrinação e desejo pela presença | Sl 84:1–12 | O salmista expressa anseio pela casa e pelos átrios do Senhor. |
+| Misericórdia e restauração | Sl 85:1–13 | A memória do perdão conduz ao pedido por renovação e paz. |
+| Perdão e confiança em Deus | Sl 86:1–17 | O salmista pede misericórdia e reconhece a singularidade do Senhor. |
+| Sião e pertencimento dos povos | Sl 87:1–7 | A cidade de Deus é celebrada como lugar associado também a povos diversos. |
+| Lamento sem resolução imediata | Sl 88:1–18 | O Salmo mantém a expressão da aflição até o final, sem desfecho explícito. |
+| Aliança davídica em crise | Sl 89:1–52 | A fidelidade prometida a Davi é lembrada em meio à aparente rejeição. |
+| Mortalidade e sabedoria | Sl 90:1–17 | A brevidade da vida conduz ao pedido por sabedoria e compaixão. |
+| Refúgio e confiança em Deus | Sl 91:1–16 | Imagens de abrigo e proteção expressam confiança, não imunidade ao sofrimento. |
+| Louvor e florescimento na velhice | Sl 92:1–15 | A fidelidade de Deus é celebrada e o justo é comparado à árvore que floresce. |
+| Reinado e majestade do Senhor | Sl 93:1–5; 97:1–12; 99:1–9 | O Senhor reina sobre a criação e os povos. |
+| Justiça contra a opressão | Sl 94:1–23 | O salmista clama ao Juiz da terra contra a arrogância dos opressores. |
+| Adoração e advertência à escuta | Sl 95:1–11 | O convite ao louvor inclui a advertência para não endurecer o coração. |
+| Louvor entre as nações | Sl 96:1–13; 98:1–9 | A criação e os povos são convocados a celebrar o reinado justo de Deus. |
+| Rejeição do mal e santidade | Sl 97:10–12 | O amor ao Senhor envolve rejeitar o mal, sem hostilidade contra pessoas. |
+| Santidade e justiça do Rei | Sl 99:1–9 | O reinado divino é associado à justiça e à santidade. |
+| Gratidão e adoração comunitária | Sl 100:1–5 | O povo é convocado a servir e louvar o Senhor com gratidão. |
+| Integridade e responsabilidade na liderança | Sl 101:1–8 | O salmista relaciona o governo à integridade e à rejeição da perversidade. |
+| Lamento, fragilidade e esperança | Sl 102:1–28 | O aflito derrama sua queixa diante de Deus e contrasta a fragilidade humana com a permanência divina. |
+| Misericórdia e cuidado com a fragilidade humana | Sl 103:1–22 | O Senhor é celebrado por sua compaixão, perdão e conhecimento da condição humana. |
+| Criação e sustento da vida | Sl 104:1–35 | O poema louva a sabedoria e a provisão de Deus na criação. |
+| Memória da aliança e do êxodo | Sl 105:1–45 | A história das promessas e dos atos de Deus é recordada. |
+| Confissão comunitária e misericórdia | Sl 106:1–48 | Israel confessa sua infidelidade e recorda a persistência da misericórdia divina. |
+| Livramento e gratidão em experiências diversas | Sl 107:1–43 | Diferentes situações de aflição e socorro são reunidas em ação de graças. |
+| Louvor e confiança em meio à necessidade | Sl 108:1–13 | A confiança em Deus convive com o reconhecimento da necessidade de auxílio. |
+| Imprecação e entrega da justiça a Deus | Sl 109:1–31 | A linguagem intensa de lamento e juízo é dirigida a Deus, não uma licença para vingança. |
+| Realeza e esperança messiânica | Sl 110:1–7 | O poema real recebe releituras messiânicas no Novo Testamento, preservando seu contexto. |
+| Obras de Deus e sabedoria | Sl 111:1–10 | As obras do Senhor são celebradas como grandes, justas e dignas de memória. |
+| Generosidade e firmeza do justo | Sl 112:1–10 | O justo é retratado como reverente, generoso e firme, sem fórmula universal de riqueza. |
+| Exaltação de Deus e cuidado dos humildes | Sl 113:1–9 | O Senhor exaltado se inclina para levantar o pobre e o necessitado. |
+| Êxodo e poder libertador | Sl 114:1–8 | A poesia descreve a criação respondendo à presença do Deus libertador. |
+| Idolatria e falsas seguranças | Sl 115:1–18 | A confiança no Deus vivo é contrastada com a confiança em ídolos. |
+| Oração ouvida e gratidão | Sl 116:1–19 | O salmista agradece porque Deus ouviu seu clamor. |
+| Louvor universal | Sl 117:1–2 | Todos os povos são convocados a louvar o Senhor por sua fidelidade. |
+| Misericórdia, refúgio e pedra rejeitada | Sl 118:1–29 | O Salmo celebra o livramento e a misericórdia; a pedra rejeitada recebe retomadas no NT. |
+| Palavra e instrução como caminho de vida | Sl 119:1–176 | O poema acróstico celebra a instrução do Senhor como orientação para a vida. |
+| Mentira, hostilidade e busca da paz | Sl 120:1–7 | O peregrino clama em meio a palavras falsas e ambiente conflituoso. |
+| Guarda e proteção no caminho | Sl 121:1–8 | O Senhor guarda o peregrino, sem promessa de imunidade física. |
+| Jerusalém, adoração e paz comunitária | Sl 122:1–9 | A alegria da reunião para adorar se une à oração pela paz da cidade. |
 | Humilhação e pedido de misericórdia | Sl 123:1–4 | A comunidade pede compaixão diante do desprezo e da arrogância. |
 | Memória comunitária do livramento | Sl 124:1–8 | Israel reconhece que seu socorro veio do Senhor. |
 | Confiança e estabilidade | Sl 125:1–5 | A firmeza do monte Sião representa a confiança no Senhor. |
