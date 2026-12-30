@@ -1,6 +1,6 @@
 # FE — Salmo 23
-**Versão:** 0.2.0  
-**Status:** minuta para avaliação editorial  
+**Versão:** 0.3.0  
+**Status:** minuta revisada para avaliação editorial  
 **Modalidade:** FE oficial — público geral  
 **Duração:** 15 minutos  
 **Participação sugerida:** seis participantes, um por seção  
@@ -29,9 +29,9 @@ Cada participante poderá ler um versículo e acompanhar sua explicação e refl
 > O Senhor é o meu pastor; nada me faltará, pois Ele cuida de mim e me dá aquilo de que preciso.
 
 **Explicação do texto bíblico:**  
-Davi apresenta o Senhor como seu Pastor. No hebraico, **יְהוָה רֹעִי — *YHWH ro‘î*** significa “O Senhor é meu pastor”. A palavra *ro‘î* expressa a relação de cuidado e condução. O pastor não apenas oferece alimento; ele acompanha e guia o rebanho.
+Davi apresenta o Senhor como seu Pastor. A palavra traduzida como “pastor”, no original, expressa uma relação de cuidado e condução. O pastor não apenas oferece alimento; ele acompanha e guia o rebanho.
 
-A expressão **לֹא אֶחְסָר — *lō’ ’eḥsār*** significa “não terei falta” ou “nada me faltará”. No contexto, não é uma promessa de receber tudo o que desejamos, mas uma declaração de confiança no cuidado do Senhor.
+A expressão traduzida como “nada me faltará” comunica a confiança de que o Senhor cuida das necessidades do salmista. No contexto, não é uma promessa de receber tudo o que desejamos, mas uma declaração de confiança no cuidado de Deus.
 
 **Pergunta sobre o texto:**  
 O que significa, para você, reconhecer o Senhor como seu Pastor?
@@ -53,7 +53,7 @@ O versículo nos ensina que o Senhor é nosso Pastor e cuida de nós. Nossa conf
 > Ele me faz descansar em pastagens verdes e me conduz a águas tranquilas, onde encontro descanso, paz e renovação.
 
 **Explicação do texto bíblico:**  
-O salmista descreve pastagens verdes e águas tranquilas: imagens de sustento, repouso e segurança. O verbo hebraico **יַרְבִּיצֵנִי — *yarbîṣēnî*** comunica “faz-me deitar” ou “leva-me a repousar”. Já **יְנַהֲלֵנִי — *yenahalēnî*** comunica conduzir ou guiar. É o Pastor quem conduz o rebanho a um lugar adequado.
+O salmista descreve pastagens verdes e águas tranquilas: imagens de sustento, repouso e segurança. No original, os verbos usados comunicam a ação do Pastor de fazer o rebanho repousar e de conduzi-lo. É o próprio Senhor quem guia para um lugar adequado.
 
 **Pergunta sobre o texto:**  
 Por que você acredita que o descanso também faz parte do cuidado de Deus?
@@ -75,7 +75,7 @@ A passagem apresenta um Deus que conduz ao sustento e ao descanso. Podemos confi
 > Ele restaura minha vida, renova minhas forças e me guia pelos caminhos de justiça, por amor do Seu nome, pois Ele é fiel ao Seu caráter e às Suas promessas.
 
 **Explicação do texto bíblico:**  
-A expressão hebraica **נַפְשִׁי — *nafshî*** significa, neste contexto, “minha vida” ou “meu ser”. O salmista fala de restauração que alcança sua vida. A palavra **צֶדֶק — *ṣedeq*** comunica justiça e retidão. Deus não apenas restaura; também conduz por caminhos corretos.
+A expressão traduzida como “minha vida”, no original, refere-se à própria vida ou ao ser do salmista. A palavra traduzida como “justiça” comunica também a ideia de retidão e caminho correto. Deus não apenas restaura; também conduz por caminhos justos.
 
 **Pergunta sobre o texto:**  
 O que mais chama sua atenção: Deus restaurar sua vida ou também orientar seu caminho?
@@ -97,7 +97,7 @@ O Senhor restaura e guia. A transformação envolve receber Seu cuidado e respon
 > Mesmo que eu atravesse o vale da sombra da morte, passando por momentos de profunda escuridão, medo e sofrimento, não terei medo, pois o Senhor está comigo. Então digo ao Senhor: “Sua vara me protege, e Seu cajado me guia e me dá segurança.”
 
 **Explicação do texto bíblico:**  
-A expressão hebraica **צַלְמָוֶת — *ṣalmāweṯ*** é tradicionalmente traduzida como “sombra da morte” e também pode ser entendida como “escuridão profunda”. A imagem comunica perigo e escuridão intensa. Davi não afirma que nunca passará pelo vale; sua confiança está na presença do Senhor.
+A expressão traduzida como “sombra da morte”, no original, também pode ser compreendida como “escuridão profunda”. A imagem comunica perigo e escuridão intensa. Davi não afirma que nunca passará pelo vale; sua confiança está na presença do Senhor.
 
 A vara e o cajado são imagens do cuidado pastoral. O texto afirma que consolam o salmista, sem exigir que atribuamos a cada instrumento uma função exclusiva.
 
@@ -143,7 +143,7 @@ O Senhor continua sendo Anfitrião mesmo quando os adversários estão presentes
 > Certamente, a bondade e a misericórdia do Senhor me acompanharão todos os dias da minha vida. Sua compaixão permanece comigo, mesmo quando falho e não mereço. Viverei na casa do Senhor, desfrutando de Sua presença, em comunhão com Ele e sob Seu cuidado por toda a minha vida.
 
 **Explicação do texto bíblico:**  
-Uma palavra hebraica importante é **חֶסֶד — *ḥesed***, que expressa amor leal, bondade comprometida e fidelidade relacional. O verbo **רָדַף — *rādap̄*** significa “perseguir” ou “ir no encalço”. A imagem é marcante: a bondade e o amor leal do Senhor acompanham o salmista todos os dias.
+A palavra traduzida como “misericórdia”, no original, possui um significado amplo: expressa amor leal, bondade comprometida e fidelidade. Não se trata apenas de um sentimento passageiro. O verbo traduzido como “acompanhar”, por sua vez, pode transmitir a imagem de perseguir ou ir no encalço. É uma figura marcante: a bondade e o amor fiel do Senhor seguem o salmista todos os dias.
 
 **Pergunta sobre o texto:**  
 O que muda quando reconhecemos que a bondade e a misericórdia de Deus nos acompanham durante toda a vida?
@@ -198,17 +198,18 @@ Senhor, Tu és nosso Pastor. Ensina-nos a reconhecer Teu cuidado, receber Tua di
 - Utilizar os versículos exatamente como registrados no texto HNK-MAV aprovado.
 - Organizar a participação de seis pessoas, uma por seção, quando o contexto permitir.
 - Respeitar o tempo; as perguntas podem ser respondidas brevemente, sem obrigar ninguém a expor experiências íntimas.
-- Explicar os termos hebraicos de modo simples e contextual; não transformar a mensagem em aula de hebraico.
+- Quando um termo original contribuir para a compreensão, explicar oralmente seu significado em português, por exemplo: “a palavra traduzida como misericórdia, no original, também comunica amor leal e fidelidade”. Não inserir grafia hebraica, grega ou aramaica nem transliteração no corpo do FE.
+- Não transformar a mensagem em aula de línguas bíblicas.
 - Não prometer ausência de sofrimento, cura automática, prosperidade material ou solução imediata de conflitos.
 - Não associar sofrimento à falta de fé nem culpabilizar quem enfrenta dificuldades.
 - Não usar a imagem dos adversários para estimular vingança ou hostilidade.
 - Manter a mensagem bíblica, pastoral e acessível ao público geral.
 
 ## AUDITORIA E PROVENIÊNCIA
+- Revisão v0.3.0: removidas do corpo do FE as grafias hebraicas e transliterações. Os significados relevantes são comunicados oralmente em português natural, com fórmulas como “a palavra traduzida como... no original comunica...”.
 - Derivado do TE — Salmo 23 v0.2.0 aprovado e do TD — Salmo 23 v0.2.0 aprovado.
 - Estrutura aplicada conforme DEC-2026-12-30-016.
 - Todos os seis versículos estão reproduzidos integralmente conforme o texto canônico HNK-MAV.
-- Termos hebraicos selecionados por relevância: *ro‘î*, *’eḥsār*, *yarbîṣēnî*, *yenahalēnî*, *nafshî*, *ṣedeq*, *ṣalmāweṯ*, *ḥesed* e *rādap̄*.
-- As formas originais, transliterações e significados são explicações contextuais resumidas; não substituem a análise completa do TE.
+- Os significados de termos originais foram transpostos para explicações em português natural, conforme a matriz exegética do TE e a explicação acessível do TD. O corpo do FE não reproduz grafias originais nem transliterações.
 - Esta minuta não altera o texto bíblico canônico.
 - **Status editorial:** aguardando avaliação e aprovação específica do FE oficial.
