@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.2.0  
-**Status:** Minuta editorial em elaboração — décima segunda entrega (apresentação geral e Salmos 1–112; Livros I, II e III concluídos e Livro IV em andamento)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–112 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 1.3.0  
+**Status:** Minuta editorial em elaboração — décima terceira entrega (apresentação geral e Salmos 1–122; Livros I, II e III concluídos e Livro IV em andamento)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–122 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -1823,6 +1823,180 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 **Palavras-chave:** temor do Senhor, justiça, generosidade, firmeza, confiança, pobres, sabedoria.
 
+
+## 2.13. Sumário detalhado — Salmos 113–122
+
+### SALMO 113 — O Senhor exaltado, que se inclina para os humildes
+**Subtítulo:** A majestade de Deus se manifesta também em seu cuidado pelos necessitados.
+
+**Versículos-chave:** 113:1–4; 113:5–9.
+
+**Tema central:** O Senhor é exaltado acima de todas as nações e, ainda assim, se inclina para levantar o pobre e a pessoa necessitada, concedendo dignidade e alegria.
+
+**Tema teológico:** Transcendência e cuidado divino: a grandeza do Senhor não significa distância indiferente. Ele governa sobre tudo e age em favor dos humildes.
+
+**Tema terapêutico-humano:** Dignidade em situações de pobreza, exclusão e humilhação; esperança de que a condição presente não define o valor de uma pessoa. O texto não deve ser convertido em promessa de mudança socioeconômica automática.
+
+**Tema espiritual-devocional:** Louvar a Deus por sua grandeza e por sua atenção aos que são desprezados, cultivando uma espiritualidade que também reconhece a dignidade dos vulneráveis.
+
+**Palavras-chave:** louvor, majestade, soberania, humildade, pobres, necessitados, dignidade, cuidado divino.
+
+### SALMO 114 — A criação diante do Deus libertador
+**Subtítulo:** A saída do Egito e a travessia da terra revelam o poder do Senhor.
+
+**Versículos-chave:** 114:1–4; 114:5–8.
+
+**Tema central:** A saída de Israel do Egito é celebrada por meio de imagens poéticas nas quais o mar recua, o Jordão se volta e a terra treme diante da presença do Senhor.
+
+**Tema teológico:** O Deus da aliança é apresentado como libertador e Senhor da criação. A poesia relembra o êxodo como acontecimento fundador da identidade de Israel e como manifestação do poder divino.
+
+**Tema terapêutico-humano:** Memória de libertação, transições difíceis e esperança diante de obstáculos que parecem intransponíveis. A aplicação não deve sugerir que toda dificuldade terá uma solução espetacular ou imediata.
+
+**Tema espiritual-devocional:** Recordar os atos de Deus, reconhecer sua soberania e responder à sua presença com reverência e confiança.
+
+**Palavras-chave:** êxodo, libertação, Israel, mar, Jordão, criação, presença, poder, memória.
+
+### SALMO 115 — A glória pertence ao Senhor
+**Subtítulo:** A confiança no Deus vivo em contraste com os ídolos sem vida.
+
+**Versículos-chave:** 115:1–8; 115:9–15; 115:16–18.
+
+**Tema central:** O Salmo atribui a glória ao nome do Senhor, contrasta o Deus vivo com os ídolos fabricados por mãos humanas e chama Israel, a casa de Arão e os que temem o Senhor a confiar nele.
+
+**Tema teológico:** A fidelidade e a misericórdia de Deus fundamentam a confiança. A crítica aos ídolos denuncia objetos incapazes de ver, ouvir ou agir e confronta a transferência da confiança última para aquilo que é criado.
+
+**Tema terapêutico-humano:** Dependência de falsas seguranças, idealização de poder e tendência a confiar de modo absoluto em coisas ou estruturas incapazes de sustentar a vida. A aplicação deve evitar classificar pessoas ou culturas de maneira simplista.
+
+**Tema espiritual-devocional:** Devolver a Deus a glória, examinar onde a confiança está depositada e cultivar fidelidade ao Senhor vivo.
+
+**Palavras-chave:** glória, confiança, ídolos, Deus vivo, misericórdia, fidelidade, bênção, louvor.
+
+### SALMO 116 — Amo o Senhor, porque Ele ouve minha voz
+**Subtítulo:** Gratidão pessoal pela escuta e pelo livramento de Deus.
+
+**Versículos-chave:** 116:1–4; 116:5–9; 116:12–19.
+
+**Tema central:** O salmista ama o Senhor porque foi ouvido em sua aflição; recorda o perigo enfrentado, agradece pelo livramento e pergunta como poderá responder aos benefícios recebidos.
+
+**Tema teológico:** Deus é compassivo e justo, ouve o clamor e é digno de gratidão. O Salmo associa a experiência pessoal de livramento à adoração pública e ao cumprimento dos votos.
+
+**Tema terapêutico-humano:** Memória de crises, gratidão, reconhecimento de ajuda recebida e retomada da vida após uma experiência ameaçadora. O testemunho do salmista não estabelece que todos serão livrados da mesma maneira.
+
+**Tema espiritual-devocional:** Reconhecer a ajuda recebida, agradecer ao Senhor e expressar a gratidão por meio de adoração e fidelidade concreta.
+
+**Palavras-chave:** gratidão, oração ouvida, aflição, livramento, compaixão, vida, votos, testemunho.
+
+### SALMO 117 — Todas as nações, louvem o Senhor
+**Subtítulo:** Um chamado universal fundamentado no amor fiel de Deus.
+
+**Versículos-chave:** 117:1–2.
+
+**Tema central:** Todos os povos são convocados a louvar o Senhor, porque seu amor leal para com seu povo é grande e sua fidelidade permanece.
+
+**Tema teológico:** O louvor ultrapassa as fronteiras de Israel e convoca as nações a reconhecerem a misericórdia e a fidelidade do Senhor. A brevidade do Salmo não diminui a amplitude de seu chamado.
+
+**Tema terapêutico-humano:** Pertencimento, reconhecimento, comunhão entre povos e superação de barreiras de hostilidade. A dimensão universal do convite não autoriza apagar diferenças históricas ou culturais.
+
+**Tema espiritual-devocional:** Louvar a Deus por seu amor fiel e reconhecer que sua grandeza não está limitada a um povo ou grupo.
+
+**Palavras-chave:** nações, povos, louvor, misericórdia, amor fiel, fidelidade, universalidade, adoração.
+
+### SALMO 118 — Sua misericórdia dura para sempre
+**Subtítulo:** Ação de graças pela resposta de Deus e celebração de sua salvação.
+
+**Versículos-chave:** 118:1–9; 118:14–18; 118:19–29.
+
+**Tema central:** A comunidade e o adorador proclamam a bondade permanente do Senhor, recordam o socorro recebido, celebram a pedra rejeitada que se tornou principal e entram em adoração.
+
+**Tema teológico:** O Senhor é refúgio e salvação; a confiança nele é superior à confiança em seres humanos ou governantes. A imagem da pedra rejeitada recebe retomadas importantes no Novo Testamento, especialmente em relação a Jesus, sem que se apague o contexto litúrgico e comunitário do Salmo.
+
+**Tema terapêutico-humano:** Rejeição, superação de ameaças, gratidão comunitária e reconstrução da esperança. A imagem da pedra não deve ser usada para garantir que toda pessoa rejeitada alcançará reconhecimento público.
+
+**Tema espiritual-devocional:** Dar graças pela misericórdia de Deus, buscar nele refúgio e participar do louvor comunitário com reverência.
+
+**Palavras-chave:** misericórdia, gratidão, refúgio, salvação, rejeição, pedra angular, vitória, adoração.
+
+### SALMO 119 — A palavra do Senhor como caminho de vida
+**Subtítulo:** Uma longa meditação poética sobre a instrução, a fidelidade e os mandamentos de Deus.
+
+**Versículos-chave:** 119:9–16; 119:33–40; 119:105; 119:129–136; 119:169–176.
+
+**Tema central:** Em forma de poema acróstico organizado pelas letras do alfabeto hebraico, o Salmo expressa amor, meditação, obediência, dependência e súplica em relação à palavra e à instrução do Senhor.
+
+**Tema teológico:** A palavra de Deus é apresentada como verdadeira, justa, confiável e orientadora. O Salmo não trata a instrução como mero acúmulo de informação, mas como caminho de fidelidade vivido diante de Deus. Sua estrutura alfabética reforça a abrangência poética do louvor e da meditação.
+
+**Tema terapêutico-humano:** Formação de valores, orientação em decisões, perseverança, disciplina e busca de sentido em períodos de aflição. A aplicação não deve transformar a leitura bíblica em técnica de controle emocional nem culpabilizar quem enfrenta sofrimento persistente.
+
+**Tema espiritual-devocional:** Meditar na palavra, pedir entendimento, praticar o que se aprende e recorrer a Deus quando a obediência parece difícil.
+
+**Palavras-chave:** Torá, instrução, palavra, mandamentos, meditação, sabedoria, obediência, perseverança, caminho, alfabeto hebraico.
+
+### SALMO 120 — Clamor em terra de conflito
+**Subtítulo:** O peregrino pede socorro diante da mentira e da hostilidade.
+
+**Versículos-chave:** 120:1–2; 120:5–7.
+
+**Tema central:** O salmista clama ao Senhor por causa de lábios mentirosos e vive como estrangeiro em meio a povos associados à hostilidade e à guerra.
+
+**Tema teológico:** Deus ouve o clamor e a mentira é apresentada como incompatível com a paz. O Salmo abre a coleção dos cânticos de peregrinação (120–134), retratando o início de uma jornada marcada pela tensão e pelo desejo de paz.
+
+**Tema terapêutico-humano:** Desgaste causado por falsidade, ambiente hostil, conflito prolongado e sensação de não pertencer. A experiência do salmista deve ser respeitada sem transformar povos nomeados no poema em rótulos para grupos contemporâneos.
+
+**Tema espiritual-devocional:** Pedir socorro a Deus, rejeitar a mentira e buscar a paz sem negar a realidade do conflito.
+
+**Palavras-chave:** peregrinação, mentira, conflito, hostilidade, paz, clamor, estrangeiro, socorro.
+
+### SALMO 121 — O meu socorro vem do Senhor
+**Subtítulo:** O guardião de Israel acompanha o peregrino em todo o caminho.
+
+**Versículos-chave:** 121:1–2; 121:3–8.
+
+**Tema central:** O peregrino declara que seu socorro vem do Criador dos céus e da terra e confessa que o Senhor guarda sua saída, sua entrada e toda a sua caminhada.
+
+**Tema teológico:** Deus é o guardião de seu povo; sua vigilância não dorme nem falha. A linguagem de proteção expressa confiança na presença e no cuidado divinos, não uma promessa de que o fiel jamais sofrerá acidentes, enfermidades ou perdas.
+
+**Tema terapêutico-humano:** Insegurança durante jornadas e transições, necessidade de apoio e busca de segurança diante do desconhecido. A passagem pode oferecer linguagem de confiança sem substituir medidas prudentes de proteção ou cuidado.
+
+**Tema espiritual-devocional:** Reconhecer a origem do socorro, confiar no cuidado constante do Senhor e entregar a Ele os caminhos e deslocamentos da vida.
+
+**Palavras-chave:** socorro, guarda, proteção, peregrinação, caminho, Criador, vigilância, saída, entrada.
+
+### SALMO 122 — Alegrei-me quando me disseram: vamos à casa do Senhor
+**Subtítulo:** Alegria pela adoração comunitária e oração pela paz de Jerusalém.
+
+**Versículos-chave:** 122:1–5; 122:6–9.
+
+**Tema central:** O peregrino celebra a chegada a Jerusalém, reconhece a cidade como centro de reunião do povo e ora por sua paz, segurança e bem-estar.
+
+**Tema teológico:** A adoração possui dimensão comunitária; Jerusalém é celebrada como lugar de reunião, justiça e culto. A oração pela paz da cidade expressa compromisso com o bem do povo e com a justiça, sem transformar a cidade em objeto de idealização política irrestrita.
+
+**Tema terapêutico-humano:** Pertencimento, comunhão, alegria de caminhar com outros e desejo de paz para a comunidade. O texto convida à participação responsável, sem sugerir que toda comunidade religiosa seja automaticamente segura ou justa.
+
+**Tema espiritual-devocional:** Valorizar a adoração comunitária, orar pela paz e buscar o bem daqueles com quem se compartilha a vida.
+
+**Palavras-chave:** Jerusalém, casa do Senhor, peregrinação, comunidade, paz, justiça, adoração, pertencimento.
+
+---
+
+
+| Louvor e dignidade dos humildes | Sl 113:1–9 | O Deus exaltado se inclina para levantar os pobres e necessitados. |
+| Êxodo e poder libertador de Deus | Sl 114:1–8 | A criação é poeticamente retratada respondendo à presença do Deus que libertou Israel. |
+| Idolatria e falsas seguranças | Sl 115:1–11 | O Deus vivo é contrastado com ídolos incapazes de agir; a confiança é dirigida ao Senhor. |
+| Oração ouvida e gratidão | Sl 116:1–19 | O salmista agradece porque Deus ouviu seu clamor e o socorreu. |
+| Amor fiel e fidelidade de Deus | Sl 117:1–2; 118:1–4, 29 | O louvor se fundamenta na misericórdia e na fidelidade permanentes do Senhor. |
+| Louvor universal entre as nações | Sl 117:1–2 | Todos os povos são convocados a louvar o Senhor. |
+| Refúgio e confiança acima do poder humano | Sl 118:5–9 | O Senhor é apresentado como auxílio mais seguro que a confiança em pessoas ou governantes. |
+| Rejeição e pedra principal | Sl 118:22–24 | A imagem da pedra rejeitada recebe retomadas no Novo Testamento e deve ser lida em seu contexto original e canônico. |
+| Palavra, instrução e obediência | Sl 119:1–176 | A instrução do Senhor orienta a vida e é objeto de meditação, amor e prática. |
+| Discernimento e formação de valores | Sl 119:9–16, 33–40 | A palavra é apresentada como orientação para escolhas e formação da conduta. |
+| Perseverança em meio à aflição | Sl 119:49–56, 81–88, 153–176 | O salmista busca sustento e entendimento em meio à oposição e ao sofrimento. |
+| Mentira e hostilidade | Sl 120:1–7 | O peregrino pede socorro diante de palavras falsas e de um ambiente marcado por conflito. |
+| Cânticos de peregrinação | Sl 120:1–122:9 | A jornada começa com clamor em ambiente hostil e avança para a confiança e a alegria comunitária. |
+| Socorro e guarda divina | Sl 121:1–8 | O Senhor guarda o peregrino em sua saída, entrada e caminhada. |
+| Proteção sem promessa de imunidade | Sl 121:3–8 | A linguagem de guarda expressa cuidado constante, não ausência absoluta de sofrimento. |
+| Adoração e pertencimento comunitário | Sl 122:1–5 | A alegria de Jerusalém é ligada à reunião do povo para adorar. |
+| Paz, justiça e bem comum | Sl 122:6–9 | A oração pela paz de Jerusalém expressa compromisso com o bem da comunidade. |
+
 ## 3. Índice temático — atualização cumulativa (Salmos 1–112)
 
 O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
@@ -2917,10 +3091,11 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 - **Entrega 9:** Salmos 73–82 — registrada nesta versão 0.9.0.
 - **Entrega 10:** Salmos 83–92 — registrada e complementada nesta versão 1.0.1.
 - **Entrega 11:** Salmos 93–102 — registrada nesta versão 1.1.0.
-- **Entrega 12:** Salmos 103–112 — registrada nesta versão 1.2.0.
-- **Próxima entrega:** Salmos 113–122, continuidade do Livro IV; prosseguir em blocos organizados até o Salmo 150.
+- **Entrega 12:** Salmos 103–112 — registrada na versão 1.2.0.
+- **Entrega 13:** Salmos 113–122 — registrada nesta versão 1.3.0.
+- **Próxima entrega:** Salmos 123–132, continuidade dos Cânticos de Peregrinação e do Livro V; prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.2.0 registra a Entrega 12 (Salmos 103–112); o Livro III (Salmos 73–89) está concluído e o Livro IV (Salmos 90–106) permanece em andamento. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.3.0 registra a Entrega 13 (Salmos 113–122); o Livro III (Salmos 73–89) está concluído e o Livro IV (Salmos 90–106) permanece em andamento. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
