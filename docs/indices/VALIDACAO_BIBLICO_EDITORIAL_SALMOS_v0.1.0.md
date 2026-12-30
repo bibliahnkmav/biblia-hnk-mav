@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 1.6.5  
-**Versão deste relatório:** 0.4.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–30 conferidos em nível inicial; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20 e 21–30 com base em estudos de referência e conteúdo bíblico.
+**Versão do sumário examinada:** 1.6.6  
+**Versão deste relatório:** 0.5.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–40 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30 e 31–40 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
@@ -289,3 +289,72 @@ A conferência não equivale a exegese exaustiva, não certifica correspondênci
 ---
 
 **Atualização de governança:** versão 0.4.0. O bloco 21–30 foi conferido em nível inicial com fontes de comparação; não foram localizados textos HNK-MAV aprovados individuais para essas dez passagens no diretório canônico consultado. A validação integral dos 150 Salmos permanece pendente.
+
+
+## 11. Validação inicial do bloco — Salmos 31–40
+
+**Base documental:** entradas do sumário versão 1.6.6, conferidas com o texto bíblico na numeração do Texto Massorético e comentários bíblicos, notas textuais e estudos literários de comparação. Não foram localizados arquivos individuais de texto HNK-MAV aprovado para os Salmos 31–40 na pasta canônica consultada; portanto, esta etapa não certifica correspondência com uma redação HNK-MAV aprovada.
+
+### 11.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 31 | Coerente, com ressalva textual | O poema combina confiança, súplica, sofrimento, isolamento social, ação de graças e exortação comunitária. A entrega da vida/espírito em 31:5 é retomada por Jesus em Lucas 23:46. Em 31:10 existe uma diferença textual relevante: o Texto Massorético traz termo normalmente entendido como “iniquidade”, enquanto a Septuaginta e a tradição siríaca sustentam a leitura “aflição” adotada por algumas traduções. A entrada não deve ocultar essa questão em estudo futuro. |
+| 32 | Coerente | A bênção do perdão, a lembrança do sofrimento durante o silêncio, a confissão, a declaração de perdão e a instrução divina correspondem ao movimento do Salmo. “Sem engano” não significa impecabilidade, mas sinceridade que não encobre a transgressão. O termo do título (*maskil*) tem significado técnico incerto e não deve receber definição categórica. |
+| 33 | Coerente | Hino comunitário que celebra a palavra, a criação, o governo divino e a limitação dos recursos militares e dos planos das nações. A confiança repousa no caráter e no poder do Senhor; o texto termina em espera, não em presunção de proteção automática contra toda calamidade. |
+| 34 | Coerente, com precisão formal | Ação de graças individual que se amplia em convite comunitário e instrução ética sobre temor do Senhor, fala, bem e busca da paz. É um acróstico alfabético hebraico com irregularidade: falta a linha iniciada por *waw* no Texto Massorético e há uma linha final adicional iniciada por *pe*. O Salmo afirma que o justo enfrenta aflições (v. 19), impedindo leitura como promessa de vida sem sofrimento. |
+| 35 | Coerente | Lamento/imprecação em ciclos de súplica e denúncia de falsas acusações, traição e perseguição. As imagens de combate e os pedidos contra adversários são dirigidos a Deus como juiz e defensor; não autorizam vingança privada ou violência contemporânea. |
+| 36 | Coerente, com ressalva textual | O contraste entre a perversidade humana e a amplitude do amor leal, da fidelidade, da justiça e da fonte da vida corresponde ao poema. A abertura do v. 1 é textualmente difícil: a leitura do Texto Massorético pode ser traduzida como “oráculo da transgressão” no coração do salmista, enquanto testemunhos antigos e propostas editoriais apoiam a leitura “em seu coração”, referindo-se ao ímpio. A síntese atual evita fixar uma solução. |
+| 37 | Coerente, com precisão sapiencial | O poema é uma instrução sapiencial alfabética, embora o acróstico não seja perfeitamente regular. O tema da posse/herança da terra está ligado ao horizonte do poema e à justiça diante da prosperidade dos maus; não deve ser convertido em promessa individual de riqueza, sucesso imediato ou ausência de injustiça. |
+| 38 | Coerente, com ressalva pastoral importante | O salmista associa sua enfermidade, sofrimento e culpa em uma oração penitencial, mas o testemunho particular não permite concluir que toda doença ou sofrimento seja punição por pecado pessoal. A síntese atual explicita corretamente esse limite e inclui isolamento e hostilidade social. |
+| 39 | Coerente | A reflexão sobre a brevidade da vida, o silêncio, a fragilidade e a esperança em Deus corresponde ao poema. A linguagem de mortalidade não desvaloriza a vida nem oferece explicação simplista para o sofrimento; o encerramento contém uma súplica tensa, não uma resolução emocional plena. |
+| 40 | Coerente, com ressalva textual e canônica | O Salmo combina memória de livramentos, proclamação pública da justiça divina, disposição para obedecer e novo pedido de socorro. Em 40:6 do Texto Massorético, a imagem é “ouvidos cavados/abertos”; a Septuaginta traz “corpo preparado”, leitura citada em Hebreus 10:5. A relação deve ser explicada como diferença entre testemunhos textuais e recepção apostólica, sem substituir uma forma pela outra. A crítica aos sacrifícios não deve ser apresentada como rejeição absoluta do sistema sacrificial: o contexto enfatiza a prioridade da escuta e obediência à vontade de Deus. |
+
+### 11.2. Observações textuais, literárias e teológicas
+
+**Salmo 31:5 e Lucas 23:46.** A expressão hebraica traduzida como “nas tuas mãos entrego o meu espírito” é uma declaração de confiança e entrega da própria vida ao Senhor. Lucas 23:46 retoma essa linguagem na fala de Jesus. A conexão cristológica é legítima e explícita no Novo Testamento, mas não elimina o sentido do Salmo como oração de confiança em meio à aflição.
+
+**Salmo 31:10 — Texto Massorético e versões antigas.** Há diferença entre *ʿăwōnî* (“minha iniquidade”) no Texto Massorético e a leitura relacionada a *ʿŏnî* (“minha aflição”) refletida na Septuaginta e na tradição siríaca. A diferença afeta a interpretação da frase sobre o enfraquecimento do vigor. Como a entrada do sumário não reproduz uma tradução específica do versículo, não se propõe alteração; o ponto deverá ser decidido com base na fonte textual adotada quando o texto canônico deste Salmo for desenvolvido.
+
+**Salmo 32 — confissão e instrução.** O poema não reduz o perdão a um mecanismo psicológico. A confissão é reconhecimento verdadeiro da transgressão diante de Deus; o perdão é atribuído ao Senhor. Nos vv. 8–9, o discurso muda para a instrução/orientação divina, e o termo *maskil* do título permanece de significado discutido. A formulação atual é compatível com essa estrutura.
+
+**Salmo 33 — soberania e espera.** O hino não oferece uma lista de garantias de conforto. A comunidade espera no Senhor e pede que seu amor leal permaneça sobre ela (vv. 20–22). A síntese atual preserva o caráter comunitário e a confiança sem transformar a providência em contrato de imunidade.
+
+**Salmo 34 — acróstico e instrução.** A estrutura alfabética está incompleta no Texto Massorético: falta a linha de *waw* e há uma linha final com *pe* após a sequência. O poema articula testemunho de livramento (vv. 1–7), convite a experimentar a bondade do Senhor e instrução ética (vv. 8–14), e afirmações sobre a atenção divina aos justos e suas aflições (vv. 15–22). “Provem e vejam” não deve ser reduzido a uma experiência sensorial ou emocional isolada.
+
+**Salmo 35 — linguagem imprecatória.** O poema organiza pedidos de intervenção divina, lamentos por acusações e traição e votos de louvor. A linguagem de guerra é parte da súplica por justiça; a aplicação responsável entrega a causa ao Juiz divino e não legitima retaliação pessoal.
+
+**Salmo 36:1 — dificuldade do texto hebraico.** A expressão inicial é incomum e admite discussão textual e sintática. Há propostas que leem “oráculo da transgressão” e outras que, com apoio de testemunhos antigos, entendem “a transgressão fala ao ímpio em seu coração”. Como a síntese editorial descreve o contraste geral sem decidir a frase, não há alteração obrigatória.
+
+**Salmo 37 — sabedoria e promessa.** O poema é uma composição sapiencial de exortações e máximas, com forma alfabética irregular. A prosperidade dos ímpios e a posse da terra são questões concretas de justiça no horizonte do texto. Suas afirmações não devem ser isoladas como garantias automáticas de prosperidade, segurança ou vitória imediata para cada indivíduo; a própria literatura sapiencial contém tensões que impedem transformar cada máxima em regra absoluta.
+
+**Salmo 38 — doença, culpa e contexto antigo.** O salmista assume culpa pessoal e interpreta sua condição dentro de sua oração penitencial. Isso deve ser apresentado como a experiência e a teologia expressas pelo orante, não como diagnóstico universal sobre a origem de doenças. O poema também registra abandono social, dor e necessidade de socorro.
+
+**Salmo 39 — mortalidade e esperança.** A palavra hebraica *hebel* comunica vapor/sopro e a transitoriedade da existência. O Salmo aproxima-se, em linguagem e reflexão, de Jó e Eclesiastes. A oração final mantém a tensão entre a dependência de Deus e o pedido para que Ele afaste por um momento seu olhar disciplinador.
+
+**Salmo 40:6–8 — Texto Massorético, Septuaginta e Hebreus 10.** O Texto Massorético apresenta a imagem dos “ouvidos” que Deus abriu/cavou, indicando disposição para ouvir e obedecer. A Septuaginta traduz a expressão como “corpo preparado”, forma citada em Hebreus 10:5–10 e aplicada à missão sacrificial de Jesus. O estudo posterior deverá distinguir: (1) a forma hebraica do Salmo; (2) a tradução grega antiga; e (3) a interpretação cristológica de Hebreus. A leitura de Hebreus não deve ser usada para apagar a forma hebraica do Salmo, nem a diferença deve ser tratada como erro simples de citação. O contexto de Salmo 40 enfatiza obediência à vontade divina e não uma rejeição absoluta de todo sacrifício.
+
+### 11.3. Resultado do bloco 31–40
+
+**Salmos 31–40: CONFERIDOS EM NÍVEL INICIAL, sem divergência material que exija correção imediata no sumário.** Foram registradas ressalvas textuais e interpretativas que deverão orientar estudos futuros, especialmente em Salmos 31:10, 36:1 e 40:6–8. Não foi identificada necessidade de alterar títulos, subtítulos, versículos-chave ou sínteses nesta etapa.
+
+O índice temático cumulativo já contempla os temas centrais dos Salmos 31–40; não foi necessária inclusão, remoção ou reescrita de entradas nesta entrega.
+
+A conferência não equivale a exegese exaustiva, não certifica correspondência com textos HNK-MAV aprovados individuais e não inicia TE, TD, FE ou FE-NA.
+
+### 11.4. Fontes externas consultadas
+
+- Craig C. Broyles, *Psalms*, Understanding the Bible Commentary Series (Baker Books, edição 2012; originalmente publicado em 1999), comentários sobre Salmos 31–40. PDF consultado: https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Psalms-Understanding-the-Bible-Commentary-Series-by-Craig-C.-Broyles-z-lib.org_.epub-Copy.pdf
+- NET Bible, Salmo 31 e notas textuais, especialmente 31:5 e 31:10: https://classic.net.bible.org/bible.php?book=Psa&chapter=31&mode=print
+- NET Bible, Salmo 32 e notas sobre *maskil*, confissão e perdão: https://classic.net.bible.org/bible.php/b/d/bible.php?book=Psa&chapter=32
+- LarsOlov Eriksson, “Commentary on Psalm 34:1–10, 22”, *Working Preacher*, sobre gênero, elementos sapienciais e acróstico: https://www.workingpreacher.org/commentaries/revised-common-lectionary/all-saints-sunday/commentary-on-psalm-341-10-22-5
+- Craig C. Broyles, *Psalms Through the Centuries, Volume Two*, discussão sobre o acróstico e a estrutura de Salmo 34: https://www.slithm.edu.lk/wp-content/uploads/2022/02/psalms_through_the_enturies.pdf
+- O. Palmer Robertson, “The Alphabetic Acrostic in Book I of the Psalms: An Overlooked Element of Psalter Structure”, *Journal for the Study of the Old Testament* 40/2 (2015), 225–238: https://journals.sagepub.com/doi/abs/10.1177/0309089215621218
+- Botha, estudo acadêmico sobre Salmo 37, sua forma acróstica e orientação sapiencial: https://repository.up.ac.za/bitstreams/224d97f2-0696-4b06-8991-119afaf69380/download
+- United States Conference of Catholic Bishops, Salmo 38 e nota introdutória: https://bible.usccb.org/bible/psalms/38
+- “Hebrews 10:5 / LXX Psalm 39:7 / Psalm 40:7”, *Intertextual Bible*, comparação entre Texto Massorético, Septuaginta e Hebreus: https://intertextual.bible/read/hebrews-10.5/psalm-40.7/lxx-psalm-39.7
+- Martin Karrer, estudo sobre Hebreus e a Septuaginta, com análise da forma grega de Salmo 39:7 (LXX): https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/131542/Karrer_078.pdf?isAllowed=y&sequence=1
+
+---
+
+**Atualização de governança:** versão 0.5.0. O bloco 31–40 foi conferido em nível inicial com fontes de comparação; não foram localizados textos HNK-MAV aprovados individuais para essas dez passagens no diretório canônico consultado. A validação integral dos 150 Salmos permanece pendente.
