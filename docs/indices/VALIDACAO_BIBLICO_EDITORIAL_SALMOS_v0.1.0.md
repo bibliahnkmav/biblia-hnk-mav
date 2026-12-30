@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 1.6.7  
-**Versão deste relatório:** 0.6.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–50 conferidos em nível inicial; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40 e 41–50 com base em estudos de referência e conteúdo bíblico.
+**Versão do sumário examinada:** 1.6.8  
+**Versão deste relatório:** 0.7.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–60 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50 e 51–60 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
@@ -420,3 +420,66 @@ A conferência não equivale a exegese exaustiva, não certifica correspondênci
 ---
 
 **Atualização de governança:** versão 0.6.0. O bloco 41–50 foi conferido em nível inicial com fontes de comparação; não foram localizados textos HNK-MAV aprovados individuais para essas dez passagens no diretório canônico consultado. A validação integral dos 150 Salmos permanece pendente.
+
+
+---
+
+## 13. Validação inicial do bloco — Salmos 51–60
+
+**Base documental:** entradas do sumário versão 1.6.8, conferidas com o texto bíblico na numeração do Texto Massorético e com comentários bíblicos e estudos acadêmicos de comparação. Esta etapa não certifica correspondência com redações canônicas HNK-MAV aprovadas individuais para os Salmos 51–60.
+
+### 13.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 51 | Coerente, com ressalvas histórico-textuais | A confissão, o apelo à misericórdia, a purificação, o pedido por coração puro e espírito firme, a promessa de testemunho e a oração final por Sião estão representados. O título associa o poema a Davi e ao episódio de Bate-Seba/Natã (2Sm 11–12), mas essa atribuição superscrita deve ser distinguida do corpo do poema e da discussão sobre sua datação. O v. 5 não deve ser isolado para impor uma doutrina completa de pecado original nem para condenar a concepção ou o nascimento. |
+| 52 | Coerente, com ressalva textual | O contraste entre a língua destrutiva, a confiança na riqueza e a oliveira que floresce na casa de Deus corresponde ao poema. A leitura como ensino litúrgico sobre os caminhos do justo e do perverso é plausível. O hebraico de 52:1 é difícil e a tradição siríaca oferece uma leitura alternativa; a síntese não depende de resolver essa variante. |
+| 53 | Coerente | O Salmo reproduz amplamente o Salmo 14, mas não é cópia sem diferenças: emprega predominantemente Elohim em vez do nome YHWH, em consonância com o contexto do Saltério Eloísta (Sl 42–83), e apresenta diferenças especialmente no v. 5. A síntese registra adequadamente a corrupção, a exploração e a esperança de restauração. |
+| 54 | Coerente, com ressalva histórica | A oração reúne pedido de justiça, ameaça, confiança em Deus como ajudador e sustentador e promessa de louvor/oferta. O título liga o Salmo aos zifeus e a 1 Samuel 23:19, mas a reconstrução do cenário original não deve ser tratada como certeza; o poema também possui forma e linguagem litúrgicas. |
+| 55 | Coerente | O poema combina angústia interior, desejo de escapar, ameaça coletiva na cidade e traição de um companheiro íntimo. A síntese preserva a dimensão pessoal e social. A aplicação não deve exigir reconciliação imediata nem impedir limites protetivos diante de violência ou abuso. |
+| 56 | Coerente | O movimento entre lamento, declarações repetidas de confiança e louvor final está bem representado. A confiança não significa ausência de medo: o próprio poema começa reconhecendo a ameaça e menciona as lágrimas e os caminhos do salmista (v. 8). A imagem do recipiente/livro de lágrimas é poética e não deve ser reduzida a descrição literal. |
+| 57 | Coerente, com ampliação temática registrada no índice | O pedido individual de refúgio sob as asas divinas se amplia para a glória de Deus acima dos céus e sua proclamação entre as nações (vv. 5, 9–11). A relação das “asas” com o simbolismo do querubim/arca é uma proposta interpretativa possível, não um dado explícito do poema. O sumário enfatiza corretamente proteção e louvor, e o índice foi ampliado para explicitar a dimensão cósmica e internacional. |
+| 58 | Coerente, com ressalva textual importante | O poema denuncia autoridades/juízes injustos e pede que Deus estabeleça justiça. A identificação dos destinatários de 58:1 é discutida: o Texto Massorético apresenta uma forma difícil, frequentemente traduzida como “silêncio”, e há propostas relacionadas a “deuses”, “poderosos” ou juízes. A linguagem imprecatoria deve ser reconhecida como oração dirigida a Deus, não autorização para vingança ou violência privada. |
+| 59 | Coerente, com ressalva de composição | O Salmo articula ameaças pessoais, violência e agitação urbana, referência às nações, confissão de confiança e voto de louvor. A ocasião histórica exata permanece incerta; não se deve reduzir automaticamente os inimigos a conflitos interpessoais contemporâneos. |
+| 60 | Coerente, com ressalva histórico-textual | O lamento comunitário expressa derrota, sensação de rejeição divina, pedido de restauração e confiança no auxílio do Senhor. O título associa o poema a conflitos de Davi com Aram e Edom, mas as narrativas históricas e os números da derrota de Edom apresentam diferenças (12 mil no título; 18 mil em 2Sm 8:13). O oráculo de 60:6–8 e a retomada de 60:5–12 em 108:6–13 merecem atenção. O texto não autoriza transformar a linguagem territorial e militar em promessa contemporânea de conquista. |
+
+### 13.2. Observações textuais, literárias e teológicas
+
+**Salmo 51 — confissão, criação e renovação.** O poema utiliza uma série de termos para a transgressão e pede que Deus apague, lave e purifique. A raiz hebraica de “criar” em 51:10 (*bārāʾ*) ressalta a ação criadora de Deus na renovação do coração; a formulação não apresenta a transformação como mero esforço de autoconstrução. A declaração “contra ti, contra ti somente” (v. 4) situa a confissão diante de Deus, mas não elimina os danos causados a outras pessoas nem a responsabilidade social do pecador. O v. 5 admite diferentes leituras teológicas; não deve, isoladamente, ser transformado em tratado sobre a origem do pecado. Os vv. 18–19 ampliam a oração para Sião e sua restauração, aspecto que precisa permanecer ligado ao conjunto do poema.
+
+**Salmo 52 — fala destrutiva e confiança deslocada.** A crítica recai sobre a língua que planeja destruição, a mentira e a confiança na riqueza. A oliveira verdejante é imagem de permanência e florescimento na relação com Deus. A dificuldade de 52:1 e as propostas da tradição siríaca devem ser registradas em estudos futuros que tratem do texto hebraico em detalhe; não obrigam a alterar a síntese editorial atual.
+
+**Salmo 53 — relação com Salmo 14.** A correspondência entre os poemas é muito próxima, mas a redação de Salmo 53 apresenta diferenças, incluindo o uso predominante de Elohim e uma reformulação de 14:5–6 em 53:5. A síntese não deve fundir os dois textos nem tratar as diferenças como irrelevantes.
+
+**Salmo 54 — título e cenário litúrgico.** A ligação com 1 Samuel 23:19 é antiga e coerente com a situação de ameaça atribuída a Davi, mas a superscrição funciona como enquadramento interpretativo. A estrutura do poema — súplica, descrição da ameaça, confiança, pedido de justiça e voto de louvor — permite seu uso litúrgico além de uma única reconstrução biográfica.
+
+**Salmo 55 — sofrimento individual e crise comunitária.** A imagem das asas da pomba (vv. 6–8) expressa o desejo de escapar da violência; não deve ser lida como covardia ou falta de fé. A traição de um amigo (vv. 12–14) ocorre dentro de um quadro mais amplo de desordem na cidade (vv. 9–11). O v. 22 convida a lançar o fardo sobre o Senhor, sem eliminar a necessidade de proteção, apoio e ação responsável.
+
+**Salmo 56 — confiança pronunciada em meio ao medo.** As declarações de confiança (vv. 3–4 e 10–11) estão entre descrições de perseguição e ameaça. Elas funcionam como palavras de fé pronunciadas durante a aflição, e não como prova de que o orante já não sente medo. O v. 8 expressa que Deus leva em conta a peregrinação e as lágrimas do fiel; a imagem é poética e comunica atenção divina ao sofrimento.
+
+**Salmo 57 — refúgio e manifestação universal da glória.** A primeira parte apresenta a súplica individual; a segunda convoca ao louvor e à proclamação entre os povos. O refrão dos vv. 5 e 11 integra a necessidade individual à manifestação da glória divina sobre toda a terra. A possível alusão às asas dos querubins/arca e ao espaço do templo é hipótese explicativa, não identificação expressa pelo Salmo.
+
+**Salmo 58 — justiça contra autoridades.** A denúncia tem caráter público e institucional: os destinatários são apresentados como responsáveis por julgar, mas promovem injustiça e violência. A forma hebraica de 58:1 é debatida e não permite apresentar “juízes” como tradução indiscutível sem nota. As imagens severas dos vv. 6–9 pertencem à oração imprecatoria; o texto entrega o juízo a Deus e não concede licença para execução de vingança privada.
+
+**Salmo 59 — ameaças em diferentes escalas.** O poema alterna pedidos por proteção pessoal, imagens de perseguidores que rondam a cidade, referência às nações e confissão de Deus como refúgio. A estrutura é complexa e pode refletir uma oração litúrgica que articula sofrimento individual e ameaças coletivas. A ocasião precisa não pode ser determinada com segurança apenas pela síntese.
+
+**Salmo 60 — derrota, oráculo e dependência.** O lamento não descreve apenas os inimigos: a comunidade interpreta a derrota como experiência de rejeição divina e pede restauração. O oráculo dos vv. 6–8 apresenta a soberania de Deus sobre regiões e povos no horizonte histórico de Israel. O paralelo com Salmo 108 mostra que a seção foi reutilizada em outro arranjo poético. A diferença entre os números do título e os relatos históricos deve permanecer como questão textual/histórica, sem harmonização forçada.
+
+### 13.3. Resultado do bloco 51–60
+
+**Salmos 51–60: CONFERIDOS EM NÍVEL INICIAL, sem divergência material que exija correção imediata no sumário.** As principais ressalvas registradas são de natureza histórico-textual e interpretativa: a superscrição e a datação de Salmo 51; o hebraico difícil de 52:1; a relação entre Salmos 14 e 53; a reconstrução do cenário de Salmo 54; a dimensão comunitária de Salmo 55; a natureza litúrgica da confiança em Salmo 56; o horizonte cósmico e internacional de Salmo 57; a ambiguidade de 58:1; a composição de ameaças em Salmo 59; e as questões históricas/textuais de Salmo 60.
+
+O índice temático já contemplava os temas centrais de Salmos 51–60. Foram acrescentadas duas entradas para explicitar a dimensão internacional de Salmo 57 e o oráculo de Salmo 60.
+
+A conferência não equivale a exegese exaustiva, não certifica correspondência com textos HNK-MAV aprovados individuais e não inicia TE, TD, FE ou FE-NA.
+
+### 13.4. Fontes externas consultadas
+
+- Craig C. Broyles, *Psalms*, Understanding the Bible Commentary Series (Baker Books, edição 2012; originalmente publicado em 1999), comentários sobre Salmos 51–60, especialmente as observações sobre os títulos, o Saltério Eloísta, as variantes textuais, a estrutura dos lamentos e o cenário de Salmo 60: https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Psalms-Understanding-the-Bible-Commentary-Series-by-Craig-C.-Broyles-z-lib.org_.epub-Copy.pdf
+- Bobby Morris, “Commentary on Psalm 51:1–17”, *Working Preacher* (Luther Seminary), sobre a superscrição davídica, os termos de misericórdia, o verbo “criar” em 51:10 e a renovação interior: https://www.workingpreacher.org/commentaries/revised-common-lectionary/ash-wednesday/commentary-on-psalm-511-17
+- Andrew Davis, “Psalm 51: Entering the Psalm”, Hebrew College, sobre o enquadramento davídico, a relação com 2 Samuel 11–12 e a distinção entre o título e o corpo do poema: https://hebrewcollege.edu/resource/psalm-51-entering-the-psalm/
+- Cambridge Bible for Schools and Colleges, “Psalms 60 — Introduction”, sobre o título histórico, as narrativas de Samuel/Crônicas e as diferenças numéricas ligadas à batalha de Edom: https://www.bibliaplus.org/en/commentaries/254/cambridge-bible-for-schools-and-colleges/psalms/60/introduction
+
+---
+
+**Atualização de governança:** versão 0.7.0. O bloco 51–60 foi conferido em nível inicial. A validação inicial acumulada alcança agora Salmos 1–60 (60 de 150); permanecem pendentes os blocos 61–150. A próxima etapa é a validação de Salmos 61–70. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
