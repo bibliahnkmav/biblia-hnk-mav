@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.4.0  
-**Status:** Minuta editorial em elaboração — quarta entrega (apresentação geral e Salmos 1–40)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–40 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 0.5.0  
+**Status:** Minuta editorial em elaboração — quinta entrega (apresentação geral e Salmos 1–41; Livro I concluído)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–41 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -681,9 +681,28 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 **Palavras-chave:** espera, paciência, livramento, rocha, cântico novo, obediência, vontade de Deus, testemunho, socorro.
 
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–40)
 
-O índice abaixo reúne os temas identificados nos quarenta primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+## 2.4. Sumário detalhado — Salmo 41
+
+### SALMO 41 — O Senhor me sustenta em minha enfermidade
+**Subtítulo:** A bênção de considerar o vulnerável, o clamor em meio à doença e a dor da traição.
+
+**Versículos-chave:** 41:1–3; 41:4–9; 41:10–13.
+
+**Tema central:** O Salmo declara bem-aventurado aquele que considera o fraco e anuncia o cuidado do Senhor em tempos de adversidade. Em seguida, o salmista ora por misericórdia em meio à enfermidade, lamenta a hostilidade e a traição de alguém próximo e termina reafirmando sua confiança no Senhor.
+
+**Tema teológico:** Deus é apresentado como aquele que sustenta o vulnerável e ampara o enfermo em seu leito. O Salmo também leva a Deus a dor causada pela traição e pede restauração. A referência ao amigo próximo que se voltou contra o salmista é retomada em João 13:18 na narrativa da traição de Jesus; a conexão cristológica deve ser lida em diálogo com o contexto do Salmo e do Evangelho. A doxologia de 41:13 encerra o Livro I do Saltério.
+
+**Tema terapêutico-humano:** Vulnerabilidade, enfermidade, necessidade de cuidado, compaixão, decepção e quebra de confiança em relações próximas. O texto valoriza a consideração pelo fraco e permite expressar a dor da traição; não deve ser usado para culpabilizar quem adoece nem para prometer cura física automática.
+
+**Tema espiritual-devocional:** Tratar o vulnerável com misericórdia, buscar a Deus em tempos de enfermidade e sofrimento, levar a Ele a dor da traição e permanecer confiando em sua presença e sustentação.
+
+**Palavras-chave:** vulnerabilidade, fraco, compaixão, cuidado, enfermidade, misericórdia, traição, amizade, restauração, sustentação, doxologia, Livro I.
+
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–41)
+
+O índice abaixo reúne os temas identificados nos quarenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
 | Tema | Referências | Observação de indexação |
 |---|---|---|
@@ -718,7 +737,6 @@ O índice abaixo reúne os temas identificados nos quarenta primeiros Salmos. As
 | Palavra e revelação de Deus | Sl 12:6–7; 19:7–11 | Pureza da palavra divina e instrução do Senhor. |
 | Comunidade e intercessão | Sl 20:1–9 | O povo ora em favor do rei e participa da confiança comum. |
 | Poder humano e confiança em Deus | Sl 20:7–8 | Contraste entre recursos militares e confiança no nome do Senhor. |
-
 | Confiança do rei e gratidão pela vitória | Sl 21:1–7 | A vitória é celebrada como bênção e força provenientes de Deus. |
 | Lamento profundo e esperança de louvor | Sl 22:1–24 | O sofrimento é levado a Deus e o poema se abre para a proclamação comunitária. |
 | Cuidado, direção e presença do Pastor | Sl 23:1–6 | Provisão, restauração e companhia divina inclusive no vale escuro. |
@@ -734,7 +752,6 @@ O índice abaixo reúne os temas identificados nos quarenta primeiros Salmos. As
 | Presença e desejo de comunhão | Sl 23:6; 24:3–6; 26:8; 27:4 | A presença de Deus como centro da vida e da adoração. |
 | Voz, palavra e majestade divina | Sl 29:3–9 | A voz do Senhor manifesta poder sobre a criação. |
 | Fraqueza e dependência humana | Sl 22:1–18; 25:16–18; 30:6–10 | A fragilidade é reconhecida e apresentada diante de Deus. |
-
 | Entrega e confiança em Deus | Sl 31:1–5, 14–16 | O salmista entrega sua vida ao Senhor em meio à angústia. |
 | Perdão e confissão | Sl 32:1–5 | A alegria do perdão é associada ao reconhecimento sincero da transgressão. |
 | Palavra e fidelidade do Criador | Sl 33:4–9 | A palavra do Senhor é reta e sua obra é fiel. |
@@ -751,7 +768,12 @@ O índice abaixo reúne os temas identificados nos quarenta primeiros Salmos. As
 | Obediência e vontade de Deus | Sl 40:6–10 | A resposta ao Senhor envolve disposição para cumprir sua vontade. |
 | Necessidade contínua de socorro | Sl 40:11–17 | A memória de livramento anterior convive com novo pedido de ajuda. |
 | Silêncio, oração e entrega | Sl 31:1–5; 39:1–7 | A experiência de angústia e limite é apresentada diante de Deus. |
-
+| Vulnerabilidade e cuidado com o fraco | Sl 41:1–3 | A bênção é associada à consideração e ao cuidado com quem está vulnerável. |
+| Enfermidade e pedido de misericórdia | Sl 41:3–4 | O salmista busca sustentação e restauração em meio à doença, sem formular promessa universal de cura. |
+| Traição e quebra de confiança | Sl 41:9 | A dor causada por alguém próximo é levada diante de Deus. |
+| Sustentação divina em tempos difíceis | Sl 41:1–3, 10–12 | O Senhor é apresentado como aquele que ampara e sustenta. |
+| Amizade e lealdade | Sl 41:9 | A relação próxima ferida pela traição é retomada em João 13:18. |
+| Doxologia e encerramento do Livro I | Sl 41:13 | Louvor ao Senhor que encerra a primeira divisão do Saltério. |
 ---
 
 ## 4. Critérios para continuidade do índice
@@ -770,8 +792,8 @@ O índice abaixo reúne os temas identificados nos quarenta primeiros Salmos. As
 - **Entrega 1:** Salmos 1–10 — registrada na versão 0.1.0.
 - **Entrega 2:** Salmos 11–20 — registrada na versão 0.2.0.
 - **Entrega 3:** Salmos 21–30 — registrada na versão 0.3.0.
-- **Entrega 4:** Salmos 31–40 — registrada nesta versão 0.4.0.
-- **Entrega 5:** Salmo 41 e fechamento do Livro I.
+- **Entrega 4:** Salmos 31–40 — registrada na versão 0.4.0.
+- **Entrega 5:** Salmo 41 e fechamento do Livro I — registrada nesta versão 0.5.0.
 - **Entregas seguintes:** prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
