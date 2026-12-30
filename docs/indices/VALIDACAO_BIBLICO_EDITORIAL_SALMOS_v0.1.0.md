@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 1.6.6  
-**Versão deste relatório:** 0.5.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–40 conferidos em nível inicial; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30 e 31–40 com base em estudos de referência e conteúdo bíblico.
+**Versão do sumário examinada:** 1.6.7  
+**Versão deste relatório:** 0.6.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–50 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40 e 41–50 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
@@ -358,3 +358,65 @@ A conferência não equivale a exegese exaustiva, não certifica correspondênci
 ---
 
 **Atualização de governança:** versão 0.5.0. O bloco 31–40 foi conferido em nível inicial com fontes de comparação; não foram localizados textos HNK-MAV aprovados individuais para essas dez passagens no diretório canônico consultado. A validação integral dos 150 Salmos permanece pendente.
+
+
+## 12. Validação inicial do bloco — Salmos 41–50
+
+**Base documental:** entradas do sumário versão 1.6.7, conferidas com o texto bíblico na numeração do Texto Massorético e comentários bíblicos e estudos acadêmicos de comparação. Não foram localizados arquivos individuais de texto HNK-MAV aprovado para os Salmos 41–50 na pasta canônica consultada; portanto, esta etapa não certifica correspondência com uma redação HNK-MAV aprovada.
+
+### 12.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 41 | Coerente, com ressalva pastoral | O poema reúne bem-aventurança ligada ao cuidado do vulnerável, pedido de misericórdia em enfermidade, lamento por inimigos e traição, confiança e doxologia final do Livro I. João 13:18 retoma a imagem do companheiro que comeu do pão do salmista e se voltou contra ele. A conexão cristológica não deve apagar o contexto original nem transformar a oração por sustento em garantia universal de cura. |
+| 42 | Coerente | A sede de Deus, a memória da adoração comunitária, o abatimento e o refrão de esperança estão corretamente representados. Salmos 42 e 43 compartilham refrão e continuidade literária; há manuscritos hebraicos que os unem, embora a tradição massorética os numere separadamente e existam argumentos para manter a distinção formal. |
+| 43 | Coerente | O pedido de vindicação e libertação, a súplica por luz e verdade e o retorno esperado à adoração correspondem ao poema. A relação com o Salmo 42 está bem indicada, sem obrigar a fusão editorial dos dois Salmos. |
+| 44 | Coerente, com ressalva histórica | Lamento comunitário que recorda atos passados de Deus, confessa confiança e questiona a derrota presente apesar da alegada fidelidade à aliança. O texto não identifica com segurança um único episódio histórico; hipóteses como campanhas assírias ou a morte de Josias não devem ser apresentadas como fatos estabelecidos. |
+| 45 | Coerente, com ressalva exegética | Cântico real e nupcial, com celebração do rei, da noiva e da justiça que deve caracterizar o governo. Hebreus 1:8–9 aplica 45:6–7 ao Filho. A expressão hebraica de 45:6 (“teu trono, ó Deus” ou leitura alternativa de endereçamento) é discutida; o sumário não simplifica a questão e corretamente mantém o cenário real original junto à recepção cristológica. |
+| 46 | Coerente, com precisão contextual | Hino comunitário/Song of Zion: Deus é refúgio em meio ao caos, sua presença sustenta Sião e sua ação põe fim à guerra. “Aquietai-vos e sabei” (v. 10) não deve ser isolado como técnica de relaxamento individual; no contexto, é proclamação da soberania divina e ordem para cessar a arrogância e reconhecer o governo de Deus. |
+| 47 | Coerente, com ressalva de horizonte | Convocação ampla dos povos ao louvor do Senhor como Rei de toda a terra. O poema usa imagens de entronização e ascensão divina, possivelmente ligadas à procissão da arca; essa reconstrução litúrgica é hipótese interpretativa, não dado explícito. A linguagem de domínio sobre povos não deve ser convertida em autorização para supremacia política ou violência religiosa. |
+| 48 | Coerente, com ressalva histórico-teológica | Cântico de Sião que celebra a cidade em função da presença e defesa de Deus, a memória comunitária e a transmissão às gerações. A cidade não possui poder autônomo nem deve ser transposta automaticamente para uma instituição contemporânea. A relação entre Sião, geografia e teologia da presença deve permanecer explícita. |
+| 49 | Coerente, com ressalva escatológica | Poema sapiencial dirigido a todos os povos e classes sociais. Denuncia a confiança na riqueza, pois bens não podem comprar a vida nem evitar a morte. O v. 15 expressa confiança de que Deus resgatará o salmista do poder do Sheol e o tomará para si; a extensão dessa esperança para uma doutrina plenamente desenvolvida de ressurreição exige cuidado e desenvolvimento canônico, não uma afirmação simplista. |
+| 50 | Coerente, com precisão sobre sacrifícios | O próprio Deus fala como juiz da aliança. O texto não condena toda oferta sacrificial: declara que Deus não depende dela como alimento e chama o povo a gratidão, confiança e invocação sincera. A denúncia posterior atinge a hipocrisia e a injustiça social de quem professa a aliança, mas pratica o mal. |
+
+### 12.2. Observações textuais, literárias e teológicas
+
+**Salmo 41 — cuidado e traição.** A bem-aventurança inicial valoriza a consideração concreta pelo fraco. A oração do salmista em meio à enfermidade e à hostilidade não pode ser convertida em regra de que toda pessoa enferma será curada ou de que a enfermidade prova culpa pessoal. João 13:18 retoma explicitamente a imagem do amigo próximo que come do pão e se volta contra o salmista; a aplicação a Judas é uma recepção cristológica do texto, não o único sentido original do poema. O v. 13 é uma doxologia que encerra o Livro I do Saltério.
+
+**Salmos 42–43 — unidade literária e numeração.** A repetição do refrão (“Por que estás abatida, ó minha alma?”), as referências à sede, à memória da adoração e à busca pela presença sustentam a leitura dos dois poemas como uma composição contínua. Muitos manuscritos hebraicos os unem; ainda assim, a numeração massorética preserva dois Salmos, e a diferença de formas — lamento no 42, súplica no 43 — também sustenta a distinção. O sumário está correto ao descrever a continuidade sem fundir os registros.
+
+**Salmo 44 — memória e protesto comunitário.** O poema não é apenas uma queixa individual: a voz coletiva fala da derrota, da humilhação e da aparente ausência de intervenção divina. A fidelidade alegada pela comunidade não deve ser convertida em declaração de impecabilidade absoluta; é o fundamento retórico do protesto e do pedido por socorro. A identificação de um evento histórico preciso permanece hipotética.
+
+**Salmo 45 — realeza e leitura cristológica.** O cenário literário é um casamento real, com linguagem de corte e ideais de justiça, verdade e retidão para o rei. Hebreus 1:8–9 aplica o texto ao Filho, dentro de sua argumentação sobre a superioridade do Filho. A expressão de 45:6 é debatida em sua sintaxe e referente; uma explicação editorial futura deverá apresentar a questão linguística e a leitura de Hebreus sem apagar o horizonte monárquico do poema.
+
+**Salmo 46 — “aquietai-vos”.** A ordem de 46:10 está dentro de uma cena em que Deus faz cessar as guerras e será exaltado entre as nações. Portanto, a aplicação devocional pode incluir confiança e quietude, mas não deve reduzir o versículo a uma técnica de serenidade privada nem usá-lo para recomendar passividade diante da violência e da injustiça.
+
+**Salmo 47 — entronização e universalidade.** A convocação a “todos os povos” e a afirmação de Deus como Rei de toda a terra sustentam a dimensão universal do louvor. A hipótese de uma procissão litúrgica da arca ajuda a explicar “Deus subiu” (v. 5), em diálogo com 2 Samuel 6:15, mas deve permanecer identificada como reconstrução acadêmica provável, não como informação expressa no Salmo.
+
+**Salmo 48 — Sião como sinal, não como poder autônomo.** A celebração de Jerusalém deriva de sua relação com o grande Rei. A própria lógica do poema impede atribuir segurança autônoma a muralhas, edifícios ou instituições: Deus é a defesa. A memória e a transmissão entre gerações estão adequadamente presentes no sumário.
+
+**Salmo 49 — riqueza, morte e resgate.** A sabedoria do poema não condena a posse de bens em si, mas a confiança na riqueza como fundamento último de segurança. O contraste entre o preço que nenhum ser humano pode pagar e o agir de Deus no v. 15 é central. A expressão “tomar para si” pode apontar para uma esperança que ultrapassa a morte, mas a formulação exata do destino pós-morte é discutida; evitar afirmar que o Salmo, isoladamente, contém toda a doutrina bíblica da ressurreição.
+
+**Salmo 50 — culto, aliança e justiça.** A primeira parte não afirma que sacrifícios são intrinsecamente inúteis ou proibidos. Deus rejeita a concepção de que precise ser alimentado ou manipulado por ofertas; convoca à gratidão e à confiança. A segunda parte confronta quem recita a aliança, mas pratica roubo, adultério, falsidade e injustiça. O tema central do sumário representa corretamente essa tensão.
+
+### 12.3. Resultado do bloco 41–50
+
+**Salmos 41–50: CONFERIDOS EM NÍVEL INICIAL, sem divergência material que exija correção imediata no sumário.** As ressalvas mais relevantes dizem respeito à relação literária e à numeração dos Salmos 42–43, às hipóteses históricas de Salmo 44, à sintaxe de Salmo 45:6, à aplicação de Salmo 46:10, à reconstrução litúrgica de Salmo 47 e à extensão escatológica de Salmo 49:15.
+
+O índice temático cumulativo já contempla os temas centrais dos Salmos 41–50; não foi necessária inclusão, remoção ou reescrita de entradas nesta entrega.
+
+A conferência não equivale a exegese exaustiva, não certifica correspondência com textos HNK-MAV aprovados individuais e não inicia TE, TD, FE ou FE-NA.
+
+### 12.4. Fontes externas consultadas
+
+- Craig C. Broyles, *Psalms*, Understanding the Bible Commentary Series (Baker Books, edição 2012; originalmente publicado em 1999), comentários sobre Salmos 41–50: https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Psalms-Understanding-the-Bible-Commentary-Series-by-Craig-C.-Broyles-z-lib.org_.epub-Copy.pdf
+- Bruce K. Waltke, “Psalm 41”, *The Gospel Coalition Biblical Commentary*, estrutura do poema, cuidado com o pobre, enfermidade, inimigos e retomada em João 13:18: https://www.thegospelcoalition.org/commentary/psalm-1-psalm-41/
+- “Alternate Delimitations in the Hebrew and Greek Psalters”, estudo sobre limites e agrupamento dos Salmos, incluindo a relação entre Salmos 42 e 43: https://api.pageplace.de/preview/DT0400.9783161594229_A40173150/preview-9783161594229_A40173150.pdf
+- Danilo Verde, “From Healing to Wounding: The Psalms of Communal Lament and the Shaping of Yehud’s Cultural Trauma”, *Open Theology* 8/1 (2022), 345–361, sobre os lamentos comunitários e a memória coletiva: https://doi.org/10.1515/opth-2022-0208
+- O. Palmer Robertson, “The Alphabetic Acrostic in Book I of the Psalms: An Overlooked Element of Psalter Structure”, *Journal for the Study of the Old Testament* 40/2 (2015), 225–238, como referência geral sobre forma literária do Saltério: https://journals.sagepub.com/doi/abs/10.1177/0309089215621218
+- *The Oxford Bible Commentary*, seção de Salmos, discussão de Salmo 49:15 e Salmo 50 como liturgia profética e crítica à falsa compreensão do sacrifício: https://www.uecf.net/books/the-oxford-bible-commentary/chapter37.html
+- Nancy deClaissé-Walford, “Commentary on Psalm 46”, *Working Preacher*, sobre o gênero comunitário/Song of Zion, a estrutura e o contexto de 46:10: https://www.workingpreacher.org/commentaries/revised-common-lectionary/christ-the-king-3/commentary-on-psalm-46-9
+
+---
+
+**Atualização de governança:** versão 0.6.0. O bloco 41–50 foi conferido em nível inicial com fontes de comparação; não foram localizados textos HNK-MAV aprovados individuais para essas dez passagens no diretório canônico consultado. A validação integral dos 150 Salmos permanece pendente.
