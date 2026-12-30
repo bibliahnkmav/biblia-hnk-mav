@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.6.7  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–50 conferidos em nível inicial).  
+**Versão:** 1.6.8  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–60 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -2539,6 +2539,8 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Perseguição e alto refúgio | Sl 59:1–17 | O salmista busca proteção diante de perseguidores violentos. |
 | Derrota e lamento comunitário | Sl 60:1–5 | A comunidade expressa crise nacional e pede restauração. |
 | Limites do auxílio humano | Sl 60:11–12 | A confiança final é colocada em Deus, não na força humana. |
+| Glória de Deus e louvor entre as nações | Sl 57:5, 9–11 | O pedido individual de proteção se amplia para a manifestação da glória divina entre os povos e em toda a terra. |
+| Oráculo divino e soberania sobre os povos | Sl 60:6–9 | A palavra atribuída a Deus interpreta o território e os povos no horizonte histórico e régio de Israel. |
 | Coração abatido e busca por segurança | Sl 61:1–4 | O salmista pede para ser conduzido à rocha mais alta do que ele. |
 | Permanência na presença de Deus | Sl 61:4–8 | A oração expressa desejo de permanecer sob o cuidado e a fidelidade divina. |
 | Descanso e confiança exclusiva em Deus | Sl 62:1–8 | A alma encontra segurança no Senhor, não na opressão ou na riqueza. |
@@ -2703,7 +2705,8 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Entrega 16:** Salmos 143–150 — registrada nesta versão 1.6.0; conteúdo dos 150 Salmos concluído.
 - **Auditoria estrutural:** concluída na versão 1.6.1 — 150 títulos únicos, campos padronizados em todas as entradas, índice com referências aos 150 Salmos e tabela sem interrupções de formatação.
 - **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 e validação do bloco 1–10 registrados em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
-- **Próxima etapa:** validação dos Salmos 31–40, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
+- **Validação bíblico-editorial:** blocos 1–60 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 41–60 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
+- **Próxima etapa:** validação dos Salmos 61–70, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
 
 ---
 
@@ -2797,3 +2800,18 @@ A validação inicial do bloco 21–30 foi concluída. As sínteses e referênci
 ---
 
 **Registro de governança:** esta minuta é instrumento de sumário e indexação, não texto bíblico canônico nem estudo oficial. A versão 1.6.5 contém as entradas dos 150 Salmos e o índice temático cumulativo; a auditoria estrutural anterior confirmou cobertura e padronização. A validação bíblico-editorial é parcial e está documentada no relatório relacionado. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+
+
+---
+
+## 11. Registro da validação bíblico-editorial — versão 1.6.8
+
+A validação inicial do bloco 51–60 foi concluída e registrada no relatório relacionado.
+
+- **Resultado:** Salmos 51–60 conferidos em nível inicial; não foi identificada divergência material que exija correção imediata nos títulos, subtítulos, versículos-chave ou sínteses.
+- **Ressalvas exegéticas:** estatuto do título davídico e horizonte histórico de Salmo 51; distinção entre a leitura do corpo do Salmo e a tradição superscrita; dificuldade textual em Salmo 52:1; relação literária de Salmo 53 com Salmo 14 e o Saltério Eloísta; cautela ao reconstruir o cenário histórico de Salmo 54; combinação de ameaça social e traição pessoal em Salmo 55; confiança litúrgica em meio ao medo e imagem das lágrimas em Salmo 56:8; ampliação individual, cósmica e internacional em Salmo 57; ambiguidade textual de Salmo 58:1 e linguagem imprecatória; composição de ameaças pessoais, urbanas e internacionais em Salmo 59; e incertezas históricas e textuais ligadas ao cenário de Salmo 60.
+- **Índice temático:** as entradas já contemplavam os temas centrais de 51–60. Foram acrescentadas duas linhas para explicitar a dimensão internacional/cósmica de Salmo 57 e o oráculo divino de Salmo 60.
+- **Proveniência:** esta conferência se concentrou no sumário e no texto bíblico de referência, com comentários acadêmicos e estudos de comparação. Não constitui cotejo de redações canônicas HNK-MAV individuais para os Salmos 51–60.
+- **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 0.7.0.
+
+**Limite:** a conferência inicial não equivale a exegese exaustiva, não altera textos canônicos e não aprova nem inicia TE, TD, FE ou FE-NA. A validação integral dos 150 Salmos permanece pendente.
