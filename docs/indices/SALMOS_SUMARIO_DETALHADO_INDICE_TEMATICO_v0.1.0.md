@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.2.0  
-**Status:** Minuta editorial em elaboração — segunda entrega (apresentação geral e Salmos 1–20)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–20 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 0.3.0  
+**Status:** Minuta editorial em elaboração — terceira entrega (apresentação geral e Salmos 1–30)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–30 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -373,7 +373,161 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 ---
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–20)
+
+## 2.2. Sumário detalhado — Salmos 21–30
+
+### SALMO 21 — O Rei se alegra na força do Senhor
+**Subtítulo:** Ação de graças pela vitória e reconhecimento da bondade de Deus para com o rei.
+
+**Versículos-chave:** 21:1–7; 21:8–13.
+
+**Tema central:** A comunidade celebra a força, a salvação e as bênçãos concedidas por Deus ao rei, reconhecendo que sua segurança e sua vitória dependem do Senhor.
+
+**Tema teológico:** Deus é a fonte da força e da salvação do rei. O Salmo associa a alegria real à confiança em Deus e apresenta o juízo divino contra os que se levantam em oposição. Sua linguagem régia deve ser lida em seu contexto, sem transformar cada declaração em promessa individual irrestrita.
+
+**Tema terapêutico-humano:** Gratidão após períodos de ameaça, reconhecimento dos apoios recebidos e compreensão dos limites do poder pessoal. A celebração da vitória não deve alimentar arrogância nem desprezo por quem enfrenta dificuldades.
+
+**Tema espiritual-devocional:** Agradecer a Deus pelas bênçãos recebidas e reconhecer que a força, a proteção e a esperança não procedem apenas da capacidade humana.
+
+**Palavras-chave:** rei, força, alegria, salvação, bênção, confiança, vitória, juízo, gratidão.
+
+### SALMO 22 — Meu Deus, por que me desamparaste?
+**Subtítulo:** O lamento profundo que atravessa o sofrimento e alcança a proclamação do louvor.
+
+**Versículos-chave:** 22:1–5; 22:6–18; 22:19–24; 22:27–31.
+
+**Tema central:** O salmista expressa abandono, sofrimento e humilhação, clama por socorro e, no desenvolvimento do poema, anuncia que o louvor ao Senhor será proclamado diante da comunidade e alcançará as nações.
+
+**Tema teológico:** O Salmo articula lamento, memória da fidelidade divina, pedido de libertação e esperança de louvor universal. O Novo Testamento aplica palavras e imagens deste Salmo à paixão de Jesus; essa leitura cristológica deve respeitar tanto o contexto do poema quanto seu uso nos relatos da crucificação.
+
+**Tema terapêutico-humano:** Dor extrema, sensação de abandono, humilhação, exposição pública e necessidade de expressar sofrimento sem censura. A passagem não autoriza minimizar a dor nem exigir que alguém chegue rapidamente a uma declaração de vitória.
+
+**Tema espiritual-devocional:** Levar a Deus a experiência de abandono, recordar a fidelidade conhecida pelo povo e permanecer em oração mesmo quando a resposta parece distante.
+
+**Palavras-chave:** abandono, lamento, sofrimento, clamor, humilhação, libertação, louvor, comunidade, nações, paixão de Cristo.
+
+### SALMO 23 — O Senhor é meu pastor
+**Subtítulo:** O cuidado, a direção e a presença de Deus em todos os caminhos.
+
+**Versículos-chave:** 23:1–3; 23:4; 23:5–6.
+
+**Tema central:** O Senhor é apresentado como pastor que provê, conduz, restaura e acompanha o salmista, inclusive no vale de profunda escuridão e diante dos adversários.
+
+**Tema teológico:** Deus cuida, guia, sustenta e permanece presente. A imagem do pastor expressa relação, direção e proteção; a presença divina não significa que o caminho esteja livre de perigos ou sofrimento.
+
+**Tema terapêutico-humano:** Necessidade de cuidado, orientação, restauração, segurança relacional e companhia em períodos difíceis. O Salmo pode oferecer linguagem de consolo e confiança, sem substituir apoio humano ou profissional quando necessário.
+
+**Tema espiritual-devocional:** Reconhecer o Senhor como pastor, confiar em sua direção e buscar sua presença tanto nos momentos de provisão quanto nos vales de sofrimento.
+
+**Palavras-chave:** pastor, cuidado, provisão, direção, restauração, vale, presença, proteção, mesa, bondade.
+
+### SALMO 24 — Do Senhor é a terra
+**Subtítulo:** A soberania do Criador e a entrada do Rei da glória.
+
+**Versículos-chave:** 24:1–2; 24:3–6; 24:7–10.
+
+**Tema central:** O Salmo proclama que toda a terra pertence ao Senhor, descreve as qualidades de quem se aproxima dele e convoca as portas a receberem o Rei da glória.
+
+**Tema teológico:** Deus é Criador e soberano sobre toda a terra; sua presença exige reverência e integridade. A imagem do Rei da glória celebra a majestade e o domínio do Senhor, não uma divindade limitada a um território.
+
+**Tema terapêutico-humano:** Responsabilidade, integridade, coerência entre convicções e conduta e reconhecimento de que a vida não é propriedade absoluta do indivíduo. A linguagem de mãos limpas e coração puro aponta para compromisso ético e devoção.
+
+**Tema espiritual-devocional:** Reconhecer o senhorio de Deus sobre a criação e examinar a própria vida diante daquele que é santo e glorioso.
+
+**Palavras-chave:** criação, soberania, terra, Rei da glória, santidade, integridade, coração puro, presença.
+
+### SALMO 25 — Guia-me na tua verdade
+**Subtítulo:** Oração por direção, perdão e misericórdia em meio às dificuldades.
+
+**Versículos-chave:** 25:1–5; 25:6–11; 25:16–21.
+
+**Tema central:** O salmista eleva a alma ao Senhor, pede direção e perdão, recorda a misericórdia divina e apresenta sua solidão, aflição e necessidade de proteção.
+
+**Tema teológico:** Deus é bom e reto, ensina seu caminho aos humildes e age segundo sua misericórdia e fidelidade. O Salmo reúne confiança, pedido de instrução, confissão e súplica, sem separar orientação divina da dependência da graça.
+
+**Tema terapêutico-humano:** Incerteza, culpa, necessidade de aprender, solidão, aflição e busca por orientação. O pedido de perdão deve ser tratado com responsabilidade, sem atribuir automaticamente todo sofrimento a uma falha pessoal.
+
+**Tema espiritual-devocional:** Entregar a Deus os caminhos, pedir ensino e perdão, recordar sua misericórdia e caminhar com humildade.
+
+**Palavras-chave:** direção, verdade, ensino, humildade, perdão, misericórdia, aliança, solidão, aflição, confiança.
+
+### SALMO 26 — Examina-me, Senhor
+**Subtítulo:** O apelo por julgamento e a decisão de caminhar em integridade.
+
+**Versículos-chave:** 26:1–3; 26:4–8; 26:9–12.
+
+**Tema central:** O salmista pede que Deus examine sua vida, declara sua rejeição à falsidade e à violência e expressa amor pela casa e pela presença do Senhor.
+
+**Tema teológico:** Deus é chamado a julgar com justiça e conhece a integridade humana. A declaração do salmista não deve ser lida como reivindicação de perfeição absoluta, mas como apelo à avaliação divina de sua lealdade e conduta.
+
+**Tema terapêutico-humano:** Autoexame, coerência, limites diante de ambientes corruptos e desejo de viver sem duplicidade. A passagem convida à honestidade, não à autodefesa cega nem à comparação moral com outras pessoas.
+
+**Tema espiritual-devocional:** Pedir que Deus examine o coração, abandonar caminhos de falsidade e cultivar uma vida coerente com a adoração.
+
+**Palavras-chave:** exame, integridade, justiça, verdade, falsidade, violência, presença, adoração, consciência.
+
+### SALMO 27 — O Senhor é minha luz e salvação
+**Subtítulo:** Coragem, busca pela presença de Deus e perseverança na espera.
+
+**Versículos-chave:** 27:1–4; 27:5–6; 27:7–10; 27:13–14.
+
+**Tema central:** O salmista declara confiança diante dos adversários, expressa seu desejo de habitar na presença do Senhor e clama por resposta, terminando com uma exortação à espera confiante.
+
+**Tema teológico:** Deus é luz, salvação e fortaleza. A confiança não elimina o pedido de socorro nem a experiência de oposição; a busca pela presença divina permanece central mesmo quando há medo e espera.
+
+**Tema terapêutico-humano:** Medo, insegurança, desejo de pertencimento, necessidade de proteção e dificuldade de esperar. O Salmo oferece linguagem para coragem e perseverança, sem exigir ausência de medo ou negar situações de risco.
+
+**Tema espiritual-devocional:** Buscar a presença de Deus acima de qualquer outra segurança, clamar com sinceridade e fortalecer o coração enquanto se espera no Senhor.
+
+**Palavras-chave:** luz, salvação, fortaleza, coragem, presença, busca, medo, espera, perseverança.
+
+### SALMO 28 — O Senhor é minha força e meu escudo
+**Subtítulo:** Clamor por resposta e gratidão pela ajuda de Deus.
+
+**Versículos-chave:** 28:1–2; 28:3–5; 28:6–9.
+
+**Tema central:** O salmista pede que Deus não permaneça em silêncio, clama por justiça e, depois de reconhecer a resposta recebida, louva o Senhor como força e escudo do seu povo.
+
+**Tema teológico:** Deus ouve a súplica, age com justiça e fortalece seu povo. O Salmo passa do pedido individual à bênção comunitária, mostrando que a confiança e a gratidão também se expressam em favor da comunidade.
+
+**Tema terapêutico-humano:** Angústia diante do silêncio, necessidade de ser ouvido, busca por justiça e importância do apoio comunitário. A passagem não deve ser usada para afirmar que toda oração terá resposta no tempo ou na forma desejados.
+
+**Tema espiritual-devocional:** Clamar a Deus com sinceridade, reconhecer sua força e interceder pelo bem-estar de seu povo.
+
+**Palavras-chave:** clamor, silêncio, resposta, justiça, força, escudo, louvor, povo, intercessão.
+
+### SALMO 29 — A voz do Senhor é poderosa
+**Subtítulo:** A majestade de Deus manifestada sobre as águas e sobre toda a criação.
+
+**Versículos-chave:** 29:1–4; 29:5–9; 29:10–11.
+
+**Tema central:** O salmista convoca os seres celestiais a atribuírem glória ao Senhor e descreve a voz divina em imagens de tempestade e poder, concluindo com a declaração de que o Senhor fortalece e abençoa seu povo com paz.
+
+**Tema teológico:** O Senhor reina sobre as forças da criação; sua voz é poderosa e majestosa. O Salmo apresenta Deus como soberano sobre aquilo que inspira temor e encerra unindo poder, força e paz concedidos ao povo.
+
+**Tema terapêutico-humano:** Experiência de assombro diante de forças maiores, reconhecimento dos limites humanos e busca de estabilidade em meio a situações intensas. A tempestade é imagem poética da majestade divina, não fórmula para interpretar cada desastre como ação punitiva de Deus.
+
+**Tema espiritual-devocional:** Adorar a majestade do Senhor, reconhecer seu domínio sobre a criação e buscar nele força e paz.
+
+**Palavras-chave:** voz do Senhor, glória, majestade, tempestade, águas, poder, criação, reino, força, paz.
+
+### SALMO 30 — Transformaste meu pranto em dança
+**Subtítulo:** Gratidão pela restauração e chamado a recordar a fidelidade de Deus.
+
+**Versículos-chave:** 30:1–5; 30:6–10; 30:11–12.
+
+**Tema central:** O salmista agradece porque Deus o levantou e o livrou; recorda a fragilidade de sua segurança, relata seu clamor e celebra a transformação do lamento em alegria.
+
+**Tema teológico:** Deus é aquele que livra, restaura e ouve o clamor. O Salmo contrasta a brevidade da ira com a permanência do favor divino e apresenta a alegria como resposta à intervenção recebida, sem estabelecer uma regra de que toda dor terminará rapidamente.
+
+**Tema terapêutico-humano:** Gratidão após uma crise, memória da vulnerabilidade, mudança de circunstâncias e possibilidade de voltar a expressar alegria. A experiência do salmista não deve ser imposta como cronograma universal de recuperação ou como censura a quem ainda está em luto.
+
+**Tema espiritual-devocional:** Recordar com gratidão o socorro recebido, reconhecer a própria dependência e transformar a memória do livramento em louvor.
+
+**Palavras-chave:** gratidão, livramento, restauração, pranto, dança, alegria, lamento, favor, memória, louvor.
+
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–30)
 
 O índice abaixo reúne os temas identificados nos vinte primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
@@ -412,33 +566,6 @@ O índice abaixo reúne os temas identificados nos vinte primeiros Salmos. As re
 | Poder humano e confiança em Deus | Sl 20:7–8 | Contraste entre recursos militares e confiança no nome do Senhor. |
 
 ---
-
-As entradas abaixo registram temas presentes nesta primeira entrega. O índice será ampliado progressivamente à medida que os demais Salmos forem trabalhados. As referências indicam ocorrência ou desenvolvimento temático, não equivalência completa entre passagens.
-
-| Tema | Referências | Observação de indexação |
-|---|---|---|
-| Caminhos, escolhas e consequências | Sl 1:1–6 | Contraste entre o caminho dos justos e o dos ímpios. |
-| Instrução e meditação na Palavra | Sl 1:2–3 | A instrução do Senhor como orientação contínua da vida. |
-| Justiça e impiedade | Sl 1:4–6; 5:4–6; 7:8–11; 9:7–10 | O contraste moral e a justiça de Deus em diferentes contextos. |
-| Soberania e autoridade de Deus | Sl 2:1–12 | Deus estabelece seu Rei e confronta a rebelião das nações. |
-| Messias e Ungido | Sl 2:2, 6–12 | Tema real e messiânico; aprofundar por leitura canônica. |
-| Refúgio e proteção | Sl 3:3–5; 5:11–12; 7:1; 9:9–10 | Deus como escudo, abrigo e segurança. |
-| Medo, ameaça e oposição | Sl 3:1–2; 4:1; 7:1–5; 10:1–2 | Ameaças reais levadas à presença de Deus. |
-| Oração e clamor | Sl 3:4; 4:1; 5:1–3; 6:1–4; 7:1–2; 10:17 | Diferentes expressões de oração em circunstâncias difíceis. |
-| Descanso e paz | Sl 3:5; 4:7–8 | Descanso associado à confiança em Deus, sem promessa de ausência de sofrimento. |
-| Direção e discernimento | Sl 1:1–3; 5:8 | Formação de caminhos e pedido de condução em justiça. |
-| Misericórdia e compaixão | Sl 6:1–4 | O aflito pede a compaixão de Deus. |
-| Angústia, lágrimas e esgotamento | Sl 6:2–7 | Linguagem de sofrimento intenso apresentada em oração. |
-| Integridade e exame do coração | Sl 4:4–5; 7:8–10 | Responsabilidade pessoal diante de Deus. |
-| Justiça contra a opressão | Sl 7:8–11; 9:7–20; 10:12–18 | Deus como juiz e defensor dos vulneráveis. |
-| Dignidade e responsabilidade humana | Sl 8:4–8 | Valor humano e responsabilidade recebidos do Criador. |
-| Criação e contemplação | Sl 8:1–9 | A grandeza de Deus contemplada nas obras criadas. |
-| Louvor e gratidão | Sl 8:1, 9; 9:1–2 | Resposta de adoração diante da grandeza e das obras de Deus. |
-| Vulnerabilidade e cuidado divino | Sl 8:4; 9:9–18; 10:14–18 | Deus considera o ser humano e vê a situação dos vulneráveis. |
-| Esperança e confiança | Sl 3:3–8; 4:7–8; 5:11–12; 9:9–10, 18 | Confiança que se expressa em meio a situações ainda difíceis. |
-| Violência e perversidade | Sl 7:14–16; 10:7–11 | A denúncia da maldade e de seus efeitos sobre outras pessoas. |
-| Humildes, pobres e necessitados | Sl 9:12, 18; 10:12–18 | Atenção especial de Deus aos que sofrem opressão. |
-
 ---
 
 ## 4. Critérios para continuidade do índice
@@ -455,8 +582,8 @@ As entradas abaixo registram temas presentes nesta primeira entrega. O índice s
 ## 5. Próximas entregas previstas
 
 - **Entrega 1:** Salmos 1–10 — registrada na versão 0.1.0.
-- **Entrega 2:** Salmos 11–20 — registrada nesta versão 0.2.0.
-- **Entrega 3:** Salmos 21–30 e atualização cumulativa.
+- **Entrega 2:** Salmos 11–20 — registrada na versão 0.2.0.
+- **Entrega 3:** Salmos 21–30 — registrada nesta versão 0.3.0.
 - **Entrega 4:** Salmos 31–40 e atualização cumulativa.
 - **Entrega 5:** Salmo 41 e fechamento do Livro I.
 - **Entregas seguintes:** prosseguir em blocos organizados até o Salmo 150.
