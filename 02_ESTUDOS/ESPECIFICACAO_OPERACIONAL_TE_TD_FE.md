@@ -320,3 +320,49 @@ A revisão integrada deverá perguntar:
 Este aditivo não elimina o TE, não dispensa sua aprovação, não altera textos bíblicos canônicos e não aprova automaticamente TD ou FE. Cada modelo mantém content_id, versão, status e aprovação próprios. A elaboração de rascunho provisório do FE para revisão cruzada não equivale ao início ou à aprovação do FE oficial.
 
 A decisão também não inicia automaticamente qualquer estudo de passagem específica. O início de cada TE/TD/FE continua sujeito ao fluxo e ao registro próprios.
+
+
+---
+
+## Aditivo normativo — DEC-2026-12-30-016 — Estrutura editorial comum do FE oficial e FE-NA
+
+**Data:** 30/12/2026  
+**Status:** APROVADO pelo responsável do projeto.  
+**Escopo:** FE oficial e FE-NA.
+
+### 1. Princípio
+O FE oficial e o FE-NA adotam a mesma estrutura editorial de apresentação. A distinção entre as modalidades está no público, na contextualização e nas fontes específicas, não na arquitetura básica do material.
+
+### 2. Estrutura obrigatória
+1. Identificação, título, passagem, tema, objetivo e duração.
+2. Texto-base e mensagem central.
+3. Abertura breve.
+4. Seções de participação, organizadas conforme a unidade bíblica e o tempo disponível.
+5. Em cada seção:
+   - referência bíblica e **texto integral do versículo na redação HNK-MAV aprovada**;
+   - explicação do texto bíblico, respeitando contexto e TE;
+   - pergunta sobre o texto;
+   - explicação do tema da seção (ou, no FE-NA, do Passo/princípio contextual, quando pertinente);
+   - pergunta de aplicação;
+   - conclusão da seção, relacionando a explicação bíblica ao tema sem confundir suas fontes.
+6. Conclusão geral que integre as seções.
+7. Mensagem final ou síntese para guardar.
+8. Distribuição de tempo por etapa, respeitando o limite máximo de 20 minutos.
+9. Perguntas para discussão conjunta, quando o formato e o público comportarem.
+10. Oração e orientações ao apresentador, quando apropriadas.
+
+### 3. Texto bíblico
+A leitura do versículo será sempre apresentada com o texto integral da versão HNK-MAV aprovada. Não basta indicar somente a referência nem orientar o apresentador a procurar o versículo. Não modificar o texto canônico para adequá-lo ao estudo. Quando a unidade abranger mais de um versículo, cada versículo utilizado deve ser reproduzido integralmente ou a seção deve ser subdividida para preservar a participação e a clareza.
+
+### 4. Termos das línguas originais
+Quando relevantes para a compreensão, apresentar a forma original, transliteração consistente e significado contextual, com explicação breve. A inclusão deve ser criteriosa; não transformar a palestra em aula de línguas bíblicas nem usar etimologia como prova doutrinária.
+
+### 5. Aplicação por modalidade
+- **FE oficial:** aplicação devocional-profético-pastoral para público geral, sem presumir recuperação, dependência ou participação em NA.
+- **FE-NA:** mantém a mesma estrutura, podendo acrescentar explicação do Passo ou princípio de NA quando pertinente e conferido em literatura oficial. Distinguir texto bíblico, literatura de NA, conhecimento terapêutico e aplicação do apresentador. Não falar em nome de NA.
+
+### 6. Limites
+O limite é de 20 minutos. A distribuição de seções e participação deve caber no tempo real. Não culpabilizar sofrimento, não prometer cura ou resultados automáticos e não substituir acompanhamento profissional. Esta decisão aprova a estrutura comum, não aprova automaticamente nenhum FE específico.
+
+### 7. Aplicação imediata
+O FE oficial do Salmo 23 deverá ser revisado segundo esta estrutura. A versão anterior permanece no histórico como v0.1.0; a nova versão será identificada como v0.2.0 e submetida à aprovação editorial própria. O FE-NA continuará sendo uma modalidade contextual independente.
