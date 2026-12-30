@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 1.6.3  
-**Versão deste relatório:** 0.2.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–10 conferidos em nível inicial; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial das entradas 1–10 com base em estudos de referência e conteúdo bíblico.
+**Versão do sumário examinada:** 1.6.4  
+**Versão deste relatório:** 0.3.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–20 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10 e 11–20 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
@@ -162,3 +162,61 @@ O sumário utiliza a numeração do Texto Massorético, que apresenta os Salmos 
 ---
 
 **Atualização de governança:** versão 0.2.0. O bloco 1–10 foi conferido em nível inicial; não foi localizado texto HNK-MAV aprovado individual para essas dez passagens no diretório canônico consultado. A validação integral permanece pendente.
+
+
+## 9. Validação inicial do bloco — Salmos 11–20
+
+**Base documental:** entradas do sumário versão 1.6.4, conferidas com o texto bíblico na numeração do Texto Massorético, notas de tradução e comentários bíblicos. Não foram localizados arquivos individuais de texto HNK-MAV aprovado para os Salmos 11–20 na pasta canônica consultada; portanto, esta etapa não certifica correspondência com uma redação HNK-MAV aprovada.
+
+### 9.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 11 | Coerente | O contraste entre o conselho de fugir, a confiança do salmista e o Senhor entronizado como juiz justo corresponde ao movimento do poema. “Fundamentos” preserva a imagem social de colapso moral; a aplicação não proíbe buscar segurança concreta diante de perigo. |
+| 12 | Coerente | O lamento contra fala enganosa e arrogante contrasta com a pureza das palavras do Senhor e com sua resposta ao clamor dos pobres e necessitados. A síntese não decide indevidamente o referente do pronome no v. 7. |
+| 13 | Coerente | A sequência de queixa (“até quando?”), pedido de resposta e confiança/louvor corresponde à estrutura do lamento. Não se transforma a passagem da angústia à confiança em prazo ou fórmula emocional obrigatória. |
+| 14 | Coerente, com precisão interpretativa a preservar | “Viver sem considerar Deus” é adequado se entendido como postura prática e moral de quem age como se Deus não observasse ou julgasse a conduta; não se deve reduzir o v. 1 a uma definição filosófica de ateísmo. |
+| 15 | Coerente | A pergunta sobre quem pode habitar na tenda e no monte santo recebe resposta em termos de integridade, justiça, verdade, responsabilidade na fala, lealdade e recusa à exploração econômica e ao suborno. |
+| 16 | Coerente | O Senhor como porção/herança, conselho, segurança e caminho da vida corresponde ao poema. A relação com Atos 2 e 13 está apresentada como recepção apostólica messiânica dos versículos finais, sem apagar o horizonte original. |
+| 17 | Coerente | O poema articula apelo por justiça, declaração de integridade, pedido de proteção e esperança de contemplar a presença divina. A ressalva contra a leitura como perfeição moral absoluta é necessária; há incertezas textuais em partes dos vv. 3–4 e 14. |
+| 18 | Coerente | O cântico de ação de graças por livramentos, com imagens de rocha, fortaleza, manifestação divina e vitória, corresponde ao texto. A referência paralela a 2 Samuel 22 é pertinente; diferenças textuais merecem exame próprio. |
+| 19 | Coerente | A composição articula a glória de Deus na criação (vv. 1–6), a excelência da instrução divina (vv. 7–11) e a oração por purificação e integridade (vv. 12–14). “Instrução” é adequada para comunicar o campo de sentido de Torá neste contexto. |
+| 20 | Coerente | A oração comunitária em favor do rei/ungido, a confiança no nome do Senhor e o contraste com carros e cavalos correspondem ao caráter régio e litúrgico do Salmo. Não é promessa irrestrita de vitória para qualquer projeto ou governante. |
+
+### 9.2. Observações textuais e interpretativas
+
+**Salmo 12:6–7 — referente da preservação.** O v. 6 compara as palavras do Senhor à prata refinada. No v. 7, traduções e análises divergem na identificação do referente do pronome: a preservação pode ser lida em continuidade com os necessitados do v. 5 ou com as palavras mencionadas no v. 6, conforme a tradução e a análise sintática adotadas. Como a entrada do sumário não resolve a questão, não há motivo para alteração nesta etapa. Um futuro estudo da HNK-MAV deverá explicitar a decisão com base no hebraico e nos testemunhos de comparação.
+
+**Salmo 14:1 — “não há Deus”.** A nota da NET Bible observa que a frase não precisa ser entendida como tese filosófica sobre a inexistência de Deus; no contexto, descreve a postura de quem age como se Deus não se importasse com a justiça nem responsabilizasse a conduta humana. A síntese atual é compatível com essa leitura, sem pretender encerrar a discussão acadêmica.
+
+**Salmo 16:10 — Texto Massorético, Septuaginta e Atos.** No hebraico, o paralelismo aproxima “Sheol” de “cova/abismo” (שַׁחַת, *shaḥat*). A tradição grega verteu o termo de modo associado à corrupção, e Atos 2:25–32 e 13:35–37 utiliza a passagem na proclamação da ressurreição de Jesus. O sumário distingue o sentido poético no Salmo de sua recepção apostólica.
+
+**Salmo 17 — integridade e proteção.** A declaração de inocência pertence ao argumento de alguém que pede julgamento justo contra perseguidores; não equivale a afirmação abstrata de impecabilidade. A imagem da “menina dos olhos” e da sombra das asas comunica cuidado próximo. Notas de tradução assinalam incertezas textuais em alguns segmentos, especialmente nos vv. 3–4 e 14.
+
+**Salmo 18 — paralelo de 2 Samuel 22.** O cântico possui paralelo extenso em 2 Samuel 22. A comparação é relevante para crítica textual e história da transmissão, mas esta validação não pretende resolver a direção da transmissão nem todas as variantes.
+
+**Salmo 19 — unidade literária.** A divisão entre criação e Torá é reconhecida, embora haja discussão sobre a história composicional das duas partes. A forma final permite ler o poema como progressão da contemplação da criação para a instrução do Senhor e, por fim, para a oração pessoal.
+
+**Salmo 20 — contexto régio.** O poema funciona como oração comunitária pelo rei e é frequentemente situado em contexto de ameaça militar ou preparação para batalha. A reconstrução exata da ocasião histórica não é certa; o sumário preserva o dado mais seguro — intercessão comunitária pelo rei e confiança no Senhor, não nos recursos militares.
+
+### 9.3. Resultado
+
+**Salmos 11–20: CONFERIDOS EM NÍVEL INICIAL, sem divergência material que exija correção imediata.** Não foram identificadas alterações obrigatórias para títulos, subtítulos, versículos-chave ou sínteses nesta etapa. As observações acima são ressalvas exegéticas para preservar precisão em estudos posteriores, não propostas de mudança do texto canônico.
+
+A conferência não equivale a exegese exaustiva, não certifica correspondência com textos HNK-MAV aprovados individuais e não inicia TE, TD, FE ou FE-NA.
+
+### 9.4. Fontes externas consultadas
+
+- Bruce K. Waltke, *Psalms 1–41*, comentário bíblico disponibilizado pela The Gospel Coalition, especialmente as seções sobre Salmos 11–20: https://www.thegospelcoalition.org/commentary/psalm-1-psalm-41/
+- Ernst R. Wendland, “Poeticizing the Psalter in an African Language: From Poetry into Poetry, with Special Reference to Psalm 13 — ‘How long, O Lord...!?’”, *Open Theology* 2 (2016), 165–178. DOI: https://doi.org/10.1515/opth-2016-0013.
+- NET Bible, notas de Salmo 14:1–7: https://classic.net.bible.org/passage.php?mode=print&passage=Psa+14%3A1-7
+- NET Bible, Salmo 15 e notas: https://classic.biblegateway.com/passage/?search=Psalm+15&version=NET
+- New American Bible Revised Edition, nota de Salmo 16:10 e referências a Atos 2:25–32 e 13:35–37: https://www.biblegateway.com/passage/?search=Acts+13%3A35%2CPsalm+16%3A10&version=NABRE
+- United States Conference of Catholic Bishops, notas de Salmo 17: https://bible.usccb.org/bible/psalms/17
+- NET Bible, notas de Salmo 18:8–15: https://classic.net.bible.org/passage.php?passage=Psa+18%3A8-15
+- Daniel G. Ashburn, “Creation and the Torah in Psalm 19”, *Jewish Bible Quarterly* 22/4 (1994): https://jbqnew.jewishbible.org/assets/Uploads/22/jbq_22.4.pdf
+- Craig C. Broyles, *Psalms*, Understanding the Bible Commentary Series (Baker Books, 2012; edição original de 1999), seção sobre Salmo 20.
+
+---
+
+**Atualização de governança:** versão 0.3.0. O bloco 11–20 foi conferido em nível inicial com fontes de comparação; não foi localizado texto HNK-MAV aprovado individual para essas dez passagens no diretório canônico consultado. A validação integral dos 150 Salmos permanece pendente.
