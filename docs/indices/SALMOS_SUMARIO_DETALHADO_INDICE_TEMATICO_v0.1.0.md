@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.0.1  
-**Status:** Minuta editorial em elaboração — décima entrega (apresentação geral e Salmos 1–92; Livros I e II concluídos, Livro III concluído e Livro IV iniciado)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–92 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 1.1.0  
+**Status:** Minuta editorial em elaboração — décima primeira entrega (apresentação geral e Salmos 1–102; Livros I e II concluídos, Livro III concluído e Livro IV em andamento)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–102 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -1175,7 +1175,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 **Palavras-chave:** rei, justiça, governo, pobres, oprimidos, paz, prosperidade comunitária, nações, messianismo, doxologia.
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–92)
+## 3. Índice temático — atualização cumulativa (Salmos 1–102)
 
 O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
@@ -1328,6 +1328,157 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 | Deus como juiz supremo das nações | Sl 82:8 | O Salmo encerra pedindo que Deus julgue a terra. |
 
 ---
+
+## 2.11. Sumário detalhado — Salmos 93–102
+### SALMO 93 — O Senhor reina, revestido de majestade
+**Subtítulo:** A realeza de Deus, sua firmeza e seu juízo sobre a criação e as nações.
+
+**Versículos-chave:** 93:1–2; 93:3–5.
+
+**Tema central:** A realeza de Deus, sua firmeza e seu juízo sobre a criação e as nações.
+
+**Tema teológico:** O Senhor reina soberanamente; seu trono está estabelecido desde a eternidade. As águas impetuosas são imagens poéticas de forças poderosas, subordinadas ao governo divino.
+
+**Tema terapêutico-humano:** Instabilidade e sensação de que forças caóticas dominam a realidade. A imagem pode sustentar reflexão sobre confiança sem negar perigos concretos.
+
+**Tema espiritual-devocional:** Reconhecer a soberania de Deus e confiar na firmeza de sua palavra e de sua santidade.
+
+**Palavras-chave:** reinado de Deus, soberania, eternidade, criação, águas, firmeza, santidade.
+
+### SALMO 94 — Deus de vinganças, manifesta-te
+**Subtítulo:** Clamor por justiça diante da arrogância e da opressão dos perversos.
+
+**Versículos-chave:** 94:1–7; 94:8–15; 94:16–23.
+
+**Tema central:** Clamor por justiça diante da arrogância e da opressão dos perversos.
+
+**Tema teológico:** Deus é apresentado como juiz que vê a injustiça, disciplina e defende seu povo. A vingança aqui é apelo ao juízo divino, não autorização para retaliação humana.
+
+**Tema terapêutico-humano:** Indignação diante de abuso, opressão e impunidade. O texto valida o clamor por justiça, sem legitimar vingança pessoal.
+
+**Tema espiritual-devocional:** Levar a Deus a injustiça sofrida, buscar proteção e permanecer comprometido com a justiça.
+
+**Palavras-chave:** justiça, opressão, impunidade, juízo divino, disciplina, consolo, proteção.
+
+### SALMO 95 — Vinde, adoremos e prostremo-nos
+**Subtítulo:** Convite à adoração ao Criador e advertência para ouvir sua voz.
+
+**Versículos-chave:** 95:1–5; 95:6–7; 95:8–11.
+
+**Tema central:** Convite à adoração ao Criador e advertência para ouvir sua voz.
+
+**Tema teológico:** Deus é Criador, Rei e Pastor; a adoração exige escuta e fidelidade. A memória da rebelião no deserto adverte contra endurecer o coração.
+
+**Tema terapêutico-humano:** Escuta, resistência, confiança e responsabilidade comunitária. A advertência não deve ser usada para silenciar dúvidas ou sofrimento legítimos.
+
+**Tema espiritual-devocional:** Adorar com reverência, ouvir a voz de Deus e responder com confiança obediente.
+
+**Palavras-chave:** adoração, criação, pastor, escuta, coração, deserto, obediência.
+
+### SALMO 96 — Cantai ao Senhor um cântico novo
+**Subtítulo:** Proclamação da glória de Deus e convite às nações para adorá-lo.
+
+**Versículos-chave:** 96:1–6; 96:7–10; 96:11–13.
+
+**Tema central:** Proclamação da glória de Deus e convite às nações para adorá-lo.
+
+**Tema teológico:** O Senhor é digno de louvor acima dos ídolos e julgará o mundo com justiça e fidelidade. A convocação universal amplia o horizonte da adoração.
+
+**Tema terapêutico-humano:** Identidade, esperança e pertencimento em uma comunidade de louvor. A justiça divina oferece horizonte diante de desordens e injustiças.
+
+**Tema espiritual-devocional:** Anunciar a grandeza de Deus, adorá-lo com reverência e viver à luz de seu justo governo.
+
+**Palavras-chave:** louvor, nações, glória, criação, ídolos, justiça, esperança.
+
+### SALMO 97 — O Senhor reina; regozije-se a terra
+**Subtítulo:** A manifestação da realeza divina, da justiça e da vitória sobre os ídolos.
+
+**Versículos-chave:** 97:1–6; 97:7–9; 97:10–12.
+
+**Tema central:** A manifestação da realeza divina, da justiça e da vitória sobre os ídolos.
+
+**Tema teológico:** A santidade e a justiça do reinado de Deus expõem a impotência dos ídolos. O chamado para odiar o mal dirige-se ao compromisso com a retidão, não à hostilidade contra pessoas.
+
+**Tema terapêutico-humano:** Discernimento moral e esperança em meio à injustiça. Distinguir rejeição do mal de desprezo ou violência contra pessoas.
+
+**Tema espiritual-devocional:** Alegrar-se no Senhor, rejeitar o mal e cultivar gratidão por sua justiça.
+
+**Palavras-chave:** reinado de Deus, justiça, santidade, ídolos, discernimento, alegria.
+
+### SALMO 98 — Cantai ao Senhor um cântico novo
+**Subtítulo:** Louvor pela salvação de Deus e expectativa de seu julgamento justo.
+
+**Versículos-chave:** 98:1–3; 98:4–6; 98:7–9.
+
+**Tema central:** Louvor pela salvação de Deus e expectativa de seu julgamento justo.
+
+**Tema teológico:** Deus manifesta salvação e fidelidade diante das nações; toda a criação é convocada a celebrar seu juízo justo.
+
+**Tema terapêutico-humano:** Esperança, gratidão e expectativa de reparação. O louvor não exige negar perdas ou injustiças ainda presentes.
+
+**Tema espiritual-devocional:** Celebrar a fidelidade de Deus e esperar seu governo justo com esperança.
+
+**Palavras-chave:** salvação, fidelidade, louvor, nações, criação, justiça, esperança.
+
+### SALMO 99 — O Senhor reina; tremam os povos
+**Subtítulo:** A santidade do Rei que governa e responde ao clamor de seu povo.
+
+**Versículos-chave:** 99:1–3; 99:4–5; 99:6–9.
+
+**Tema central:** A santidade do Rei que governa e responde ao clamor de seu povo.
+
+**Tema teológico:** Deus reina com justiça e santidade; recorda-se que ouviu Moisés, Arão e Samuel. Seu perdão não elimina a seriedade de sua justiça.
+
+**Tema terapêutico-humano:** Reverência, responsabilidade e confiança de que a oração é ouvida. Evitar transformar a santidade em instrumento de intimidação religiosa.
+
+**Tema espiritual-devocional:** Exaltar o Senhor, buscar justiça e aproximar-se dele com reverência e confiança.
+
+**Palavras-chave:** santidade, reinado, justiça, oração, perdão, reverência, intercessão.
+
+### SALMO 100 — Celebrai com júbilo ao Senhor
+**Subtítulo:** Convite universal à gratidão, ao serviço e à adoração.
+
+**Versículos-chave:** 100:1–3; 100:4–5.
+
+**Tema central:** Convite universal à gratidão, ao serviço e à adoração.
+
+**Tema teológico:** Deus é Criador e Pastor de seu povo; sua bondade, misericórdia e fidelidade permanecem. A gratidão nasce de quem Deus é, não de uma vida sem problemas.
+
+**Tema terapêutico-humano:** Gratidão, identidade e pertencimento. A prática da gratidão pode acompanhar a dor, mas não deve ser imposta para invalidá-la.
+
+**Tema espiritual-devocional:** Aproximar-se de Deus com gratidão, reconhecendo-o como Criador e Pastor.
+
+**Palavras-chave:** gratidão, júbilo, serviço, adoração, criação, pastor, bondade, fidelidade.
+
+### SALMO 101 — Andarei em integridade de coração
+**Subtítulo:** Compromisso do governante com justiça, retidão e rejeição da maldade.
+
+**Versículos-chave:** 101:1–4; 101:5–8.
+
+**Tema central:** Compromisso do governante com justiça, retidão e rejeição da maldade.
+
+**Tema teológico:** O salmista assume compromissos éticos para a administração da casa e do governo. A integridade é exigida especialmente de quem exerce autoridade.
+
+**Tema terapêutico-humano:** Ética no exercício de responsabilidade, limites contra abuso e coerência entre valores e conduta. O texto não deve ser convertido em justificativa para vigilância abusiva.
+
+**Tema espiritual-devocional:** Buscar integridade no âmbito pessoal e público, exercendo autoridade com justiça e responsabilidade.
+
+**Palavras-chave:** integridade, liderança, justiça, autoridade, ética, fidelidade, responsabilidade.
+
+### SALMO 102 — Oração do aflito que, abatido, derrama a sua queixa
+**Subtítulo:** Lamento de uma pessoa abatida diante da permanência de Deus e da esperança de Sião.
+
+**Versículos-chave:** 102:1–11; 102:12–22; 102:23–28.
+
+**Tema central:** Lamento de uma pessoa abatida diante da permanência de Deus e da esperança de Sião.
+
+**Tema teológico:** A fragilidade humana contrasta com a permanência de Deus. O Senhor se compadece de Sião e ouve os desamparados; a conclusão celebra sua eternidade e sua fidelidade às gerações.
+
+**Tema terapêutico-humano:** Aflição, desgaste, solidão e esperança em meio à fragilidade. O Salmo permite expressar queixas sem ocultar o abatimento; não promete resolução imediata.
+
+**Tema espiritual-devocional:** Derramar a queixa diante de Deus, lembrar sua permanência e confiar que Ele ouve os vulneráveis.
+
+**Palavras-chave:** aflição, lamento, fragilidade, eternidade, Sião, compaixão, esperança, gerações.
 
 ## 2.10. Sumário detalhado — Salmos 83–92
 ### SALMO 83 — Não te cales, ó Deus
@@ -1649,6 +1800,18 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 
 | Gratidão, justiça e florescimento na velhice | Sl 92:1–15 | O justo é comparado a árvores que permanecem frutíferas sob o cuidado de Deus. |
 
+
+| Reinado eterno e firmeza de Deus | Sl 93:1–5 | A soberania divina é apresentada em contraste com forças caóticas. |
+| Justiça diante da opressão | Sl 94:1–23 | O salmista clama ao Juiz que vê a injustiça e defende os vulneráveis. |
+| Adoração e escuta obediente | Sl 95:1–11 | O Criador e Pastor é adorado; o povo é advertido a não endurecer o coração. |
+| Louvor universal e juízo justo | Sl 96:1–13; 98:1–9 | As nações e a criação são convocadas a louvar o Senhor que julga com justiça. |
+| Santidade e reinado de Deus | Sl 97:1–12; 99:1–9 | O governo santo do Senhor convoca à reverência e à retidão. |
+| Gratidão e pertencimento | Sl 100:1–5 | O povo celebra Deus como Criador e Pastor, cuja bondade permanece. |
+| Integridade no exercício da autoridade | Sl 101:1–8 | O governante assume compromissos de justiça e rejeição da maldade. |
+| Lamento do aflito e permanência divina | Sl 102:1–28 | A fragilidade humana é colocada diante do Deus eterno que ouve os desamparados. |
+| Proteção dos vulneráveis e denúncia da opressão | Sl 94:5–7; 102:17–20 | Deus é apresentado como aquele que vê e acolhe o clamor dos oprimidos. |
+| Criação convocada ao louvor | Sl 96:11–13; 98:7–9 | Céus, terra e mar participam poeticamente da celebração do governo divino. |
+
 ## 4. Critérios para continuidade do índice
 
 1. Não atribuir a um Salmo um tema que não esteja sustentado por seu conteúdo.
@@ -1672,9 +1835,10 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 - **Entrega 8:** Salmos 62–72 e fechamento do Livro II — registrada nesta versão 0.8.0.
 - **Entrega 9:** Salmos 73–82 — registrada nesta versão 0.9.0.
 - **Entrega 10:** Salmos 83–92 — registrada e complementada nesta versão 1.0.1.
-- **Próxima entrega:** Salmos 93–102, início do Livro IV; prosseguir em blocos organizados até o Salmo 150.
+- **Entrega 11:** Salmos 93–102 — registrada nesta versão 1.1.0.
+- **Próxima entrega:** Salmos 103–112, continuidade do Livro IV; prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.0.1 conclui a faixa da Entrega 10 (Salmos 83–92); o Livro III (Salmos 73–89) está concluído e o Livro IV começa no Salmo 90. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.1.0 registra a Entrega 11 (Salmos 93–102); o Livro III (Salmos 73–89) está concluído e o Livro IV (Salmos 90–106) permanece em andamento. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
