@@ -1,8 +1,8 @@
 ---
 id: SPEC-ESTUDOS-HNK-001
 tipo: especificacao-operacional-dos-modelos-de-estudo
-versao: 0.1.2
-data: 2026-12-20
+versao: 0.1.3
+data: 2026-12-30
 status: APROVADO — aprovação explícita do responsável em 2026-12-20 (AS)
 aplica-se-a: todas as passagens bíblicas da Bíblia HNK-MAV
 decisao-estrutural: DEC-2026-12-19-003
@@ -252,3 +252,71 @@ Aprovações e limites:
 - Esta aprovação não inicia TE, TD, FE ou FE-NA para Salmo 23, Salmo 91 ou qualquer outra passagem; não altera texto bíblico; não concede direitos externos.
 
 A aprovação da especificação não substitui aprovações individuais futuras de conteúdo.
+
+
+## 17. Aditivo normativo — DEC-2026-12-30-014: TE como matriz de consulta e integração editorial com FE
+
+### 17.1. Princípio editorial
+
+O **TD é a principal experiência de leitura do público**. Deve comunicar a profundidade bíblica com linguagem natural, fluida, pastoralmente responsável e acessível. Não deve reproduzir o formato técnico, a densidade documental ou a organização acadêmica do TE.
+
+O **TE permanece a matriz de fundamento e consulta**. Sua profundidade é indispensável à fidelidade do TD, mas não precisa ser convertida em exposição extensa no texto destinado ao leitor. O conteúdo técnico será selecionado e traduzido editorialmente conforme sua contribuição real à compreensão da passagem.
+
+O **FE é instrumento de síntese e comunicação pastoral**. Sua clareza, linguagem, exemplos e aplicações podem ser aproveitados no aperfeiçoamento do TD, desde que permaneçam subordinados à evidência bíblica e à matriz exegética do TE.
+
+### 17.2. TE: profundidade sem prolixidade
+
+A pesquisa do TE deve continuar rigorosa e rastreável, mas sua produção não deve buscar extensão por si mesma. Aplicam-se os seguintes critérios:
+1. organizar a pesquisa em torno de perguntas exegéticas reais da passagem;
+2. aprofundar termos, contexto, estrutura, testemunhos e questões teológicas quando alterarem ou qualificarem a compreensão;
+3. registrar de forma concisa os resultados, fontes, limites, divergências e questões em aberto;
+4. evitar repetir a mesma conclusão em várias seções;
+5. não incluir excursus linguístico, histórico ou teológico que não contribua para interpretar a passagem ou proteger contra leitura indevida;
+6. preservar documentação suficiente para auditoria e rastreabilidade, ainda que a síntese seja breve;
+7. manter explícita a distinção entre dado textual, observação, interpretação e aplicação.
+
+A estrutura do TE indicada na seção 5.2 funciona como roteiro de cobertura e verificação, não como obrigação de produzir capítulos longos sobre tópicos sem pertinência. Itens não aplicáveis devem ser marcados como “não pertinente” ou “não identificado”, com justificativa breve quando necessário.
+
+### 17.3. TD: transposição editorial da profundidade
+
+Na elaboração do TD:
+1. consultar o TE aprovado e selecionar apenas os achados necessários para explicar com precisão a passagem;
+2. converter a pesquisa técnica em explicação natural, sem apagar nuances importantes;
+3. preservar imagens, movimento literário, promessas, advertências e tensões do texto bíblico;
+4. integrar explicação, teologia, devoção e dimensão terapêutico-espiritual sem quatro blocos artificiais;
+5. usar termos originais e dados históricos apenas quando iluminarem a leitura;
+6. incluir notas temáticas quando acrescentarem compreensão, sem duplicar as notas principais;
+7. preferir exemplos e aplicações concretos, prudentes e derivados da passagem;
+8. manter o texto acolhedor sem banalizar sofrimento, culpabilizar o leitor ou prometer resultados não garantidos pelas Escrituras.
+
+O TD não é resumo do TE nem transcrição simplificada de suas seções. É uma obra editorial própria, fundamentada no TE.
+
+### 17.4. FE como referência de clareza e revisão do TD
+
+A cadeia normativa permanece **TE → TD → FE oficial**. Não se inverte a dependência doutrinária: o FE não se torna fonte exegética nem autoridade sobre o TD.
+
+Para aproveitar o potencial comunicativo do FE sem romper a cadeia:
+1. após existir uma minuta de TD fundamentada no TE aprovado, poderá ser elaborado um **rascunho de trabalho do FE**, explicitamente provisório e ainda não oficial;
+2. esse rascunho servirá para testar se a mensagem central do TD pode ser comunicada com clareza, unidade, força pastoral e aplicações compreensíveis;
+3. linguagem, exemplos, ilustrações e aplicações do rascunho poderão sugerir melhorias ao TD, desde que sejam conferidos com o TE e com o texto bíblico;
+4. qualquer proposta que acrescente interpretação, afirmação doutrinária ou aplicação sem sustentação no TE deverá ser descartada ou submetida a revisão pontual do TE;
+5. depois da revisão final e aprovação do TD, o FE oficial será consolidado novamente a partir da versão aprovada do TD, com sua própria revisão e aprovação.
+
+O rascunho de trabalho do FE não recebe status de FE oficial, não pode ser publicado ou usado como versão aprovada e não altera a aprovação do TD. Sua função é exclusivamente editorial e iterativa.
+
+### 17.5. Regra de revisão cruzada
+
+A revisão integrada deverá perguntar:
+- O TD comunica fielmente o que a passagem diz?
+- A profundidade do TE foi preservada sem sobrecarregar a leitura?
+- A linguagem do TD é natural, compreensível e significativa em leitura individual e em voz alta?
+- O rascunho do FE revela uma mensagem central clara ou expõe dispersão e repetição no TD?
+- Exemplos e aplicações são concretos, seguros e realmente derivados do texto?
+- Alguma frase do FE introduz promessa, interpretação ou conclusão que o TE não sustenta?
+- O TD preserva o que o texto afirma e também os limites do que não afirma?
+
+### 17.6. Limites e aprovações
+
+Este aditivo não elimina o TE, não dispensa sua aprovação, não altera textos bíblicos canônicos e não aprova automaticamente TD ou FE. Cada modelo mantém content_id, versão, status e aprovação próprios. A elaboração de rascunho provisório do FE para revisão cruzada não equivale ao início ou à aprovação do FE oficial.
+
+A decisão também não inicia automaticamente qualquer estudo de passagem específica. O início de cada TE/TD/FE continua sujeito ao fluxo e ao registro próprios.
