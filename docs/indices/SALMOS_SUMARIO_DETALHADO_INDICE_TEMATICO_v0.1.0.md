@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.5.0  
-**Status:** Minuta editorial em elaboração — quinta entrega (apresentação geral e Salmos 1–41; Livro I concluído)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–41 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 0.6.0  
+**Status:** Minuta editorial em elaboração — sexta entrega (apresentação geral e Salmos 1–51; Livro I concluído e Livro II em andamento)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–51 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -700,9 +700,163 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 **Palavras-chave:** vulnerabilidade, fraco, compaixão, cuidado, enfermidade, misericórdia, traição, amizade, restauração, sustentação, doxologia, Livro I.
 
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–41)
 
-O índice abaixo reúne os temas identificados nos quarenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+## 2.5. Sumário detalhado — Salmos 42–51
+
+### SALMO 42 — Minha alma tem sede de Deus
+**Subtítulo:** Saudade da presença divina, abatimento interior e esperança em meio à distância.
+
+**Versículos-chave:** 42:1–5; 42:6–8; 42:9–11.
+
+**Tema central:** O salmista expressa intensa sede de Deus, recorda a comunhão vivida anteriormente e lamenta sua condição presente. Em diálogo consigo mesmo, pergunta por que está abatido e chama a própria alma a esperar em Deus.
+
+**Tema teológico:** A busca pela presença de Deus permanece mesmo em meio à sensação de distância. O Salmo une memória, lamento e esperança no Deus vivo. A sede espiritual não elimina a dor nem significa que o salmista compreenda plenamente sua situação.
+
+**Tema terapêutico-humano:** Saudade, abatimento, sensação de distância, memória de tempos significativos e diálogo interior em períodos difíceis. O texto permite nomear o sofrimento sem tratá-lo como falha moral ou diagnóstico.
+
+**Tema espiritual-devocional:** Levar a Deus a sede, a tristeza e as perguntas; recordar sua fidelidade e dirigir a esperança ao Senhor mesmo quando as emoções ainda não mudaram.
+
+**Palavras-chave:** sede de Deus, alma abatida, saudade, memória, lamento, esperança, presença, Deus vivo, espera.
+
+### SALMO 43 — Envia tua luz e tua verdade
+**Subtítulo:** Pedido por justiça, direção e retorno à adoração.
+
+**Versículos-chave:** 43:1–3; 43:4–5.
+
+**Tema central:** O salmista pede que Deus julgue sua causa, o livre da opressão e envie sua luz e verdade para conduzi-lo ao lugar de adoração. O poema termina retomando a pergunta e a exortação à esperança presentes no Salmo 42.
+
+**Tema teológico:** Deus é invocado como juiz, refúgio e fonte de direção. A luz e a verdade divinas conduzem o adorador à presença do Senhor. Salmos 42 e 43 apresentam forte continuidade temática e, em muitas leituras, são considerados partes de uma mesma composição poética.
+
+**Tema terapêutico-humano:** Necessidade de orientação em meio à injustiça, sensação de desamparo e busca por um caminho seguro. A aplicação não promete solução instantânea nem exige que a pessoa esconda sua tristeza.
+
+**Tema espiritual-devocional:** Pedir que Deus ilumine o caminho, discernir a verdade diante de situações opressoras e manter a esperança voltada para Ele.
+
+**Palavras-chave:** luz, verdade, direção, justiça, opressão, refúgio, adoração, esperança, abatimento.
+
+### SALMO 44 — Desperta! Por que nos esqueceste?
+**Subtítulo:** Lamento comunitário diante da derrota e da aparente ausência de intervenção divina.
+
+**Versículos-chave:** 44:1–8; 44:9–16; 44:17–26.
+
+**Tema central:** A comunidade recorda os feitos de Deus no passado, confessa que sua esperança não estava em armas ou força humana e, diante de uma derrota presente, pergunta por que parece ter sido rejeitada. O povo afirma sua fidelidade à aliança e clama por socorro.
+
+**Tema teológico:** O Salmo articula memória da ação divina, confiança, perplexidade e súplica coletiva. A experiência de sofrimento não é explicada por uma acusação simples de infidelidade; a comunidade leva sua incompreensão a Deus e pede que Ele se levante em seu favor.
+
+**Tema terapêutico-humano:** Sofrimento coletivo, perdas, sensação de abandono, memória de tempos de auxílio e dificuldade de compreender adversidades. O texto reconhece que comunidades fiéis também atravessam crises e podem expressar perguntas difíceis.
+
+**Tema espiritual-devocional:** Recordar a fidelidade de Deus sem negar a realidade da dor, apresentar a Ele o sofrimento comunitário e pedir socorro com honestidade.
+
+**Palavras-chave:** lamento comunitário, memória, aliança, derrota, sofrimento, abandono, fidelidade, socorro, oração coletiva.
+
+### SALMO 45 — O Rei e sua celebração
+**Subtítulo:** Cântico real de casamento que exalta a justiça e a dignidade do rei.
+
+**Versículos-chave:** 45:1–5; 45:6–9; 45:10–17.
+
+**Tema central:** O poema celebra o rei, sua beleza, justiça e vitória, e descreve a celebração nupcial com a rainha e sua comitiva. A linguagem ultrapassa um elogio privado, apresentando ideais de governo justo e honra real.
+
+**Tema teológico:** O Salmo pertence ao conjunto dos cânticos reais e associa o reinado legítimo à verdade, mansidão e justiça. Hebreus 1:8–9 aplica a linguagem de Salmo 45:6–7 ao Filho; essa leitura cristológica deve ser apresentada como uso canônico do texto no Novo Testamento, sem apagar seu cenário poético real e nupcial.
+
+**Tema terapêutico-humano:** Compromisso, dignidade, fidelidade e responsabilidade nas relações. Por ser poesia de corte e casamento real, suas imagens não devem ser transformadas em modelo rígido para todas as relações conjugais nem usadas para justificar desigualdade ou abuso.
+
+**Tema espiritual-devocional:** Valorizar a justiça, a verdade e a fidelidade; reconhecer que autoridade digna deve estar associada à retidão e não à opressão.
+
+**Palavras-chave:** rei, cântico real, casamento, justiça, verdade, mansidão, dignidade, rainha, Hebreus 1.
+
+### SALMO 46 — Deus é nosso refúgio e força
+**Subtítulo:** Segurança na presença de Deus quando a criação e as nações parecem desmoronar.
+
+**Versículos-chave:** 46:1–3; 46:4–7; 46:8–11.
+
+**Tema central:** Mesmo que a terra se transforme e as nações se agitem, o povo declara que Deus é refúgio e força. A presença divina sustenta a cidade de Deus, e o Senhor põe fim às guerras e demonstra seu domínio sobre a terra.
+
+**Tema teológico:** Deus é auxílio presente em tempos de angústia e soberano sobre a criação e os conflitos das nações. A ordem para cessar e reconhecer que Ele é Deus (46:10) está inserida no anúncio de sua soberania e do fim da arrogância e da guerra; não deve ser reduzida a uma técnica isolada de relaxamento.
+
+**Tema terapêutico-humano:** Instabilidade, medo, crises coletivas e necessidade de encontrar segurança em meio ao que não se controla. O Salmo oferece linguagem de confiança, sem prometer que o fiel nunca enfrentará acontecimentos devastadores.
+
+**Tema espiritual-devocional:** Buscar refúgio em Deus, reconhecer seus limites humanos e confiar em sua soberania mesmo quando as circunstâncias parecem fora de controle.
+
+**Palavras-chave:** refúgio, força, angústia, presença, segurança, criação, nações, guerra, soberania, quietude.
+
+### SALMO 47 — Deus é o Rei de toda a terra
+**Subtítulo:** Louvor universal ao Senhor que reina sobre as nações.
+
+**Versículos-chave:** 47:1–4; 47:5–7; 47:8–9.
+
+**Tema central:** Todos os povos são convocados a celebrar a majestade de Deus, que reina sobre a terra e governa as nações. O Salmo termina apresentando os líderes dos povos reunidos sob o domínio do Deus de Abraão.
+
+**Tema teológico:** Realeza universal de Deus, soberania sobre as nações e convocação ao louvor. A linguagem de entronização comunica que nenhum poder político possui autoridade absoluta diante do Senhor.
+
+**Tema terapêutico-humano:** Limites do poder humano, pertencimento a uma comunidade mais ampla e esperança diante de instabilidade política e social. A aplicação não deve ser usada para sacralizar governos ou líderes humanos.
+
+**Tema espiritual-devocional:** Louvar a Deus com reverência, reconhecer seu governo sobre todos os povos e não atribuir a autoridades humanas a soberania que pertence ao Senhor.
+
+**Palavras-chave:** reinado de Deus, nações, povos, louvor, soberania, entronização, Deus de Abraão, autoridade.
+
+### SALMO 48 — A cidade do grande Rei
+**Subtítulo:** A alegria de Sião e a confiança na presença protetora de Deus.
+
+**Versículos-chave:** 48:1–3; 48:8–11; 48:12–14.
+
+**Tema central:** O Salmo celebra Sião como cidade do grande Rei, recorda a proteção divina diante de reis ameaçadores e convida a comunidade a observar a cidade e transmitir às gerações futuras a fidelidade de Deus.
+
+**Tema teológico:** A segurança de Sião é atribuída à presença e à proteção do Senhor, não à força autônoma de suas muralhas. A cidade é celebrada como lugar associado ao governo de Deus e à memória comunitária de sua fidelidade.
+
+**Tema terapêutico-humano:** Pertencimento, memória coletiva, segurança comunitária e transmissão de esperança entre gerações. A aplicação deve respeitar o lugar histórico e teológico de Sião, sem converter automaticamente a cidade em símbolo de qualquer instituição contemporânea.
+
+**Tema espiritual-devocional:** Celebrar a presença de Deus, recordar suas obras e transmitir às próximas gerações o testemunho de sua fidelidade.
+
+**Palavras-chave:** Sião, cidade de Deus, grande Rei, proteção, presença, memória, comunidade, gerações, fidelidade.
+
+### SALMO 49 — A riqueza não pode resgatar a vida
+**Subtítulo:** Sabedoria diante da morte e dos limites das riquezas.
+
+**Versículos-chave:** 49:5–9; 49:10–15; 49:16–20.
+
+**Tema central:** O salmista ensina que riqueza e posição social não podem impedir a morte nem comprar o resgate definitivo da vida. A sabedoria convida a não temer a ostentação dos ricos e contrapõe o destino humano à esperança de que Deus resgate o salmista do poder da morte.
+
+**Tema teológico:** A mortalidade relativiza o poder econômico e a glória humana. O Salmo denuncia a ilusão de segurança fundada em bens e afirma que o resgate da vida está além dos recursos humanos. A afirmação de 49:15 expressa confiança em Deus diante do poder da morte; sua relação com a esperança de ressurreição deve ser desenvolvida com atenção ao contexto do texto e ao desenvolvimento canônico.
+
+**Tema terapêutico-humano:** Medo da morte, comparação social, ansiedade financeira, apego a bens e busca de segurança em status. O texto não condena a administração responsável dos recursos, mas confronta a ilusão de que riqueza assegura a vida.
+
+**Tema espiritual-devocional:** Avaliar onde repousa a segurança, viver sem invejar a ostentação e reconhecer que a vida não pode ser reduzida ao patrimônio.
+
+**Palavras-chave:** sabedoria, riqueza, dinheiro, morte, mortalidade, resgate, esperança, status, confiança.
+
+### SALMO 50 — O culto que Deus requer
+**Subtítulo:** O Senhor julga seu povo e chama à gratidão, à fidelidade e à integridade.
+
+**Versículos-chave:** 50:1–6; 50:7–15; 50:16–23.
+
+**Tema central:** Deus aparece como juiz e convoca seu povo. Ele declara que não depende de sacrifícios como se precisasse ser alimentado; chama os adoradores à gratidão e à invocação sincera, e denuncia a incoerência de quem recita sua aliança enquanto pratica o mal.
+
+**Tema teológico:** Deus é o Senhor da aliança e juiz de seu povo. O culto exterior não substitui gratidão, confiança e obediência; a crítica não rejeita toda oferta, mas confronta a ideia de que ritos possam comprar ou manipular Deus. A vida ética deve corresponder à confissão religiosa.
+
+**Tema terapêutico-humano:** Coerência entre discurso e prática, responsabilidade, gratidão e revisão de comportamentos contraditórios. O texto convida ao autoexame sem autorizar humilhação pública ou julgamento precipitado de outras pessoas.
+
+**Tema espiritual-devocional:** Aproximar-se de Deus com gratidão e sinceridade, abandonar a religiosidade usada como aparência e alinhar a conduta à aliança professada.
+
+**Palavras-chave:** culto, sacrifício, aliança, gratidão, obediência, integridade, hipocrisia, juízo, sinceridade.
+
+### SALMO 51 — Cria em mim um coração puro
+**Subtítulo:** Confissão profunda, misericórdia e renovação interior.
+
+**Versículos-chave:** 51:1–4; 51:5–12; 51:13–17; 51:18–19.
+
+**Tema central:** O salmista suplica pela misericórdia de Deus, reconhece sua transgressão e pede purificação, coração puro e espírito firme. O perdão recebido deve produzir testemunho e vida renovada; o Salmo também inclui oração pela restauração de Sião.
+
+**Tema teológico:** O perdão depende da misericórdia e do amor leal de Deus, não de mérito humano. A confissão reconhece a gravidade do pecado e pede transformação interior. O Senhor não despreza um coração quebrantado e contrito; os versículos finais ampliam a oração para a vida comunitária e a adoração. O título tradicional relaciona o Salmo ao episódio de Davi e Bate-Seba (2 Samuel 11–12), mas o título deve ser distinguido do corpo poético ao se discutir a formação e a interpretação do texto.
+
+**Tema terapêutico-humano:** Culpa, responsabilidade, arrependimento, desejo de mudança e reconstrução da integridade. É necessário distinguir culpa moral, vergonha tóxica e sofrimento psicológico; a passagem não autoriza impor culpa a quem sofreu violência nem substituir processos de cuidado e responsabilização.
+
+**Tema espiritual-devocional:** Confessar o pecado sem justificativas, buscar a misericórdia de Deus, pedir renovação interior e permitir que a transformação se manifeste em uma vida coerente.
+
+**Palavras-chave:** arrependimento, confissão, misericórdia, perdão, purificação, coração puro, renovação, quebrantamento, espírito firme, restauração.
+
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–51)
+
+O índice abaixo reúne os temas identificados nos cinquenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
 | Tema | Referências | Observação de indexação |
 |---|---|---|
@@ -774,6 +928,21 @@ O índice abaixo reúne os temas identificados nos quarenta e um primeiros Salmo
 | Sustentação divina em tempos difíceis | Sl 41:1–3, 10–12 | O Senhor é apresentado como aquele que ampara e sustenta. |
 | Amizade e lealdade | Sl 41:9 | A relação próxima ferida pela traição é retomada em João 13:18. |
 | Doxologia e encerramento do Livro I | Sl 41:13 | Louvor ao Senhor que encerra a primeira divisão do Saltério. |
+| Sede de Deus e anseio pela presença | Sl 42:1–2; 43:3–4 | A busca pela presença divina em meio ao abatimento e à distância. |
+| Abatimento, lamento e esperança | Sl 42:5–11; 43:5 | O salmista reconhece a tristeza e dirige a esperança a Deus. |
+| Luz, verdade e direção | Sl 43:3–4 | Pedido para que Deus conduza o adorador à sua presença. |
+| Lamento comunitário e sofrimento coletivo | Sl 44:9–26 | A comunidade expressa perplexidade e pede socorro diante da derrota. |
+| Memória dos atos de Deus | Sl 44:1–8 | A lembrança da ação divina fundamenta a oração comunitária. |
+| Realeza, justiça e messianismo | Sl 45:1–7; Hb 1:8–9 | Cântico real aplicado ao Filho no Novo Testamento, sem apagar o cenário original. |
+| Refúgio e força em tempos de angústia | Sl 46:1–7 | Deus é auxílio presente em meio à instabilidade. |
+| Soberania de Deus sobre as nações | Sl 46:8–11; 47:1–9 | O Senhor reina sobre a criação, os conflitos e os povos. |
+| Sião, presença e memória comunitária | Sl 48:1–14 | A cidade é celebrada em relação à presença e proteção de Deus. |
+| Riqueza, status e mortalidade | Sl 49:5–20 | Bens e posição social não podem resgatar a vida da morte. |
+| Culto, gratidão e coerência ética | Sl 50:7–23 | A adoração verdadeira não pode ser separada da gratidão e da conduta. |
+| Hipocrisia religiosa e responsabilidade | Sl 50:16–21 | O Salmo confronta a incoerência entre professar a aliança e praticar o mal. |
+| Confissão, arrependimento e perdão | Sl 51:1–12 | O salmista busca misericórdia e purificação diante de Deus. |
+| Coração puro e renovação interior | Sl 51:10–12 | Pedido por transformação interior e firmeza espiritual. |
+| Coração quebrantado e adoração | Sl 51:16–19 | Deus não despreza o coração contrito; a oração também alcança a restauração comunitária. |
 ---
 
 ## 4. Critérios para continuidade do índice
@@ -793,7 +962,8 @@ O índice abaixo reúne os temas identificados nos quarenta e um primeiros Salmo
 - **Entrega 2:** Salmos 11–20 — registrada na versão 0.2.0.
 - **Entrega 3:** Salmos 21–30 — registrada na versão 0.3.0.
 - **Entrega 4:** Salmos 31–40 — registrada na versão 0.4.0.
-- **Entrega 5:** Salmo 41 e fechamento do Livro I — registrada nesta versão 0.5.0.
+- **Entrega 5:** Salmo 41 e fechamento do Livro I — registrada na versão 0.5.0.
+- **Entrega 6:** Salmos 42–51 — registrada nesta versão 0.6.0.
 - **Entregas seguintes:** prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
