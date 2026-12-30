@@ -529,7 +529,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 ## 3. Índice temático — atualização cumulativa (Salmos 1–30)
 
-O índice abaixo reúne os temas identificados nos vinte primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+O índice abaixo reúne os temas identificados nos trinta primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
 | Tema | Referências | Observação de indexação |
 |---|---|---|
@@ -565,7 +565,22 @@ O índice abaixo reúne os temas identificados nos vinte primeiros Salmos. As re
 | Comunidade e intercessão | Sl 20:1–9 | O povo ora em favor do rei e participa da confiança comum. |
 | Poder humano e confiança em Deus | Sl 20:7–8 | Contraste entre recursos militares e confiança no nome do Senhor. |
 
----
+| Confiança do rei e gratidão pela vitória | Sl 21:1–7 | A vitória é celebrada como bênção e força provenientes de Deus. |
+| Lamento profundo e esperança de louvor | Sl 22:1–24 | O sofrimento é levado a Deus e o poema se abre para a proclamação comunitária. |
+| Cuidado, direção e presença do Pastor | Sl 23:1–6 | Provisão, restauração e companhia divina inclusive no vale escuro. |
+| Soberania do Criador e Rei da glória | Sl 24:1–10 | A terra pertence ao Senhor, cuja presença requer reverência. |
+| Direção, perdão e misericórdia | Sl 25:4–11, 16–21 | O salmista pede ensino e compaixão em meio à aflição. |
+| Autoexame e integridade | Sl 26:1–8 | Pedido para que Deus examine a vida e a lealdade do salmista. |
+| Luz, coragem e espera | Sl 27:1–4, 13–14 | Confiança em Deus e perseverança enquanto se aguarda. |
+| Clamor, resposta e intercessão | Sl 28:1–2, 6–9 | A súplica individual se amplia em bênção para o povo. |
+| Voz divina, poder e paz | Sl 29:3–11 | O Senhor reina sobre a criação e fortalece seu povo. |
+| Restauração, alegria e memória | Sl 30:1–5, 11–12 | Gratidão pelo livramento sem transformar a experiência em regra universal. |
+| Espera e perseverança | Sl 27:14 | O coração é chamado a permanecer firme enquanto espera no Senhor. |
+| Luto, pranto e alegria | Sl 30:5, 11–12 | O salmista celebra uma mudança vivida, sem prometer cronograma igual para todos. |
+| Presença e desejo de comunhão | Sl 23:6; 24:3–6; 26:8; 27:4 | A presença de Deus como centro da vida e da adoração. |
+| Voz, palavra e majestade divina | Sl 29:3–9 | A voz do Senhor manifesta poder sobre a criação. |
+| Fraqueza e dependência humana | Sl 22:1–18; 25:16–18; 30:6–10 | A fragilidade é reconhecida e apresentada diante de Deus. |
+
 ---
 
 ## 4. Critérios para continuidade do índice
