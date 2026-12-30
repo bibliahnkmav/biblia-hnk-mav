@@ -1982,7 +1982,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 | Louvor e dignidade dos humildes | Sl 113:1–9 | O Deus exaltado se inclina para levantar os pobres e necessitados. |
 | Êxodo e poder libertador de Deus | Sl 114:1–8 | A criação é poeticamente retratada respondendo à presença do Deus que libertou Israel. |
 | Idolatria e falsas seguranças | Sl 115:1–11 | O Deus vivo é contrastado com ídolos incapazes de agir; a confiança é dirigida ao Senhor. |
-| Oração ouvida e gratidão | Sl 116:1–19 | O salmista agradece porque Deus ouviu seu clamor e o socorreu. |
+| Oração ouvida e gratidão | Sl 116:1–19 | O salmista agradece porque Deus ouviu seu clamor e o socorreu. Na Septuaginta, o texto é dividido em dois salmos. |
 | Amor fiel e fidelidade de Deus | Sl 117:1–2; 118:1–4, 29 | O louvor se fundamenta na misericórdia e na fidelidade permanentes do Senhor. |
 | Louvor universal entre as nações | Sl 117:1–2 | Todos os povos são convocados a louvar o Senhor. |
 | Refúgio e confiança acima do poder humano | Sl 118:5–9 | O Senhor é apresentado como auxílio mais seguro que a confiança em pessoas ou governantes. |
