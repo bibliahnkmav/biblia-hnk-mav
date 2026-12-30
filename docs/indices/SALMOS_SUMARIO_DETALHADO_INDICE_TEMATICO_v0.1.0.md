@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.6.0  
-**Status:** Minuta editorial em elaboração — sexta entrega (apresentação geral e Salmos 1–51; Livro I concluído e Livro II em andamento)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–51 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 0.7.0  
+**Status:** Minuta editorial em elaboração — sétima entrega (apresentação geral e Salmos 1–61; Livro I concluído e Livro II em andamento)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–61 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -854,9 +854,163 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 **Palavras-chave:** arrependimento, confissão, misericórdia, perdão, purificação, coração puro, renovação, quebrantamento, espírito firme, restauração.
 
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–51)
 
-O índice abaixo reúne os temas identificados nos cinquenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+## 2.6. Sumário detalhado — Salmos 52–61
+
+### SALMO 52 — A bondade de Deus permanece para sempre
+**Subtítulo:** A denúncia da língua destrutiva e a confiança no amor fiel do Senhor.
+
+**Versículos-chave:** 52:1–5; 52:6–9.
+
+**Tema central:** O salmista confronta o homem poderoso que se gloria no mal, usa a língua para destruir e confia em suas riquezas. Em contraste, declara que a bondade de Deus permanece e compara sua própria confiança a uma oliveira verdejante na casa do Senhor.
+
+**Tema teológico:** Deus confronta a maldade e a confiança arrogante no poder e nos bens. O amor leal do Senhor permanece, e a esperança do justo não depende da força destrutiva de quem pratica o mal.
+
+**Tema terapêutico-humano:** Abuso de poder, palavras que ferem, manipulação, falsa segurança baseada em riqueza e necessidade de reconstruir confiança. A imagem da língua destrutiva chama à responsabilidade no uso da fala, sem transformar o texto em rótulo clínico para pessoas.
+
+**Tema espiritual-devocional:** Rejeitar a maldade e a confiança arrogante nos recursos humanos, cultivar palavras responsáveis e permanecer enraizado na bondade de Deus.
+
+**Palavras-chave:** língua destrutiva, maldade, abuso de poder, riqueza, arrogância, amor leal, oliveira, confiança, gratidão.
+
+### SALMO 53 — A corrupção humana e a esperança de salvação
+**Subtítulo:** A insensatez de ignorar Deus e a expectativa de restauração do seu povo.
+
+**Versículos-chave:** 53:1–3; 53:4–6.
+
+**Tema central:** O Salmo denuncia a corrupção e a injustiça dos que vivem como se Deus não existisse, especialmente a exploração do povo. Termina com o desejo de que a salvação venha de Sião e restaure Israel.
+
+**Tema teológico:** Deus observa a humanidade e não ignora a corrupção. A esperança de restauração pertence ao Senhor. O Salmo 53 apresenta forte correspondência com o Salmo 14, com diferenças de formulação que devem ser respeitadas em comparação textual.
+
+**Tema terapêutico-humano:** Desumanização, injustiça sistêmica, exploração e desgaste diante da corrupção coletiva. A linguagem é moral e teológica, não uma categoria para diagnosticar indivíduos ou grupos.
+
+**Tema espiritual-devocional:** Examinar a própria conduta, rejeitar a exploração e manter esperança na salvação e restauração que procedem de Deus.
+
+**Palavras-chave:** insensatez, corrupção, injustiça, exploração, povo, Sião, salvação, restauração, esperança.
+
+### SALMO 54 — Deus é quem me sustenta
+**Subtítulo:** O pedido de socorro diante da ameaça e a gratidão pela intervenção divina.
+
+**Versículos-chave:** 54:1–3; 54:4–7.
+
+**Tema central:** O salmista pede que Deus o salve e defenda sua causa diante de homens violentos que não consideram o Senhor. Em seguida, declara que Deus é seu ajudador e sustentador e promete oferecer gratidão pelo livramento.
+
+**Tema teológico:** Deus é invocado como defensor e sustentador diante da violência. A confiança do salmista conduz à gratidão, sem negar a realidade da ameaça enfrentada.
+
+**Tema terapêutico-humano:** Medo, perseguição, vulnerabilidade e necessidade de apoio em situações de ameaça. O texto não recomenda exposição imprudente ao perigo; buscar proteção e ajuda responsável não contradiz a confiança em Deus.
+
+**Tema espiritual-devocional:** Clamar a Deus, reconhecer sua sustentação e cultivar gratidão, mantendo a responsabilidade de buscar proteção diante de ameaças reais.
+
+**Palavras-chave:** socorro, defesa, ameaça, violência, ajudador, sustentação, confiança, gratidão, livramento.
+
+### SALMO 55 — Lança teu cuidado sobre o Senhor
+**Subtítulo:** Angústia, traição e o peso de uma violência que vem de perto.
+
+**Versículos-chave:** 55:1–8; 55:12–14; 55:16–23.
+
+**Tema central:** O salmista descreve profunda angústia diante de ameaças e violência. A dor se intensifica porque a hostilidade vem de alguém que era companheiro e amigo. O poema alterna desejo de fugir, clamor por justiça e confiança em que Deus sustentará o justo.
+
+**Tema teológico:** Deus ouve o clamor e é apresentado como aquele que sustenta e julga a violência. A traição de alguém próximo agrava o sofrimento, mas o salmista entrega a causa ao Senhor em vez de apresentar a vingança pessoal como solução.
+
+**Tema terapêutico-humano:** Ansiedade, sobrecarga, desejo de escapar, traição, quebra de confiança e sofrimento relacional. O texto acolhe a intensidade da angústia; não deve ser usado para exigir reconciliação imediata, negar limites protetivos ou culpabilizar quem sofreu traição.
+
+**Tema espiritual-devocional:** Derramar a angústia diante de Deus, buscar apoio e proteção adequados, entregar a Ele a causa e confiar que sustenta os que nele esperam.
+
+**Palavras-chave:** angústia, medo, violência, traição, amizade, abandono, oração, cuidado, sustentação, justiça.
+
+### SALMO 56 — Quando eu temer, confiarei em ti
+**Subtítulo:** Confiança em Deus em meio ao medo, à perseguição e às lágrimas.
+
+**Versículos-chave:** 56:1–4; 56:8–11; 56:12–13.
+
+**Tema central:** Perseguido e ameaçado, o salmista reconhece seu medo, escolhe confiar na palavra de Deus e afirma que suas lágrimas são conhecidas pelo Senhor. A confiança não apaga o perigo, mas orienta sua resposta diante dele.
+
+**Tema teológico:** Deus conhece o sofrimento do salmista, ouve sua súplica e é digno de confiança. A repetição da declaração de confiança mostra que a fé pode ser afirmada em meio ao medo, e não apenas depois que ele desaparece.
+
+**Tema terapêutico-humano:** Medo, vigilância constante, perseguição, lágrimas e necessidade de ser visto e acolhido. A passagem não exige ausência de medo nem substitui medidas concretas de segurança e cuidado.
+
+**Tema espiritual-devocional:** Reconhecer o medo sem vergonha, apresentar a Deus as lágrimas e renovar a confiança em sua palavra e presença.
+
+**Palavras-chave:** medo, confiança, perseguição, lágrimas, memória divina, palavra, oração, livramento, coragem.
+
+### SALMO 57 — À sombra das tuas asas
+**Subtítulo:** Refúgio em Deus durante o perigo e louvor que se eleva acima das circunstâncias.
+
+**Versículos-chave:** 57:1–3; 57:4–6; 57:7–11.
+
+**Tema central:** O salmista busca abrigo sob as asas de Deus enquanto enfrenta perigos. Pede que o Senhor envie sua misericórdia e verdade e, antes de descrever qualquer mudança definitiva das circunstâncias, declara que seu coração está firme para louvar.
+
+**Tema teológico:** Deus é refúgio e aquele cuja misericórdia e fidelidade alcançam os céus. O louvor nasce da confiança no caráter divino em meio à ameaça, não de uma negação do perigo.
+
+**Tema terapêutico-humano:** Necessidade de abrigo, sensação de vulnerabilidade, estabilidade interior e capacidade de manter esperança em períodos difíceis. A imagem das asas comunica cuidado e proteção, sem garantir ausência de riscos.
+
+**Tema espiritual-devocional:** Buscar refúgio em Deus, pedir sua misericórdia e verdade e cultivar louvor fundamentado em seu caráter.
+
+**Palavras-chave:** refúgio, asas, abrigo, perigo, misericórdia, verdade, coração firme, louvor, esperança.
+
+### SALMO 58 — O clamor contra juízes injustos
+**Subtítulo:** A denúncia da corrupção judicial e o desejo de que a justiça de Deus prevaleça.
+
+**Versículos-chave:** 58:1–5; 58:6–11.
+
+**Tema central:** O salmista denuncia governantes ou juízes que deveriam promover justiça, mas praticam parcialidade e violência. Usa imagens poéticas severas para pedir que Deus desfaça o poder dos perversos e faça prevalecer a justiça.
+
+**Tema teológico:** Deus é o juiz justo diante de autoridades humanas corruptas. O Salmo expressa indignação contra a injustiça institucional e a esperança de que a justiça divina seja reconhecida. As imagens imprecativas pertencem à linguagem poética de julgamento e não autorizam violência privada.
+
+**Tema terapêutico-humano:** Revolta diante de corrupção, abuso institucional, impotência e desejo de reparação. A passagem permite nomear a indignação moral, mas não legitima retaliação nem desumanização de adversários.
+
+**Tema espiritual-devocional:** Não normalizar a injustiça, pedir que Deus estabeleça o direito e agir com integridade sem assumir para si a vingança.
+
+**Palavras-chave:** justiça, juízes, corrupção, parcialidade, violência, indignação, juízo divino, retidão, reparação.
+
+### SALMO 59 — Deus é meu alto refúgio
+**Subtítulo:** Oração por proteção diante de perseguidores e louvor pela fidelidade divina.
+
+**Versículos-chave:** 59:1–5; 59:9–10; 59:16–17.
+
+**Tema central:** O salmista pede livramento de homens violentos que o cercam. Descreve a ameaça e a arrogância dos perseguidores, mas declara que cantará a força e a misericórdia de Deus, seu alto refúgio.
+
+**Tema teológico:** Deus vê a violência, exerce governo sobre as nações e é refúgio para o perseguido. A confiança do salmista se apoia na misericórdia divina, não na força própria.
+
+**Tema terapêutico-humano:** Sensação de perseguição, insegurança, exposição à violência e necessidade de proteção contínua. O texto deve ser lido em seu cenário de ameaça; não se deve aplicar automaticamente a linguagem de inimigos a conflitos cotidianos ou divergências pessoais.
+
+**Tema espiritual-devocional:** Pedir proteção, reconhecer a misericórdia de Deus e transformar a memória de sua fidelidade em louvor.
+
+**Palavras-chave:** perseguição, proteção, violência, refúgio, misericórdia, força, inimigos, oração, louvor.
+
+### SALMO 60 — Dá-nos auxílio na adversidade
+**Subtítulo:** Lamento nacional após derrota e pedido de restauração.
+
+**Versículos-chave:** 60:1–5; 60:6–8; 60:9–12.
+
+**Tema central:** A comunidade reconhece uma derrota militar e a sensação de rejeição divina, pede restauração e recorda a declaração de Deus sobre sua soberania territorial. O poema termina afirmando que o auxílio humano é insuficiente e que a vitória depende de Deus.
+
+**Tema teológico:** O Salmo combina lamento comunitário, memória da palavra divina e dependência do Senhor em contexto de conflito nacional. As imagens de território e vitória pertencem ao cenário histórico e poético do povo de Israel; não devem ser convertidas em promessa de conquista política ou militar para qualquer grupo contemporâneo.
+
+**Tema terapêutico-humano:** Derrota, crise coletiva, desorientação, necessidade de reconstrução e reconhecimento dos limites dos próprios recursos. A aplicação pode dialogar com fracassos comunitários sem equiparar automaticamente qualquer dificuldade atual a uma guerra bíblica.
+
+**Tema espiritual-devocional:** Reconhecer limites, buscar a Deus em tempos de crise e pedir auxílio sem transformar a fé em justificativa para dominação ou violência.
+
+**Palavras-chave:** lamento comunitário, derrota, restauração, crise, dependência, auxílio, soberania, conflito, esperança.
+
+### SALMO 61 — Leva-me à rocha mais alta do que eu
+**Subtítulo:** Oração de quem se sente distante e busca abrigo, permanência e proteção em Deus.
+
+**Versículos-chave:** 61:1–4; 61:5–8.
+
+**Tema central:** O salmista clama desde os confins da terra, com o coração abatido, e pede para ser conduzido a uma rocha mais alta do que ele. Recorda a proteção divina e pede que sua vida e seu compromisso com Deus sejam preservados.
+
+**Tema teológico:** Deus é refúgio, torre forte e abrigo seguro. O pedido por permanência diante de Deus se associa à confiança em sua fidelidade e à oração pelo rei, conforme o contexto real do poema.
+
+**Tema terapêutico-humano:** Sensação de distância, abatimento, necessidade de proteção e reconhecimento de que a pessoa nem sempre consegue superar sozinha uma situação. A imagem da rocha expressa segurança recebida, não uma exigência de autossuficiência.
+
+**Tema espiritual-devocional:** Clamar a Deus quando o coração estiver abatido, pedir que Ele conduza a um lugar seguro e permanecer em sua presença com confiança.
+
+**Palavras-chave:** clamor, coração abatido, rocha, refúgio, torre forte, proteção, permanência, fidelidade, oração pelo rei.
+
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–61)
+
+O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
 | Tema | Referências | Observação de indexação |
 |---|---|---|
@@ -943,6 +1097,21 @@ O índice abaixo reúne os temas identificados nos cinquenta e um primeiros Salm
 | Confissão, arrependimento e perdão | Sl 51:1–12 | O salmista busca misericórdia e purificação diante de Deus. |
 | Coração puro e renovação interior | Sl 51:10–12 | Pedido por transformação interior e firmeza espiritual. |
 | Coração quebrantado e adoração | Sl 51:16–19 | Deus não despreza o coração contrito; a oração também alcança a restauração comunitária. |
+| Língua destrutiva e abuso de poder | Sl 52:1–5 | A fala usada para destruir acompanha a arrogância e a falsa segurança. |
+| Confiança na bondade permanente de Deus | Sl 52:8–9 | O justo se compara à oliveira verdejante e confia no amor leal do Senhor. |
+| Corrupção e exploração coletiva | Sl 53:1–6 | A injustiça dos que ignoram Deus é denunciada e contraposta à esperança de salvação. |
+| Socorro e sustentação divina | Sl 54:1–7; 61:1–4 | Deus é invocado como ajudador, sustentador, rocha e refúgio. |
+| Traição e sofrimento relacional | Sl 55:12–14 | A hostilidade de alguém próximo aprofunda a angústia do salmista. |
+| Ansiedade, medo e entrega do cuidado | Sl 55:1–8, 22 | A angústia é apresentada a Deus, que sustenta quem nele confia. |
+| Medo e confiança na palavra de Deus | Sl 56:3–4, 10–11 | A confiança é expressa em meio ao medo, não apenas depois de sua ausência. |
+| Lágrimas e memória divina | Sl 56:8–9 | O salmista afirma que Deus conhece suas lágrimas e sua aflição. |
+| Refúgio sob as asas de Deus | Sl 57:1–3 | Imagem de abrigo, misericórdia e proteção durante o perigo. |
+| Indignação diante da injustiça institucional | Sl 58:1–11 | Denúncia da corrupção de juízes e pedido pela justiça divina. |
+| Perseguição e alto refúgio | Sl 59:1–17 | O salmista busca proteção diante de perseguidores violentos. |
+| Derrota e lamento comunitário | Sl 60:1–5 | A comunidade expressa crise nacional e pede restauração. |
+| Limites do auxílio humano | Sl 60:11–12 | A confiança final é colocada em Deus, não na força humana. |
+| Coração abatido e busca por segurança | Sl 61:1–4 | O salmista pede para ser conduzido à rocha mais alta do que ele. |
+| Permanência na presença de Deus | Sl 61:4–8 | A oração expressa desejo de permanecer sob o cuidado e a fidelidade divina. |
 ---
 
 ## 4. Critérios para continuidade do índice
@@ -963,7 +1132,8 @@ O índice abaixo reúne os temas identificados nos cinquenta e um primeiros Salm
 - **Entrega 3:** Salmos 21–30 — registrada na versão 0.3.0.
 - **Entrega 4:** Salmos 31–40 — registrada na versão 0.4.0.
 - **Entrega 5:** Salmo 41 e fechamento do Livro I — registrada na versão 0.5.0.
-- **Entrega 6:** Salmos 42–51 — registrada nesta versão 0.6.0.
+- **Entrega 6:** Salmos 42–51 — registrada na versão 0.6.0.
+- **Entrega 7:** Salmos 52–61 — registrada nesta versão 0.7.0.
 - **Entregas seguintes:** prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
