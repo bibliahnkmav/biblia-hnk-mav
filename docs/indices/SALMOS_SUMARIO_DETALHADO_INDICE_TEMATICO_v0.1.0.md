@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.6.8  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–60 conferidos em nível inicial).  
+**Versão:** 1.6.9  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–70 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -1116,7 +1116,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 **Palavras-chave:** vitória, presença, Rei, marcha, libertação, órfãos, viúvas, vulneráveis, cuidado, louvor.
 
 ### SALMO 69 — Salva-me, porque as águas chegaram à minha alma
-**Subtítulo:** Lamento de quem sofre humilhação, rejeição e oposição por causa de sua fidelidade.
+**Subtítulo:** Lamento de quem sofre humilhação, rejeição e oposição, inclusive em razão do zelo pela casa de Deus.
 
 **Versículos-chave:** 69:1–6; 69:13–18; 69:29–33; 69:34–36.
 
@@ -2559,7 +2559,8 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Presença e vitória de Deus | Sl 68:1–4, 17–20, 32–35 | O poema celebra a força e a presença do Senhor na história de seu povo. |
 | Lamento, rejeição e humilhação | Sl 69:1–12, 19–21 | O salmista expõe sofrimento intenso e oposição. |
 | Socorro aos necessitados | Sl 69:29–36; 70:1–5 | O clamor por livramento se abre à esperança dos humildes. |
-| Conexões messiânicas no Novo Testamento | Sl 69:4, 9, 21; Jo 2:17; 15:25; Mt 27:34, 48 | Retomadas neotestamentárias que devem ser lidas em seus contextos. |
+| Recepção de Salmo 68:18 no Novo Testamento | Sl 68:18; Ef 4:8 | A citação em Efésios segue a forma grega e apresenta diferenças em relação ao Texto Massorético; a relação entre receber e conceder dons exige atenção textual e teológica. |
+| Recepção de Salmo 69 no Novo Testamento | Sl 69:4, 9, 21–23, 25; Jo 2:17; 15:25; 19:28–30; Mt 27:34, 48; Mc 15:23, 36; Rm 11:9–10; 15:3; At 1:20 | As retomadas neotestamentárias devem ser lidas em seus contextos e não apagam a voz original do salmista. |
 | Oração urgente por livramento | Sl 70:1–5 | Pedido breve e direto de socorro, sem prazo prometido. |
 | Envelhecimento e confiança em Deus | Sl 71:5–9, 17–18 | A fidelidade divina é recordada desde a juventude até a velhice. |
 | Memória, testemunho e gerações | Sl 71:14–18 | O salmista deseja anunciar a força de Deus às novas gerações. |
@@ -2706,7 +2707,8 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Auditoria estrutural:** concluída na versão 1.6.1 — 150 títulos únicos, campos padronizados em todas as entradas, índice com referências aos 150 Salmos e tabela sem interrupções de formatação.
 - **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 e validação do bloco 1–10 registrados em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
 - **Validação bíblico-editorial:** blocos 1–60 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 41–60 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
-- **Próxima etapa:** validação dos Salmos 61–70, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
+- **Validação bíblico-editorial:** blocos 1–70 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 61–70 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
+- **Próxima etapa:** validação dos Salmos 71–80, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
 
 ---
 
@@ -2813,5 +2815,21 @@ A validação inicial do bloco 51–60 foi concluída e registrada no relatório
 - **Índice temático:** as entradas já contemplavam os temas centrais de 51–60. Foram acrescentadas duas linhas para explicitar a dimensão internacional/cósmica de Salmo 57 e o oráculo divino de Salmo 60.
 - **Proveniência:** esta conferência se concentrou no sumário e no texto bíblico de referência, com comentários acadêmicos e estudos de comparação. Não constitui cotejo de redações canônicas HNK-MAV individuais para os Salmos 51–60.
 - **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 0.7.0.
+
+**Limite:** a conferência inicial não equivale a exegese exaustiva, não altera textos canônicos e não aprova nem inicia TE, TD, FE ou FE-NA. A validação integral dos 150 Salmos permanece pendente.
+
+
+---
+
+## 12. Registro da validação bíblico-editorial — versão 1.6.9
+
+A validação inicial do bloco 61–70 foi concluída e registrada no relatório relacionado.
+
+- **Resultado:** Salmos 61–70 conferidos em nível inicial; não foi identificada divergência material que exija correção imediata nos títulos, subtítulos, versículos-chave ou sínteses.
+- **Ajuste editorial:** o subtítulo de Salmo 69 foi refinado para não atribuir toda a oposição descrita no poema exclusivamente ao zelo religioso; a redação agora reconhece que o zelo pela casa de Deus é um dos elementos do lamento, sem pretender explicar toda a aflição.
+- **Índice temático:** foram explicitadas a recepção de Salmo 68:18 em Efésios 4:8 e as principais retomadas de Salmo 69 no Novo Testamento, com referências adicionais a Romanos e Atos.
+- **Ressalvas exegéticas:** a oração pelo rei e a linguagem metafórica de refúgio em Salmo 61; o caráter sapiencial e a possível função litúrgica de Salmo 62; a localização do orante e a linguagem do santuário em Salmo 63; a passagem do clamor individual à descrição de ameaças contra os justos em Salmo 64; a linguagem de colheita e a bênção da criação em Salmo 65; a relação entre louvor comunitário e testemunho individual em Salmo 66; as dificuldades de tempo verbal em Salmo 67; as dificuldades textuais e a composição complexa de Salmo 68; a recepção judaica e cristã, bem como o uso neotestamentário de Salmo 69; e a relação literária de Salmo 70 com Salmo 40 e com os Salmos 69 e 71.
+- **Proveniência:** conferência do sumário e índice com o texto bíblico de referência e comentários acadêmicos. Não constitui cotejo de redações canônicas HNK-MAV aprovadas individuais para os Salmos 61–70.
+- **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 0.8.0.
 
 **Limite:** a conferência inicial não equivale a exegese exaustiva, não altera textos canônicos e não aprova nem inicia TE, TD, FE ou FE-NA. A validação integral dos 150 Salmos permanece pendente.
