@@ -1,3 +1,8 @@
+# [1.7.2] — 2026-12-30
+- Auditoria editorial geral do sumário e índice de Salmos: confirmadas 150 entradas sequenciais, sete campos descritivos por entrada, 248 linhas temáticas e cobertura de referências aos 150 Salmos.
+- Atualização das notas operacionais desatualizadas, preservando como histórico os marcos intermediários e quantitativos de versões anteriores.
+- Registrados limites: a verificação de numeração de Salmos não certifica todos os limites de versículos; cotejo canônico HNK-MAV integral permanece pendente para 148 Salmos. Nenhum texto canônico alterado e nenhum estudo oficial iniciado.
+
 ## [1.7.1] — 2026-12-20
 - Revisão de qualidade do pacote operacional TE/TD/FE: reforço da hierarquia dos testemunhos bíblicos e do tratamento da Peshitta siríaca e da AMP.
 - Inclusão de requisitos explícitos de proveniência por edição/localização e direitos/licença para fontes efetivamente consultadas.
