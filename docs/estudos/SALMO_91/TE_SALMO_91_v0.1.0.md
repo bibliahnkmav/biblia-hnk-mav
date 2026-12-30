@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.2  
-**Status:** EM_REVISAO — auditoria lexical e textual ampliada  
+**Versão:** 0.1.3  
+**Status:** EM_REVISAO — revisão global de cobertura lexical e consistência  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -44,17 +44,30 @@ Texto principal de análise: Texto Massorético hebraico. A transliteração aba
 - **צֵל — *ṣēl* (tsel):** sombra; imagem de abrigo e proteção.
 - **מַחְסֶה — *maḥseh* (machseh):** refúgio, abrigo.
 - **מְצוּדָה — *məṣûḏāh* (metsudah):** fortaleza, lugar fortificado.
-- **בָּטַח — *bāṭaḥ* (batach):** confiar, estar seguro. A confiança é relação de dependência, não mecanismo para controlar Deus.
+- **יִתְלוֹנָן — *yit·lōnān* (yitlonan):** forma verbal reflexiva/intensiva da raiz לון (*lûn*), “passar a noite”, “pernoitar”, “permanecer hospedado”. A imagem é de permanecer sob a sombra do Todo-Poderoso.
+- **אֹמַר — *’ōmar* (omar):** “direi” ou “digo”, forma verbal de אמר (*’āmar*). Introduz a confissão pessoal do v. 2.
+- **מַחְסִי — *maḥsî* (machsi):** “meu refúgio”, substantivo מַחְסֶה (*maḥseh*) com sufixo de primeira pessoa.
+- **וּמְצוּדָתִי — *ûməṣûḏāṯî* (umetsudati):** “e minha fortaleza”, da palavra מְצוּדָה (*məṣûḏāh*), com sufixo “minha”.
+- **אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô* (evtach-bo):** “confiarei nele”, da raiz בטח (*bāṭaḥ*). A confiança é relação de dependência, não mecanismo para controlar Deus.
 
 ### 5.2 Versículos 3–8: livramento e perigos
+- **יַצִּילְךָ — *yaṣṣîlḵā* (yatsilkha):** “ele te livrará”, forma do hifil da raiz נצל (*nāṣal*), com sufixo de segunda pessoa masculina singular.
+- **מִפַּח — *mippaḥ* (mipach):** “da armadilha/laço”; a preposição מִן (*min*, “de”) aparece assimilada à consoante seguinte.
 - **פַּח — *paḥ* (pach):** armadilha ou laço; imagem de perigo oculto.
 - **יָקוּשׁ — *yāqûš* (yaqush):** caçador/passarinheiro, aquele que arma a cilada.
 - **דֶּבֶר — *deḇer* (dever):** peste ou epidemia; no contexto, perigo devastador.
 - **הַוּוֹת — *hawwōṯ* (havot):** ruína, destruição ou calamidade; a combinação do v. 3 é expressão poética cuja nuance exata requer cotejo lexical.
-- **אֶבְרָה — *’eḇrāh* (evrah):** asa ou pena de ave; no v. 4, imagem de cobertura protetora.
-- **כָּנָף — *kānāp̄* (kanáf):** asa, extremidade ou aba; “debaixo das Suas asas” é metáfora de abrigo.
-- **אֱמֶת — *’ĕmeṯ* (emet):** firmeza, fidelidade, confiabilidade, verdade. No v. 4, a fidelidade de Deus é comparada a escudo e proteção.
-- **פַּחַד — *paḥaḏ* (pachad):** terror ou medo; **חֵץ — *ḥēṣ* (chets):** flecha; **דֶּבֶר — *deḇer*:** peste; **קֶטֶב — *qeṭeḇ* (qetev):** devastação ou pestilência, termo raro cujo sentido preciso é discutido.
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô* (be'evrato):** “com sua asa/pena”, imagem de cobertura protetora.
+- **יָסֶךְ — *yāsōḵ* (yasokh):** “cobrirá/protegerá”, da raiz סכך (*sāḵaḵ*).
+- **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw* (vetachat-kenafav):** “e debaixo de suas asas”; כָּנָף (*kānāp̄*) significa asa, extremidade ou aba. É metáfora de abrigo.
+- **צִנָּה — *ṣinnāh* (tsinnah):** escudo grande, proteção defensiva.
+- **וְסֹחֵרָה — *wəsōḥērāh* (vesocherah):** termo raro associado a escudo ou proteção envolvente; a interpretação lexical é discutida.
+- **אֲמִתּוֹ — *’ămittô* (amito):** “sua fidelidade/firmeza”, de אֱמֶת (*’ĕmeṯ*). No v. 4, a fidelidade de Deus é comparada a escudo e proteção.
+- **לֹא־תִירָא — *lō-tîrā’* (lo-tira):** “não temerás”, da raiz ירא (*yārē’*).
+- **מִפַּחַד לָיְלָה — *mippaḥaḏ lāylāh* (mipachad laylah):** “do terror da noite”; פַּחַד (*paḥaḏ*) é terror/pavor e לַיְלָה (*lāylāh*) é noite.
+- **מֵחֵץ יָעוּף יוֹמָם — *mēḥēṣ yā‘ûp̄ yômām* (mechets ya'uf yomam):** “da flecha que voa de dia”; חֵץ (*ḥēṣ*) é flecha, יָעוּף (*yā‘ûp̄*) “voa” e יוֹמָם (*yômām*) “de dia”.
+- **בָּאֹפֶל יַהֲלֹךְ — *bā’ōp̄el yahălōḵ* (ba'ofel yahalokh):** “que anda na escuridão”; אֹפֶל (*’ōp̄el*) é escuridão e הָלַךְ (*hālaḵ*) é andar/caminhar.
+- **מִקֶּטֶב יָשׁוּד צָהֳרָיִם — *miqqeṭeḇ yāšûḏ ṣohŏrāyim* (miqetev yashud tsohorayim):** “da devastação que assola ao meio-dia”. קֶטֶב (*qeṭeḇ*) é termo raro ligado a devastação/pestilência; יָשׁוּד (*yāšûḏ*) relaciona-se a שדד (*šāḏaḏ*), devastar; צָהֳרָיִם (*ṣohŏrāyim*) significa meio-dia.
 - **מִצִּדְּךָ — *miṣṣiddəḵā* (mitsiddekha):** “ao teu lado”; **מִימִינֶךָ — *mîmînəḵā* (miminékha):** “à tua direita”. A forma do versículo não é *ṣiddāh* nem contém aqui o substantivo isolado *yāḏ*. Mil e dez mil funcionam como números poéticos de grande escala; não como cálculo estatístico.
 - O v. 8 apresenta a observação do destino dos ímpios. Não deve ser convertido em incentivo à vingança nem em autorização para celebrar o sofrimento alheio.
 
@@ -257,12 +270,13 @@ A força da promessa deve ser preservada. Entretanto, a leitura canônica não a
 - **מַלְאָכָיו — *mal’āḵāw*:** “seus mensageiros/seus anjos”; o contexto favorece “anjos”.
 - **יְצַוֶּה — *yəṣawwēh*:** “ordenará”, “dará ordem”, da raiz צוה (*ṣāwāh*). A proteção decorre da ordem de Deus.
 - **לִשְׁמָרְךָ — *lišmārəḵā*:** “para guardar-te/proteger-te”, da raiz שמר (*šāmar*), guardar, vigiar, preservar.
-- **בְּכָל־דְּרָכֶיךָ — *bəḵol-də rāḵeḵā*:** “em todos os teus caminhos”. *Dereḵ* pode indicar caminho físico, percurso ou modo de proceder. O contexto não transforma a frase em autorização para imprudência.
+- **בְּכָל־דְּרָכֶיךָ — *bəḵol-dərāḵeḵā*:** “em todos os teus caminhos”. *Dereḵ* pode indicar caminho físico, percurso ou modo de proceder. O contexto não transforma a frase em autorização para imprudência.
 - **כַּפַּיִם — *kappayim*:** mãos/palmas, forma dual de כף (*kap̄*). **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*:** “eles te carregarão/sustentarão”, da raiz נשׂא (*nāśā’*).
 - **תִּגֹּף — *tiggōp̄*:** “batas/choques”, da raiz נגף (*nāgap̄*); **אֶבֶן — *’eḇen*:** pedra; **רֶגֶל — *regel*:** pé.
 O texto apresenta os anjos como agentes subordinados à ordem divina. A citação de Sl 91:11–12 na tentação de Jesus (Mt 4:6–7; Lc 4:9–12) estabelece um limite canônico decisivo: não se deve usar a promessa para testar Deus ou exigir intervenção enquanto se age presunçosamente.
 
 ### 15.6 Versículo 14 — apego, livramento e conhecimento do nome
+- **כִּי בִי חָשַׁק — *kî ḇî ḥāšaḵ*:** “porque se apegou a mim/porque pôs em mim seu amor”. A preposição בִּי (*ḇî*, “em mim”) é parte importante da expressão e não deve ser omitida na exposição.
 - **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, ter afeição intensa ou dedicar-se. A forma verbal descreve vínculo, não simples curiosidade intelectual.
 - **וַאֲפַלְּטֵהוּ — *wa’ăpalləṭēhû*:** “e eu o livrarei”, forma causativa da raiz פלט (*pālaṭ*), livrar ou fazer escapar.
 - **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*:** “eu o colocarei em lugar alto/seguro”, da raiz שגב (*śāgaḇ*), elevar, tornar inacessível ou proteger.
@@ -301,3 +315,33 @@ O estudo de Karol Miroslav Švarc, publicado em *Studia Theologica* 27/4 e dispo
 A auditoria ampliou a conferência do texto hebraico e de estudos especializados, mas ainda não equivale a uma colação integral dos manuscritos de Qumran, a consulta direta de todos os léxicos acadêmicos nem à comparação completa da Peshitta. As transliterações permanecem em padrão de trabalho e devem passar por uniformização final. O estudo de Švarc e a tese de Kok-Pretorius foram consultados como fontes acadêmicas; suas propostas são identificadas como interpretações, não como fatos incontroversos.
 
 **Registro da revisão:** v0.1.2 amplia a análise lexical dos vv. 3–6, 10–12 e 14–16, aprofunda a relação entre os Salmos 90 e 91 e registra pesquisa recente sobre 11Q11. O TE continua EM_REVISAO e aguarda revisão global antes da aprovação.
+
+
+## 16. Revisão global de cobertura lexical e consistência — v0.1.3
+
+### 16.1 Conferência do texto-base hebraico
+Foi feita nova conferência das formas do Texto Massorético com o Westminster Leningrad Codex em apresentação digital. Essa conferência confirma a sequência hebraica geral e permite corrigir a cobertura lexical dos vv. 1–8. O recurso digital é instrumento de consulta; não deve ser descrito como colação independente do códice físico nem como substituto da BHS/BHQ.
+
+Referência de conferência: Berean Hebrew Bible, baseada no Westminster Leningrad Codex, Salmo 91. https://biblehub.com/bhb/psalms/91.htm
+
+### 16.2 Cobertura lexical complementada
+A seção 5 foi ampliada para não deixar de fora verbos e expressões centrais dos vv. 1–8: permanecer/pernoitar (*yitlonan*), dizer (*’omar*), refúgio e fortaleza pessoais (*maḥsî*, *ûməṣûḏāṯî*), confiar (*’eḇṭaḥ-bô*), livrar (*yaṣṣîlḵā*), cobrir (*yāsōḵ*), asas, escudo, fidelidade, terror noturno, flecha diurna, escuridão e devastação ao meio-dia.
+
+A seção 5.6 foi complementada com a expressão integral **כִּי בִי חָשַׁק — *kî ḇî ḥāšaḵ*** (“porque se apegou a mim/pôs em mim seu amor”), para preservar a preposição “em mim” que estrutura a fala divina.
+
+### 16.3 Ajustes de transliteração e tipografia
+- Corrigido o espaço indevido em *bəḵol-dərāḵeḵā*.
+- Ajustada a transliteração de יַצִּילְךָ para *yaṣṣîlḵā*, evitando inserir uma vogal não representada na forma consonantal/vocalizada.
+- Separadas as formas hebraicas completas das raízes lexicais, para não confundir forma flexionada no versículo com lema de dicionário.
+- Pronúncias aproximadas em português continuam auxiliares e não representam transcrição fonética acadêmica.
+- A transliteração ainda não está fechada como padrão definitivo; recomenda-se adotar um sistema uniforme e registrar suas convenções antes da aprovação final.
+
+### 16.4 Revisão crítica da interpretação
+A proteção do Salmo 91 é proclamada em linguagem abrangente e vigorosa. A interpretação não deve enfraquecer as promessas por constrangimento moderno, mas também não pode isolá-las do próprio v. 15, que afirma a presença de Deus na angústia, nem do uso que Jesus faz dos vv. 11–12, recusando testar Deus. O salmo deve ser lido como poema de confiança e promessa, não como contrato mecânico que permita controlar a ação divina.
+
+O v. 6 merece cuidado especial: a Septuaginta interpreta a ameaça do meio-dia como *daimonion mesēmbrinon* (“demônio do meio-dia”). Essa recepção antiga é historicamente relevante, mas não autoriza afirmar que o substantivo hebraico קֶטֶב (*qeṭeḇ*) signifique lexicalmente “demônio”. O hebraico apresenta termo raro ligado a devastação/pestilência; a personificação demoníaca pertence à interpretação grega e à história da recepção.
+
+### 16.5 Limites da revisão global
+Esta revisão não equivale a uma auditoria completa de cada palavra dos 16 versículos, nem a uma comparação crítica integral entre MT, LXX, Peshitta e testemunhos de Qumran. As seções 5 e 15 registram os termos selecionados por relevância exegética, mas o TE final ainda deverá incluir uma tabela de variantes textuais relevantes e uma revisão de consistência entre cada afirmação e sua fonte.
+
+**Registro da revisão:** v0.1.3 amplia a cobertura lexical dos vv. 1–8, corrige transliterações e reforça a distinção entre texto hebraico, interpretação da Septuaginta e história da recepção. O estudo permanece EM_REVISAO.
