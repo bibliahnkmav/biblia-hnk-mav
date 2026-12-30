@@ -1483,6 +1483,767 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 
 ---
 
+## 2.10. Sumário detalhado — Salmos 83–92
+### SALMO 83 — Não te cales, ó Deus
+**Subtítulo:** Clamor comunitário diante de uma coalizão que ameaça Israel.
+
+**Versículos-chave:** 83:1–5; 83:9–18.
+
+**Tema central:** Clamor comunitário diante de uma coalizão que ameaça Israel.
+
+**Tema teológico:** Deus é invocado como Senhor das nações e defensor de seu povo; a linguagem de guerra pertence ao contexto do poema e não autoriza hostilidade étnica ou violência contemporânea.
+
+**Tema terapêutico-humano:** Medo coletivo e vulnerabilidade diante de ameaças. O lamento pede proteção e justiça, sem transformar disputas pessoais em guerras sagradas.
+
+**Tema espiritual-devocional:** Apresentar ameaças reais a Deus e pedir proteção e justiça, reconhecendo sua soberania sobre os povos.
+
+**Palavras-chave:** ameaça, coalizão, proteção, justiça, nações, soberania.
+
+### SALMO 84 — Como são amáveis as tuas moradas
+**Subtítulo:** Alegria e saudade na peregrinação em direção à presença de Deus.
+
+**Versículos-chave:** 84:1–4; 84:5–7; 84:10–12.
+
+**Tema central:** Alegria e saudade na peregrinação em direção à presença de Deus.
+
+**Tema teológico:** A presença de Deus é centro da adoração e fonte de vida; a poesia não promete ausência de dificuldades.
+
+**Tema terapêutico-humano:** Saudade, pertencimento e busca por sentido. A presença divina não se reduz a espaço físico ou sensação emocional.
+
+**Tema espiritual-devocional:** Valorizar a comunhão com Deus e perseverar na caminhada confiando nele.
+
+**Palavras-chave:** presença, morada, peregrinação, saudade, adoração, comunhão.
+
+### SALMO 85 — Mostra-nos, Senhor, a tua misericórdia
+**Subtítulo:** Memória do perdão e oração por restauração, paz e justiça.
+
+**Versículos-chave:** 85:1–3; 85:4–7; 85:8–13.
+
+**Tema central:** Memória do perdão e oração por restauração, paz e justiça.
+
+**Tema teológico:** A restauração é atribuída à graça divina; misericórdia, verdade, justiça e paz permanecem unidas.
+
+**Tema terapêutico-humano:** Reconstrução após crises e esperança comunitária. Restauração não apaga responsabilidades nem apressa reparação.
+
+**Tema espiritual-devocional:** Recordar a misericórdia, pedir renovação e buscar verdade, justiça e paz.
+
+**Palavras-chave:** perdão, restauração, misericórdia, verdade, justiça, paz.
+
+### SALMO 86 — Ensina-me o teu caminho, Senhor
+**Subtítulo:** Oração de alguém necessitado que confia na misericórdia de Deus.
+
+**Versículos-chave:** 86:1–7; 86:8–10; 86:11–17.
+
+**Tema central:** Oração de alguém necessitado que confia na misericórdia de Deus.
+
+**Tema teológico:** Deus é único, grande em poder e abundante em misericórdia; a oração une dependência, louvor e transformação interior.
+
+**Tema terapêutico-humano:** Vulnerabilidade e necessidade de orientação; coração íntegro pode dialogar com coerência de valores, sem equivaler a diagnóstico.
+
+**Tema espiritual-devocional:** Pedir que Deus ensine seu caminho e forme um coração inteiro para honrar seu nome.
+
+**Palavras-chave:** oração, misericórdia, orientação, verdade, coração íntegro, proteção.
+
+### SALMO 87 — Sião, cidade de Deus e pertencimento dos povos
+**Subtítulo:** A cidade escolhida por Deus como sinal de pertença que alcança as nações.
+
+**Versículos-chave:** 87:1–3; 87:4–6; 87:7.
+
+**Tema central:** A cidade escolhida por Deus como sinal de pertença que alcança as nações.
+
+**Tema teológico:** A eleição de Sião é obra de Deus e o poema inclui povos estrangeiros; não apaga Israel nem sustenta superioridade étnica.
+
+**Tema terapêutico-humano:** Pertencimento, identidade comunitária e acolhimento de diferentes origens, respeitando o contexto do poema.
+
+**Tema espiritual-devocional:** Reconhecer Deus como fundamento do povo e não transformar identidade em desprezo por outras nações.
+
+**Palavras-chave:** Sião, pertencimento, povos, nações, identidade, comunidade.
+
+### SALMO 88 — Minha alma está cheia de aflição
+**Subtítulo:** Lamento extremo que termina sem resolução aparente.
+
+**Versículos-chave:** 88:1–3; 88:6–9; 88:13–18.
+
+**Tema central:** Lamento extremo que termina sem resolução aparente.
+
+**Tema teológico:** Deus continua sendo destinatário da oração mesmo quando o sofrimento não recebe resolução narrativa; o cânon preserva o lamento profundo.
+
+**Tema terapêutico-humano:** Sofrimento intenso, solidão e adoecimento. Não exige gratidão forçada nem final otimista; não substitui cuidado clínico ou apoio em situações de risco.
+
+**Tema espiritual-devocional:** Continuar levando a Deus a dor com honestidade, mesmo sem respostas perceptíveis.
+
+**Palavras-chave:** lamento, aflição, isolamento, doença, escuridão, abandono.
+
+### SALMO 89 — A aliança com Davi diante da aparente rejeição
+**Subtítulo:** Louvor à fidelidade de Deus e lamento pela queda da esperança monárquica.
+
+**Versículos-chave:** 89:1–4; 89:19–37; 89:38–49; 89:52.
+
+**Tema central:** Louvor à fidelidade de Deus e lamento pela queda da esperança monárquica.
+
+**Tema teológico:** A fidelidade e a promessa davídica são afirmadas enquanto a realidade parece contradizê-las; a tensão não recebe solução fácil.
+
+**Tema terapêutico-humano:** Desilusão, crise de confiança e promessa aparentemente frustrada. A fé pode expressar perplexidade.
+
+**Tema espiritual-devocional:** Recordar a fidelidade divina e apresentar a Deus aparentes contradições da experiência.
+
+**Palavras-chave:** aliança davídica, fidelidade, promessa, realeza, crise, lamento, esperança.
+
+### SALMO 90 — Ensina-nos a contar os nossos dias
+**Subtítulo:** O Deus eterno, a brevidade humana e o pedido por sabedoria.
+
+**Versículos-chave:** 90:1–6; 90:7–12; 90:13–17.
+
+**Tema central:** O Deus eterno, a brevidade humana e o pedido por sabedoria.
+
+**Tema teológico:** Deus é refúgio de geração em geração; mortalidade e responsabilidade são colocadas diante dele, pedindo graça para a obra humana.
+
+**Tema terapêutico-humano:** Finitude, prioridades, luto e sentido. Contar os dias é reconhecer limites e viver com sabedoria, não sob pânico.
+
+**Tema espiritual-devocional:** Pedir sabedoria para viver com propósito e depender da graça de Deus.
+
+**Palavras-chave:** eternidade, mortalidade, tempo, sabedoria, fragilidade, propósito.
+
+### SALMO 91 — Aquele que habita no esconderijo do Altíssimo
+**Subtítulo:** Confiança na proteção de Deus em meio aos perigos e à incerteza.
+
+**Versículos-chave:** 91:1–2; 91:3–8; 91:9–13; 91:14–16.
+
+**Tema central:** Confiança na proteção de Deus em meio aos perigos e à incerteza.
+
+**Tema teológico:** Deus é refúgio e protetor; imagens poéticas não prometem imunidade física, ausência de sofrimento ou invulnerabilidade. Ler junto ao testemunho bíblico dos justos que sofrem.
+
+**Tema terapêutico-humano:** Medo e busca por segurança. Não culpar quem adoece, sofre violência ou enfrenta perdas; não substituir medidas concretas de cuidado.
+
+**Tema espiritual-devocional:** Fazer de Deus o refúgio sem transformar fé em fórmula para controlar todos os riscos.
+
+**Palavras-chave:** refúgio, proteção, confiança, medo, abrigo, livramento, cuidado divino.
+
+### SALMO 92 — É bom render graças ao Senhor
+**Subtítulo:** Louvor pela justiça de Deus, pela derrota da maldade e pelo florescimento dos justos.
+
+**Versículos-chave:** 92:1–5; 92:6–11; 92:12–15.
+
+**Tema central:** O Salmo celebra a bondade de louvar a Deus e reconhecer suas obras. Contrasta a prosperidade passageira dos perversos com o florescimento dos justos, comparados à palmeira e ao cedro, que permanecem frutíferos mesmo na velhice.
+
+**Tema teológico:** Deus é exaltado por suas obras e por sua justiça; a aparente prosperidade da maldade não representa seu destino final. A imagem do justo que floresce expressa vitalidade e permanência sob o cuidado divino, não uma garantia de saúde física ou prosperidade material contínuas.
+
+**Tema terapêutico-humano:** Gratidão, envelhecimento, perseverança e construção de sentido ao longo da vida. O texto valoriza a continuidade da fecundidade e da contribuição das pessoas idosas, sem negar limitações e necessidades de cuidado.
+
+**Tema espiritual-devocional:** Cultivar gratidão, meditar nas obras de Deus e perseverar em uma vida enraizada nele, produzindo fruto em cada etapa da existência.
+
+**Palavras-chave:** gratidão, louvor, justiça, perversidade, florescimento, perseverança, velhice, fruto, fidelidade.
+
+## 2.11. Sumário detalhado — Salmos 93–102
+### SALMO 93 — O Senhor reina, revestido de majestade
+**Subtítulo:** A realeza de Deus, sua firmeza e seu juízo sobre a criação e as nações.
+
+**Versículos-chave:** 93:1–2; 93:3–5.
+
+**Tema central:** A realeza de Deus, sua firmeza e seu juízo sobre a criação e as nações.
+
+**Tema teológico:** O Senhor reina soberanamente; seu trono está estabelecido desde a eternidade. As águas impetuosas são imagens poéticas de forças poderosas, subordinadas ao governo divino.
+
+**Tema terapêutico-humano:** Instabilidade e sensação de que forças caóticas dominam a realidade. A imagem pode sustentar reflexão sobre confiança sem negar perigos concretos.
+
+**Tema espiritual-devocional:** Reconhecer a soberania de Deus e confiar na firmeza de sua palavra e de sua santidade.
+
+**Palavras-chave:** reinado de Deus, soberania, eternidade, criação, águas, firmeza, santidade.
+
+### SALMO 94 — Deus de vinganças, manifesta-te
+**Subtítulo:** Clamor por justiça diante da arrogância e da opressão dos perversos.
+
+**Versículos-chave:** 94:1–7; 94:8–15; 94:16–23.
+
+**Tema central:** Clamor por justiça diante da arrogância e da opressão dos perversos.
+
+**Tema teológico:** Deus é apresentado como juiz que vê a injustiça, disciplina e defende seu povo. A vingança aqui é apelo ao juízo divino, não autorização para retaliação humana.
+
+**Tema terapêutico-humano:** Indignação diante de abuso, opressão e impunidade. O texto valida o clamor por justiça, sem legitimar vingança pessoal.
+
+**Tema espiritual-devocional:** Levar a Deus a injustiça sofrida, buscar proteção e permanecer comprometido com a justiça.
+
+**Palavras-chave:** justiça, opressão, impunidade, juízo divino, disciplina, consolo, proteção.
+
+### SALMO 95 — Vinde, adoremos e prostremo-nos
+**Subtítulo:** Convite à adoração ao Criador e advertência para ouvir sua voz.
+
+**Versículos-chave:** 95:1–5; 95:6–7; 95:8–11.
+
+**Tema central:** Convite à adoração ao Criador e advertência para ouvir sua voz.
+
+**Tema teológico:** Deus é Criador, Rei e Pastor; a adoração exige escuta e fidelidade. A memória da rebelião no deserto adverte contra endurecer o coração.
+
+**Tema terapêutico-humano:** Escuta, resistência, confiança e responsabilidade comunitária. A advertência não deve ser usada para silenciar dúvidas ou sofrimento legítimos.
+
+**Tema espiritual-devocional:** Adorar com reverência, ouvir a voz de Deus e responder com confiança obediente.
+
+**Palavras-chave:** adoração, criação, pastor, escuta, coração, deserto, obediência.
+
+### SALMO 96 — Cantai ao Senhor um cântico novo
+**Subtítulo:** Proclamação da glória de Deus e convite às nações para adorá-lo.
+
+**Versículos-chave:** 96:1–6; 96:7–10; 96:11–13.
+
+**Tema central:** Proclamação da glória de Deus e convite às nações para adorá-lo.
+
+**Tema teológico:** O Senhor é digno de louvor acima dos ídolos e julgará o mundo com justiça e fidelidade. A convocação universal amplia o horizonte da adoração.
+
+**Tema terapêutico-humano:** Identidade, esperança e pertencimento em uma comunidade de louvor. A justiça divina oferece horizonte diante de desordens e injustiças.
+
+**Tema espiritual-devocional:** Anunciar a grandeza de Deus, adorá-lo com reverência e viver à luz de seu justo governo.
+
+**Palavras-chave:** louvor, nações, glória, criação, ídolos, justiça, esperança.
+
+### SALMO 97 — O Senhor reina; regozije-se a terra
+**Subtítulo:** A manifestação da realeza divina, da justiça e da vitória sobre os ídolos.
+
+**Versículos-chave:** 97:1–6; 97:7–9; 97:10–12.
+
+**Tema central:** A manifestação da realeza divina, da justiça e da vitória sobre os ídolos.
+
+**Tema teológico:** A santidade e a justiça do reinado de Deus expõem a impotência dos ídolos. O chamado para odiar o mal dirige-se ao compromisso com a retidão, não à hostilidade contra pessoas.
+
+**Tema terapêutico-humano:** Discernimento moral e esperança em meio à injustiça. Distinguir rejeição do mal de desprezo ou violência contra pessoas.
+
+**Tema espiritual-devocional:** Alegrar-se no Senhor, rejeitar o mal e cultivar gratidão por sua justiça.
+
+**Palavras-chave:** reinado de Deus, justiça, santidade, ídolos, discernimento, alegria.
+
+### SALMO 98 — Cantai ao Senhor um cântico novo
+**Subtítulo:** Louvor pela salvação de Deus e expectativa de seu julgamento justo.
+
+**Versículos-chave:** 98:1–3; 98:4–6; 98:7–9.
+
+**Tema central:** Louvor pela salvação de Deus e expectativa de seu julgamento justo.
+
+**Tema teológico:** Deus manifesta salvação e fidelidade diante das nações; toda a criação é convocada a celebrar seu juízo justo.
+
+**Tema terapêutico-humano:** Esperança, gratidão e expectativa de reparação. O louvor não exige negar perdas ou injustiças ainda presentes.
+
+**Tema espiritual-devocional:** Celebrar a fidelidade de Deus e esperar seu governo justo com esperança.
+
+**Palavras-chave:** salvação, fidelidade, louvor, nações, criação, justiça, esperança.
+
+### SALMO 99 — O Senhor reina; tremam os povos
+**Subtítulo:** A santidade do Rei que governa e responde ao clamor de seu povo.
+
+**Versículos-chave:** 99:1–3; 99:4–5; 99:6–9.
+
+**Tema central:** A santidade do Rei que governa e responde ao clamor de seu povo.
+
+**Tema teológico:** Deus reina com justiça e santidade; recorda-se que ouviu Moisés, Arão e Samuel. Seu perdão não elimina a seriedade de sua justiça.
+
+**Tema terapêutico-humano:** Reverência, responsabilidade e confiança de que a oração é ouvida. Evitar transformar a santidade em instrumento de intimidação religiosa.
+
+**Tema espiritual-devocional:** Exaltar o Senhor, buscar justiça e aproximar-se dele com reverência e confiança.
+
+**Palavras-chave:** santidade, reinado, justiça, oração, perdão, reverência, intercessão.
+
+### SALMO 100 — Celebrai com júbilo ao Senhor
+**Subtítulo:** Convite universal à gratidão, ao serviço e à adoração.
+
+**Versículos-chave:** 100:1–3; 100:4–5.
+
+**Tema central:** Convite universal à gratidão, ao serviço e à adoração.
+
+**Tema teológico:** Deus é Criador e Pastor de seu povo; sua bondade, misericórdia e fidelidade permanecem. A gratidão nasce de quem Deus é, não de uma vida sem problemas.
+
+**Tema terapêutico-humano:** Gratidão, identidade e pertencimento. A prática da gratidão pode acompanhar a dor, mas não deve ser imposta para invalidá-la.
+
+**Tema espiritual-devocional:** Aproximar-se de Deus com gratidão, reconhecendo-o como Criador e Pastor.
+
+**Palavras-chave:** gratidão, júbilo, serviço, adoração, criação, pastor, bondade, fidelidade.
+
+### SALMO 101 — Andarei em integridade de coração
+**Subtítulo:** Compromisso do governante com justiça, retidão e rejeição da maldade.
+
+**Versículos-chave:** 101:1–4; 101:5–8.
+
+**Tema central:** Compromisso do governante com justiça, retidão e rejeição da maldade.
+
+**Tema teológico:** O salmista assume compromissos éticos para a administração da casa e do governo. A integridade é exigida especialmente de quem exerce autoridade.
+
+**Tema terapêutico-humano:** Ética no exercício de responsabilidade, limites contra abuso e coerência entre valores e conduta. O texto não deve ser convertido em justificativa para vigilância abusiva.
+
+**Tema espiritual-devocional:** Buscar integridade no âmbito pessoal e público, exercendo autoridade com justiça e responsabilidade.
+
+**Palavras-chave:** integridade, liderança, justiça, autoridade, ética, fidelidade, responsabilidade.
+
+### SALMO 102 — Oração do aflito que, abatido, derrama a sua queixa
+**Subtítulo:** Lamento de uma pessoa abatida diante da permanência de Deus e da esperança de Sião.
+
+**Versículos-chave:** 102:1–11; 102:12–22; 102:23–28.
+
+**Tema central:** Lamento de uma pessoa abatida diante da permanência de Deus e da esperança de Sião.
+
+**Tema teológico:** A fragilidade humana contrasta com a permanência de Deus. O Senhor se compadece de Sião e ouve os desamparados; a conclusão celebra sua eternidade e sua fidelidade às gerações.
+
+**Tema terapêutico-humano:** Aflição, desgaste, solidão e esperança em meio à fragilidade. O Salmo permite expressar queixas sem ocultar o abatimento; não promete resolução imediata.
+
+**Tema espiritual-devocional:** Derramar a queixa diante de Deus, lembrar sua permanência e confiar que Ele ouve os vulneráveis.
+
+**Palavras-chave:** aflição, lamento, fragilidade, eternidade, Sião, compaixão, esperança, gerações.
+
+## 2.12. Sumário detalhado — Salmos 103–112
+### SALMO 103 — Bendize, ó minha alma, ao Senhor
+**Subtítulo:** Louvor pela compaixão, pelo perdão e pelo cuidado de Deus com a fragilidade humana.
+
+**Versículos-chave:** 103:1–5; 103:6–18; 103:19–22.
+
+**Tema central:** Louvor pela compaixão, pelo perdão e pelo cuidado de Deus com a fragilidade humana.
+
+**Tema teológico:** O Senhor é compassivo e misericordioso, conhece a condição humana e governa sobre toda a criação. A linguagem de renovação e vigor celebra o cuidado divino, não uma garantia de juventude ou saúde permanentes.
+
+**Tema terapêutico-humano:** Gratidão, memória do cuidado, fragilidade e necessidade de compaixão. O Salmo reconhece limites humanos sem reduzir a pessoa a eles.
+
+**Tema espiritual-devocional:** Recordar os benefícios de Deus, bendizê-lo e confiar em sua misericórdia e fidelidade.
+
+**Palavras-chave:** louvor, misericórdia, perdão, compaixão, fragilidade, cuidado, criação, fidelidade.
+
+### SALMO 104 — Bendize, ó minha alma, ao Senhor — a criação sustentada por Deus
+**Subtítulo:** Contemplação da sabedoria divina na criação e na sustentação da vida.
+
+**Versículos-chave:** 104:1–9; 104:10–18; 104:19–30; 104:31–35.
+
+**Tema central:** Contemplação da sabedoria divina na criação e na sustentação da vida.
+
+**Tema teológico:** Deus é celebrado como Criador e sustentador de todas as criaturas; a vida depende de sua provisão. O poema não é tratado como descrição científica moderna, mas como louvor teológico em linguagem poética.
+
+**Tema terapêutico-humano:** Admiração, dependência, responsabilidade e pertencimento ao mundo criado. A contemplação da criação pode despertar cuidado, sem idealizar a natureza nem negar seus perigos.
+
+**Tema espiritual-devocional:** Louvar o Criador, reconhecer a dependência da vida e cultivar reverência por suas obras.
+
+**Palavras-chave:** criação, providência, vida, sabedoria, sustento, natureza, louvor, dependência.
+
+### SALMO 105 — Lembrai-vos das maravilhas que fez
+**Subtítulo:** Memória das obras de Deus e de sua fidelidade à aliança com os patriarcas e Israel.
+
+**Versículos-chave:** 105:1–11; 105:12–23; 105:24–45.
+
+**Tema central:** Memória das obras de Deus e de sua fidelidade à aliança com os patriarcas e Israel.
+
+**Tema teológico:** O Salmo narra a história da aliança, desde os patriarcas até o êxodo e a dádiva da terra, enfatizando a fidelidade de Deus. A memória histórica é seletiva e litúrgica, voltada ao louvor e à fidelidade do povo.
+
+**Tema terapêutico-humano:** Memória coletiva, identidade, gratidão e transmissão entre gerações. A recordação deve ser honesta e não apagar sofrimentos ou complexidades da história.
+
+**Tema espiritual-devocional:** Lembrar as obras de Deus, transmitir a memória da fé e responder com fidelidade e gratidão.
+
+**Palavras-chave:** memória, aliança, patriarcas, êxodo, fidelidade, história, gratidão, identidade.
+
+### SALMO 106 — Pecamos como nossos pais
+**Subtítulo:** Confissão comunitária que recorda a infidelidade de Israel e a persistente misericórdia de Deus.
+
+**Versículos-chave:** 106:1–5; 106:6–12; 106:13–39; 106:40–48.
+
+**Tema central:** Confissão comunitária que recorda a infidelidade de Israel e a persistente misericórdia de Deus.
+
+**Tema teológico:** O Salmo confessa pecados coletivos ao longo da história de Israel e destaca a misericórdia divina que repetidamente responde ao clamor. A narrativa não deve ser usada para atribuir culpa hereditária simplista a indivíduos ou grupos atuais.
+
+**Tema terapêutico-humano:** Responsabilidade coletiva, reconhecimento de padrões destrutivos e possibilidade de mudança. A confissão não autoriza estigmatização de descendentes nem culpa indiscriminada.
+
+**Tema espiritual-devocional:** Confessar com honestidade, aprender com a história e buscar fidelidade sustentada pela misericórdia de Deus.
+
+**Palavras-chave:** confissão, memória, pecado coletivo, misericórdia, história, responsabilidade, restauração.
+
+### SALMO 107 — Rendei graças ao Senhor, porque Ele é bom
+**Subtítulo:** Ação de graças pelos diversos livramentos concedidos aos que clamam ao Senhor.
+
+**Versículos-chave:** 107:1–9; 107:10–22; 107:23–32; 107:33–43.
+
+**Tema central:** Ação de graças pelos diversos livramentos concedidos aos que clamam ao Senhor.
+
+**Tema teológico:** O refrão de gratidão reúne relatos de pessoas em situações distintas que clamam e são socorridas. O Salmo celebra a misericórdia de Deus, sem afirmar que toda crise terá o mesmo desfecho ou que todo sofrimento decorre de uma causa moral específica.
+
+**Tema terapêutico-humano:** Experiências variadas de aflição, desorientação, aprisionamento e perigo. Os testemunhos podem fortalecer esperança, mas não devem ser usados para comparar sofrimentos ou culpar quem ainda não encontrou alívio.
+
+**Tema espiritual-devocional:** Clamar a Deus, reconhecer sua misericórdia e agradecer pelos livramentos sem impor um roteiro único a todas as experiências.
+
+**Palavras-chave:** gratidão, livramento, clamor, misericórdia, aflição, testemunho, esperança.
+
+### SALMO 108 — Firme está o meu coração, ó Deus
+**Subtítulo:** Louvor confiante e oração por auxílio diante de uma situação de conflito.
+
+**Versículos-chave:** 108:1–5; 108:6–13.
+
+**Tema central:** Louvor confiante e oração por auxílio diante de uma situação de conflito.
+
+**Tema teológico:** O Salmo combina material de Salmos 57 e 60, unindo louvor à confiança e pedido de intervenção. A vitória é atribuída a Deus, não à autossuficiência humana.
+
+**Tema terapêutico-humano:** Coragem, confiança e busca de ajuda em situações difíceis. A confiança não dispensa avaliação realista dos riscos nem responsabilidade nas decisões.
+
+**Tema espiritual-devocional:** Firmar o coração em Deus, pedir seu auxílio e reconhecer que a força última não vem da autossuficiência.
+
+**Palavras-chave:** confiança, louvor, auxílio, coragem, conflito, dependência, soberania.
+
+### SALMO 109 — Ó Deus do meu louvor, não te cales
+**Subtítulo:** Lamento e imprecação diante de acusações, hostilidade e injustiça persistentes.
+
+**Versículos-chave:** 109:1–5; 109:6–20; 109:21–31.
+
+**Tema central:** Lamento e imprecação diante de acusações, hostilidade e injustiça persistentes.
+
+**Tema teológico:** O salmista entrega a Deus sua causa contra acusadores e adversários; as imprecações expressam a intensidade do clamor por justiça. Não são autorização para maldição, abuso ou vingança praticada pelo leitor.
+
+**Tema terapêutico-humano:** Dor causada por acusações e hostilidade, desejo de justiça e necessidade de proteção. As palavras extremas devem ser lidas no gênero de lamento e não convertidas em instrução para ferir pessoas.
+
+**Tema espiritual-devocional:** Apresentar a Deus a injustiça sofrida e buscar sua intervenção, sem assumir a vingança como missão pessoal.
+
+**Palavras-chave:** imprecação, acusação, injustiça, lamento, defesa, justiça, proteção.
+
+### SALMO 110 — Disse o Senhor ao meu Senhor
+**Subtítulo:** Oráculo real sobre o rei entronizado e sacerdote, central na recepção messiânica do Novo Testamento.
+
+**Versículos-chave:** 110:1–4; 110:5–7.
+
+**Tema central:** Oráculo real sobre o rei entronizado e sacerdote, central na recepção messiânica do Novo Testamento.
+
+**Tema teológico:** O poema apresenta uma figura real exaltada à direita de Deus e associa realeza e sacerdócio. O Novo Testamento aplica o Salmo a Jesus; essa leitura cristológica deve ser distinguida da análise de seu contexto real e de sua linguagem original.
+
+**Tema terapêutico-humano:** Autoridade, esperança e responsabilidade. A figura do rei não legitima líderes contemporâneos que reivindiquem autoridade divina irrestrita.
+
+**Tema espiritual-devocional:** Reconhecer a autoridade do Messias na leitura cristã e submeter toda autoridade humana ao juízo e à justiça de Deus.
+
+**Palavras-chave:** rei, Messias, sacerdócio, autoridade, entronização, juízo, esperança.
+
+### SALMO 111 — Grandes são as obras do Senhor
+**Subtítulo:** Louvor pelas obras de Deus, sua justiça e a confiabilidade de seus preceitos.
+
+**Versículos-chave:** 111:1–6; 111:7–10.
+
+**Tema central:** Louvor pelas obras de Deus, sua justiça e a confiabilidade de seus preceitos.
+
+**Tema teológico:** As obras de Deus revelam poder, justiça, graça e fidelidade à aliança. O temor do Senhor é princípio de sabedoria e envolve reverência e obediência.
+
+**Tema terapêutico-humano:** Gratidão, aprendizagem e formação de caráter por meio da memória e da prática da sabedoria.
+
+**Tema espiritual-devocional:** Contemplar as obras de Deus, cultivar reverência e viver segundo seus princípios.
+
+**Palavras-chave:** obras de Deus, justiça, fidelidade, aliança, sabedoria, temor do Senhor.
+
+### SALMO 112 — Bem-aventurado o homem que teme ao Senhor
+**Subtítulo:** Retrato da pessoa justa cuja vida expressa generosidade, firmeza e confiança em Deus.
+
+**Versículos-chave:** 112:1–5; 112:6–10.
+
+**Tema central:** Retrato da pessoa justa cuja vida expressa generosidade, firmeza e confiança em Deus.
+
+**Tema teológico:** O Salmo descreve a estabilidade e a generosidade de quem teme ao Senhor. As afirmações de prosperidade e segurança pertencem ao retrato sapiencial da vida justa, não a uma fórmula que garanta riqueza ou ausência de adversidade a cada fiel.
+
+**Tema terapêutico-humano:** Generosidade, firmeza diante de más notícias, responsabilidade e cuidado com os necessitados. Não medir a dignidade espiritual de alguém por sua condição econômica.
+
+**Tema espiritual-devocional:** Cultivar reverência a Deus, generosidade e confiança firme mesmo diante de notícias difíceis.
+
+**Palavras-chave:** temor do Senhor, justiça, generosidade, firmeza, confiança, pobres, sabedoria.
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–112)
+
+O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+
+| Tema | Referências | Observação de indexação |
+|---|---|---|
+| Caminhos, escolhas e consequências | Sl 1:1–6; 16:7–11 | Caminho justo, orientação e caminho da vida. |
+| Instrução, lei e meditação | Sl 1:2–3; 19:7–11 | A instrução do Senhor como orientação e fonte de sabedoria. |
+| Justiça, retidão e impiedade | Sl 1:4–6; 5:4–6; 7:8–11; 11:5–7; 15:1–5 | Justiça divina e integridade humana em contextos diferentes. |
+| Soberania e autoridade de Deus | Sl 2:1–12; 11:4–7 | Governo de Deus sobre nações e humanidade. |
+| Rei, Ungido e messianismo | Sl 2:2, 6–12; 20:1–9 | Realeza e oração pelo rei; leituras messiânicas exigem atenção ao contexto canônico. |
+| Refúgio e proteção | Sl 3:3–5; 7:1; 9:9–10; 11:1; 16:1; 17:6–9; 18:1–3 | Deus como escudo, abrigo, rocha e protetor. |
+| Medo, ameaça e oposição | Sl 3:1–2; 7:1–5; 11:1–3; 17:9–13; 18:4–19 | Ameaças e perigos apresentados diante de Deus. |
+| Oração e clamor | Sl 3:4; 4:1; 5:1–3; 6:1–4; 10:17; 13:1–4; 17:1–6; 20:1–5 | Oração individual e comunitária em diferentes circunstâncias. |
+| Descanso, segurança e paz | Sl 3:5; 4:7–8; 11:1; 16:5–8 | Segurança relacionada à confiança e à presença de Deus. |
+| Direção e discernimento | Sl 1:1–3; 5:8; 16:7–11; 19:7–11 | Orientação para escolhas e formação da vida. |
+| Misericórdia e amor fiel | Sl 6:1–4; 13:5; 17:7 | Apelo à compaixão e confiança no amor leal de Deus. |
+| Angústia, lágrimas e esgotamento | Sl 6:2–7; 13:1–2 | Linguagem de sofrimento, espera e desgaste. |
+| Espera e sensação de abandono | Sl 13:1–4 | A pergunta “até quando?” como expressão de lamento. |
+| Verdade e falsidade | Sl 12:1–7; 15:2–3 | Contraste entre palavras enganosas e integridade da fala. |
+| Integridade e exame do coração | Sl 4:4–5; 7:8–10; 15:1–5; 19:12–14 | Conduta, consciência e responsabilidade diante de Deus. |
+| Justiça contra a opressão | Sl 7:8–11; 9:7–20; 10:12–18; 12:5; 14:4–6 | Deus como juiz e defensor dos vulneráveis. |
+| Dignidade e responsabilidade humana | Sl 8:4–8; 15:1–5 | Valor humano e responsabilidade ética. |
+| Criação e contemplação | Sl 8:1–9; 19:1–6 | A criação como testemunho da glória de Deus. |
+| Louvor e gratidão | Sl 8:1, 9; 9:1–2; 18:1–3, 46–50 | Adoração e memória dos atos de Deus. |
+| Vulnerabilidade e cuidado divino | Sl 8:4; 9:9–18; 10:14–18; 12:5; 17:6–9 | Deus vê e acolhe a causa dos vulneráveis. |
+| Esperança e confiança | Sl 3:3–8; 4:7–8; 5:11–12; 9:9–10; 13:5–6; 16:8–11 | Confiança que permanece mesmo em meio a dificuldades. |
+| Violência e perversidade | Sl 7:14–16; 10:7–11; 14:1–6; 17:9–13 | Denúncia da violência, corrupção e exploração. |
+| Humildes, pobres e necessitados | Sl 9:12, 18; 10:12–18; 12:5; 14:6 | Atenção àqueles que sofrem opressão. |
+| Comunhão e presença de Deus | Sl 15:1–5; 16:5–11 | Habitar diante de Deus e encontrar nele a porção. |
+| Alegria e contentamento | Sl 16:5–11 | Alegria vinculada à presença e à herança em Deus. |
+| Morte, vida e esperança de ressurreição | Sl 16:9–11 | Texto retomado em Atos 2 e 13 na proclamação da ressurreição. |
+| Proteção próxima e cuidado | Sl 17:8–9 | Imagens da menina dos olhos e da sombra das asas. |
+| Livramento e memória da libertação | Sl 18:1–19, 46–50 | Ação de graças pela intervenção divina. |
+| Palavra e revelação de Deus | Sl 12:6–7; 19:7–11 | Pureza da palavra divina e instrução do Senhor. |
+| Comunidade e intercessão | Sl 20:1–9 | O povo ora em favor do rei e participa da confiança comum. |
+| Poder humano e confiança em Deus | Sl 20:7–8 | Contraste entre recursos militares e confiança no nome do Senhor. |
+| Confiança do rei e gratidão pela vitória | Sl 21:1–7 | A vitória é celebrada como bênção e força provenientes de Deus. |
+| Lamento profundo e esperança de louvor | Sl 22:1–24 | O sofrimento é levado a Deus e o poema se abre para a proclamação comunitária. |
+| Cuidado, direção e presença do Pastor | Sl 23:1–6 | Provisão, restauração e companhia divina inclusive no vale escuro. |
+| Soberania do Criador e Rei da glória | Sl 24:1–10 | A terra pertence ao Senhor, cuja presença requer reverência. |
+| Direção, perdão e misericórdia | Sl 25:4–11, 16–21 | O salmista pede ensino e compaixão em meio à aflição. |
+| Autoexame e integridade | Sl 26:1–8 | Pedido para que Deus examine a vida e a lealdade do salmista. |
+| Luz, coragem e espera | Sl 27:1–4, 13–14 | Confiança em Deus e perseverança enquanto se aguarda. |
+| Clamor, resposta e intercessão | Sl 28:1–2, 6–9 | A súplica individual se amplia em bênção para o povo. |
+| Voz divina, poder e paz | Sl 29:3–11 | O Senhor reina sobre a criação e fortalece seu povo. |
+| Restauração, alegria e memória | Sl 30:1–5, 11–12 | Gratidão pelo livramento sem transformar a experiência em regra universal. |
+| Espera e perseverança | Sl 27:14 | O coração é chamado a permanecer firme enquanto espera no Senhor. |
+| Luto, pranto e alegria | Sl 30:5, 11–12 | O salmista celebra uma mudança vivida, sem prometer cronograma igual para todos. |
+| Presença e desejo de comunhão | Sl 23:6; 24:3–6; 26:8; 27:4 | A presença de Deus como centro da vida e da adoração. |
+| Voz, palavra e majestade divina | Sl 29:3–9 | A voz do Senhor manifesta poder sobre a criação. |
+| Fraqueza e dependência humana | Sl 22:1–18; 25:16–18; 30:6–10 | A fragilidade é reconhecida e apresentada diante de Deus. |
+| Entrega e confiança em Deus | Sl 31:1–5, 14–16 | O salmista entrega sua vida ao Senhor em meio à angústia. |
+| Perdão e confissão | Sl 32:1–5 | A alegria do perdão é associada ao reconhecimento sincero da transgressão. |
+| Palavra e fidelidade do Criador | Sl 33:4–9 | A palavra do Senhor é reta e sua obra é fiel. |
+| Louvor comunitário e esperança | Sl 33:1–5, 18–22 | A comunidade louva e espera no amor leal de Deus. |
+| Bondade e temor do Senhor | Sl 34:8–14 | O convite a provar a bondade de Deus se liga à prática do bem e à busca da paz. |
+| Deus perto dos quebrantados | Sl 34:17–22 | O Senhor é apresentado como aquele que ouve e está perto dos aflitos. |
+| Justiça diante de acusações e perseguição | Sl 35:1–28 | O salmista entrega a Deus sua causa contra adversários injustos. |
+| Amor leal e fonte da vida | Sl 36:5–9 | O amor e a fidelidade de Deus são comparados à vastidão e à fonte da vida. |
+| Inveja e comparação | Sl 37:1–7 | A sabedoria orienta a não invejar a prosperidade dos que praticam o mal. |
+| Entrega do caminho e espera | Sl 37:3–7, 23–24 | Confiança, prática do bem e perseverança diante de Deus. |
+| Sofrimento, confissão e isolamento | Sl 38:1–14 | O salmista expressa dor e fragilidade em oração; não generalizar sua associação entre pecado e sofrimento. |
+| Brevidade e mortalidade | Sl 39:4–7 | A consciência dos limites humanos conduz à busca de sabedoria e esperança. |
+| Espera e livramento | Sl 40:1–5 | O salmista testemunha o socorro recebido após esperar no Senhor. |
+| Obediência e vontade de Deus | Sl 40:6–10 | A resposta ao Senhor envolve disposição para cumprir sua vontade. |
+| Necessidade contínua de socorro | Sl 40:11–17 | A memória de livramento anterior convive com novo pedido de ajuda. |
+| Silêncio, oração e entrega | Sl 31:1–5; 39:1–7 | A experiência de angústia e limite é apresentada diante de Deus. |
+| Vulnerabilidade e cuidado com o fraco | Sl 41:1–3 | A bênção é associada à consideração e ao cuidado com quem está vulnerável. |
+| Enfermidade e pedido de misericórdia | Sl 41:3–4 | O salmista busca sustentação e restauração em meio à doença, sem formular promessa universal de cura. |
+| Traição e quebra de confiança | Sl 41:9 | A dor causada por alguém próximo é levada diante de Deus. |
+| Sustentação divina em tempos difíceis | Sl 41:1–3, 10–12 | O Senhor é apresentado como aquele que ampara e sustenta. |
+| Amizade e lealdade | Sl 41:9 | A relação próxima ferida pela traição é retomada em João 13:18. |
+| Doxologia e encerramento do Livro I | Sl 41:13 | Louvor ao Senhor que encerra a primeira divisão do Saltério. |
+| Sede de Deus e anseio pela presença | Sl 42:1–2; 43:3–4 | A busca pela presença divina em meio ao abatimento e à distância. |
+| Abatimento, lamento e esperança | Sl 42:5–11; 43:5 | O salmista reconhece a tristeza e dirige a esperança a Deus. |
+| Luz, verdade e direção | Sl 43:3–4 | Pedido para que Deus conduza o adorador à sua presença. |
+| Lamento comunitário e sofrimento coletivo | Sl 44:9–26 | A comunidade expressa perplexidade e pede socorro diante da derrota. |
+| Memória dos atos de Deus | Sl 44:1–8 | A lembrança da ação divina fundamenta a oração comunitária. |
+| Realeza, justiça e messianismo | Sl 45:1–7; Hb 1:8–9 | Cântico real aplicado ao Filho no Novo Testamento, sem apagar o cenário original. |
+| Refúgio e força em tempos de angústia | Sl 46:1–7 | Deus é auxílio presente em meio à instabilidade. |
+| Soberania de Deus sobre as nações | Sl 46:8–11; 47:1–9 | O Senhor reina sobre a criação, os conflitos e os povos. |
+| Sião, presença e memória comunitária | Sl 48:1–14 | A cidade é celebrada em relação à presença e proteção de Deus. |
+| Riqueza, status e mortalidade | Sl 49:5–20 | Bens e posição social não podem resgatar a vida da morte. |
+| Culto, gratidão e coerência ética | Sl 50:7–23 | A adoração verdadeira não pode ser separada da gratidão e da conduta. |
+| Hipocrisia religiosa e responsabilidade | Sl 50:16–21 | O Salmo confronta a incoerência entre professar a aliança e praticar o mal. |
+| Confissão, arrependimento e perdão | Sl 51:1–12 | O salmista busca misericórdia e purificação diante de Deus. |
+| Coração puro e renovação interior | Sl 51:10–12 | Pedido por transformação interior e firmeza espiritual. |
+| Coração quebrantado e adoração | Sl 51:16–19 | Deus não despreza o coração contrito; a oração também alcança a restauração comunitária. |
+| Língua destrutiva e abuso de poder | Sl 52:1–5 | A fala usada para destruir acompanha a arrogância e a falsa segurança. |
+| Confiança na bondade permanente de Deus | Sl 52:8–9 | O justo se compara à oliveira verdejante e confia no amor leal do Senhor. |
+| Corrupção e exploração coletiva | Sl 53:1–6 | A injustiça dos que ignoram Deus é denunciada e contraposta à esperança de salvação. |
+| Socorro e sustentação divina | Sl 54:1–7; 61:1–4 | Deus é invocado como ajudador, sustentador, rocha e refúgio. |
+| Traição e sofrimento relacional | Sl 55:12–14 | A hostilidade de alguém próximo aprofunda a angústia do salmista. |
+| Ansiedade, medo e entrega do cuidado | Sl 55:1–8, 22 | A angústia é apresentada a Deus, que sustenta quem nele confia. |
+| Medo e confiança na palavra de Deus | Sl 56:3–4, 10–11 | A confiança é expressa em meio ao medo, não apenas depois de sua ausência. |
+| Lágrimas e memória divina | Sl 56:8–9 | O salmista afirma que Deus conhece suas lágrimas e sua aflição. |
+| Refúgio sob as asas de Deus | Sl 57:1–3 | Imagem de abrigo, misericórdia e proteção durante o perigo. |
+| Indignação diante da injustiça institucional | Sl 58:1–11 | Denúncia da corrupção de juízes e pedido pela justiça divina. |
+| Perseguição e alto refúgio | Sl 59:1–17 | O salmista busca proteção diante de perseguidores violentos. |
+| Derrota e lamento comunitário | Sl 60:1–5 | A comunidade expressa crise nacional e pede restauração. |
+| Limites do auxílio humano | Sl 60:11–12 | A confiança final é colocada em Deus, não na força humana. |
+| Coração abatido e busca por segurança | Sl 61:1–4 | O salmista pede para ser conduzido à rocha mais alta do que ele. |
+| Permanência na presença de Deus | Sl 61:4–8 | A oração expressa desejo de permanecer sob o cuidado e a fidelidade divina. |
+
+| Descanso e confiança exclusiva em Deus | Sl 62:1–8 | A alma encontra segurança no Senhor, não na opressão ou na riqueza. |
+| Poder, misericórdia e justiça de Deus | Sl 62:11–12 | O poder pertence a Deus, que também age com amor leal e justiça. |
+| Sede espiritual e desejo da presença | Sl 63:1–8 | O salmista expressa desejo intenso de Deus em cenário de aridez. |
+| Memória da fidelidade e louvor | Sl 63:5–8 | A lembrança do cuidado divino sustenta a adoração. |
+| Palavras destrutivas e difamação | Sl 64:1–4 | A fala e os planos ocultos são apresentados como instrumentos de violência. |
+| Justiça divina diante do mal oculto | Sl 64:5–10 | Deus vê os planos perversos e é reconhecido como juiz. |
+| Perdão e resposta à oração | Sl 65:1–5 | Deus é celebrado como aquele que ouve e perdoa. |
+| Criação e provisão | Sl 65:6–13 | O Senhor governa a natureza e sustenta a fertilidade da terra. |
+| Gratidão sem negação da provação | Sl 66:8–20 | A comunidade recorda provas e testemunha a resposta recebida. |
+| Testemunho e memória comunitária | Sl 66:1–20 | As obras de Deus são anunciadas e compartilhadas. |
+| Bênção com alcance missionário | Sl 67:1–7 | A bênção recebida deve tornar conhecido o caminho de Deus entre os povos. |
+| Justiça de Deus entre as nações | Sl 67:3–5 | Os povos são convocados a louvar o Senhor que governa com justiça. |
+| Cuidado divino pelos vulneráveis | Sl 68:5–6 | Deus é apresentado como defensor de órfãos, viúvas e desamparados. |
+| Presença e vitória de Deus | Sl 68:1–4, 17–20, 32–35 | O poema celebra a força e a presença do Senhor na história de seu povo. |
+| Lamento, rejeição e humilhação | Sl 69:1–12, 19–21 | O salmista expõe sofrimento intenso e oposição. |
+| Socorro aos necessitados | Sl 69:29–36; 70:1–5 | O clamor por livramento se abre à esperança dos humildes. |
+| Conexões messiânicas no Novo Testamento | Sl 69:4, 9, 21; Jo 2:17; 15:25; Mt 27:34, 48 | Retomadas neotestamentárias que devem ser lidas em seus contextos. |
+| Oração urgente por livramento | Sl 70:1–5 | Pedido breve e direto de socorro, sem prazo prometido. |
+| Envelhecimento e confiança em Deus | Sl 71:5–9, 17–18 | A fidelidade divina é recordada desde a juventude até a velhice. |
+| Memória, testemunho e gerações | Sl 71:14–18 | O salmista deseja anunciar a força de Deus às novas gerações. |
+| Autoridade e justiça social | Sl 72:1–4, 12–14 | O rei é chamado a defender os pobres e oprimidos. |
+| Paz e bênção entre as nações | Sl 72:8–11, 17 | A esperança régia se estende aos povos e ao bem comum. |
+| Realeza e esperança messiânica | Sl 72:1–17 | O ideal do rei justo integra a esperança régia e a leitura canônica. |
+| Doxologia e encerramento do Livro II | Sl 72:18–20 | Louvor ao Senhor que encerra a segunda divisão do Saltério. |
+
+| Inveja e crise de fé diante da prosperidade injusta | Sl 73:1–17 | A comparação é confrontada pela perspectiva da presença e do juízo de Deus. |
+| Deus como porção e bem maior | Sl 73:23–28 | A comunhão com Deus sustenta o salmista em meio à perplexidade. |
+| Lamento comunitário e devastação | Sl 74:1–11 | O povo lamenta a destruição do santuário e a aparente ausência de intervenção. |
+| Memória da criação e dos atos de Deus | Sl 74:12–17 | A soberania divina é recordada em meio à crise coletiva. |
+| Soberania e juízo divino | Sl 75:1–10; 76:7–12 | Deus estabelece tempos, julga com retidão e limita a arrogância humana. |
+| Orgulho e abuso de poder | Sl 75:4–7 | A exaltação humana é confrontada pela autoridade de Deus. |
+| Justiça e proteção dos humildes | Sl 76:7–9 | A intervenção divina é celebrada como defesa dos aflitos. |
+| Angústia, insônia e perguntas difíceis | Sl 77:1–9 | O salmista apresenta a Deus sua inquietação sem ocultar a dor. |
+| Memória da fidelidade e do êxodo | Sl 77:10–20 | A recordação dos atos de Deus sustenta a busca em tempos de crise. |
+| Memória histórica e transmissão entre gerações | Sl 78:1–8 | Os feitos de Deus devem ser ensinados às próximas gerações. |
+| Rebeldia, compaixão e fidelidade | Sl 78:9–72 | A história de Israel revela infidelidade humana e persistência da misericórdia divina. |
+| Liderança e cuidado pastoral | Sl 78:70–72 | Davi é apresentado como pastor que conduz com integridade e habilidade. |
+| Luto coletivo e pedido de justiça | Sl 79:1–13 | A comunidade lamenta a devastação e pede misericórdia e intervenção. |
+| Perdão e zelo pelo nome de Deus | Sl 79:8–10 | O povo pede perdão e que Deus aja em favor de seu nome. |
+| Restauração comunitária | Sl 80:1–19 | O povo pede que o Pastor de Israel volte a manifestar sua presença. |
+| Videira e história de Israel | Sl 80:8–16 | A imagem da videira representa o povo plantado e cuidado por Deus. |
+| Libertação e memória do êxodo | Sl 81:1–10 | A celebração recorda a libertação e fundamenta o chamado à fidelidade. |
+| Escuta e resistência à voz de Deus | Sl 81:11–16 | A recusa em ouvir é contrastada com o bem que Deus desejava conceder. |
+| Justiça no exercício da autoridade | Sl 82:1–4 | Os juízes são responsabilizados por não defenderem os vulneráveis. |
+| Defesa de pobres, órfãos e necessitados | Sl 82:3–4 | A justiça divina exige proteção concreta dos desamparados. |
+| Deus como juiz supremo das nações | Sl 82:8 | O Salmo encerra pedindo que Deus julgue a terra. |
+
+---
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–102)
+
+O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+
+| Tema | Referências | Observação de indexação |
+|---|---|---|
+| Caminhos, escolhas e consequências | Sl 1:1–6; 16:7–11 | Caminho justo, orientação e caminho da vida. |
+| Instrução, lei e meditação | Sl 1:2–3; 19:7–11 | A instrução do Senhor como orientação e fonte de sabedoria. |
+| Justiça, retidão e impiedade | Sl 1:4–6; 5:4–6; 7:8–11; 11:5–7; 15:1–5 | Justiça divina e integridade humana em contextos diferentes. |
+| Soberania e autoridade de Deus | Sl 2:1–12; 11:4–7 | Governo de Deus sobre nações e humanidade. |
+| Rei, Ungido e messianismo | Sl 2:2, 6–12; 20:1–9 | Realeza e oração pelo rei; leituras messiânicas exigem atenção ao contexto canônico. |
+| Refúgio e proteção | Sl 3:3–5; 7:1; 9:9–10; 11:1; 16:1; 17:6–9; 18:1–3 | Deus como escudo, abrigo, rocha e protetor. |
+| Medo, ameaça e oposição | Sl 3:1–2; 7:1–5; 11:1–3; 17:9–13; 18:4–19 | Ameaças e perigos apresentados diante de Deus. |
+| Oração e clamor | Sl 3:4; 4:1; 5:1–3; 6:1–4; 10:17; 13:1–4; 17:1–6; 20:1–5 | Oração individual e comunitária em diferentes circunstâncias. |
+| Descanso, segurança e paz | Sl 3:5; 4:7–8; 11:1; 16:5–8 | Segurança relacionada à confiança e à presença de Deus. |
+| Direção e discernimento | Sl 1:1–3; 5:8; 16:7–11; 19:7–11 | Orientação para escolhas e formação da vida. |
+| Misericórdia e amor fiel | Sl 6:1–4; 13:5; 17:7 | Apelo à compaixão e confiança no amor leal de Deus. |
+| Angústia, lágrimas e esgotamento | Sl 6:2–7; 13:1–2 | Linguagem de sofrimento, espera e desgaste. |
+| Espera e sensação de abandono | Sl 13:1–4 | A pergunta “até quando?” como expressão de lamento. |
+| Verdade e falsidade | Sl 12:1–7; 15:2–3 | Contraste entre palavras enganosas e integridade da fala. |
+| Integridade e exame do coração | Sl 4:4–5; 7:8–10; 15:1–5; 19:12–14 | Conduta, consciência e responsabilidade diante de Deus. |
+| Justiça contra a opressão | Sl 7:8–11; 9:7–20; 10:12–18; 12:5; 14:4–6 | Deus como juiz e defensor dos vulneráveis. |
+| Dignidade e responsabilidade humana | Sl 8:4–8; 15:1–5 | Valor humano e responsabilidade ética. |
+| Criação e contemplação | Sl 8:1–9; 19:1–6 | A criação como testemunho da glória de Deus. |
+| Louvor e gratidão | Sl 8:1, 9; 9:1–2; 18:1–3, 46–50 | Adoração e memória dos atos de Deus. |
+| Vulnerabilidade e cuidado divino | Sl 8:4; 9:9–18; 10:14–18; 12:5; 17:6–9 | Deus vê e acolhe a causa dos vulneráveis. |
+| Esperança e confiança | Sl 3:3–8; 4:7–8; 5:11–12; 9:9–10; 13:5–6; 16:8–11 | Confiança que permanece mesmo em meio a dificuldades. |
+| Violência e perversidade | Sl 7:14–16; 10:7–11; 14:1–6; 17:9–13 | Denúncia da violência, corrupção e exploração. |
+| Humildes, pobres e necessitados | Sl 9:12, 18; 10:12–18; 12:5; 14:6 | Atenção àqueles que sofrem opressão. |
+| Comunhão e presença de Deus | Sl 15:1–5; 16:5–11 | Habitar diante de Deus e encontrar nele a porção. |
+| Alegria e contentamento | Sl 16:5–11 | Alegria vinculada à presença e à herança em Deus. |
+| Morte, vida e esperança de ressurreição | Sl 16:9–11 | Texto retomado em Atos 2 e 13 na proclamação da ressurreição. |
+| Proteção próxima e cuidado | Sl 17:8–9 | Imagens da menina dos olhos e da sombra das asas. |
+| Livramento e memória da libertação | Sl 18:1–19, 46–50 | Ação de graças pela intervenção divina. |
+| Palavra e revelação de Deus | Sl 12:6–7; 19:7–11 | Pureza da palavra divina e instrução do Senhor. |
+| Comunidade e intercessão | Sl 20:1–9 | O povo ora em favor do rei e participa da confiança comum. |
+| Poder humano e confiança em Deus | Sl 20:7–8 | Contraste entre recursos militares e confiança no nome do Senhor. |
+| Confiança do rei e gratidão pela vitória | Sl 21:1–7 | A vitória é celebrada como bênção e força provenientes de Deus. |
+| Lamento profundo e esperança de louvor | Sl 22:1–24 | O sofrimento é levado a Deus e o poema se abre para a proclamação comunitária. |
+| Cuidado, direção e presença do Pastor | Sl 23:1–6 | Provisão, restauração e companhia divina inclusive no vale escuro. |
+| Soberania do Criador e Rei da glória | Sl 24:1–10 | A terra pertence ao Senhor, cuja presença requer reverência. |
+| Direção, perdão e misericórdia | Sl 25:4–11, 16–21 | O salmista pede ensino e compaixão em meio à aflição. |
+| Autoexame e integridade | Sl 26:1–8 | Pedido para que Deus examine a vida e a lealdade do salmista. |
+| Luz, coragem e espera | Sl 27:1–4, 13–14 | Confiança em Deus e perseverança enquanto se aguarda. |
+| Clamor, resposta e intercessão | Sl 28:1–2, 6–9 | A súplica individual se amplia em bênção para o povo. |
+| Voz divina, poder e paz | Sl 29:3–11 | O Senhor reina sobre a criação e fortalece seu povo. |
+| Restauração, alegria e memória | Sl 30:1–5, 11–12 | Gratidão pelo livramento sem transformar a experiência em regra universal. |
+| Espera e perseverança | Sl 27:14 | O coração é chamado a permanecer firme enquanto espera no Senhor. |
+| Luto, pranto e alegria | Sl 30:5, 11–12 | O salmista celebra uma mudança vivida, sem prometer cronograma igual para todos. |
+| Presença e desejo de comunhão | Sl 23:6; 24:3–6; 26:8; 27:4 | A presença de Deus como centro da vida e da adoração. |
+| Voz, palavra e majestade divina | Sl 29:3–9 | A voz do Senhor manifesta poder sobre a criação. |
+| Fraqueza e dependência humana | Sl 22:1–18; 25:16–18; 30:6–10 | A fragilidade é reconhecida e apresentada diante de Deus. |
+| Entrega e confiança em Deus | Sl 31:1–5, 14–16 | O salmista entrega sua vida ao Senhor em meio à angústia. |
+| Perdão e confissão | Sl 32:1–5 | A alegria do perdão é associada ao reconhecimento sincero da transgressão. |
+| Palavra e fidelidade do Criador | Sl 33:4–9 | A palavra do Senhor é reta e sua obra é fiel. |
+| Louvor comunitário e esperança | Sl 33:1–5, 18–22 | A comunidade louva e espera no amor leal de Deus. |
+| Bondade e temor do Senhor | Sl 34:8–14 | O convite a provar a bondade de Deus se liga à prática do bem e à busca da paz. |
+| Deus perto dos quebrantados | Sl 34:17–22 | O Senhor é apresentado como aquele que ouve e está perto dos aflitos. |
+| Justiça diante de acusações e perseguição | Sl 35:1–28 | O salmista entrega a Deus sua causa contra adversários injustos. |
+| Amor leal e fonte da vida | Sl 36:5–9 | O amor e a fidelidade de Deus são comparados à vastidão e à fonte da vida. |
+| Inveja e comparação | Sl 37:1–7 | A sabedoria orienta a não invejar a prosperidade dos que praticam o mal. |
+| Entrega do caminho e espera | Sl 37:3–7, 23–24 | Confiança, prática do bem e perseverança diante de Deus. |
+| Sofrimento, confissão e isolamento | Sl 38:1–14 | O salmista expressa dor e fragilidade em oração; não generalizar sua associação entre pecado e sofrimento. |
+| Brevidade e mortalidade | Sl 39:4–7 | A consciência dos limites humanos conduz à busca de sabedoria e esperança. |
+| Espera e livramento | Sl 40:1–5 | O salmista testemunha o socorro recebido após esperar no Senhor. |
+| Obediência e vontade de Deus | Sl 40:6–10 | A resposta ao Senhor envolve disposição para cumprir sua vontade. |
+| Necessidade contínua de socorro | Sl 40:11–17 | A memória de livramento anterior convive com novo pedido de ajuda. |
+| Silêncio, oração e entrega | Sl 31:1–5; 39:1–7 | A experiência de angústia e limite é apresentada diante de Deus. |
+| Vulnerabilidade e cuidado com o fraco | Sl 41:1–3 | A bênção é associada à consideração e ao cuidado com quem está vulnerável. |
+| Enfermidade e pedido de misericórdia | Sl 41:3–4 | O salmista busca sustentação e restauração em meio à doença, sem formular promessa universal de cura. |
+| Traição e quebra de confiança | Sl 41:9 | A dor causada por alguém próximo é levada diante de Deus. |
+| Sustentação divina em tempos difíceis | Sl 41:1–3, 10–12 | O Senhor é apresentado como aquele que ampara e sustenta. |
+| Amizade e lealdade | Sl 41:9 | A relação próxima ferida pela traição é retomada em João 13:18. |
+| Doxologia e encerramento do Livro I | Sl 41:13 | Louvor ao Senhor que encerra a primeira divisão do Saltério. |
+| Sede de Deus e anseio pela presença | Sl 42:1–2; 43:3–4 | A busca pela presença divina em meio ao abatimento e à distância. |
+| Abatimento, lamento e esperança | Sl 42:5–11; 43:5 | O salmista reconhece a tristeza e dirige a esperança a Deus. |
+| Luz, verdade e direção | Sl 43:3–4 | Pedido para que Deus conduza o adorador à sua presença. |
+| Lamento comunitário e sofrimento coletivo | Sl 44:9–26 | A comunidade expressa perplexidade e pede socorro diante da derrota. |
+| Memória dos atos de Deus | Sl 44:1–8 | A lembrança da ação divina fundamenta a oração comunitária. |
+| Realeza, justiça e messianismo | Sl 45:1–7; Hb 1:8–9 | Cântico real aplicado ao Filho no Novo Testamento, sem apagar o cenário original. |
+| Refúgio e força em tempos de angústia | Sl 46:1–7 | Deus é auxílio presente em meio à instabilidade. |
+| Soberania de Deus sobre as nações | Sl 46:8–11; 47:1–9 | O Senhor reina sobre a criação, os conflitos e os povos. |
+| Sião, presença e memória comunitária | Sl 48:1–14 | A cidade é celebrada em relação à presença e proteção de Deus. |
+| Riqueza, status e mortalidade | Sl 49:5–20 | Bens e posição social não podem resgatar a vida da morte. |
+| Culto, gratidão e coerência ética | Sl 50:7–23 | A adoração verdadeira não pode ser separada da gratidão e da conduta. |
+| Hipocrisia religiosa e responsabilidade | Sl 50:16–21 | O Salmo confronta a incoerência entre professar a aliança e praticar o mal. |
+| Confissão, arrependimento e perdão | Sl 51:1–12 | O salmista busca misericórdia e purificação diante de Deus. |
+| Coração puro e renovação interior | Sl 51:10–12 | Pedido por transformação interior e firmeza espiritual. |
+| Coração quebrantado e adoração | Sl 51:16–19 | Deus não despreza o coração contrito; a oração também alcança a restauração comunitária. |
+| Língua destrutiva e abuso de poder | Sl 52:1–5 | A fala usada para destruir acompanha a arrogância e a falsa segurança. |
+| Confiança na bondade permanente de Deus | Sl 52:8–9 | O justo se compara à oliveira verdejante e confia no amor leal do Senhor. |
+| Corrupção e exploração coletiva | Sl 53:1–6 | A injustiça dos que ignoram Deus é denunciada e contraposta à esperança de salvação. |
+| Socorro e sustentação divina | Sl 54:1–7; 61:1–4 | Deus é invocado como ajudador, sustentador, rocha e refúgio. |
+| Traição e sofrimento relacional | Sl 55:12–14 | A hostilidade de alguém próximo aprofunda a angústia do salmista. |
+| Ansiedade, medo e entrega do cuidado | Sl 55:1–8, 22 | A angústia é apresentada a Deus, que sustenta quem nele confia. |
+| Medo e confiança na palavra de Deus | Sl 56:3–4, 10–11 | A confiança é expressa em meio ao medo, não apenas depois de sua ausência. |
+| Lágrimas e memória divina | Sl 56:8–9 | O salmista afirma que Deus conhece suas lágrimas e sua aflição. |
+| Refúgio sob as asas de Deus | Sl 57:1–3 | Imagem de abrigo, misericórdia e proteção durante o perigo. |
+| Indignação diante da injustiça institucional | Sl 58:1–11 | Denúncia da corrupção de juízes e pedido pela justiça divina. |
+| Perseguição e alto refúgio | Sl 59:1–17 | O salmista busca proteção diante de perseguidores violentos. |
+| Derrota e lamento comunitário | Sl 60:1–5 | A comunidade expressa crise nacional e pede restauração. |
+| Limites do auxílio humano | Sl 60:11–12 | A confiança final é colocada em Deus, não na força humana. |
+| Coração abatido e busca por segurança | Sl 61:1–4 | O salmista pede para ser conduzido à rocha mais alta do que ele. |
+| Permanência na presença de Deus | Sl 61:4–8 | A oração expressa desejo de permanecer sob o cuidado e a fidelidade divina. |
+
+| Descanso e confiança exclusiva em Deus | Sl 62:1–8 | A alma encontra segurança no Senhor, não na opressão ou na riqueza. |
+| Poder, misericórdia e justiça de Deus | Sl 62:11–12 | O poder pertence a Deus, que também age com amor leal e justiça. |
+| Sede espiritual e desejo da presença | Sl 63:1–8 | O salmista expressa desejo intenso de Deus em cenário de aridez. |
+| Memória da fidelidade e louvor | Sl 63:5–8 | A lembrança do cuidado divino sustenta a adoração. |
+| Palavras destrutivas e difamação | Sl 64:1–4 | A fala e os planos ocultos são apresentados como instrumentos de violência. |
+| Justiça divina diante do mal oculto | Sl 64:5–10 | Deus vê os planos perversos e é reconhecido como juiz. |
+| Perdão e resposta à oração | Sl 65:1–5 | Deus é celebrado como aquele que ouve e perdoa. |
+| Criação e provisão | Sl 65:6–13 | O Senhor governa a natureza e sustenta a fertilidade da terra. |
+| Gratidão sem negação da provação | Sl 66:8–20 | A comunidade recorda provas e testemunha a resposta recebida. |
+| Testemunho e memória comunitária | Sl 66:1–20 | As obras de Deus são anunciadas e compartilhadas. |
+| Bênção com alcance missionário | Sl 67:1–7 | A bênção recebida deve tornar conhecido o caminho de Deus entre os povos. |
+| Justiça de Deus entre as nações | Sl 67:3–5 | Os povos são convocados a louvar o Senhor que governa com justiça. |
+| Cuidado divino pelos vulneráveis | Sl 68:5–6 | Deus é apresentado como defensor de órfãos, viúvas e desamparados. |
+| Presença e vitória de Deus | Sl 68:1–4, 17–20, 32–35 | O poema celebra a força e a presença do Senhor na história de seu povo. |
+| Lamento, rejeição e humilhação | Sl 69:1–12, 19–21 | O salmista expõe sofrimento intenso e oposição. |
+| Socorro aos necessitados | Sl 69:29–36; 70:1–5 | O clamor por livramento se abre à esperança dos humildes. |
+| Conexões messiânicas no Novo Testamento | Sl 69:4, 9, 21; Jo 2:17; 15:25; Mt 27:34, 48 | Retomadas neotestamentárias que devem ser lidas em seus contextos. |
+| Oração urgente por livramento | Sl 70:1–5 | Pedido breve e direto de socorro, sem prazo prometido. |
+| Envelhecimento e confiança em Deus | Sl 71:5–9, 17–18 | A fidelidade divina é recordada desde a juventude até a velhice. |
+| Memória, testemunho e gerações | Sl 71:14–18 | O salmista deseja anunciar a força de Deus às novas gerações. |
+| Autoridade e justiça social | Sl 72:1–4, 12–14 | O rei é chamado a defender os pobres e oprimidos. |
+| Paz e bênção entre as nações | Sl 72:8–11, 17 | A esperança régia se estende aos povos e ao bem comum. |
+| Realeza e esperança messiânica | Sl 72:1–17 | O ideal do rei justo integra a esperança régia e a leitura canônica. |
+| Doxologia e encerramento do Livro II | Sl 72:18–20 | Louvor ao Senhor que encerra a segunda divisão do Saltério. |
+
+| Inveja e crise de fé diante da prosperidade injusta | Sl 73:1–17 | A comparação é confrontada pela perspectiva da presença e do juízo de Deus. |
+| Deus como porção e bem maior | Sl 73:23–28 | A comunhão com Deus sustenta o salmista em meio à perplexidade. |
+| Lamento comunitário e devastação | Sl 74:1–11 | O povo lamenta a destruição do santuário e a aparente ausência de intervenção. |
+| Memória da criação e dos atos de Deus | Sl 74:12–17 | A soberania divina é recordada em meio à crise coletiva. |
+| Soberania e juízo divino | Sl 75:1–10; 76:7–12 | Deus estabelece tempos, julga com retidão e limita a arrogância humana. |
+| Orgulho e abuso de poder | Sl 75:4–7 | A exaltação humana é confrontada pela autoridade de Deus. |
+| Justiça e proteção dos humildes | Sl 76:7–9 | A intervenção divina é celebrada como defesa dos aflitos. |
+| Angústia, insônia e perguntas difíceis | Sl 77:1–9 | O salmista apresenta a Deus sua inquietação sem ocultar a dor. |
+| Memória da fidelidade e do êxodo | Sl 77:10–20 | A recordação dos atos de Deus sustenta a busca em tempos de crise. |
+| Memória histórica e transmissão entre gerações | Sl 78:1–8 | Os feitos de Deus devem ser ensinados às próximas gerações. |
+| Rebeldia, compaixão e fidelidade | Sl 78:9–72 | A história de Israel revela infidelidade humana e persistência da misericórdia divina. |
+| Liderança e cuidado pastoral | Sl 78:70–72 | Davi é apresentado como pastor que conduz com integridade e habilidade. |
+| Luto coletivo e pedido de justiça | Sl 79:1–13 | A comunidade lamenta a devastação e pede misericórdia e intervenção. |
+| Perdão e zelo pelo nome de Deus | Sl 79:8–10 | O povo pede perdão e que Deus aja em favor de seu nome. |
+| Restauração comunitária | Sl 80:1–19 | O povo pede que o Pastor de Israel volte a manifestar sua presença. |
+| Videira e história de Israel | Sl 80:8–16 | A imagem da videira representa o povo plantado e cuidado por Deus. |
+| Libertação e memória do êxodo | Sl 81:1–10 | A celebração recorda a libertação e fundamenta o chamado à fidelidade. |
+| Escuta e resistência à voz de Deus | Sl 81:11–16 | A recusa em ouvir é contrastada com o bem que Deus desejava conceder. |
+| Justiça no exercício da autoridade | Sl 82:1–4 | Os juízes são responsabilizados por não defenderem os vulneráveis. |
+| Defesa de pobres, órfãos e necessitados | Sl 82:3–4 | A justiça divina exige proteção concreta dos desamparados. |
+| Deus como juiz supremo das nações | Sl 82:8 | O Salmo encerra pedindo que Deus julgue a terra. |
+
+---
+
 ## 2.12. Sumário detalhado — Salmos 103–112
 ### SALMO 103 — Bendize, ó minha alma, ao Senhor
 **Subtítulo:** Louvor pela compaixão, pelo perdão e pelo cuidado de Deus com a fragilidade humana.
