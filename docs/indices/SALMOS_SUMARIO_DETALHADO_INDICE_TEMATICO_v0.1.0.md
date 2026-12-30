@@ -2434,6 +2434,15 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 
 | Tema | Referências | Observação de indexação |
 |---|---|---|
+| Oração matinal e discernimento | Sl 5:1–8 | O salmista apresenta sua oração e pede que Deus o conduza em justiça. |
+| Clamor contra a opressão e confiança na justiça | Sl 10:1–18 | A aparente demora divina é questionada, mas o salmista afirma que Deus vê e ouve os vulneráveis. |
+| Refúgio quando a justiça parece ruir | Sl 11:1–7 | O Senhor reina e permanece justo quando os fundamentos sociais parecem abalados. |
+| Corrupção humana e esperança de restauração | Sl 14:1–7 | A denúncia da insensatez e da exploração termina com esperança de salvação para Israel. |
+| Integridade e hospitalidade diante de Deus | Sl 15:1–5 | A vida na presença divina é associada à verdade, justiça e conduta íntegra. |
+| Criação e revelação pela natureza | Sl 19:1–6 | Os céus proclamam a glória de Deus sem palavras humanas. |
+| Instrução divina e exame da conduta | Sl 19:7–14 | A instrução do Senhor orienta a vida e conduz ao pedido por purificação e integridade. |
+| Louvor e reinado universal de Deus | Sl 47:1–9 | Deus é celebrado como Rei sobre toda a terra e sobre as nações. |
+| Novo cântico e proclamação da salvação | Sl 98:1–9 | O Senhor manifesta sua salvação e sua justiça diante dos povos. |
 | Caminhos, escolhas e consequências | Sl 1:1–6; 16:7–11 | Caminho justo, orientação e caminho da vida. |
 | Instrução, lei e meditação | Sl 1:2–3; 19:7–11 | A instrução do Senhor como orientação e fonte de sabedoria. |
 | Justiça, retidão e impiedade | Sl 1:4–6; 5:4–6; 7:8–11; 11:5–7; 15:1–5 | Justiça divina e integridade humana em contextos diferentes. |
@@ -2577,7 +2586,6 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Justiça no exercício da autoridade | Sl 82:1–4 | Os juízes são responsabilizados por não defenderem os vulneráveis. |
 | Defesa de pobres, órfãos e necessitados | Sl 82:3–4 | A justiça divina exige proteção concreta dos desamparados. |
 | Deus como juiz supremo das nações | Sl 82:8 | O Salmo encerra pedindo que Deus julgue a terra. |
-
 | Conflito e oração por proteção | Sl 83:1–18 | A comunidade clama diante de ameaças e pede que Deus aja com justiça. |
 | Peregrinação e desejo pela presença | Sl 84:1–12 | O salmista expressa anseio pela casa e pelos átrios do Senhor. |
 | Misericórdia e restauração | Sl 85:1–13 | A memória do perdão conduz ao pedido por renovação e paz. |
@@ -2644,7 +2652,6 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Correção justa e discernimento | Sl 141:5–6 | A correção pode ser recebida como gesto de fidelidade, sem legitimar humilhação ou abuso. |
 | Solidão, clamor e refúgio | Sl 142:1–7 | O salmista apresenta a Deus sua sensação de abandono e o reconhece como refúgio. |
 | Vulnerabilidade e busca de apoio | Sl 140:12–13; 142:4–7 | Os Salmos dão voz aos aflitos e necessitados sem desestimular ajuda concreta. |
-
 | Misericórdia e direção em meio à angústia | Sl 143:1–10 | O salmista pede que Deus o ensine e o conduza diante do abatimento. |
 | Fragilidade humana e dependência de Deus | Sl 143:2–4; 144:3–4 | A condição humana é reconhecida diante da grandeza e misericórdia divinas. |
 | Deus como rocha, força e proteção | Sl 144:1–11 | O Senhor é invocado como fonte de força e livramento, no contexto de oração régia. |
