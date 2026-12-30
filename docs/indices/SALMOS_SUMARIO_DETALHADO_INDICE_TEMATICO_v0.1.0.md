@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.4.0  
-**Status:** Minuta editorial em elaboração — décima quarta entrega (apresentação geral e Salmos 1–132; Livros I, II e III concluídos, Livro IV concluído no sumário e Livro V em andamento)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–132 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 1.5.0  
+**Status:** Minuta editorial em elaboração — décima quinta entrega (apresentação geral e Salmos 1–142; Livros I, II, III e IV concluídos no sumário e Livro V em andamento)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–142 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -2150,9 +2150,163 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 **Palavras-chave:** Davi, aliança, Sião, arca, presença, promessa, Ungido, realeza, esperança.
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–132)
+## 2.14. Sumário detalhado — Salmos 133–142
 
-Este índice reúne temas identificados nos Salmos 1–132. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+### SALMO 133 — A beleza da unidade entre irmãos
+**Subtítulo:** A comunhão do povo de Deus como bênção que vem do Senhor.
+
+**Versículos-chave:** 133:1–3.
+
+**Tema central:** O Salmo celebra a beleza da convivência fraterna e compara essa unidade ao óleo precioso e ao orvalho que descem sobre os montes.
+
+**Tema teológico:** A unidade do povo é apresentada como realidade preciosa, associada à bênção e à vida que procedem de Deus. A imagem não exige uniformidade absoluta nem elimina diferenças legítimas; destaca a comunhão vivida em paz.
+
+**Tema terapêutico-humano:** Pertencimento, reconciliação, convivência, cooperação e os efeitos de relações comunitárias saudáveis. A unidade não deve ser usada para silenciar conflitos, encobrir abusos ou exigir permanência em ambientes inseguros.
+
+**Tema espiritual-devocional:** Cultivar relações marcadas por paz, respeito e comunhão, reconhecendo a unidade como bênção a ser preservada diante de Deus.
+
+**Palavras-chave:** unidade, comunhão, irmãos, convivência, paz, bênção, óleo, orvalho.
+
+### SALMO 134 — Bendizei o Senhor durante a noite
+**Subtítulo:** O louvor dos servos que permanecem diante de Deus.
+
+**Versículos-chave:** 134:1–3.
+
+**Tema central:** Os servos que ministram na casa do Senhor durante a noite são convocados a bendizê-lo, e a bênção é invocada sobre o povo a partir de Sião.
+
+**Tema teológico:** A adoração não está limitada a um único momento do dia. O Senhor, Criador dos céus e da terra, é a fonte da bênção que alcança seu povo.
+
+**Tema terapêutico-humano:** Constância, serviço discreto, perseverança e reconhecimento de atividades realizadas longe dos olhares públicos. O texto não deve ser convertido em obrigação de atividade religiosa ininterrupta nem em desvalorização do descanso.
+
+**Tema espiritual-devocional:** Manter uma disposição de louvor e serviço, reconhecendo a Deus como fonte da bênção em todos os períodos da vida.
+
+**Palavras-chave:** louvor, noite, servos, casa do Senhor, adoração, bênção, Sião, criação.
+
+### SALMO 135 — O Senhor é grande e faz o que lhe agrada
+**Subtítulo:** Louvor ao Deus vivo, Senhor da criação e da história.
+
+**Versículos-chave:** 135:1–7; 135:8–14; 135:15–21.
+
+**Tema central:** O povo é convocado a louvar o Senhor por sua grandeza, por suas obras na criação e na história de Israel e por sua superioridade sobre os ídolos.
+
+**Tema teológico:** O Senhor é soberano, atua na criação e na história e permanece fiel ao seu povo. O contraste com os ídolos denuncia a impotência das imagens fabricadas e a insensatez de confiar nelas como deuses.
+
+**Tema terapêutico-humano:** Discernimento sobre falsas seguranças, dependência de objetos ou poderes idealizados e memória dos atos de Deus. A crítica aos ídolos deve ser aplicada com precisão, sem transformar diferenças culturais ou pessoas em alvo de desprezo.
+
+**Tema espiritual-devocional:** Louvar a Deus por suas obras, recordar sua ação na história e orientar a confiança ao Senhor vivo, em vez de depositá-la em falsas garantias.
+
+**Palavras-chave:** louvor, soberania, criação, história, libertação, ídolos, fidelidade, Deus vivo.
+
+### SALMO 136 — Seu amor leal permanece para sempre
+**Subtítulo:** A memória da criação, do êxodo e da providência em um refrão de gratidão.
+
+**Versículos-chave:** 136:1–9; 136:10–22; 136:23–26.
+
+**Tema central:** Cada ato de Deus é recordado com a repetição da declaração de que seu amor leal permanece para sempre, desde a criação até o cuidado contínuo com seu povo.
+
+**Tema teológico:** O amor leal do Senhor sustenta suas obras criadoras, seus atos libertadores e sua providência. A repetição litúrgica organiza a memória comunitária e conduz à gratidão.
+
+**Tema terapêutico-humano:** Memória, gratidão, identidade comunitária e reconhecimento de fontes de sustento em meio à história. A gratidão não exige negar perdas, injustiças ou dores ainda presentes.
+
+**Tema espiritual-devocional:** Recordar com gratidão as obras de Deus, reconhecendo a continuidade de seu amor sem transformar o Salmo em fórmula para exigir resultados específicos.
+
+**Palavras-chave:** amor leal, misericórdia, gratidão, criação, êxodo, memória, providência, louvor.
+
+### SALMO 137 — O cântico dos exilados e a dor de Sião
+**Subtítulo:** Saudade, humilhação e indignação diante da violência do exílio.
+
+**Versículos-chave:** 137:1–4; 137:5–6; 137:7–9.
+
+**Tema central:** Os exilados recordam Sião junto aos rios da Babilônia, recusam cantar para os opressores e expressam profunda dor, memória e desejo de justiça. O poema termina com linguagem de imprecação extrema contra a violência sofrida.
+
+**Tema teológico:** O Salmo testemunha a devastação do exílio, a fidelidade à memória de Sião e o clamor por justiça diante da crueldade. A linguagem final deve ser reconhecida como expressão poética de trauma e indignação, não convertida em autorização bíblica para vingança ou violência contra crianças e povos.
+
+**Tema terapêutico-humano:** Deslocamento, saudade, perda da terra e da identidade, humilhação, memória traumática e dificuldade de responder a exigências de quem oprime. O texto permite reconhecer a intensidade da dor sem justificar a reprodução da violência.
+
+**Tema espiritual-devocional:** Levar a Deus a memória das perdas e a indignação diante da injustiça, sem transformar o desejo de justiça em permissão para praticar vingança.
+
+**Palavras-chave:** exílio, Babilônia, Sião, saudade, memória, humilhação, trauma coletivo, justiça, imprecação.
+
+### SALMO 138 — Gratidão e confiança na fidelidade do Senhor
+**Subtítulo:** O louvor que reconhece a resposta divina e espera a conclusão da obra de Deus.
+
+**Versículos-chave:** 138:1–3; 138:4–6; 138:7–8.
+
+**Tema central:** O salmista agradece ao Senhor de todo o coração, reconhece a resposta recebida e confia que Deus continuará a agir, mesmo diante de dificuldades e da oposição.
+
+**Tema teológico:** A fidelidade e a bondade de Deus são celebradas; sua grandeza não o torna indiferente ao humilde. O salmista pede que o Senhor complete sua obra, expressando confiança dependente, não autossuficiência.
+
+**Tema terapêutico-humano:** Gratidão, reconhecimento de ajuda recebida, humildade, perseverança e esperança diante de processos ainda incompletos. O texto não promete que toda dificuldade terminará no prazo desejado.
+
+**Tema espiritual-devocional:** Agradecer com sinceridade, reconhecer o cuidado já recebido e continuar confiando na fidelidade de Deus enquanto a caminhada prossegue.
+
+**Palavras-chave:** gratidão, louvor, fidelidade, humildade, resposta, perseverança, confiança, obra de Deus.
+
+### SALMO 139 — Conhecido e acompanhado por Deus
+**Subtítulo:** O conhecimento pleno do Senhor, sua presença que alcança todos os lugares e o exame do coração.
+
+**Versículos-chave:** 139:1–6; 139:7–12; 139:13–18; 139:23–24.
+
+**Tema central:** O salmista contempla o conhecimento profundo que Deus tem de sua vida, a impossibilidade de escapar de sua presença e a formação da pessoa no ventre materno; termina pedindo que Deus examine seu caminho.
+
+**Tema teológico:** Deus conhece integralmente o ser humano, está presente em toda parte e é apresentado como Criador da vida. O pedido final une a contemplação da presença divina à disposição de ser examinado e conduzido pelo caminho eterno.
+
+**Tema terapêutico-humano:** Identidade, dignidade, vulnerabilidade, sensação de ser conhecido e enfrentamento da própria interioridade. A passagem não deve ser usada para vigiar, controlar ou constranger pessoas, nem para substituir avaliação clínica ou cuidado humano.
+
+**Tema espiritual-devocional:** Viver com a consciência de que Deus conhece a pessoa por inteiro, acolher a dignidade recebida do Criador e pedir discernimento para reconhecer e abandonar caminhos maus.
+
+**Palavras-chave:** conhecimento de Deus, presença, onisciência, criação, dignidade, identidade, exame do coração, direção.
+
+### SALMO 140 — Livra-me dos homens violentos
+**Subtítulo:** O pedido de proteção diante de pessoas que planejam e praticam o mal.
+
+**Versículos-chave:** 140:1–5; 140:6–8; 140:12–13.
+
+**Tema central:** O salmista pede livramento de pessoas violentas, descreve armadilhas e palavras destrutivas e confia que o Senhor defenderá a causa dos aflitos e necessitados.
+
+**Tema teológico:** Deus é invocado como protetor e juiz diante da violência. A confiança final está na justiça divina e na defesa dos vulneráveis, não na capacidade de retribuir o mal por conta própria.
+
+**Tema terapêutico-humano:** Ameaça, intimidação, manipulação, necessidade de proteção e busca por segurança. A oração não substitui medidas concretas de proteção, denúncia ou apoio quando existe risco real.
+
+**Tema espiritual-devocional:** Pedir proteção com sinceridade, agir com prudência diante do perigo e entregar a Deus a justiça, sem reproduzir a violência denunciada.
+
+**Palavras-chave:** livramento, violência, ameaça, armadilha, proteção, justiça, aflitos, necessitados.
+
+### SALMO 141 — Guarda minha boca e meu coração
+**Subtítulo:** Oração por integridade na fala, nas escolhas e diante da sedução do mal.
+
+**Versículos-chave:** 141:1–4; 141:5–6; 141:8–10.
+
+**Tema central:** O salmista pede que sua oração seja recebida, que Deus guarde sua boca e seu coração e que o preserve de participar das práticas dos perversos. Também reconhece o valor da correção justa.
+
+**Tema teológico:** A vida diante de Deus envolve oração, vigilância moral, domínio da fala e abertura à correção. O Senhor é o refúgio do salmista quando enfrenta armadilhas e violência.
+
+**Tema terapêutico-humano:** Regulação da fala, impulsividade, influência de ambientes prejudiciais, capacidade de receber correção e estabelecimento de limites. A referência à repreensão deve ser entendida no horizonte da correção justa, nunca como justificativa para humilhação ou abuso.
+
+**Tema espiritual-devocional:** Pedir a Deus vigilância sobre palavras, desejos e decisões, cultivar disposição para receber correção verdadeira e buscar refúgio nele.
+
+**Palavras-chave:** oração, boca, fala, coração, vigilância, correção, integridade, tentação, refúgio.
+
+### SALMO 142 — Minha voz clama ao Senhor
+**Subtítulo:** Oração de quem se sente cercado, só e sem refúgio humano.
+
+**Versículos-chave:** 142:1–3; 142:4–5; 142:6–7.
+
+**Tema central:** Na imagem da caverna, o salmista derrama sua queixa diante de Deus, descreve a ausência de apoio e declara que o Senhor é seu refúgio e sua porção.
+
+**Tema teológico:** Deus conhece o caminho do aflito e ouve seu clamor quando os recursos humanos parecem insuficientes. O Salmo termina com pedido de libertação e esperança de que a resposta divina permita ao salmista voltar a louvar.
+
+**Tema terapêutico-humano:** Solidão, sensação de abandono, vulnerabilidade, falta de apoio e necessidade de expressar a própria situação. O texto acolhe o clamor, mas não deve ser usado para desencorajar a busca por ajuda, companhia ou proteção concreta.
+
+**Tema espiritual-devocional:** Derramar diante de Deus a queixa sem ocultar a solidão, reconhecer nele o refúgio e permanecer aberto ao auxílio que também pode chegar por meio de pessoas e recursos responsáveis.
+
+**Palavras-chave:** caverna, clamor, solidão, abandono, refúgio, porção, libertação, esperança.
+
+---
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–142)
+
+Este índice reúne temas identificados nos Salmos 1–142. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
 | Tema | Referências | Observação de indexação |
 |---|---|---|
@@ -2351,6 +2505,22 @@ Este índice reúne temas identificados nos Salmos 1–132. As referências indi
 | Espera perseverante no Senhor | Sl 130:5–8; 131:3 | A esperança é comparada à espera vigilante pela manhã. |
 | Humildade e quietude interior | Sl 131:1–3 | O salmista rejeita a soberba e descreve confiança serena diante de Deus. |
 | Aliança davídica e esperança messiânica | Sl 132:1–18 | A promessa à casa de Davi e a escolha de Sião integram a esperança régia. |
+| Unidade e comunhão fraterna | Sl 133:1–3 | A convivência em unidade é celebrada como bênção preciosa, sem exigir uniformidade ou encobrir abusos. |
+| Louvor e serviço perseverante | Sl 134:1–3 | Os servos são convocados a bendizer o Senhor durante a noite. |
+| Soberania divina e crítica à idolatria | Sl 135:1–21 | O Senhor é celebrado como Deus vivo, Criador e agente na história, em contraste com os ídolos. |
+| Amor leal e memória das obras de Deus | Sl 136:1–26 | A repetição do refrão organiza a memória da criação, do êxodo e da providência. |
+| Exílio, perda e memória coletiva | Sl 137:1–6 | A saudade de Sião e a humilhação dos exilados são expressas sem disfarce. |
+| Imprecação e clamor por justiça | Sl 137:7–9 | Linguagem extrema de indignação diante da violência; não é autorização para vingança. |
+| Gratidão e perseverança na confiança | Sl 138:1–8 | O salmista agradece pela resposta e pede que Deus complete sua obra. |
+| Conhecimento e presença de Deus | Sl 139:1–12 | Deus conhece profundamente o salmista e sua presença não é limitada pelo espaço. |
+| Dignidade da vida e criação humana | Sl 139:13–18 | A vida é contemplada como obra do Criador. |
+| Exame interior e direção moral | Sl 139:23–24; 141:3–4 | O adorador pede exame do coração e vigilância sobre a fala e a conduta. |
+| Proteção diante da violência | Sl 140:1–13 | O salmista pede livramento e confia que Deus defenderá os aflitos. |
+| Domínio da fala e integridade | Sl 141:1–4 | O pedido por guarda da boca associa oração, vigilância e escolhas. |
+| Correção justa e discernimento | Sl 141:5–6 | A correção pode ser recebida como gesto de fidelidade, sem legitimar humilhação ou abuso. |
+| Solidão, clamor e refúgio | Sl 142:1–7 | O salmista apresenta a Deus sua sensação de abandono e o reconhece como refúgio. |
+| Vulnerabilidade e busca de apoio | Sl 140:12–13; 142:4–7 | Os Salmos dão voz aos aflitos e necessitados sem desestimular ajuda concreta. |
+
 
 
 ## 4. Critérios para continuidade do índice
@@ -2380,10 +2550,10 @@ Este índice reúne temas identificados nos Salmos 1–132. As referências indi
 - **Entrega 12:** Salmos 103–112 — registrada na versão 1.2.0.
 - **Entrega 13:** Salmos 113–122 — registrada na versão 1.3.0.
 - **Entrega 14:** Salmos 123–132 — registrada nesta versão 1.4.0.
-- **Próxima entrega:** Salmos 133–142, continuidade do Livro V.
-- **Entrega final de conteúdo:** Salmos 143–150.
+- **Entrega 15:** Salmos 133–142 — registrada nesta versão 1.5.0.
+- **Próxima entrega e conclusão do conteúdo:** Salmos 143–150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.4.0 registra a Entrega 14 (Salmos 123–132); os Livros I, II e III estão concluídos, o Livro IV (Salmos 90–106) está concluído no sumário e o Livro V (Salmos 107–150) permanece em andamento. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.5.0 registra a Entrega 15 (Salmos 133–142); os Livros I, II, III e IV estão concluídos no sumário e o Livro V (Salmos 107–150) permanece em andamento. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
