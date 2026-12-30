@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.1.0  
-**Status:** Minuta editorial em elaboração — primeira entrega (apresentação geral e Salmos 1–10)  
-**Escopo desta versão:** estrutura inicial do sumário detalhado e índice temático de Salmos. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 0.2.0  
+**Status:** Minuta editorial em elaboração — segunda entrega (apresentação geral e Salmos 1–20)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–20 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -219,7 +219,199 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 ---
 
-## 3. Índice temático — primeira organização (Salmos 1–10)
+## 2.1. Sumário detalhado — Salmos 11–20
+
+### SALMO 11 — O Senhor é o meu refúgio
+**Subtítulo:** Permanecer firme quando os fundamentos da justiça parecem ameaçados.
+
+**Versículos-chave:** 11:1–4; 11:5–7.
+
+**Tema central:** Diante do conselho de fugir por causa da ameaça, o salmista declara sua confiança no Senhor, que reina, vê a humanidade e ama a justiça.
+
+**Tema teológico:** O governo de Deus não é abalado pela desordem humana. O Senhor examina justos e ímpios, ama a retidão e permanece como fundamento último da justiça.
+
+**Tema terapêutico-humano:** Medo diante de estruturas instáveis, sensação de insegurança coletiva e pressão para abandonar convicções. O Salmo não exige imprudência diante do perigo; sua ênfase é que a confiança última não deve ser transferida para a violência ou para o desespero.
+
+**Tema espiritual-devocional:** Buscar refúgio no Senhor, discernir conselhos motivados pelo medo e manter a integridade diante de circunstâncias ameaçadoras.
+
+**Palavras-chave:** refúgio, confiança, fundamentos, ameaça, justiça, retidão, governo de Deus, discernimento.
+
+### SALMO 12 — As palavras verdadeiras do Senhor
+**Subtítulo:** O clamor contra a mentira e a confiança na pureza da palavra de Deus.
+
+**Versículos-chave:** 12:1–4; 12:5–7.
+
+**Tema central:** O salmista lamenta o desaparecimento da fidelidade e a predominância de palavras enganosas; em contraste, apresenta as palavras do Senhor como puras e dignas de confiança.
+
+**Tema teológico:** Deus ouve o sofrimento dos vulneráveis e se levanta em favor deles. A palavra divina é contrastada com a fala humana marcada por falsidade, orgulho e manipulação.
+
+**Tema terapêutico-humano:** Desgaste causado por mentira, manipulação, promessas quebradas e ambientes em que a comunicação perdeu confiabilidade. O texto permite reconhecer a importância da verdade e da proteção dos vulneráveis, sem sugerir que toda relação difícil seja resolvida apenas por uma declaração de confiança.
+
+**Tema espiritual-devocional:** Pedir a intervenção de Deus, cultivar palavras verdadeiras e confiar na fidelidade do que Ele diz.
+
+**Palavras-chave:** verdade, mentira, palavras, fidelidade, falsidade, vulneráveis, opressão, pureza, confiança.
+
+### SALMO 13 — Até quando, Senhor?
+**Subtítulo:** O lamento que atravessa a espera e se volta novamente à confiança.
+
+**Versículos-chave:** 13:1–2; 13:3–4; 13:5–6.
+
+**Tema central:** Em poucas linhas, o salmista passa da sensação de esquecimento e angústia ao pedido por resposta e, por fim, à confiança no amor fiel de Deus.
+
+**Tema teológico:** A fé bíblica comporta lamento e espera. O salmista não esconde a sensação de distância, mas dirige sua pergunta ao próprio Deus e fundamenta sua confiança na misericórdia divina.
+
+**Tema terapêutico-humano:** Espera prolongada, tristeza, sensação de abandono, desgaste emocional e necessidade de expressar perguntas difíceis. O Salmo não determina a duração da dor nem promete que toda situação será resolvida imediatamente.
+
+**Tema espiritual-devocional:** Apresentar a Deus a experiência da espera com sinceridade, pedir luz e sustento e recordar o caráter fiel do Senhor.
+
+**Palavras-chave:** até quando, espera, abandono, tristeza, angústia, oração, misericórdia, confiança, louvor.
+
+### SALMO 14 — A corrupção humana e a esperança de restauração
+**Subtítulo:** A insensatez de viver sem considerar Deus e a busca pela salvação de Sião.
+
+**Versículos-chave:** 14:1–3; 14:4–6; 14:7.
+
+**Tema central:** O Salmo denuncia a corrupção generalizada e a opressão praticada pelos que ignoram Deus, contrapondo essa realidade à esperança de que venha de Sião a salvação de Israel.
+
+**Tema teológico:** Deus observa a humanidade, conhece a corrupção e é refúgio dos justos. A esperança final está na restauração que procede do Senhor, não na capacidade humana de se justificar.
+
+**Tema terapêutico-humano:** Efeitos coletivos da injustiça, abuso de poder, desumanização e sensação de que a maldade se tornou normal. A denúncia é moral e teológica; não deve ser transformada em rótulo clínico para pessoas ou grupos.
+
+**Tema espiritual-devocional:** Examinar a própria postura diante de Deus, rejeitar a exploração do próximo e manter esperança na restauração divina.
+
+**Palavras-chave:** insensatez, corrupção, negação de Deus, injustiça, opressão, refúgio, Sião, restauração.
+
+### SALMO 15 — Quem pode habitar na presença do Senhor?
+**Subtítulo:** A integridade de vida como expressão de fidelidade a Deus.
+
+**Versículos-chave:** 15:1–2; 15:3–5.
+
+**Tema central:** Em forma de pergunta e resposta, o Salmo descreve a pessoa cuja vida é marcada por integridade, justiça, verdade, responsabilidade na fala e compromisso com o próximo.
+
+**Tema teológico:** A comunhão com Deus não pode ser separada da ética. A vida diante do Senhor se manifesta em conduta íntegra, palavras verdadeiras e relações que não exploram nem prejudicam o próximo.
+
+**Tema terapêutico-humano:** Coerência entre valores e atitudes, responsabilidade pela fala, confiabilidade, limites éticos e construção de relações seguras. O texto apresenta um padrão de vida, não uma ferramenta para declarar alguém sem valor por suas falhas.
+
+**Tema espiritual-devocional:** Examinar como as convicções se tornam atitudes concretas, especialmente no modo de falar, tratar pessoas e lidar com compromissos.
+
+**Palavras-chave:** presença de Deus, integridade, justiça, verdade, língua, compromisso, honestidade, relações.
+
+### SALMO 16 — O Senhor é minha herança
+**Subtítulo:** Segurança, alegria e esperança na comunhão com Deus.
+
+**Versículos-chave:** 16:1–2; 16:5–8; 16:9–11.
+
+**Tema central:** O salmista encontra no Senhor sua porção e herança, rejeita a busca por outros deuses e celebra a segurança e a alegria que procedem da presença divina.
+
+**Tema teológico:** Deus é a porção e o bem supremo do salmista; sua presença orienta o caminho da vida. Os versículos finais recebem uso messiânico no Novo Testamento, especialmente em Atos 2 e 13, onde são relacionados à ressurreição. A leitura cristã deve considerar essa interpretação apostólica sem apagar o contexto poético original.
+
+**Tema terapêutico-humano:** Pertencimento, segurança, contentamento, escolhas de lealdade e esperança diante da mortalidade. O Salmo oferece uma visão de vida orientada pela presença de Deus, não uma promessa de que o fiel nunca enfrentará perdas.
+
+**Tema espiritual-devocional:** Reconhecer o Senhor como bem maior, buscar sua direção e cultivar alegria na comunhão com Ele.
+
+**Palavras-chave:** herança, porção, segurança, presença, caminho da vida, alegria, esperança, ressurreição, fidelidade.
+
+### SALMO 17 — Guarda-me como a menina dos teus olhos
+**Subtítulo:** O pedido por proteção e vindicação diante da violência.
+
+**Versículos-chave:** 17:1–5; 17:6–9; 17:13–15.
+
+**Tema central:** O salmista pede que Deus examine sua causa, proteja-o dos violentos e o guarde com a proximidade expressa nas imagens da menina dos olhos e da sombra das asas.
+
+**Tema teológico:** Deus ouve a oração, examina com justiça e protege aqueles que nele buscam abrigo. O Salmo reúne apelo por vindicação, pedido de proteção e esperança de satisfação na presença divina.
+
+**Tema terapêutico-humano:** Vulnerabilidade diante de ameaças, necessidade de proteção, busca por justiça e desejo de segurança. A linguagem de inocência deve ser lida no contexto do apelo do salmista, não como declaração de perfeição moral absoluta.
+
+**Tema espiritual-devocional:** Apresentar a Deus a própria causa, pedir proteção e buscar nele segurança sem assumir a vingança como resposta pessoal.
+
+**Palavras-chave:** oração, vindicação, proteção, menina dos olhos, asas, violência, justiça, abrigo, presença.
+
+### SALMO 18 — O Senhor é minha rocha e meu libertador
+**Subtítulo:** Gratidão pela libertação e celebração da força de Deus.
+
+**Versículos-chave:** 18:1–3; 18:4–19; 18:30–36; 18:46–50.
+
+**Tema central:** O salmista louva o Senhor por livrá-lo de grandes perigos e descreve a intervenção divina por meio de imagens de rocha, fortaleza, tempestade, águas e força.
+
+**Tema teológico:** Deus é rocha, libertador e fortaleza; sua ação manifesta poder, justiça e fidelidade. O título associa o cântico a Davi e à libertação de seus inimigos e de Saul. O Salmo também aparece em 2 Samuel 22, com diferenças textuais que podem ser examinadas em estudo próprio.
+
+**Tema terapêutico-humano:** Memória de situações de perigo, gratidão após períodos de crise, recuperação da esperança e reconhecimento de apoio recebido. As imagens de combate pertencem ao contexto poético e régio do Salmo; não devem ser convertidas em incentivo à violência pessoal.
+
+**Tema espiritual-devocional:** Recordar os atos de Deus, agradecer por seu sustento e reconhecer que a força e a libertação vêm dele.
+
+**Palavras-chave:** rocha, fortaleza, libertador, livramento, força, gratidão, justiça, fidelidade, vitória.
+
+### SALMO 19 — A criação anuncia a glória de Deus
+**Subtítulo:** A revelação de Deus na criação e a sabedoria de sua instrução.
+
+**Versículos-chave:** 19:1–6; 19:7–11; 19:12–14.
+
+**Tema central:** O Salmo une a manifestação da glória de Deus nos céus à excelência de sua instrução e termina com uma oração para que palavras e pensamentos sejam agradáveis ao Senhor.
+
+**Tema teológico:** A criação testemunha a glória do Criador; a instrução do Senhor é apresentada como perfeita, fiel, justa e vivificante. O texto também reconhece a necessidade de purificação e de cuidado com pecados ocultos e palavras.
+
+**Tema terapêutico-humano:** Contemplação, humildade, formação moral, autoconsciência e responsabilidade pela fala. A observação da criação pode favorecer admiração e perspectiva, mas o Salmo não reduz a revelação divina a uma técnica de bem-estar.
+
+**Tema espiritual-devocional:** Contemplar a criação, receber com reverência a instrução do Senhor e pedir que pensamentos e palavras estejam alinhados com Ele.
+
+**Palavras-chave:** criação, céus, glória, lei do Senhor, instrução, sabedoria, purificação, palavras, pensamentos.
+
+### SALMO 20 — O Senhor responde ao seu ungido
+**Subtítulo:** Oração comunitária pelo rei e confiança no nome do Senhor.
+
+**Versículos-chave:** 20:1–5; 20:6–8; 20:9.
+
+**Tema central:** A comunidade pede que Deus conceda auxílio, aceite as ofertas e sustente o rei; a confiança não repousa em carros e cavalos, mas no nome do Senhor.
+
+**Tema teológico:** Deus é aquele que responde, salva e sustenta o rei. O Salmo expressa oração comunitária em contexto de necessidade real e distingue a confiança no Senhor da dependência de recursos militares.
+
+**Tema terapêutico-humano:** Apoio comunitário em tempos de crise, esperança compartilhada, limites da autossuficiência e discernimento sobre onde se deposita a segurança. Não é uma promessa irrestrita de vitória em qualquer empreendimento humano.
+
+**Tema espiritual-devocional:** Interceder por aqueles que carregam responsabilidades, participar da oração comunitária e colocar a confiança em Deus, não no poder ou nos recursos humanos.
+
+**Palavras-chave:** oração comunitária, rei, ungido, auxílio, resposta, confiança, nome do Senhor, recursos, vitória.
+
+---
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–20)
+
+O índice abaixo reúne os temas identificados nos vinte primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+
+| Tema | Referências | Observação de indexação |
+|---|---|---|
+| Caminhos, escolhas e consequências | Sl 1:1–6; 16:7–11 | Caminho justo, orientação e caminho da vida. |
+| Instrução, lei e meditação | Sl 1:2–3; 19:7–11 | A instrução do Senhor como orientação e fonte de sabedoria. |
+| Justiça, retidão e impiedade | Sl 1:4–6; 5:4–6; 7:8–11; 11:5–7; 15:1–5 | Justiça divina e integridade humana em contextos diferentes. |
+| Soberania e autoridade de Deus | Sl 2:1–12; 11:4–7 | Governo de Deus sobre nações e humanidade. |
+| Rei, Ungido e messianismo | Sl 2:2, 6–12; 20:1–9 | Realeza e oração pelo rei; leituras messiânicas exigem atenção ao contexto canônico. |
+| Refúgio e proteção | Sl 3:3–5; 7:1; 9:9–10; 11:1; 16:1; 17:6–9; 18:1–3 | Deus como escudo, abrigo, rocha e protetor. |
+| Medo, ameaça e oposição | Sl 3:1–2; 7:1–5; 11:1–3; 17:9–13; 18:4–19 | Ameaças e perigos apresentados diante de Deus. |
+| Oração e clamor | Sl 3:4; 4:1; 5:1–3; 6:1–4; 10:17; 13:1–4; 17:1–6; 20:1–5 | Oração individual e comunitária em diferentes circunstâncias. |
+| Descanso, segurança e paz | Sl 3:5; 4:7–8; 11:1; 16:5–8 | Segurança relacionada à confiança e à presença de Deus. |
+| Direção e discernimento | Sl 1:1–3; 5:8; 16:7–11; 19:7–11 | Orientação para escolhas e formação da vida. |
+| Misericórdia e amor fiel | Sl 6:1–4; 13:5; 17:7 | Apelo à compaixão e confiança no amor leal de Deus. |
+| Angústia, lágrimas e esgotamento | Sl 6:2–7; 13:1–2 | Linguagem de sofrimento, espera e desgaste. |
+| Espera e sensação de abandono | Sl 13:1–4 | A pergunta “até quando?” como expressão de lamento. |
+| Verdade e falsidade | Sl 12:1–7; 15:2–3 | Contraste entre palavras enganosas e integridade da fala. |
+| Integridade e exame do coração | Sl 4:4–5; 7:8–10; 15:1–5; 19:12–14 | Conduta, consciência e responsabilidade diante de Deus. |
+| Justiça contra a opressão | Sl 7:8–11; 9:7–20; 10:12–18; 12:5; 14:4–6 | Deus como juiz e defensor dos vulneráveis. |
+| Dignidade e responsabilidade humana | Sl 8:4–8; 15:1–5 | Valor humano e responsabilidade ética. |
+| Criação e contemplação | Sl 8:1–9; 19:1–6 | A criação como testemunho da glória de Deus. |
+| Louvor e gratidão | Sl 8:1, 9; 9:1–2; 18:1–3, 46–50 | Adoração e memória dos atos de Deus. |
+| Vulnerabilidade e cuidado divino | Sl 8:4; 9:9–18; 10:14–18; 12:5; 17:6–9 | Deus vê e acolhe a causa dos vulneráveis. |
+| Esperança e confiança | Sl 3:3–8; 4:7–8; 5:11–12; 9:9–10; 13:5–6; 16:8–11 | Confiança que permanece mesmo em meio a dificuldades. |
+| Violência e perversidade | Sl 7:14–16; 10:7–11; 14:1–6; 17:9–13 | Denúncia da violência, corrupção e exploração. |
+| Humildes, pobres e necessitados | Sl 9:12, 18; 10:12–18; 12:5; 14:6 | Atenção àqueles que sofrem opressão. |
+| Comunhão e presença de Deus | Sl 15:1–5; 16:5–11 | Habitar diante de Deus e encontrar nele a porção. |
+| Alegria e contentamento | Sl 16:5–11 | Alegria vinculada à presença e à herança em Deus. |
+| Morte, vida e esperança de ressurreição | Sl 16:9–11 | Texto retomado em Atos 2 e 13 na proclamação da ressurreição. |
+| Proteção próxima e cuidado | Sl 17:8–9 | Imagens da menina dos olhos e da sombra das asas. |
+| Livramento e memória da libertação | Sl 18:1–19, 46–50 | Ação de graças pela intervenção divina. |
+| Palavra e revelação de Deus | Sl 12:6–7; 19:7–11 | Pureza da palavra divina e instrução do Senhor. |
+| Comunidade e intercessão | Sl 20:1–9 | O povo ora em favor do rei e participa da confiança comum. |
+| Poder humano e confiança em Deus | Sl 20:7–8 | Contraste entre recursos militares e confiança no nome do Senhor. |
+
+---
 
 As entradas abaixo registram temas presentes nesta primeira entrega. O índice será ampliado progressivamente à medida que os demais Salmos forem trabalhados. As referências indicam ocorrência ou desenvolvimento temático, não equivalência completa entre passagens.
 
@@ -262,7 +454,8 @@ As entradas abaixo registram temas presentes nesta primeira entrega. O índice s
 
 ## 5. Próximas entregas previstas
 
-- **Entrega 2:** Salmos 11–20 e atualização cumulativa do índice temático.
+- **Entrega 1:** Salmos 1–10 — registrada na versão 0.1.0.
+- **Entrega 2:** Salmos 11–20 — registrada nesta versão 0.2.0.
 - **Entrega 3:** Salmos 21–30 e atualização cumulativa.
 - **Entrega 4:** Salmos 31–40 e atualização cumulativa.
 - **Entrega 5:** Salmo 41 e fechamento do Livro I.
