@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 1.6.9  
-**Versão deste relatório:** 0.8.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–70 conferidos em nível inicial; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50, 51–60 e 61–70 com base em estudos de referência e conteúdo bíblico.
+**Versão do sumário examinada:** 2.0.0  
+**Versão deste relatório:** 1.2.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–110 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50, 51–60, 61–70, 71–80, 81–90, 91–100 e 101–110 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
@@ -749,3 +749,70 @@ Esta validação não equivale a exegese exaustiva, não certifica correspondên
 ---
 
 **Atualização de governança:** versão 1.1.0. Os blocos 1–100 foram conferidos em nível inicial (100 de 150); permanecem pendentes os blocos 101–150. A próxima etapa é a validação de Salmos 101–110. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
+
+
+---
+
+## 18. Validação inicial do bloco — Salmos 101–110
+
+**Base documental:** sumário detalhado e índice temático cumulativo, conferidos com o texto dos Salmos segundo a numeração bíblica adotada no sumário e com comentários e estudos acadêmicos. Esta conferência inicial não certifica correspondência com redações canônicas HNK-MAV aprovadas individuais.
+
+### 18.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 101 | Coerente, com ressalva histórico-literária | Poema real sobre integridade e justiça no exercício do governo. A ocasião e a função cultual específicas são debatidas. |
+| 102 | Coerente, com nota de numeração | Lamento individual que se amplia para a esperança de Sião e termina afirmando a permanência de Deus. A contagem da superscrição varia entre edições. |
+| 103 | Coerente | Hino que passa da convocação da própria alma ao louvor comunitário, celebrando misericórdia, perdão e compaixão diante da fragilidade humana. |
+| 104 | Coerente, com observação textual | Hino de criação e sustento. A atribuição davídica está em testemunhos antigos, mas não na superscrição do Texto Massorético. |
+| 105 | Coerente, com observação de seletividade | Recital histórico de louvor que enfatiza a aliança e os atos salvadores de Deus, dos patriarcas ao êxodo e à entrada na terra. |
+| 106 | Coerente, com observação canônica | Confissão comunitária que recorda a infidelidade de Israel e a misericórdia divina; a doxologia do v. 48 encerra o Livro IV. |
+| 107 | Coerente | Ação de graças organizada por refrões de clamor e gratidão, reunindo situações diversas de aflição e livramento. |
+| 108 | Coerente | Composição que reutiliza material de Salmos 57 e 60, combinando louvor, confiança e pedido de intervenção. |
+| 109 | Coerente, com ressalva interpretativa importante | Lamento e pedido de socorro em contexto de acusações; a voz de 109:6–20 é objeto de debate exegético. |
+| 110 | Coerente, com ressalva textual e histórica importante | Oráculo real que associa entronização e sacerdócio; texto, destinatário, tradução de partes do poema e contexto histórico são amplamente debatidos. A recepção messiânica no Novo Testamento deve ser distinguida da reconstrução do contexto inicial. |
+
+### 18.2. Observações textuais, literárias e teológicas
+
+**Salmo 101 — integridade e exercício da autoridade.** O poema articula louvor ao amor leal e à justiça de Deus com compromissos do governante de andar em integridade, rejeitar a perversidade e selecionar com critério aqueles que servem em sua casa. É amplamente classificado como salmo real, mas sua ocasião concreta — coroação, liturgia de acesso, declaração de governo ou texto de instrução régia — não é estabelecida com segurança. A linguagem de afastamento dos perversos pertence ao ideal de justiça do governante no poema e não deve ser aplicada como legitimação de perseguição, abuso ou expurgos autoritários.
+
+**Salmo 102 — lamento individual, Sião e eternidade.** O poema começa com súplicas para que Deus ouça e com a descrição do desgaste físico, social e espiritual do aflito. Em seguida, desloca o foco para a compaixão divina por Sião e para a esperança de que as nações reconheçam o Senhor. A parte final volta à fragilidade do orante e a contrasta com a permanência de Deus e de suas gerações. Uma divisão comum identifica o lamento individual, a seção sobre Sião e a conclusão de súplica/confiança. Atenção à numeração: em edições que contam a superscrição como versículo 1, os números dos versos do poema ficam uma unidade acima dos números usados em muitas Bíblias impressas em português que deixam o título fora da contagem. As referências do sumário seguem a numeração editorial corrente sem numerar a superscrição.
+
+**Salmo 103 — misericórdia e fragilidade.** O poema começa com a própria alma convocada a bendizer o Senhor, recordando seus benefícios; depois amplia o louvor para a comunidade e conclui convocando os seres celestiais e toda a criação. O centro teológico apresenta o caráter compassivo de Deus, sua justiça, perdão e amor leal. A comparação entre a vida humana e a erva do campo impede uma leitura triunfalista: o cuidado divino é celebrado sem transformar imagens de renovação em promessa de juventude, saúde ou ausência de limites.
+
+**Salmo 104 — criação e sustento.** O poema percorre céus, terra, águas, vegetação, animais, tempos, mar e criaturas, celebrando Deus como Criador e sustentador. A linguagem é poética e teológica, não um manual científico moderno. O texto massorético não traz superscrição davídica; a atribuição aparece em testemunhos antigos associados à Septuaginta e a material de Qumran, questão relevante para a história textual, mas que não deve ser inserida silenciosamente no texto canônico HNK-MAV sem decisão editorial fundamentada.
+
+**Salmos 105 e 106 — memória da história sob perspectivas distintas.** Os poemas são próximos e dialogam entre si, mas não devem ser tratados como uma narrativa única sem distinções. Salmo 105 é predominantemente hino de louvor à fidelidade de Deus à aliança com os patriarcas e à condução do povo até a terra; seleciona episódios que destacam os atos divinos. Salmo 106 é oração comunitária que confessa a infidelidade do povo, recorda episódios de rebelião e opressão e pede misericórdia e reunião dos dispersos. A memória bíblica aqui é litúrgica e teológica, não uma cronologia exaustiva. A doxologia do v. 48 encerra o Livro IV (Salmos 90–106), enquanto o Salmo 107 inaugura o Livro V.
+
+**Salmo 107 — refrões de clamor e gratidão.** Quatro cenas apresentam pessoas em situações de desorientação, opressão, enfermidade/aflição e perigo no mar. O refrão de clamor a Deus e o refrão de gratidão organizam a composição. A seção final descreve reversões promovidas pelo governo divino sobre a terra e as relações humanas. A ligação com o retorno do exílio é uma leitura acadêmica importante, mas o poema também emprega linguagem abrangente sobre os resgatados e os “filhos dos homens”; não se deve limitar sua mensagem a uma única reconstrução histórica.
+
+**Salmo 108 — reutilização de tradições anteriores.** O poema combina, com ajustes, trechos que aparecem em Salmos 57 e 60. A reutilização não é mero acidente nem simples repetição: no lugar em que está no Saltério, o texto reúne louvor e confiança com uma súplica por auxílio. A relação literária com os Salmos 57 e 60 e sua função no conjunto de Salmos 108–110 são relevantes para a leitura canônica.
+
+**Salmo 109 — imprecação e controvérsia sobre a voz.** O salmo é um pedido intenso para que Deus não permaneça em silêncio diante de acusações, hostilidade e perigo. O trecho de 109:6–20 contém uma sequência de palavras de juízo cuja voz é discutida: uma leitura entende que o orante pronuncia imprecações contra o adversário; outra entende que ele cita ou reproduz as palavras hostis dirigidas contra si. A existência dessa controvérsia impede que o sumário fixe uma interpretação exclusiva. O movimento geral do poema culmina em pedidos explícitos de socorro e na confiança de que Deus se coloca ao lado do necessitado (vv. 21, 26, 30–31). O texto não deve ser transformado em autorização para maldição, violência ou vingança privada.
+
+**Salmo 110 — realeza, sacerdócio e recepção messiânica.** O poema apresenta um oráculo divino dirigido a uma figura real, com linguagem de entronização à direita de Deus, domínio sobre inimigos e declaração sacerdotal relacionada a Melquisedeque. O texto hebraico é difícil em pontos decisivos, e as versões antigas apresentam diferenças relevantes. A identificação do destinatário, a tradução de 110:3–4, a natureza da relação com Melquisedeque e a data/contexto do poema continuam debatidos. No Novo Testamento, o Salmo é aplicado a Jesus em contextos cristológicos e messiânicos; essa recepção canônica cristã deve ser exposta com clareza, sem confundi-la com uma afirmação de que todos os detalhes do contexto histórico original estão resolvidos. A autoridade do rei no poema não legitima reivindicações irrestritas de líderes contemporâneos.
+
+**A transição entre os Livros IV e V.** A localização de Salmos 101–106 no encerramento do Livro IV e de Salmo 107 na abertura do Livro V importa para a leitura do conjunto. Salmos 101–104 trazem temas de realeza, lamento, misericórdia e criação; Salmos 105–106 recapitularam a história da aliança sob ênfases diferentes; Salmo 106:48 encerra o Livro IV com doxologia. Salmo 107 responde literariamente ao clamor por reunião e restauração com um convite à gratidão dos resgatados. Essa leitura de conjunto não elimina a autonomia literária de cada Salmo.
+
+### 18.3. Resultado do bloco 101–110
+
+**Salmos 101–110: CONFERIDOS EM NÍVEL INICIAL.** As sínteses do sumário e as entradas correspondentes do índice representam os movimentos centrais dos poemas. A entrada do Salmo 109 foi refinada para explicitar a controvérsia sobre a voz de 109:6–20. As principais cautelas editoriais são: não transformar o ideal de governo de Salmo 101 em justificativa de abuso; preservar a distinção de numeração em Salmo 102; não converter Salmo 104 em descrição científica; reconhecer as perspectivas diferentes de Salmos 105 e 106; não reduzir Salmo 107 a uma única reconstrução histórica; e registrar as dificuldades de interpretação de Salmos 109 e 110.
+
+Esta validação não equivale a exegese exaustiva, não certifica correspondência com textos HNK-MAV aprovados individuais e não inicia TE, TD, FE ou FE-NA.
+
+### 18.4. Fontes externas consultadas
+
+- Frank-Lothar Hossfeld e Erich Zenger, *Psalms 3: A Commentary on Psalms 101–150*, Hermeneia (Augsburg Fortress, 2011), comentários de Salmos 101–110 e excursus sobre a redação de Salmos 101–106. A obra oferece tradução, análise textual/filológica, estrutura, contexto histórico, teologia e recepção antiga: https://www.jstor.org/stable/j.ctvb936cb
+- Bruce K. Waltke, comentário de Salmos 90–106, especialmente as estruturas e comentários de Salmos 101–106: https://www.thegospelcoalition.org/commentary/psalm-90-psalm-106/
+- Jonathan Alan Ginn, *The Literary Structure of the Fifth Book of the Hebrew Psalter: A Structural Analysis and Canonical Reading of Psalms 107–150* (Th.M. thesis, The Southern Baptist Theological Seminary, 2022), especialmente a análise de Salmo 107 e da relação literária entre Salmos 108–110: https://repository.sbts.edu/bitstream/handle/10392/7070/Ginn_sbts_0207N_10774.pdf?isAllowed=y&sequence=1
+- Lee Roy Martin, “The Chiastic Structure of Psalm 106,” *Old Testament Essays* 31/3 (2018), sobre a estrutura e o caráter confessional do Salmo 106: https://doi.org/10.17159/2312-3621/2018/v31n3a6
+- Sue Gillingham, “Psalms 105 and 106 and the Participation in History through Liturgy,” *Hebrew Bible and Ancient Israel* 4/4 (2015), 450–475, sobre a memória histórica e sua função litúrgica: https://doi.org/10.1628/219222715X14604539713420
+- “The Exodus Motif in the Christian Bible,” *St Andrews Encyclopaedia of Theology*, seção sobre Salmos 105–106 como recitais históricos complementares: https://www.saet.ac.uk/Christianity/TheExodusMotifintheChristianBible
+- “Creation in the Old Testament,” *St Andrews Encyclopaedia of Theology*, seção 2.3.2, sobre Salmo 104 como poema de criação, biodiversidade e sustento: https://www.saet.ac.uk/Christianity/CreationintheOldTestament
+- Robert R. Cargill, “Psalm 110: From Davidic King to Melchizedek,” em *Melchizedek, King of Sodom: How Scribes Invented the Biblical Priest-King* (Oxford University Press, 2019), sobre a figura real-sacerdotal e as questões de interpretação do v. 4: https://doi.org/10.1093/oso/9780190946968.003.0009
+- Kyung-Taek Ha, “The Reign of Yahweh through the ‘Priest-King’: The Interpretation and Application of Psalm 110,” *Korean Journal of Old Testament Studies* 23/4 (2017), 150–182, sobre contexto e recepção messiânica: https://doi.org/10.24333/jkots.2017.23.4.150
+- “Human on Human Violence in the Psalter,” *Journal for the Study of the Old Testament* (2024), discussão sobre violência, imprecação e a ambiguidade da voz em Salmo 109: https://journals.sagepub.com/doi/10.1177/00346373241229788
+
+---
+
+**Atualização de governança:** versão 1.2.0. Os blocos 1–110 foram conferidos em nível inicial (110 de 150); permanecem pendentes os blocos 111–150. A próxima etapa é a validação de Salmos 111–120. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
