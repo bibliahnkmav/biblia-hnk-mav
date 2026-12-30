@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.7.0  
-**Status:** Minuta editorial em elaboração — sétima entrega (apresentação geral e Salmos 1–61; Livro I concluído e Livro II em andamento)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–61 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 0.8.0  
+**Status:** Minuta editorial em elaboração — oitava entrega (apresentação geral e Salmos 1–72; Livros I e II concluídos)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–72 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -1008,7 +1008,174 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 **Palavras-chave:** clamor, coração abatido, rocha, refúgio, torre forte, proteção, permanência, fidelidade, oração pelo rei.
 
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–61)
+## 2.8. Sumário detalhado — Salmos 62–72
+
+### SALMO 62 — Somente em Deus, minha alma encontra descanso
+**Subtítulo:** Confiança exclusiva em Deus diante da instabilidade e da falsidade humana.
+
+**Versículos-chave:** 62:1–2; 62:5–8; 62:9–12.
+
+**Tema central:** O salmista declara que sua salvação e segurança vêm de Deus, enquanto denuncia a instabilidade dos seres humanos e a confiança enganosa na violência, na opressão e nas riquezas.
+
+**Tema teológico:** Deus é rocha, salvação e refúgio; seu poder e seu amor leal fundamentam a confiança. O Salmo também afirma que Deus retribui cada pessoa segundo suas obras, unindo misericórdia e justiça.
+
+**Tema terapêutico-humano:** Instabilidade, pressão, insegurança e tentação de buscar segurança absoluta em poder, dinheiro ou controle. O texto convida a reconhecer limites humanos sem desprezar recursos legítimos de proteção e responsabilidade.
+
+**Tema espiritual-devocional:** Aquietar a alma diante de Deus, derramar o coração em sua presença e não fazer da riqueza ou da força humana o fundamento último da esperança.
+
+**Palavras-chave:** descanso, silêncio, confiança, rocha, salvação, refúgio, riqueza, opressão, poder, amor leal.
+
+### SALMO 63 — Minha alma tem sede de Deus
+**Subtítulo:** O desejo profundo pela presença do Senhor em terra seca e em circunstâncias difíceis.
+
+**Versículos-chave:** 63:1–4; 63:5–8; 63:9–11.
+
+**Tema central:** Em um cenário de aridez e afastamento, o salmista expressa sede de Deus, recorda sua fidelidade e declara que sua vida encontra satisfação e segurança no Senhor.
+
+**Tema teológico:** A presença e o amor leal de Deus são mais preciosos que a própria vida. A memória da comunhão anterior sustenta o louvor e a confiança em meio à adversidade.
+
+**Tema terapêutico-humano:** Sensação de aridez, saudade, necessidade de sentido e busca por pertencimento. A imagem da sede comunica desejo espiritual intenso; não deve ser reduzida a uma técnica de autorregulação emocional.
+
+**Tema espiritual-devocional:** Buscar a Deus com sinceridade, recordar sua fidelidade e cultivar louvor que nasce do reconhecimento de quem Ele é.
+
+**Palavras-chave:** sede de Deus, presença, aridez, desejo, amor leal, memória, louvor, satisfação, confiança.
+
+### SALMO 64 — Protege-me das palavras e dos planos perversos
+**Subtítulo:** Pedido de proteção contra conspirações, acusações e violência escondida.
+
+**Versículos-chave:** 64:1–4; 64:5–10.
+
+**Tema central:** O salmista pede proteção contra a ação secreta de pessoas que usam palavras como armas e planejam o mal; o poema afirma que Deus vê e julga tais práticas.
+
+**Tema teológico:** Nada está oculto ao conhecimento de Deus. A justiça divina confronta a maldade dissimulada e conduz os justos a reconhecerem sua ação.
+
+**Tema terapêutico-humano:** Medo diante de difamação, manipulação, conspirações e agressões verbais. A passagem valida a gravidade do dano causado por palavras, mas não deve alimentar suspeitas indiscriminadas ou classificar todo conflito como perseguição.
+
+**Tema espiritual-devocional:** Pedir discernimento e proteção, recusar o uso destrutivo da fala e confiar a Deus a justiça diante do mal.
+
+**Palavras-chave:** proteção, palavras, difamação, conspiração, violência, segredo, justiça, temor, confiança.
+
+### SALMO 65 — Deus provê e sustenta a criação
+**Subtítulo:** Louvor ao Senhor que perdoa, responde, governa a natureza e concede abundância.
+
+**Versículos-chave:** 65:1–5; 65:6–8; 65:9–13.
+
+**Tema central:** O salmista louva a Deus por sua graça, pelo perdão, pelo poder criador e pela provisão que torna a terra fértil.
+
+**Tema teológico:** Deus é aquele que ouve a oração, perdoa transgressões, estabelece os montes, governa as águas e sustenta a criação. A abundância descrita pertence à celebração concreta da provisão divina e não deve ser convertida em garantia de prosperidade material constante para cada indivíduo.
+
+**Tema terapêutico-humano:** Gratidão, percepção da dependência, relação com a natureza e reconhecimento de provisões frequentemente despercebidas. A gratidão não exige negar escassez, injustiça ou sofrimento.
+
+**Tema espiritual-devocional:** Cultivar gratidão, reconhecer a dependência do Criador e louvar a Deus tanto por sua graça quanto pelo sustento da vida.
+
+**Palavras-chave:** perdão, oração, criação, provisão, chuva, colheita, abundância, gratidão, soberania.
+
+### SALMO 66 — Venham e vejam as obras de Deus
+**Subtítulo:** Louvor comunitário e testemunho de quem atravessou provas e recebeu resposta.
+
+**Versículos-chave:** 66:1–7; 66:8–12; 66:13–20.
+
+**Tema central:** A comunidade é convocada a louvar a Deus por seus feitos; o salmista recorda provas severas, anuncia a resposta recebida e convida outros a ouvirem seu testemunho.
+
+**Tema teológico:** Deus governa sobre os povos, preserva a vida e ouve a oração. O Salmo reúne memória coletiva e testemunho pessoal, sem afirmar que toda provação tenha a mesma causa ou o mesmo desfecho.
+
+**Tema terapêutico-humano:** Memória de períodos difíceis, reconstrução de sentido e partilha de experiências. O testemunho pode fortalecer a comunidade, mas não deve ser usado para comparar sofrimentos ou constranger quem ainda não percebe um desfecho favorável.
+
+**Tema espiritual-devocional:** Recordar as obras de Deus, oferecer louvor com sinceridade e compartilhar testemunhos sem ocultar a realidade das dificuldades atravessadas.
+
+**Palavras-chave:** louvor, testemunho, memória, provação, preservação, oração, resposta, comunidade, gratidão.
+
+### SALMO 67 — Que todos os povos conheçam o caminho de Deus
+**Subtítulo:** Bênção, gratidão e missão entre as nações.
+
+**Versículos-chave:** 67:1–2; 67:3–5; 67:6–7.
+
+**Tema central:** O povo pede a bênção de Deus para que seu caminho e sua salvação sejam conhecidos entre todas as nações, e para que os povos o louvem.
+
+**Tema teológico:** A bênção divina possui alcance missionário e universal: o favor recebido pelo povo deve tornar conhecido o governo justo de Deus entre as nações. A colheita é celebrada como sinal de provisão, sem reduzir a bênção a riqueza individual.
+
+**Tema terapêutico-humano:** Gratidão que ultrapassa o interesse individual, senso de comunidade e responsabilidade de compartilhar o bem recebido. A espiritualidade é apresentada como testemunho que alcança outros povos.
+
+**Tema espiritual-devocional:** Pedir a bênção de Deus com disposição para que outros também conheçam sua justiça, sua salvação e seu cuidado.
+
+**Palavras-chave:** bênção, povos, nações, missão, salvação, justiça, louvor, colheita, gratidão.
+
+### SALMO 68 — Deus se levanta e conduz seu povo
+**Subtítulo:** Celebração da vitória, da presença e do cuidado de Deus pelos vulneráveis.
+
+**Versículos-chave:** 68:1–6; 68:7–18; 68:19–20; 68:32–35.
+
+**Tema central:** O Salmo celebra a marcha vitoriosa de Deus, recorda sua ação na história de Israel, exalta sua presença e destaca seu cuidado com órfãos, viúvas e desamparados.
+
+**Tema teológico:** Deus é apresentado como guerreiro e Rei, aquele que conduz seu povo, habita em seu santuário e sustenta os vulneráveis. A linguagem de vitória deve ser lida no contexto poético e histórico de Israel, não como autorização para violência religiosa contemporânea.
+
+**Tema terapêutico-humano:** Abandono, vulnerabilidade social, necessidade de proteção e esperança comunitária. O texto destaca que a justiça e o cuidado divinos incluem pessoas desamparadas; não promete que toda injustiça será removida imediatamente.
+
+**Tema espiritual-devocional:** Louvar a Deus por sua presença e força, cuidar de quem está vulnerável e reconhecer que a verdadeira vitória não autoriza opressão.
+
+**Palavras-chave:** vitória, presença, Rei, marcha, libertação, órfãos, viúvas, vulneráveis, cuidado, louvor.
+
+### SALMO 69 — Salva-me, porque as águas chegaram à minha alma
+**Subtítulo:** Lamento de quem sofre humilhação, rejeição e oposição por causa de sua fidelidade.
+
+**Versículos-chave:** 69:1–6; 69:13–18; 69:29–33; 69:34–36.
+
+**Tema central:** O salmista descreve aflição extrema, vergonha, oposição e zelo pela casa de Deus; clama por socorro e termina apontando para o louvor e a esperança dos necessitados.
+
+**Tema teológico:** Deus ouve o aflito e não despreza os necessitados. O Salmo combina lamento, zelo, pedido de justiça e esperança. Diversos versículos são retomados no Novo Testamento em relação à paixão de Jesus; essas conexões devem ser examinadas em seus contextos próprios, sem apagar a voz original do salmista.
+
+**Tema terapêutico-humano:** Rejeição, humilhação, esgotamento e sensação de estar submerso por problemas. O lamento permite nomear a dor e pedir ajuda; não deve ser usado para exigir que toda pessoa interprete sua oposição como perseguição por fidelidade.
+
+**Tema espiritual-devocional:** Clamar a Deus sem esconder a intensidade do sofrimento, buscar socorro e manter a esperança de que Ele ouve os necessitados.
+
+**Palavras-chave:** lamento, águas profundas, rejeição, vergonha, oposição, zelo, socorro, justiça, esperança.
+
+### SALMO 70 — Apressa-te, ó Deus, em me livrar
+**Subtítulo:** Oração breve e urgente por socorro e proteção.
+
+**Versículos-chave:** 70:1–3; 70:4–5.
+
+**Tema central:** O salmista pede que Deus intervenha rapidamente contra os que procuram seu mal e que os que buscam o Senhor encontrem alegria nele.
+
+**Tema teológico:** Deus é o socorro e o libertador do necessitado. A oração expressa urgência e dependência, sem oferecer explicação detalhada para a demora ou um prazo garantido para a intervenção.
+
+**Tema terapêutico-humano:** Urgência, vulnerabilidade, medo e necessidade de ajuda imediata. A brevidade do Salmo mostra que a oração pode ser direta quando faltam palavras; não substitui medidas concretas de segurança ou assistência.
+
+**Tema espiritual-devocional:** Pedir ajuda com sinceridade, reconhecer a própria necessidade e desejar que outros também encontrem alegria em Deus.
+
+**Palavras-chave:** urgência, socorro, livramento, necessidade, oração breve, proteção, alegria, dependência.
+
+### SALMO 71 — Não me abandones na velhice
+**Subtítulo:** Confiança em Deus ao longo de toda a vida e pedido de sustento na fragilidade.
+
+**Versículos-chave:** 71:1–6; 71:9–18; 71:19–24.
+
+**Tema central:** O salmista recorda sua confiança em Deus desde a juventude e pede que o Senhor não o abandone na velhice, para que continue anunciando sua força às novas gerações.
+
+**Tema teológico:** Deus é refúgio desde o início da vida e permanece digno de confiança. A memória da fidelidade passada sustenta o pedido presente e se transforma em testemunho para a geração seguinte.
+
+**Tema terapêutico-humano:** Envelhecimento, fragilidade, medo de abandono, continuidade da identidade e necessidade de pertencimento. O texto valoriza a pessoa idosa e sua voz, sem romantizar limitações nem negar a necessidade de cuidado.
+
+**Tema espiritual-devocional:** Recordar a fidelidade de Deus ao longo da própria história, pedir sustento no presente e transmitir às novas gerações o testemunho de sua força.
+
+**Palavras-chave:** velhice, juventude, memória, refúgio, sustento, gerações, testemunho, esperança, louvor.
+
+### SALMO 72 — O reinado justo e a bênção para todas as nações
+**Subtítulo:** Oração pelo rei para que governe com justiça, proteja os pobres e promova paz.
+
+**Versículos-chave:** 72:1–4; 72:8–14; 72:17–19.
+
+**Tema central:** O Salmo pede que o rei receba justiça para governar, defenda os pobres, reprima a opressão e seja instrumento de bênção para os povos; conclui com louvor ao Deus de Israel.
+
+**Tema teológico:** O governo legítimo deve refletir a justiça de Deus, proteger os vulneráveis e promover paz. A linguagem de alcance universal e duração extraordinária alimenta a esperança régia e messiânica na leitura canônica; o Salmo também encerra o Livro II do Saltério com uma doxologia.
+
+**Tema terapêutico-humano:** Justiça social, proteção dos vulneráveis, responsabilidade de quem exerce autoridade e esperança de uma sociedade menos opressora. O texto não deve ser apropriado como endosso automático a governantes ou projetos políticos contemporâneos.
+
+**Tema espiritual-devocional:** Orar por autoridades com responsabilidade, exigir justiça e cuidado dos vulneráveis e reconhecer que toda autoridade humana deve ser avaliada à luz da justiça de Deus.
+
+**Palavras-chave:** rei, justiça, governo, pobres, oprimidos, paz, prosperidade comunitária, nações, messianismo, doxologia.
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–72)
 
 O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
@@ -1112,6 +1279,31 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 | Limites do auxílio humano | Sl 60:11–12 | A confiança final é colocada em Deus, não na força humana. |
 | Coração abatido e busca por segurança | Sl 61:1–4 | O salmista pede para ser conduzido à rocha mais alta do que ele. |
 | Permanência na presença de Deus | Sl 61:4–8 | A oração expressa desejo de permanecer sob o cuidado e a fidelidade divina. |
+
+| Descanso e confiança exclusiva em Deus | Sl 62:1–8 | A alma encontra segurança no Senhor, não na opressão ou na riqueza. |
+| Poder, misericórdia e justiça de Deus | Sl 62:11–12 | O poder pertence a Deus, que também age com amor leal e justiça. |
+| Sede espiritual e desejo da presença | Sl 63:1–8 | O salmista expressa desejo intenso de Deus em cenário de aridez. |
+| Memória da fidelidade e louvor | Sl 63:5–8 | A lembrança do cuidado divino sustenta a adoração. |
+| Palavras destrutivas e difamação | Sl 64:1–4 | A fala e os planos ocultos são apresentados como instrumentos de violência. |
+| Justiça divina diante do mal oculto | Sl 64:5–10 | Deus vê os planos perversos e é reconhecido como juiz. |
+| Perdão e resposta à oração | Sl 65:1–5 | Deus é celebrado como aquele que ouve e perdoa. |
+| Criação e provisão | Sl 65:6–13 | O Senhor governa a natureza e sustenta a fertilidade da terra. |
+| Gratidão sem negação da provação | Sl 66:8–20 | A comunidade recorda provas e testemunha a resposta recebida. |
+| Testemunho e memória comunitária | Sl 66:1–20 | As obras de Deus são anunciadas e compartilhadas. |
+| Bênção com alcance missionário | Sl 67:1–7 | A bênção recebida deve tornar conhecido o caminho de Deus entre os povos. |
+| Justiça de Deus entre as nações | Sl 67:3–5 | Os povos são convocados a louvar o Senhor que governa com justiça. |
+| Cuidado divino pelos vulneráveis | Sl 68:5–6 | Deus é apresentado como defensor de órfãos, viúvas e desamparados. |
+| Presença e vitória de Deus | Sl 68:1–4, 17–20, 32–35 | O poema celebra a força e a presença do Senhor na história de seu povo. |
+| Lamento, rejeição e humilhação | Sl 69:1–12, 19–21 | O salmista expõe sofrimento intenso e oposição. |
+| Socorro aos necessitados | Sl 69:29–36; 70:1–5 | O clamor por livramento se abre à esperança dos humildes. |
+| Conexões messiânicas no Novo Testamento | Sl 69:4, 9, 21; Jo 2:17; 15:25; Mt 27:34, 48 | Retomadas neotestamentárias que devem ser lidas em seus contextos. |
+| Oração urgente por livramento | Sl 70:1–5 | Pedido breve e direto de socorro, sem prazo prometido. |
+| Envelhecimento e confiança em Deus | Sl 71:5–9, 17–18 | A fidelidade divina é recordada desde a juventude até a velhice. |
+| Memória, testemunho e gerações | Sl 71:14–18 | O salmista deseja anunciar a força de Deus às novas gerações. |
+| Autoridade e justiça social | Sl 72:1–4, 12–14 | O rei é chamado a defender os pobres e oprimidos. |
+| Paz e bênção entre as nações | Sl 72:8–11, 17 | A esperança régia se estende aos povos e ao bem comum. |
+| Realeza e esperança messiânica | Sl 72:1–17 | O ideal do rei justo integra a esperança régia e a leitura canônica. |
+| Doxologia e encerramento do Livro II | Sl 72:18–20 | Louvor ao Senhor que encerra a segunda divisão do Saltério. |
 ---
 
 ## 4. Critérios para continuidade do índice
@@ -1133,10 +1325,11 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 - **Entrega 4:** Salmos 31–40 — registrada na versão 0.4.0.
 - **Entrega 5:** Salmo 41 e fechamento do Livro I — registrada na versão 0.5.0.
 - **Entrega 6:** Salmos 42–51 — registrada na versão 0.6.0.
-- **Entrega 7:** Salmos 52–61 — registrada nesta versão 0.7.0.
-- **Entregas seguintes:** prosseguir em blocos organizados até o Salmo 150.
+- **Entrega 7:** Salmos 52–61 — registrada na versão 0.7.0.
+- **Entrega 8:** Salmos 62–72 e fechamento do Livro II — registrada nesta versão 0.8.0.
+- **Próxima entrega:** Salmos 73–82, início do Livro III; prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 0.8.0 conclui o sumário do Livro II (Salmos 42–72). Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
