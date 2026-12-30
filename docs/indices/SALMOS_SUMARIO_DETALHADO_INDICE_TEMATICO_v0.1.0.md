@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.3.0  
-**Status:** Minuta editorial em elaboração — terceira entrega (apresentação geral e Salmos 1–30)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–30 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 0.4.0  
+**Status:** Minuta editorial em elaboração — quarta entrega (apresentação geral e Salmos 1–40)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–40 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -527,9 +527,163 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 **Palavras-chave:** gratidão, livramento, restauração, pranto, dança, alegria, lamento, favor, memória, louvor.
 
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–30)
 
-O índice abaixo reúne os temas identificados nos trinta primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+## 2.3. Sumário detalhado — Salmos 31–40
+
+### SALMO 31 — Em tuas mãos entrego o meu espírito
+**Subtítulo:** Confiança em Deus em meio à angústia, à hostilidade e à fragilidade.
+
+**Versículos-chave:** 31:1–5; 31:9–16; 31:19–24.
+
+**Tema central:** O salmista busca refúgio no Senhor, apresenta sua aflição e entrega sua vida nas mãos de Deus. O poema reúne confiança, lamento, pedido de socorro e encorajamento à comunidade.
+
+**Tema teológico:** Deus é rocha, fortaleza e libertador; conhece a aflição e permanece fiel. A entrega do espírito expressa confiança radical no Senhor. Essa frase é retomada por Jesus em Lucas 23:46, conexão que deve ser observada sem apagar o contexto próprio do Salmo.
+
+**Tema terapêutico-humano:** Angústia, rejeição, desgaste, medo, vulnerabilidade e necessidade de apoio. O texto oferece linguagem para confiar e pedir ajuda sem negar a gravidade da dor.
+
+**Tema espiritual-devocional:** Entregar a Deus a própria vida e circunstâncias, falar com Ele com honestidade e fortalecer a esperança na sua bondade.
+
+**Palavras-chave:** refúgio, rocha, fortaleza, entrega, espírito, angústia, confiança, libertação, esperança.
+
+### SALMO 32 — Feliz aquele cuja transgressão é perdoada
+**Subtítulo:** A alegria do perdão e a liberdade de deixar de esconder o pecado.
+
+**Versículos-chave:** 32:1–5; 32:6–7; 32:8–11.
+
+**Tema central:** O salmista descreve o peso de ocultar a transgressão e o alívio experimentado ao confessá-la; em seguida, apresenta Deus como refúgio e instrutor do caminho.
+
+**Tema teológico:** O perdão procede de Deus e alcança aquele que reconhece sua transgressão. A confissão não compra a graça; é a resposta honesta de quem deixa de encobrir o pecado diante do Senhor. O Salmo também destaca a instrução e a orientação divinas.
+
+**Tema terapêutico-humano:** Culpa, segredo, alívio da confissão, responsabilidade e reconstrução de uma vida íntegra. É importante distinguir culpa moral, vergonha e sofrimento psicológico; o texto não autoriza expor pessoas nem substituir acompanhamento adequado.
+
+**Tema espiritual-devocional:** Reconhecer o pecado sem disfarces, receber com gratidão o perdão de Deus e aprender a caminhar sob sua orientação.
+
+**Palavras-chave:** perdão, transgressão, pecado, confissão, culpa, misericórdia, refúgio, instrução, alegria.
+
+### SALMO 33 — A palavra do Senhor é reta
+**Subtítulo:** Louvor ao Criador e confiança em seu governo fiel sobre as nações.
+
+**Versículos-chave:** 33:1–5; 33:6–9; 33:10–15; 33:18–22.
+
+**Tema central:** A comunidade é convocada a louvar o Senhor por sua palavra, suas obras, seu poder criador e seu governo; a esperança do povo repousa no cuidado daquele que vê todos os seres humanos.
+
+**Tema teológico:** A palavra do Senhor é reta e sua obra é fiel; Ele cria, governa e frustra os planos das nações quando se opõem ao seu propósito. Sua atenção alcança os que o temem e esperam em seu amor leal.
+
+**Tema terapêutico-humano:** Confiança em meio à instabilidade coletiva, limites do poder humano e construção de esperança que não dependa exclusivamente de recursos ou estratégias humanas.
+
+**Tema espiritual-devocional:** Louvar a Deus por sua fidelidade, reconhecer sua soberania sobre a criação e esperar nele com reverência.
+
+**Palavras-chave:** louvor, palavra, criação, soberania, nações, fidelidade, temor do Senhor, esperança, amor leal.
+
+### SALMO 34 — Provem e vejam que o Senhor é bom
+**Subtítulo:** Gratidão pelo livramento e convite a uma vida de temor, paz e retidão.
+
+**Versículos-chave:** 34:1–8; 34:11–14; 34:17–22.
+
+**Tema central:** O salmista bendiz ao Senhor por tê-lo ouvido e livrado; depois ensina a comunidade a buscar o bem, controlar a fala, afastar-se do mal e procurar a paz.
+
+**Tema teológico:** Deus ouve os que clamam, está perto dos quebrantados e age em favor dos que o buscam. O Salmo une testemunho de livramento e instrução ética. A afirmação de que o justo enfrenta aflições impede que o texto seja usado como garantia de uma vida sem sofrimento.
+
+**Tema terapêutico-humano:** Medo, necessidade de proteção, cuidado com a fala, busca por relações pacíficas e consolo em períodos de aflição. O convite a buscar a paz não exige tolerar abuso ou permanecer em situações perigosas.
+
+**Tema espiritual-devocional:** Bendizer a Deus, buscar sua presença, praticar o bem e confiar que Ele está perto dos que têm o coração quebrantado.
+
+**Palavras-chave:** bondade, temor do Senhor, livramento, quebrantamento, paz, fala, retidão, aflição, proteção.
+
+### SALMO 35 — Defende minha causa, Senhor
+**Subtítulo:** Clamor por justiça diante de acusações, hostilidade e violência.
+
+**Versículos-chave:** 35:1–10; 35:11–18; 35:22–28.
+
+**Tema central:** O salmista pede que o Senhor intervenha contra adversários que o perseguem injustamente, recorda sua própria postura de solidariedade e clama para que a injustiça não prevaleça.
+
+**Tema teológico:** Deus é invocado como defensor e juiz da causa do oprimido. As imagens de combate pertencem à linguagem de súplica por justiça e devem ser lidas com atenção; não autorizam vingança privada nem violência contra inimigos.
+
+**Tema terapêutico-humano:** Falsas acusações, traição, perseguição, indignação e desejo de reparação. O texto legitima levar a Deus a dor causada pela injustiça, sem transformar a oração em autorização para retaliar.
+
+**Tema espiritual-devocional:** Entregar a Deus a própria causa, pedir justiça e vigiar para que a dor não conduza à prática da mesma maldade denunciada.
+
+**Palavras-chave:** justiça, defesa, acusação, perseguição, adversários, traição, súplica, vindicação, louvor.
+
+### SALMO 36 — A fonte da vida está em ti
+**Subtítulo:** O contraste entre a perversidade humana e a grandeza do amor fiel de Deus.
+
+**Versículos-chave:** 36:1–4; 36:5–9; 36:10–12.
+
+**Tema central:** O Salmo descreve a perversidade que domina o ímpio e contrapõe a ela a vastidão do amor leal, da fidelidade, da justiça e da provisão de Deus.
+
+**Tema teológico:** O amor fiel do Senhor alcança os céus, sua justiça é comparada a grandes montanhas e nele está a fonte da vida e da luz. A bondade divina é abrigo para os que o conhecem, em contraste com a autodestruição da perversidade.
+
+**Tema terapêutico-humano:** Discernimento diante de padrões destrutivos, busca por segurança, pertencimento e esperança. A imagem da fonte da vida comunica dependência de Deus, não uma técnica de autossuficiência emocional.
+
+**Tema espiritual-devocional:** Contemplar a grandeza do amor de Deus, buscar nele a fonte da vida e pedir que sua fidelidade continue sustentando os que o conhecem.
+
+**Palavras-chave:** perversidade, amor leal, fidelidade, justiça, abrigo, fonte da vida, luz, provisão, proteção.
+
+### SALMO 37 — Entrega teu caminho ao Senhor
+**Subtítulo:** Sabedoria para não invejar os maus e perseverar na prática do bem.
+
+**Versículos-chave:** 37:1–7; 37:16–24; 37:25–29; 37:39–40.
+
+**Tema central:** Em forma de instrução sapiencial, o Salmo aconselha a não se consumir de inveja diante da prosperidade dos maus, mas confiar no Senhor, praticar o bem, esperar com paciência e permanecer na justiça.
+
+**Tema teológico:** Deus sustenta os justos, conhece seus dias e promete que a justiça não será anulada pela aparente prosperidade da maldade. As declarações sobre herança e permanência devem ser lidas no horizonte sapiencial e da aliança, não como garantia de riqueza ou sucesso imediato para cada indivíduo.
+
+**Tema terapêutico-humano:** Inveja, comparação, impaciência, frustração diante de injustiças e dificuldade de esperar. O Salmo orienta a não organizar a vida pela comparação com quem pratica o mal.
+
+**Tema espiritual-devocional:** Confiar no Senhor, fazer o bem, entregar a Ele o caminho, aquietar-se diante de sua presença e perseverar na justiça.
+
+**Palavras-chave:** sabedoria, inveja, prosperidade dos ímpios, confiança, entrega, espera, justiça, mansidão, herança.
+
+### SALMO 38 — Não me abandones, Senhor
+**Subtítulo:** Confissão, sofrimento e súplica por socorro em meio à dor.
+
+**Versículos-chave:** 38:1–8; 38:9–14; 38:15–22.
+
+**Tema central:** O salmista descreve sofrimento físico e emocional, reconhece sua culpa, relata isolamento e hostilidade e espera no Senhor como aquele que pode responder e salvar.
+
+**Tema teológico:** O Salmo apresenta um lamento penitencial em que o salmista associa sua condição à experiência do pecado, pede que Deus não o abandone e confessa sua esperança no Senhor. Essa associação pertence ao testemunho do salmista e não deve ser generalizada para afirmar que toda doença ou sofrimento é consequência direta de pecado pessoal.
+
+**Tema terapêutico-humano:** Dor, limitação, vergonha, isolamento, sensação de sobrecarga e necessidade de companhia. A passagem acolhe a expressão da fragilidade, mas não permite diagnóstico nem culpabilização de pessoas enfermas.
+
+**Tema espiritual-devocional:** Apresentar a Deus a dor e a culpa com honestidade, pedir sua presença e esperar nele sem esconder a própria fragilidade.
+
+**Palavras-chave:** lamento, confissão, dor, sofrimento, isolamento, culpa, fraqueza, esperança, socorro.
+
+### SALMO 39 — Minha esperança está em ti
+**Subtítulo:** A brevidade da vida e a busca por sabedoria diante da fragilidade humana.
+
+**Versículos-chave:** 39:1–7; 39:8–11; 39:12–13.
+
+**Tema central:** O salmista reflete sobre o silêncio, a brevidade da existência e a fragilidade humana; reconhece que seus dias são limitados e dirige a Deus sua esperança e súplica.
+
+**Tema teológico:** A vida humana é breve e dependente; a esperança não deve repousar na vaidade ou na autossuficiência, mas no Senhor. O Salmo também apresenta uma oração por misericórdia e alívio, sem oferecer uma explicação simplista para o sofrimento.
+
+**Tema terapêutico-humano:** Consciência da mortalidade, frustração, limites, ansiedade diante da passagem do tempo e necessidade de dar sentido à vida. A reflexão sobre a brevidade não deve ser usada para desvalorizar a existência nem silenciar quem sofre.
+
+**Tema espiritual-devocional:** Pedir sabedoria para reconhecer os próprios limites, colocar a esperança em Deus e viver com consciência da brevidade da vida.
+
+**Palavras-chave:** brevidade, vida, mortalidade, silêncio, vaidade, esperança, limites, oração, misericórdia.
+
+### SALMO 40 — Esperei com paciência pelo Senhor
+**Subtítulo:** Gratidão pelo socorro recebido e disposição para obedecer à vontade de Deus.
+
+**Versículos-chave:** 40:1–5; 40:6–10; 40:11–17.
+
+**Tema central:** O salmista relata que esperou pelo Senhor e foi retirado de uma situação de perigo; em seguida, proclama a fidelidade divina, declara seu compromisso com a vontade de Deus e volta a pedir socorro.
+
+**Tema teológico:** Deus ouve, firma os passos e realiza obras maravilhosas. O Salmo destaca que a obediência e o deleite na vontade divina são mais profundos do que a mera formalidade ritual. A parte final mostra que uma experiência anterior de livramento não elimina a necessidade de continuar dependendo de Deus.
+
+**Tema terapêutico-humano:** Espera, recuperação após crise, gratidão, compromisso com mudanças concretas e reconhecimento de que dificuldades podem voltar. O texto não promete que todo período de espera terminará conforme o desejo ou no prazo esperado.
+
+**Tema espiritual-devocional:** Esperar no Senhor, testemunhar sua fidelidade, alinhar a vida à sua vontade e continuar buscando sua ajuda nas necessidades presentes.
+
+**Palavras-chave:** espera, paciência, livramento, rocha, cântico novo, obediência, vontade de Deus, testemunho, socorro.
+
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–40)
+
+O índice abaixo reúne os temas identificados nos quarenta primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
 | Tema | Referências | Observação de indexação |
 |---|---|---|
@@ -581,6 +735,23 @@ O índice abaixo reúne os temas identificados nos trinta primeiros Salmos. As r
 | Voz, palavra e majestade divina | Sl 29:3–9 | A voz do Senhor manifesta poder sobre a criação. |
 | Fraqueza e dependência humana | Sl 22:1–18; 25:16–18; 30:6–10 | A fragilidade é reconhecida e apresentada diante de Deus. |
 
+| Entrega e confiança em Deus | Sl 31:1–5, 14–16 | O salmista entrega sua vida ao Senhor em meio à angústia. |
+| Perdão e confissão | Sl 32:1–5 | A alegria do perdão é associada ao reconhecimento sincero da transgressão. |
+| Palavra e fidelidade do Criador | Sl 33:4–9 | A palavra do Senhor é reta e sua obra é fiel. |
+| Louvor comunitário e esperança | Sl 33:1–5, 18–22 | A comunidade louva e espera no amor leal de Deus. |
+| Bondade e temor do Senhor | Sl 34:8–14 | O convite a provar a bondade de Deus se liga à prática do bem e à busca da paz. |
+| Deus perto dos quebrantados | Sl 34:17–22 | O Senhor é apresentado como aquele que ouve e está perto dos aflitos. |
+| Justiça diante de acusações e perseguição | Sl 35:1–28 | O salmista entrega a Deus sua causa contra adversários injustos. |
+| Amor leal e fonte da vida | Sl 36:5–9 | O amor e a fidelidade de Deus são comparados à vastidão e à fonte da vida. |
+| Inveja e comparação | Sl 37:1–7 | A sabedoria orienta a não invejar a prosperidade dos que praticam o mal. |
+| Entrega do caminho e espera | Sl 37:3–7, 23–24 | Confiança, prática do bem e perseverança diante de Deus. |
+| Sofrimento, confissão e isolamento | Sl 38:1–14 | O salmista expressa dor e fragilidade em oração; não generalizar sua associação entre pecado e sofrimento. |
+| Brevidade e mortalidade | Sl 39:4–7 | A consciência dos limites humanos conduz à busca de sabedoria e esperança. |
+| Espera e livramento | Sl 40:1–5 | O salmista testemunha o socorro recebido após esperar no Senhor. |
+| Obediência e vontade de Deus | Sl 40:6–10 | A resposta ao Senhor envolve disposição para cumprir sua vontade. |
+| Necessidade contínua de socorro | Sl 40:11–17 | A memória de livramento anterior convive com novo pedido de ajuda. |
+| Silêncio, oração e entrega | Sl 31:1–5; 39:1–7 | A experiência de angústia e limite é apresentada diante de Deus. |
+
 ---
 
 ## 4. Critérios para continuidade do índice
@@ -598,8 +769,8 @@ O índice abaixo reúne os temas identificados nos trinta primeiros Salmos. As r
 
 - **Entrega 1:** Salmos 1–10 — registrada na versão 0.1.0.
 - **Entrega 2:** Salmos 11–20 — registrada na versão 0.2.0.
-- **Entrega 3:** Salmos 21–30 — registrada nesta versão 0.3.0.
-- **Entrega 4:** Salmos 31–40 e atualização cumulativa.
+- **Entrega 3:** Salmos 21–30 — registrada na versão 0.3.0.
+- **Entrega 4:** Salmos 31–40 — registrada nesta versão 0.4.0.
 - **Entrega 5:** Salmo 41 e fechamento do Livro I.
 - **Entregas seguintes:** prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
