@@ -684,3 +684,68 @@ Esta validação não equivale a exegese exaustiva, não certifica correspondên
 ---
 
 **Atualização de governança:** versão 1.0.0. Os blocos 1–90 foram conferidos em nível inicial (90 de 150); permanecem pendentes os blocos 91–150. A próxima etapa é a validação de Salmos 91–100. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
+
+
+---
+
+## 17. Validação inicial do bloco — Salmos 91–100
+
+**Base documental:** sumário detalhado e índice temático cumulativo, conferidos com o texto dos Salmos segundo a numeração do Texto Massorético e com comentários bíblicos e estudos acadêmicos. Esta conferência inicial não certifica correspondência com redações canônicas HNK-MAV aprovadas individuais.
+
+### 17.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 91 | Coerente, com ressalva teológica essencial | As imagens de esconderijo, sombra, fortaleza, asas, escudo e proteção angelical expressam confiança radical em Deus. Não devem ser convertidas em garantia de imunidade física, ausência de doença, violência ou sofrimento. |
+| 92 | Coerente, com observação litúrgica | A superscrição o identifica como cântico para o sábado. O poema contrapõe a prosperidade transitória dos perversos ao florescimento duradouro dos justos, inclusive na velhice. A história exata de seu uso litúrgico não deve ser afirmada além do que as fontes permitem. |
+| 93 | Coerente | A declaração de que o Senhor reina e a imagem das águas impetuosas subordinadas ao seu poder expressam a realeza divina e a estabilidade de seu governo. |
+| 94 | Coerente, com ressalva de classificação | O poema é predominantemente um clamor por justiça contra opressores e governantes injustos. Frequentemente é tratado como lamento inserido entre hinos régios, mas seu apelo ao Juiz da terra também o conecta ao tema do governo justo de Deus. |
+| 95 | Coerente, com conexão canônica | O Salmo combina convite à adoração e advertência para ouvir a voz de Deus, recordando Meribá e Massá. Hebreus 3–4 retoma a advertência dos vv. 7–11 para exortar sua própria comunidade; essa recepção deve ser distinguida do contexto original do Salmo. |
+| 96 | Coerente | O cântico novo proclama a glória do Senhor entre as nações e associa seu governo ao julgamento justo de toda a terra. |
+| 97 | Coerente | O reinado do Senhor é manifestado em linguagem cósmica, com imagens de fogo, luz e tremor da criação; a rejeição dos ídolos e do mal não deve ser transformada em hostilidade contra pessoas. |
+| 98 | Coerente | O cântico novo celebra a salvação e a fidelidade de Deus diante das nações e convoca a criação a participar do louvor. |
+| 99 | Coerente, com observação estrutural | O poema articula a realeza divina, o amor à justiça, a santidade e a memória de Moisés, Arão e Samuel como intercessores ou líderes que clamaram a Deus. A composição pode ser lida em três movimentos marcados por convites à exaltação e à adoração. |
+| 100 | Coerente, com ressalva de organização | O convite universal ao serviço e à adoração fundamenta-se na identidade de Deus como Criador e Pastor e em sua bondade e fidelidade. Sua função como encerramento de um ciclo de Salmos 90–100 é uma proposta estrutural, não consenso absoluto. |
+
+### 17.2. Observações textuais, literárias e teológicas
+
+**Salmo 91 — proteção como confiança, não fórmula de invulnerabilidade.** O poema emprega uma rede de imagens: esconderijo, sombra, refúgio, fortaleza, asas, escudo, armadura e proteção por mensageiros divinos. O movimento inclui declarações de confiança, promessas dirigidas ao fiel e, no final, a fala divina em primeira pessoa. As ameaças evocadas incluem armadilhas, doença, terror noturno, perigo diurno e animais ameaçadores. O texto deve ser lido em sua força poética e teológica: Deus é confessado como refúgio. Não autoriza concluir que todo fiel será poupado de enfermidade, acidente, violência ou morte. A aplicação pastoral deve evitar culpabilizar quem sofre.
+
+**Salmo 92 — sábado, criação e permanência.** A superscrição hebraica identifica o poema como cântico para o dia de sábado. O louvor pelas obras de Deus conduz ao contraste entre o florescimento temporário dos perversos e a vitalidade dos justos, comparados à palmeira e ao cedro. A imagem de frutificação na velhice (vv. 12–15) sustenta o tema de continuidade e testemunho. Tradições judaicas posteriores desenvolveram usos litúrgicos específicos; esses dados de recepção não devem ser confundidos com informações explicitamente fornecidas pelo próprio poema.
+
+**Salmos 93–100 — reinado divino e organização do Livro IV.** A sequência enfatiza que o Senhor reina sobre a criação e as nações. A classificação de Salmos 93–99, ou 93–100, como conjunto de salmos da realeza/entronização divina é comum na pesquisa. Há, contudo, debate sobre a delimitação, a função de Salmo 94 e a relação entre os poemas. Alguns estudos propõem uma unidade maior de Salmos 90–100, com dois grupos de cinco poemas emoldurando Salmo 95. A posição atual no Livro IV permite ler a realeza divina como resposta literária e teológica à crise da monarquia davídica expressa em Salmo 89, mas essa leitura canônica não determina, por si só, a data ou a origem individual de cada poema.
+
+**Salmo 94 — justiça divina e linguagem de vingança.** O título editorial acompanha a expressão bíblica “Deus das vinganças”, que deve ser entendida no contexto do apelo ao Juiz da terra para que intervenha contra a opressão. O poema denuncia a arrogância dos que exploram e matam viúvas, estrangeiros e órfãos, e afirma que Deus vê aquilo que os opressores dizem que Ele não vê. A vingança é solicitada ao juízo divino; não constitui autorização para retaliação privada. A pesquisa diverge sobre se os opressores são autoridades internas ou inimigos externos, portanto o sumário não deve fixar uma identificação histórica exclusiva.
+
+**Salmo 95 — adoração e advertência.** O poema passa do convite para cantar e prostrar-se diante do Criador e Pastor à advertência para não endurecer o coração como na rebelião do deserto, em Meribá e Massá. A retomada em Hebreus 3–4 aplica a advertência à comunidade cristã e desenvolve o tema do descanso prometido. Essa recepção neotestamentária é relevante para a leitura cristã, mas não apaga a referência histórica e literária do Salmo à geração do êxodo.
+
+**Salmos 96 e 98 — cântico novo e alcance universal.** Ambos convocam a cantar um cântico novo e proclamam o governo justo do Senhor. A criação participa da celebração: céus, terra, mar, campos e árvores aparecem em linguagem personificada. O louvor universal não é apenas expressão de sentimento privado; anuncia que o Senhor julga as nações com justiça e fidelidade.
+
+**Salmos 97 e 99 — santidade e realeza.** Salmo 97 celebra o reinado do Senhor em imagens cósmicas e conclama os que amam a Deus a rejeitar o mal. Salmo 99 enfatiza a santidade do Rei e sua justiça. O poema menciona Moisés, Arão e Samuel, lembrando que Deus ouviu os que o invocaram. A afirmação de que Deus perdoa e também trata com seriedade as ações do povo (v. 8) preserva juntas misericórdia e responsabilidade. Alguns versículos apresentam dificuldades de tradução; o sumário mantém uma síntese ampla sem resolver detalhes controversos.
+
+**Salmo 100 — gratidão e pertencimento.** O convite dirige-se a toda a terra e conduz ao serviço, à adoração e à gratidão. A razão apresentada é a identidade do Senhor: Ele é Deus, Criador e Pastor de seu povo, cuja bondade e fidelidade permanecem. O poema encerra com uma afirmação sobre a relação entre Deus e o povo. A função de Salmo 100 como fecho de uma sequência literária maior é defendida em estudos de composição, mas não deve ser apresentada como consenso absoluto.
+
+### 17.3. Resultado do bloco 91–100
+
+**Salmos 91–100: CONFERIDOS EM NÍVEL INICIAL.** As sínteses do sumário e as entradas correspondentes do índice temático representam os movimentos centrais dos poemas. Não foi identificada divergência material que exigisse alteração imediata. A principal cautela editorial é preservar a força das imagens de proteção de Salmo 91 sem prometer invulnerabilidade, e não tratar como consenso a delimitação e a estrutura do ciclo de Salmos 93–100 ou da proposta mais ampla de Salmos 90–100.
+
+Esta validação não equivale a exegese exaustiva, não certifica correspondência com textos HNK-MAV aprovados individuais e não inicia TE, TD, FE ou FE-NA.
+
+### 17.4. Fontes externas consultadas
+
+- Craig C. Broyles, *Psalms*, Understanding the Bible Commentary Series, comentários de Salmos 91 e 94, sobre as imagens de refúgio/proteção e a natureza do clamor por justiça: https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Psalms-Understanding-the-Bible-Commentary-Series-by-Craig-C.-Broyles-z-lib.org_.epub-Copy.pdf
+- Amanda Benckhuysen, “Commentary on Psalm 91:1–2, 9–16,” *Working Preacher*, sobre o Salmo como oração de confiança e suas imagens de proteção: https://www.workingpreacher.org/?print-all=57534%2C57535%2C57536%2C57537
+- Philip Jenkins, *He Will Save You from the Deadly Pestilence: The Many Lives of Psalm 91* (Oxford University Press, 2022), sobre a história de recepção judaica e cristã do Salmo 91: https://academic.oup.com/book/44704
+- Mark Throntveit, “Commentary on Psalm 92:1–4, 12–15,” *Working Preacher*, sobre a superscrição sabática e as imagens de florescimento dos justos: https://www.workingpreacher.org/?print-all=32686%2C32682%2C32684%2C32681%2C32685
+- *The Jewish Study Bible*, notas de Salmo 92, sobre a superscrição sabática, a tradição litúrgica e a cautela quanto à reconstrução de seu uso histórico: https://www.stmarksrva.org/Customer-Content/www/CMS/files/The_Jewish_Study_Bible.pdf
+- Mark W. Hamilton, “Narrating YHWH’s Kingship in Psalms,” *Kairos: Evangelical Journal of Theology* 17/2 (2023), 135–147, sobre Salmos 93–100 e sua função narrativa no Livro IV: https://hrcak.srce.hr/en/310929
+- Pieter van der Lugt, “His Faithfulness is from Generation to Generation (Ps 100:5c): The Coherence of the Eleven Compositions Psalms 90–100,” *Old Testament Essays* 32/2 (2019), proposta de leitura estrutural de Salmos 90–100 com Salmo 95 em posição central: https://www.scielo.org.za/j/ote/a/qwqKwZgHjxFJpWx6HXY9Fgx/?format=html&ilang=pt_BR
+- Krista J. Mournet, “Moses and the Psalms: The Significance of Psalms 90 and 106 within Book IV,” *Catholic Biblical Quarterly* 73 (2011), para o contexto canônico do Livro IV e sua relação com a tradição do êxodo: https://wp.ces.org.tw/wp-content/uploads/2023/03/Mournet-Krista-J-CBW-31-2011-66-Moses-and-the-Psalms-the-significance-of-Psalms-90-and-106-within-Book-IV.pdf
+- José Adriano Filho, “Hebrews and the Scriptures: The use of Ps 95:7b–11 and Genesis 2:2b in Hebrews 3–4,” *Reflexus* 12/19, sobre a recepção de Salmo 95 em Hebreus: https://doi.org/10.20890/reflexus.v12i19.558
+- Estudo sobre as falas divinas e a organização de Salmo 95, *Journal of the Adventist Theological Society* 33/1–2 (2022), para a relação literária entre Salmos 94 e 95: https://www.atsjats.org/divine-speeches-in-the-book-of-psalms-their-role%2C-placement%2C-and-implication-for-the-message-and-structure-of-selected-psalms.pdf
+- Comentário de Salmo 99 em *The New International Commentary on the Old Testament: The Book of Psalms*, sobre as três estrofes, a realeza, a justiça e a memória de Moisés, Arão e Samuel: https://thetbs.org/study-materials/wp-content/uploads/2023/03/The_Book_of_Psalms_New_International_Commentary_on_the_Old_Testament.pdf
+- S. D. Van Rooy, “Suffering and Vengeance in the Psalms,” *Old Testament Essays* 33/3 (2020), 621–633, sobre a linguagem de vingança e sofrimento em Salmo 94: https://www.scielo.org.za/pdf/ote/v33n3/13.pdf
+
+---
+
+**Atualização de governança:** versão 1.1.0. Os blocos 1–100 foram conferidos em nível inicial (100 de 150); permanecem pendentes os blocos 101–150. A próxima etapa é a validação de Salmos 101–110. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
