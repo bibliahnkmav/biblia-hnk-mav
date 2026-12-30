@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.5  
-**Status:** EM_REVISAO — comparação inicial de variantes MT/LXX e controle de testemunhos  
+**Versão:** 0.1.6  
+**Status:** EM_REVISAO — comparação MT/LXX/Peshitta e avaliação documental de 11Q11  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -452,3 +452,63 @@ A Peshitta ainda não foi colacionada diretamente nesta etapa. Não será descri
 A comparação acima usa o texto grego acessível em transcrições digitais de Swete/NETS e uma apresentação paralela MT/LXX. É uma comparação inicial de tradução, não uma colação crítica completa. Para a consolidação final, verificar a edição crítica da Septuaginta (Rahlfs-Hanhart ou Göttingen, conforme disponibilidade), a Peshitta e o aparato de 11Q11. As escolhas da LXX devem ser explicadas sem reescrever o texto HNK-MAV aprovado.
 
 **Registro da revisão:** v0.1.5 acrescenta comparação sistemática inicial entre MT e LXX, distingue tradução divergente de possível variante textual e registra o status real da Peshitta e de Qumran. O TE permanece EM_REVISAO.
+
+
+## 19. Peshitta e testemunho de Qumran — revisão v0.1.6
+
+### 19.1 Fonte siríaca efetivamente consultada
+Foi consultado o texto siríaco integral do Salmo 91 disponibilizado em *Syriac Orthodox Church — Bible*, com o texto em escrita siríaca e numeração dos versículos. A mesma sequência foi conferida em *Syriac Peshitta Bible*, que identifica o salmo como Salmo 91. A consulta é digital; não equivale à colação direta de manuscrito nem à consulta presencial de edição crítica impressa.
+
+Fontes:
+- Syriac Orthodox Church, *Psalms 91*: https://syriacorthodox.church/bible/psalms/91/
+- *Syriac Peshitta Bible*, *Psalms 91*: https://www.peshitta.eu/ot/psalms/91.html
+- Peshitta Holy Bible Translated, Salmo 91 (tradução inglesa de apoio, não texto crítico): https://biblehub.com/hpbt/psalms/91.htm
+
+### 19.2 Diferenças relevantes da Peshitta
+A Peshitta é uma testemunha siríaca antiga e importante, mas sua tradução deve ser analisada como tradução, não automaticamente como reflexo de uma Vorlage hebraica diferente.
+
+| Unidade | Peshitta — sentido apresentado nas traduções consultadas | Comparação e cautela |
+|---|---|---|
+| v. 1 | “Habita no esconderijo do Altíssimo” e “à sombra de Deus” | Conserva a imagem de esconderijo e sombra, com formulação própria para o segundo hemistíquio. |
+| v. 2 | “Minha confiança” e “casa/refúgio”; “Deus em quem confio” | A confissão mantém o eixo da confiança, com ordem e vocabulário siríacos próprios. |
+| v. 3 | Livramento da armadilha e de “fala/palavra de vazio” ou “discurso inútil” | Aproxima-se da interpretação não literal também encontrada na LXX, diferindo do sentido mais provável do MT, “peste/cal amidade destruidora”. Não prova por si só Vorlage hebraica divergente. |
+| v. 4 | Livramento pelas penas, abrigo sob as asas e verdade/fidelidade como armadura que envolve | Mantém a imagem das asas, mas formula a proteção final como armadura/verdade que envolve; há afinidade interpretativa com a LXX. |
+| v. 5 | Medo noturno e flecha que voa de dia | Correspondência próxima ao MT. |
+| v. 6 | “Palavra” que caminha na escuridão e “espírito” que devasta ao meio-dia | A Peshitta interpreta as ameaças com vocabulário próprio; não se deve retroverter “espírito” como se fosse o significado lexical obrigatório do hebraico קֶטֶב. |
+| vv. 7–8 | Milhares caem; o fiel vê a retribuição dos ímpios | Correspondência geral próxima. |
+| v. 9 | “Tu és, Senhor, minha confiança”; o interlocutor estabeleceu sua habitação nas alturas | A construção é interpretativa e aproxima a leitura da LXX em alguns aspectos, sem coincidir palavra por palavra com o MT. |
+| vv. 10–12 | Mal e aflição não se aproximam; Deus ordena aos anjos que guardem e sustentem | Correspondência geral próxima, com diferenças idiomáticas. |
+| v. 13 | Animais perigosos, leão e dragão; a identificação de algumas espécies varia | Não impor equivalências zoológicas exatas entre hebraico, grego e siríaco. |
+| v. 14 | “Porque me buscou/procurou, eu o livrarei e o fortalecerei, pois conheceu meu nome” | O verbo siríaco é traduzido como “buscar/procurar”; a LXX apresenta “esperar/confiar”; o MT tem חָשַׁק (*ḥāšaq*), “apegar-se/ligar-se”. As três soluções não são equivalentes lexicais exatas. |
+| v. 15 | Chamará, responderei; estarei com ele na tribulação; fortalecerei e honrarei | Correspondência geral, com a Peshitta usando “fortalecer” onde o MT tem “livrar” em uma das ações. |
+| v. 16 | Longura de dias, satisfação e demonstração do livramento/salvação | Correspondência semântica próxima. |
+
+### 19.3 Síntese comparativa provisória
+Os testemunhos consultados mostram que:
+1. O MT conserva imagens e expressões que as versões antigas por vezes interpretam de modo mais explícito.
+2. A LXX e a Peshitta compartilham algumas soluções interpretativas, especialmente nos vv. 3–4 e 9, mas isso não basta para demonstrar que traduziram uma mesma Vorlage hebraica diferente.
+3. No v. 14, MT (*ḥāšaq*, apegar-se), LXX (esperar/confiar) e Peshitta (buscar/procurar) apresentam interpretações distintas da relação com Deus.
+4. No v. 6, os termos gregos e siríacos para a ameaça do meio-dia não autorizam inserir “demônio” ou “espírito” como significado obrigatório do termo hebraico.
+5. As diferenças devem permanecer no aparato do TE, sem alterar automaticamente o texto HNK-MAV, que segue sua base editorial aprovada.
+
+### 19.4 11Q11 — testemunho qumrânico
+A versão do Salmo 91 preservada em 11Q11 (11QApocryphal Psalms), especialmente na unidade 6:3–34, apresenta uma composição relacionada ao Salmo 91 e inclui uma superscrição davídica ausente do MT. A publicação e os estudos acadêmicos descrevem pequenas diferenças e adições em relação ao texto massorético. A reconstrução do texto é parcial em pontos específicos e deve ser controlada pela edição crítica dos Manuscritos do Mar Morto.
+
+O trecho preservado em 11Q11 6:5 inclui a sequência correspondente a “ele te livrará da armadilha do caçador e da peste destruidora” e o início da imagem “com suas penas ele te cobrirá”. Isso confirma que, nesse ponto, o testemunho qumrânico se aproxima do MT contra a interpretação “palavra perturbadora” da LXX. A leitura é evidência manuscrita real, não apenas uma tradução moderna.
+
+O testemunho também é relevante para a história de uso do salmo em contexto de proteção contra ameaças e, no conjunto de 11Q11, em uma coleção de cânticos/orações com função apotropaica ou exorcística. Essa função contextual não deve ser transferida automaticamente para a intenção original de todo o Salmo 91 nem transformada em prescrição litúrgica HNK-MAV.
+
+Fontes acadêmicas consultadas:
+- Mika S. Pajunen, “Qumranic Psalm 91: A Structural Analysis”, em *Scripture in Transition: Essays on the Septuagint, Hebrew Bible, and Dead Sea Scrolls in Honour of Raija Sollamo* (Brill, 2008), pp. 591–605. https://brill.com/previewpdf/book/edcoll/9789047442479/Bej.9789004165823.i-756_040.xml#page=1
+- Javier? A fonte de 11Q11 usada para a leitura fragmentária também é discutida em estudos de manuscritos e em trabalhos sobre práticas apotropaicas; a reconstrução citada deve ser conferida em DJD 23 antes de se fixar cada variante.
+- Estudo acadêmico de apoio sobre 11Q11 e o Salmo 91, com transcrição do trecho 6:5 e discussão das reconstruções: https://etheses.bham.ac.uk/id/eprint/7877/4/Guerra17PhD.pdf
+- Brennan Breed, “Reception of the Psalms: The Example of Psalm 91”, em *The Oxford Handbook of the Psalms* (Oxford University Press, 2014), citado em pesquisa acadêmica sobre a recepção do salmo em 11Q11.
+
+### 19.5 Limites documentais e tarefas restantes
+- A Peshitta foi conferida em texto siríaco digital integral; não foi realizada colação com manuscrito ou edição crítica impressa.
+- A tradução inglesa de apoio não substitui a análise direta do siríaco. A leitura lexical siríaca deverá ser revisada por especialista ou por léxico siríaco apropriado antes de afirmações morfológicas mais finas.
+- 11Q11 foi consultado por meio de estudos acadêmicos e transcrições/reconstruções publicadas; não foi feita inspeção paleográfica do manuscrito nem colação integral com DJD 23.
+- Não se deve declarar que a Peshitta confirma a LXX ou o MT sem qualificar cada unidade textual.
+- A comparação permanece provisória até a auditoria final do aparato e da bibliografia.
+
+**Registro da revisão:** v0.1.6 acrescenta a comparação com o texto siríaco da Peshitta, identifica convergências e divergências específicas e qualifica documentalmente o testemunho 11Q11. O TE continua EM_REVISAO.
