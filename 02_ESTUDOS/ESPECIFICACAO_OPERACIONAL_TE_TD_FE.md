@@ -366,3 +366,36 @@ O limite é de 20 minutos. A distribuição de seções e participação deve ca
 
 ### 7. Aplicação imediata
 O FE oficial do Salmo 23 deverá ser revisado segundo esta estrutura. A versão anterior permanece no histórico como v0.1.0; a nova versão será identificada como v0.2.0 e submetida à aprovação editorial própria. O FE-NA continuará sendo uma modalidade contextual independente.
+
+
+---
+
+## Aditivo normativo — DEC-2026-12-30-017 — Apresentação dos idiomas originais no FE
+
+**Data:** 30/12/2026  
+**Status:** APROVADO pelo responsável do projeto.  
+**Escopo:** FE oficial e FE-NA.
+
+### 1. Regra editorial
+O corpo do FE não apresentará palavras em hebraico, aramaico ou grego, nem suas transliterações. Quando um termo original for relevante para a compreensão da passagem, seu significado será comunicado oralmente em português natural.
+
+### 2. Forma recomendada
+Utilizar formulações acessíveis, por exemplo:
+- “A palavra traduzida como ‘misericórdia’, no original, também comunica amor leal, bondade comprometida e fidelidade.”
+- “A expressão traduzida como ‘sombra da morte’ também pode ser compreendida como ‘escuridão profunda’.”
+
+As formulações devem ser ajustadas ao contexto específico e à conclusão fundamentada no TE aprovado.
+
+### 3. Fundamentação e limites
+- O TE permanece responsável pela análise da forma original, transliteração, léxico, gramática e questões textuais.
+- O TD pode apresentar escrita original, transliteração e significado contextual de forma acessível.
+- O FE comunica apenas o significado relevante à exposição oral, sem grafia original ou transliteração no corpo do material.
+- Não ampliar o campo semântico além do que o TE sustenta; não transformar possibilidades lexicais em afirmações absolutas.
+- Não usar etimologia isolada como prova doutrinária.
+- A regra vale igualmente para FE oficial e FE-NA.
+
+### 4. Aplicação ao Salmo 23
+O FE Salmo 23 passa a v0.3.0, retirando grafias hebraicas e transliterações do corpo e substituindo-as por explicações naturais, como “a palavra traduzida como misericórdia, no original...”. O texto bíblico HNK-MAV permanece inalterado.
+
+### 5. Status
+Esta decisão estabelece regra editorial geral, mas não aprova automaticamente o FE Salmo 23 v0.3.0, que permanece sujeito à aprovação específica.
