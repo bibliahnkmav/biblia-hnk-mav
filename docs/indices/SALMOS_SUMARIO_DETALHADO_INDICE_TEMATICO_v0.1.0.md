@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.6.0  
-**Status:** Minuta editorial em elaboração — décima sexta entrega (apresentação geral e Salmos 1–150; os cinco livros concluídos no sumário)  
+**Versão:** 1.6.1  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial final pendente.  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -2681,6 +2681,20 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 7. Manter os títulos editoriais identificados como títulos de navegação, sem inseri-los no texto canônico.
 8. Atualizar o índice temático cumulativamente, preservando referências e histórico de versões.
 
+## 6. Registro da auditoria estrutural — versão 1.6.1
+
+A auditoria estrutural foi realizada após a conclusão do conteúdo dos 150 Salmos.
+
+- **Cobertura do sumário:** 150 títulos identificados, sem Salmos ausentes ou títulos duplicados.
+- **Padronização:** todas as 150 entradas contêm subtítulo, versículos-chave, tema central, tema teológico, tema terapêutico-humano, tema espiritual-devocional e palavras-chave.
+- **Índice temático:** 233 linhas temáticas; referências identificadas para todos os Salmos 1–150.
+- **Formatação:** tabela do índice contínua, com cabeçalho único e sem linhas em branco interrompendo sua estrutura.
+- **Estrutura documental:** uma seção de índice, uma seção de critérios, uma seção de cronograma e seções de sumário numeradas em sequência.
+
+**Limite da auditoria:** esta etapa verifica cobertura, estrutura e consistência formal. Não certifica, por si só, a exatidão exegética de cada título, síntese, versículo-chave ou referência cruzada. Esses elementos devem ser confrontados com os textos bíblicos e com as decisões canônicas aprovadas na validação bíblico-editorial final.
+
+---
+
 ## 5. Próximas entregas previstas
 
 - **Entrega 1:** Salmos 1–10 — registrada na versão 0.1.0.
@@ -2699,8 +2713,9 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Entrega 14:** Salmos 123–132 — registrada nesta versão 1.4.0.
 - **Entrega 15:** Salmos 133–142 — registrada nesta versão 1.5.0.
 - **Entrega 16:** Salmos 143–150 — registrada nesta versão 1.6.0; conteúdo dos 150 Salmos concluído.
-- **Próxima etapa:** consolidação editorial geral: revisar títulos, consistência das categorias, referências, duplicações, estrutura e índice temático.
+- **Auditoria estrutural:** concluída na versão 1.6.1 — 150 títulos únicos, campos padronizados em todas as entradas, índice com referências aos 150 Salmos e tabela sem interrupções de formatação.
+- **Próxima etapa:** validação bíblico-editorial final, conferindo individualmente títulos, versículos-chave, sínteses teológicas e referências com os textos bíblicos e decisões canônicas aprovadas.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.6.0 registra a Entrega 16 (Salmos 143–150) e conclui o sumário dos 150 Salmos e o índice temático cumulativo. Os cinco livros estão contemplados. A consolidação editorial geral permanece pendente. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.6.1 contém o sumário dos 150 Salmos e o índice temático cumulativo. A auditoria estrutural confirmou 150 títulos sem duplicação ou ausência; as sete categorias obrigatórias estão presentes em todas as entradas; o índice contém 233 linhas temáticas e referências que cobrem os 150 Salmos, e sua tabela foi normalizada para não sofrer interrupções de formatação. Essa auditoria não equivale à validação exegética de cada síntese ou referência. A validação bíblico-editorial final permanece pendente. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
