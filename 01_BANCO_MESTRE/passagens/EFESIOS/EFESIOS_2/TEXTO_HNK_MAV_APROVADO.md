@@ -1,12 +1,12 @@
 ---
-passagem: Efésios 2:1–9
+passagem: Efésios 2:1–10
 tipo: texto-biblico
 status: APROVADO_EDITORIALMENTE
 data_aprovacao: 2026-12-30
 registro_repositorio: PROPOSTA_EM_PULL_REQUEST
 ---
 
-# Efésios 2:1–9 — Texto HNK-MAV
+# Efésios 2:1–10 — Texto HNK-MAV
 
 **Status:** os blocos 1–3, 4–6 e 7–9 foram aprovados editorialmente pelo responsável em conversa de trabalho. O texto abaixo preserva as redações aprovadas, incluindo expansões explicativas editoriais. Este registro não declara aprovação de TE, TD, FE ou FE-NA.
 
@@ -34,6 +34,10 @@ registro_repositorio: PROPOSTA_EM_PULL_REQUEST
 
 **9** A salvação não é resultado das obras que realizamos, para que ninguém tenha motivo de se orgulhar ou pensar que conseguiu salvar a si mesmo. Ninguém pode considerar suas próprias ações como pagamento ou merecimento pela salvação. Ela não é uma recompensa que conquistamos, mas um presente que recebemos de Deus.
 
+## Efésios 2:10
+
+**10** Nós somos obra das mãos de Deus, criados novamente em Cristo Jesus para viver praticando boas obras. Essas boas obras não são o preço que pagamos para receber a salvação, pois ela é um presente que recebemos pela graça de Deus. Pelo contrário, Deus já havia preparado esse caminho de boas obras para que vivêssemos nele, demonstrando, por nossas atitudes, a nova vida que recebemos por meio de Cristo.
+
 ## Proveniência e limites
 
 - **Origem:** comparação e revisão editorial realizadas em conversa do projeto Bíblia HNK-MAV.
@@ -41,4 +45,4 @@ registro_repositorio: PROPOSTA_EM_PULL_REQUEST
 - **Expansões editoriais:** as explicações incorporadas ao texto foram aprovadas no escopo editorial desta redação; não devem ser tratadas como equivalentes palavra por palavra do texto grego. A análise detalhada de cada expansão deve constar no histórico de revisão.
 - **Fontes comparativas:** ACF, Vida do Pai e AMP foram consideradas na revisão de 2:7–9. As observações linguísticas foram organizadas a partir do texto grego e devem permanecer distinguíveis das expansões editoriais.
 - **Limite:** aprovação do texto bíblico não aprova TE, TD, FE ou FE-NA.
-- **Próxima etapa:** continuar a revisão de Efésios 2:10 em bloco próprio, sem alterar os versículos já aprovados.
+- **Próxima etapa:** Efésios 2:1–10 está aprovado editorialmente; a etapa seguinte é planejar o TE, ainda não iniciado.
