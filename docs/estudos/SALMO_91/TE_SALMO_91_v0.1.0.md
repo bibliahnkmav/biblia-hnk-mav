@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.0  
-**Status:** EM_REVISAO — minuta inicial para pesquisa e auditoria  
+**Versão:** 0.1.1  
+**Status:** EM_REVISAO — minuta revisada após primeira auditoria textual e bibliográfica  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -55,7 +55,7 @@ Texto principal de análise: Texto Massorético hebraico. A transliteração aba
 - **כָּנָף — *kānāp̄* (kanáf):** asa, extremidade ou aba; “debaixo das Suas asas” é metáfora de abrigo.
 - **אֱמֶת — *’ĕmeṯ* (emet):** firmeza, fidelidade, confiabilidade, verdade. No v. 4, a fidelidade de Deus é comparada a escudo e proteção.
 - **פַּחַד — *paḥaḏ* (pachad):** terror ou medo; **חֵץ — *ḥēṣ* (chets):** flecha; **דֶּבֶר — *deḇer*:** peste; **קֶטֶב — *qeṭeḇ* (qetev):** devastação ou pestilência, termo raro cujo sentido preciso é discutido.
-- **צִדָּה — *ṣiddāh* (tsiddah):** lado; **יָד — *yāḏ* (yad):** mão/direita no idiomatismo do v. 7. Mil e dez mil funcionam como números poéticos de grande escala; não como cálculo estatístico.
+- **מִצִּדְּךָ — *miṣṣiddəḵā* (mitsiddekha):** “ao teu lado”; **מִימִינֶךָ — *mîmînəḵā* (miminékha):** “à tua direita”. A forma do versículo não é *ṣiddāh* nem contém aqui o substantivo isolado *yāḏ*. Mil e dez mil funcionam como números poéticos de grande escala; não como cálculo estatístico.
 - O v. 8 apresenta a observação do destino dos ímpios. Não deve ser convertido em incentivo à vingança nem em autorização para celebrar o sofrimento alheio.
 
 ### 5.3 Versículos 9–13: morada, anjos e animais
@@ -93,7 +93,7 @@ O salmo começa com a imagem de permanência no esconderijo do Altíssimo e sob 
 As imagens passam de armadilhas ocultas e peste devastadora para perigos noturnos, flechas diurnas, calamidades e queda de muitos. A linguagem é abrangente e poética, expressando a confiança radical na proteção divina. A força retórica não deve ser diluída; ao mesmo tempo, a leitura canônica do conjunto das Escrituras impede transformar poesia de confiança em contrato de imunidade individual.
 
 ### 6.3 vv. 9–13 — Fazer do Altíssimo a morada
-O v. 9 retoma a imagem da morada e liga confiança à escolha de fazer do Altíssimo habitação. Os vv. 11–12 falam da proteção angelical sob ordem divina. A citação desses versículos na tentação de Jesus (Mt 4:6–7; Lc 4:10–12) é decisiva para estabelecer um limite: a promessa não pode ser usada para exigir proteção enquanto se age de modo imprudente ou se põe Deus à prova. O v. 13 emprega imagens de animais perigosos para expressar vitória sobre ameaças; a redação HNK-MAV acrescenta explicação interpretativa e precisa ser descrita como tal.
+O v. 9 retoma a imagem da morada, mas sua sintaxe e a mudança de pessoa são debatidas. O Texto Massorético preserva a forma “meu refúgio” (*maḥsî*) dentro de uma frase dirigida na segunda pessoa; a Septuaginta apresenta “minha esperança” e “teu refúgio”, uma leitura que reorganiza a relação entre as pessoas gramaticais. A redação HNK-MAV explicita uma interpretação possível ao introduzir “você declara”; essa palavra não corresponde a um verbo expresso no hebraico. Os vv. 11–12 falam da proteção angelical sob ordem divina. A citação desses versículos na tentação de Jesus (Mt 4:6–7; Lc 4:10–12) é decisiva para estabelecer um limite: a promessa não pode ser usada para exigir proteção enquanto se age de modo imprudente ou se põe Deus à prova. O v. 13 emprega imagens de animais perigosos para expressar vitória sobre ameaças; a redação HNK-MAV acrescenta explicação interpretativa e precisa ser descrita como tal.
 
 ### 6.4 vv. 14–16 — A palavra do próprio Deus
 A voz divina confirma a relação descrita: apego amoroso, conhecimento do nome, invocação e resposta. O centro pastoral é particularmente claro no v. 15: Deus declara estar com a pessoa na angústia, além de livrar e honrar. O v. 16 conclui com vida longa e visão da salvação divina. O alcance da promessa deve ser lido no gênero poético e no cânon, sem transformar “vida longa” em garantia cronológica individual ou negar a experiência de sofrimento dos fiéis.
@@ -176,3 +176,44 @@ Esta versão ainda não documenta consulta direta a BDB, HALOT, DCH, léxicos de
 O Salmo 91 não ensina uma vida sem perigo; proclama que o Altíssimo é morada e refúgio e que a pessoa que Nele confia não está abandonada na angústia. A proteção é afirmada com linguagem poética forte, mas a própria passagem culmina não apenas no livramento, e sim na presença de Deus durante a aflição. A leitura fiel deve sustentar simultaneamente a força da promessa, a realidade do sofrimento e os limites que o próprio cânon estabelece contra a presunção.
 
 **Status editorial:** EM_REVISAO. Esta minuta não está aprovada e não autoriza o início do TD, FE ou FE-NA. O texto bíblico canônico permanece inalterado.
+
+
+## 14. Auditoria técnica — revisão v0.1.1
+
+### 14.1 Correção textual e morfológica do v. 7
+A forma hebraica do v. 7 é **מִצִּדְּךָ — *miṣṣiddəḵā***, “ao teu lado”, e **מִימִינֶךָ — *mîmînəḵā***, “à tua direita”. A versão anterior apresentava incorretamente *ṣiddāh* como se fosse a forma do versículo e isolava יָד (*yāḏ*, “mão”) como elemento lexical presente. A correção foi feita acima. O texto hebraico fala do lado e da direita da pessoa interpelada; não é necessário reconstruir “mão direita” a partir de um substantivo ausente.
+
+### 14.2 Versículo 9 — Texto Massorético e Septuaginta
+O Texto Massorético lê **כִּי־אַתָּה יְהוָה מַחְסִי עֶלְיוֹן שַׂמְתָּ מְעוֹנֶךָ**. A sequência mantém *maḥsî*, “meu refúgio”, e apresenta a segunda pessoa em *śamtā*, “fizeste/estabeleceste”, o que produz uma construção difícil e mudança de interlocução. A Septuaginta traz uma solução interpretativa distinta: “tu, Senhor, és minha esperança; fizeste do Altíssimo teu refúgio”. Isso não prova por si só uma Vorlage hebraica diferente; pode refletir interpretação/tradução da dificuldade.
+
+A expressão “você declara” na redação HNK-MAV deve continuar classificada como explicitação editorial interpretativa, não como tradução de um verbo hebraico existente no versículo. O estudo não deve afirmar que há consenso sobre a solução sintática.
+
+### 14.3 Versículo 13 — quatro imagens animais
+O Texto Massorético apresenta quatro termos: **שַׁחַל — *šaḥal***, **פֶּתֶן — *p̄eṯen***, **כְּפִיר — *kəp̄îr*** e **תַּנִּין — *tannîn***. As traduções tradicionais os vertem com combinações como leão, serpente/áspide, leão jovem e serpente/dragão. A identificação zoológica exata de alguns termos é incerta. A Septuaginta também apresenta quatro imagens, com escolhas gregas próprias. A explicação HNK-MAV sobre intimidação e engano é aplicação interpretativa; não é o significado lexical direto dos quatro substantivos.
+
+### 14.4 Versículo 16 — “satisfazer” e “vida longa”
+O hebraico **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*** deriva de **שָׂבַע — *śāḇa‘*** e comunica “saciá-lo”, “satisfazê-lo” ou “dar-lhe plenitude”. A expressão **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*** é “longura de dias/vida longa”. Portanto, a linha do versículo expressa “com vida longa o satisfarei”. Se o texto canônico HNK-MAV apresenta “darei uma vida longa”, o TE deve explicar a nuance de satisfação/plenitude sem modificar o texto aprovado.
+
+### 14.5 Superscrição e autoria
+O Texto Massorético não traz superscrição no Salmo 91. A tradição grega da Septuaginta contém uma superscrição davídica. Isso é dado de história textual/recepção da versão grega, não prova suficiente de autoria histórica de Davi. A redação do estudo foi ajustada para distinguir essas duas afirmações.
+
+### 14.6 Estrutura e vozes
+A divisão em vv. 1–2, 3–13 e 14–16 é uma proposta útil porque acompanha mudanças de voz e culmina na fala divina. Não é a única segmentação acadêmica. Phil J. Botha apresenta uma divisão em estrofes mais detalhada e relaciona a forma atual do salmo à tradição sapiencial; Matthias Henze propõe vv. 1–13 como primeira parte e vv. 14–16 como resposta divina. A divergência deve permanecer visível, sem impor uma estrutura única como consenso.
+
+### 14.7 Transliteração
+A transliteração apresentada nesta minuta é uma convenção de trabalho simplificada, não uma transliteração acadêmica final. A revisão final deverá adotar um único padrão (preferencialmente SBL ou equivalente definido pelo projeto), conferir cada forma diretamente no texto hebraico e manter consistência em guturais, shewa, dagesh, vogais longas e consoantes enfáticas. As pronúncias aproximadas entre parênteses são auxiliares e não devem ser confundidas com transliteração científica.
+
+### 14.8 Fontes consultadas nesta auditoria
+- Phil J. Botha, “Psalm 91 and its Wisdom Connections”, *Old Testament Essays* 25/2 (2012), pp. 260–276. O artigo descreve hipóteses sobre proveniência sapiencial e propõe análise estrófica; sua proposta não é consenso. https://scielo.org.za/pdf/ote/v25n2/02.pdf
+- Matthias Henze, “God Shelters the Faithful: The Prayer of Psalm 91”, TheTorah.com (14 maio 2020). Útil para a discussão da superscrição, vozes, imagens e leitura dos vv. 9–16. https://thetorah.com/article/god-shelters-the-faithful-the-prayer-of-psalm-91
+- N.L. deClaissé-Walford, “The Unheard Voices in Psalms 90, 91, and 92”, *Acta Theologica* 39, Supplement 27 (2019). Leitura canônica e literária do conjunto dos Salmos 90–92. https://doi.org/10.18820/23099089/actat.sup27.2
+- Textorah, “Psalms 91”, ferramenta digital de comparação MT/LXX/fragmentos do Mar Morto. Utilizada como recurso de consulta textual online; não substitui edição crítica nem inspeção de manuscrito. https://textorah.org/psalms/91/
+
+### 14.9 Limites que permanecem
+- Não foi feita consulta direta a BDB, HALOT ou DCH em suas edições impressas/digitais licenciadas.
+- A comparação online de MT/LXX e fragmentos do Mar Morto não equivale à colação crítica dos manuscritos ou a uma edição crítica completa.
+- A Peshitta ainda não foi cotejada diretamente nesta auditoria; não se deve afirmar que ela confirma ou resolve as leituras discutidas.
+- As relações com o contexto do templo, liturgia de proteção e tradição sapiencial são hipóteses acadêmicas, não dados históricos demonstrados.
+- A pesquisa sobre uso apotropaico e amuletos pertence principalmente à história da recepção; não deve ser retroprojetada automaticamente como sentido original do salmo.
+
+**Registro da revisão:** v0.1.1 corrige a identificação morfológica do v. 7, aprofunda a discussão do v. 9, explicita os quatro termos animais do v. 13, preserva a nuance verbal do v. 16 e qualifica as propostas de estrutura, autoria e proveniência. O TE permanece EM_REVISAO e aguarda novas etapas de auditoria e aprovação.
