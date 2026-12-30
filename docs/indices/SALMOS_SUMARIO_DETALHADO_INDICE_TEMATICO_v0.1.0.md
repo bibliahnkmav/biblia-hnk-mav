@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.8.0  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–90 conferidos em nível inicial).  
+**Versão:** 1.9.0  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–100 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -2719,7 +2719,8 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 e validação do bloco 1–10 registrados em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
 - **Validação bíblico-editorial:** blocos 1–60 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 41–60 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
 - **Validação bíblico-editorial:** blocos 1–70 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 61–70 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
-- **Próxima etapa:** validação dos Salmos 91–100, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
+- **Validação bíblico-editorial:** blocos 1–100 conferidos em nível inicial; permanecem pendentes os blocos 101–150. A conferência não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
+- **Próxima etapa:** validação dos Salmos 101–110, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
 
 ---
 
@@ -2844,3 +2845,19 @@ A validação inicial do bloco 61–70 foi concluída e registrada no relatório
 - **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 0.8.0.
 
 **Limite:** a conferência inicial não equivale a exegese exaustiva, não altera textos canônicos e não aprova nem inicia TE, TD, FE ou FE-NA. A validação integral dos 150 Salmos permanece pendente.
+
+
+---
+
+## 13. Registro da validação bíblico-editorial — versão 1.9.0
+
+A validação inicial do bloco **Salmos 91–100** foi concluída e registrada no relatório relacionado.
+
+- **Resultado:** Salmos 91–100 conferidos em nível inicial. As sínteses, títulos editoriais, subtítulos e referências de versículos-chave representam adequadamente os movimentos centrais dos poemas; não foi identificada divergência material que exigisse alteração imediata do sumário.
+- **Índice temático:** as entradas referentes aos Salmos 91–100 já constavam do índice cumulativo e foram verificadas nesta etapa. Foram preservados os eixos de proteção e refúgio (Sl 91), louvor sabático e florescimento dos justos (Sl 92), reinado divino (Sl 93–100), clamor por justiça (Sl 94), escuta e advertência (Sl 95), louvor universal e cântico novo (Sl 96 e 98), santidade do Rei (Sl 97 e 99) e gratidão comunitária (Sl 100).
+- **Ressalvas exegéticas:** Salmo 91 deve ser lido como linguagem poética de confiança e proteção, não como promessa de imunidade física ou garantia de ausência de sofrimento; Salmo 92 possui superscrição que o identifica como cântico para o sábado, mas a história precisa de seu uso litúrgico não deve ser afirmada além das evidências; a classificação de Salmos 93–100 como ciclo de entronização/realeza divina é amplamente utilizada, mas a delimitação e a organização literária do conjunto são discutidas; Salmo 94 é frequentemente tratado como oração de lamento que interrompe a sequência de hinos régios, embora também possa ser relacionado tematicamente à justiça do Rei; Salmo 95 combina convite à adoração e advertência baseada na rebelião no deserto, sendo retomado em Hebreus 3–4; Salmo 99 associa realeza, justiça, santidade e memória de Moisés, Arão e Samuel, com dificuldades pontuais de tradução; Salmo 100 funciona como convocação abrangente à adoração, sem que sua posição de encerramento de um ciclo literário seja consenso absoluto.
+- **Organização canônica:** a sequência de Salmos 93–100 foi considerada em relação ao encerramento do Livro III (Sl 89) e ao contexto do Livro IV (Sl 90–106). A pesquisa reconhece tanto a leitura corrente de Salmos 93–100 como coleção de salmos do reinado divino quanto propostas que entendem Salmos 90–100 como unidade maior, com Salmo 95 em posição central. Essas propostas são registradas como modelos acadêmicos, não como fatos incontestáveis.
+- **Proveniência e limite:** conferência do sumário e do índice com o texto bíblico de referência, acompanhada de comentários e estudos acadêmicos. Não constitui cotejo de redações canônicas HNK-MAV aprovadas individuais para Salmos 91–100, nem exegese exaustiva. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
+- **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 1.1.0.
+
+**Próxima etapa:** validação inicial de Salmos 101–110.
