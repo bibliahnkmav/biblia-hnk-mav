@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 2.1.0  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–120 conferidos em nível inicial).  
+**Versão:** 2.2.0  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–130 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -2643,10 +2643,10 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Memória comunitária do livramento | Sl 124:1–8 | Israel reconhece que seu socorro veio do Senhor. |
 | Confiança e estabilidade | Sl 125:1–5 | A firmeza do monte Sião representa a confiança no Senhor. |
 | Restauração, lágrimas e esperança | Sl 126:1–6 | A memória da restauração fundamenta o pedido por nova renovação. |
-| Trabalho e dependência da providência | Sl 127:1–2 | Construção, vigilância e trabalho são submetidos à ação do Senhor. |
-| Família e bênção sem fórmula universal | Sl 127:3–5; 128:1–6 | Imagens de família e filhos no horizonte sapiencial dos Salmos. |
+| Trabalho, casa e dependência da providência | Sl 127:1–2 | Construção, vigilância e trabalho dependem do Senhor; “casa” pode evocar tanto o lar quanto a construção, sem exigir uma única identificação. |
+| Família e bênção sem fórmula universal | Sl 127:3–5; 128:1–6 | Imagens de família e filhos no horizonte sapiencial dos Salmos; não servem para julgar pessoas sem filhos ou famílias em sofrimento. |
 | Temor do Senhor na vida cotidiana | Sl 128:1–6 | Reverência a Deus relacionada ao trabalho, à família e à paz. |
-| Opressão prolongada e justiça | Sl 129:1–8 | Israel recorda aflições e confia na justiça divina. |
+| Opressão prolongada e justiça | Sl 129:1–8 | Israel recorda aflições e confia na justiça divina; a imprecação é oração dirigida a Deus, não autorização para vingança pessoal. |
 | Culpa, perdão e redenção | Sl 130:1–8 | O clamor das profundezas se volta à misericórdia e ao perdão de Deus. |
 | Espera perseverante no Senhor | Sl 130:5–8; 131:3 | A esperança é comparada à espera vigilante pela manhã. |
 | Humildade e quietude interior | Sl 131:1–3 | O salmista rejeita a soberba e descreve confiança serena diante de Deus. |
