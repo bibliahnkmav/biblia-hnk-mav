@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 2.0.0  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–110 conferidos em nível inicial).  
+**Versão:** 2.1.0  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–120 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -2632,7 +2632,7 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Exaltação de Deus e cuidado dos humildes | Sl 113:1–9 | O Senhor exaltado se inclina para levantar o pobre e o necessitado. |
 | Êxodo e poder libertador | Sl 114:1–8 | A poesia descreve a criação respondendo à presença do Deus libertador. |
 | Idolatria e falsas seguranças | Sl 115:1–18 | A confiança no Deus vivo é contrastada com a confiança em ídolos. |
-| Oração ouvida e gratidão | Sl 116:1–19 | O salmista agradece porque Deus ouviu seu clamor. |
+| Oração ouvida e gratidão | Sl 116:1–19 | O salmista agradece porque Deus ouviu seu clamor. A divisão do poema difere na tradição da Septuaginta, que o apresenta em duas partes. |
 | Louvor universal | Sl 117:1–2 | Todos os povos são convocados a louvar o Senhor por sua fidelidade. |
 | Misericórdia, refúgio e pedra rejeitada | Sl 118:1–29 | O Salmo celebra o livramento e a misericórdia; a pedra rejeitada recebe retomadas no NT. |
 | Palavra e instrução como caminho de vida | Sl 119:1–176 | O poema acróstico celebra a instrução do Senhor como orientação para a vida. |
