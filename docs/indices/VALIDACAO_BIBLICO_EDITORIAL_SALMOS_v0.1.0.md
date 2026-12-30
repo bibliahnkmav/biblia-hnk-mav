@@ -2,10 +2,10 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento relacionado:** `SALMOS_SUMARIO_DETALHADO_INDICE_TEMATICO_v0.1.0.md`  
-**Versão do sumário examinada:** 1.6.8  
-**Versão deste relatório:** 0.7.0  
-**Status:** VALIDAÇÃO PARCIAL — Salmos 1–60 conferidos em nível inicial; validação integral pendente.  
-**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50 e 51–60 com base em estudos de referência e conteúdo bíblico.
+**Versão do sumário examinada:** 1.6.9  
+**Versão deste relatório:** 0.8.0  
+**Status:** VALIDAÇÃO PARCIAL — Salmos 1–70 conferidos em nível inicial; validação integral pendente.  
+**Escopo desta entrega:** verificação de proveniência canônica no repositório; cotejo inicial dos Salmos 23 e 91 com textos HNK-MAV aprovados; validação inicial dos blocos 1–10, 11–20, 21–30, 31–40, 41–50, 51–60 e 61–70 com base em estudos de referência e conteúdo bíblico.
 
 ---
 
@@ -483,3 +483,66 @@ A conferência não equivale a exegese exaustiva, não certifica correspondênci
 ---
 
 **Atualização de governança:** versão 0.7.0. O bloco 51–60 foi conferido em nível inicial. A validação inicial acumulada alcança agora Salmos 1–60 (60 de 150); permanecem pendentes os blocos 61–150. A próxima etapa é a validação de Salmos 61–70. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
+
+
+---
+
+## 14. Validação inicial do bloco — Salmos 61–70
+
+**Base documental:** entradas do sumário versão 1.6.9, conferidas com o texto bíblico na numeração do Texto Massorético e com comentários acadêmicos, estudos literários e pesquisas sobre a recepção dos Salmos. Esta etapa não certifica correspondência com redações canônicas HNK-MAV aprovadas individuais para os Salmos 61–70.
+
+### 14.1. Síntese da conferência
+
+| Salmo | Resultado | Observação |
+|---|---|---|
+| 61 | Coerente, com ressalva contextual | O pedido de refúgio, a imagem da rocha e das asas e a oração pelo rei estão representados. A expressão “dos confins da terra” pode indicar distância geográfica do santuário, mas também funciona como linguagem poética de vulnerabilidade; não é possível fixar com segurança um cenário biográfico. Os vv. 6–7 contêm dificuldades quanto à referência temporal e à relação da oração pelo rei com o restante do poema. |
+| 62 | Coerente | O Salmo articula confiança exclusiva em Deus, silêncio/espera da alma, denúncia da violência e da riqueza como falsas seguranças e afirmação do poder, amor leal e justiça divinos. A síntese não reduz “descanso” a técnica psicológica nem elimina a advertência contra opressão. |
+| 63 | Coerente, com ressalva de cenário | A sede de Deus, a memória da comunhão e o louvor estão bem representados. O local do orante — próximo ao santuário ou distante dele, recordando experiências anteriores — permanece discutido. “Terra seca” pode ser cenário real e também imagem da necessidade; não convém afirmar uma localização específica. |
+| 64 | Coerente, com observação estrutural | O poema começa com súplica individual e descreve planos, palavras e ataques contra os justos, concluindo com a intervenção divina e a alegria dos retos. Embora o “eu” apareça especialmente no início, a descrição se amplia para o grupo dos justos; a síntese já contempla a dimensão de conspiração e violência verbal. |
+| 65 | Coerente, com ressalva de gênero e calendário | Perdão, resposta à oração, criação, chuva e abundância agrícola estão presentes. O Salmo tem caráter litúrgico e é frequentemente relacionado à celebração da colheita; uma festa específica, como Tabernáculos, é hipótese, não identificação expressa no texto. A abundância celebrada não deve virar promessa de prosperidade material individual permanente. |
+| 66 | Coerente | O louvor universal pelos feitos de Deus, a memória coletiva da prova e o testemunho individual do orante estão representados. O poema passa da convocação comunitária para a narrativa pessoal; o testemunho não deve ser usado para constranger quem ainda vive em sofrimento ou não identifica uma resposta semelhante. |
+| 67 | Coerente, com ressalva gramatical | A bênção pedida tem alcance universal: o caminho e a salvação de Deus devem ser conhecidos entre as nações, que são chamadas a louvar. Os tempos verbais do final (especialmente 67:6–7) são debatidos: colheita já recebida, expectativa ou petição de bênção futura são leituras discutidas. O sumário mantém a colheita como celebração/sinal, sem depender de uma única solução verbal. |
+| 68 | Coerente, com ressalva textual muito importante | A celebração da presença, marcha, realeza e vitória de Deus, junto ao cuidado pelos vulneráveis, corresponde ao eixo do poema. Salmo 68 é notoriamente difícil: contém vocabulário raro, construções obscuras, possíveis problemas de transmissão e diferenças relevantes entre o hebraico e a Septuaginta. A estrutura em fragmentos ou camadas é proposta acadêmica, não consenso demonstrado. A citação de 68:18 em Efésios 4:8 segue a forma grega e apresenta uma diferença significativa entre “receber” e “dar” dons; isso requer análise textual própria e não deve ser harmonizado sem explicação. |
+| 69 | Coerente, com ajuste de precisão editorial | O lamento combina aflição, vergonha, oposição, zelo pela casa de Deus, pedido de justiça e esperança para os necessitados. Não é seguro afirmar que toda a oposição decorre exclusivamente do zelo religioso: o poema menciona também culpa, sofrimento, hostilidade e abandono. O subtítulo foi ajustado para reconhecer o zelo como um dos elementos, sem convertê-lo em explicação total. As retomadas no Novo Testamento devem ser lidas como recepção canônica, sem apagar o contexto e a voz do salmista. |
+| 70 | Coerente, com ressalva de relação literária | A oração é breve e urgente, alternando pedidos contra perseguidores e súplica em favor dos que buscam Deus. O poema corresponde quase integralmente ao encerramento de Salmo 40:13–17 (numeração hebraica pode variar conforme o tratamento do título), com pequenas diferenças e inserção em contexto próprio. A relação literária exata — fragmento, composição reutilizada ou oração independente incorporada em dois lugares — não deve ser afirmada como certeza. A urgência não estabelece prazo para a intervenção. |
+
+### 14.2. Observações textuais, literárias e teológicas
+
+**Salmo 61 — refúgio e oração pelo rei.** As imagens da rocha, torre, tenda e abrigo sob as asas comunicam proteção e acesso à presença divina. O pedido pelo rei nos vv. 6–7 não deve ser omitido: ele amplia a oração para a continuidade da liderança régia e a fidelidade divina. Há debate sobre a relação desses versículos com o restante do poema e sobre sua referência temporal. A Septuaginta também apresenta escolhas verbais que podem dar ao pedido uma orientação futura. Nenhuma dessas observações obriga a alterar a síntese atual.
+
+**Salmo 62 — silêncio, confiança e justiça.** A repetição da declaração de que a alma espera silenciosamente em Deus organiza o poema. A confiança é contraposta a falsidade, violência, extorsão e riqueza. O fechamento une poder e amor leal de Deus à retribuição segundo as obras; por isso, o Salmo não deve ser reduzido a uma mensagem de serenidade individual sem sua crítica ética e teológica.
+
+**Salmo 63 — sede e memória da presença.** A linguagem de sede em terra seca e sem água expressa desejo intenso de Deus. O poema relaciona a lembrança da fidelidade e da adoração à confiança no presente. A hipótese de que o orante está fisicamente distante do santuário é possível, mas não exclusiva; o sumário evita determinar o local exato.
+
+**Salmo 64 — palavras como armas.** O poema apresenta uma sequência de súplica, descrição dos planos dos adversários, intervenção divina e resposta dos justos. A ameaça é descrita por metáforas de armas e linguagem destrutiva. A síntese preserva o caráter de oração por proteção e justiça, sem incentivar suspeita generalizada ou classificar todo desacordo como conspiração.
+
+**Salmo 65 — perdão, criação e colheita.** O poema associa a aproximação a Deus e o perdão (vv. 1–5) à soberania criadora e à fertilidade da terra (vv. 6–13). O cenário de colheita é plausível e amplamente reconhecido, mas a identificação de uma festa específica permanece hipotética. A abundância é louvor pela provisão divina, não fórmula universal de prosperidade.
+
+**Salmo 66 — louvor coletivo e testemunho pessoal.** A primeira parte convoca toda a terra e a comunidade a reconhecer os atos de Deus; a parte final apresenta a experiência do orante, que convida os que temem a Deus a ouvir seu testemunho. O movimento do coletivo para o pessoal é parte da composição e sustenta a síntese atual.
+
+**Salmo 67 — bênção para as nações.** O refrão dos vv. 3 e 5 estrutura o poema e liga o pedido de bênção à convocação dos povos. O texto é especialmente universal em seu horizonte: as nações são chamadas a louvar porque Deus governa com justiça. A sintaxe e os tempos verbais de 67:6–7 são discutidos; a tradução pode enfatizar colheita já recebida, expectativa ou petição. O sumário não deve fixar uma solução gramatical como indiscutível.
+
+**Salmo 68 — guerreiro divino, Sinai, Sião e vulneráveis.** O poema combina imagens de marcha, guerra, criação, santuário e realeza. Também destaca o cuidado de Deus com órfãos, viúvas e desamparados (vv. 5–6) e sua sustentação do povo (v. 19). Sua linguagem antiga e difícil exige cautela: a reconstrução de uma composição em fragmentos ou camadas é uma hipótese interpretativa. Há diferenças relevantes entre o Texto Massorético e a Septuaginta em passagens como 68:6, 12, 18 e 27. Em 68:18, a forma hebraica tradicional fala de receber dons entre os homens; a forma grega utilizada em Efésios 4:8 fala de dar dons aos homens. A recepção cristã do versículo precisa ser descrita sem apagar a forma hebraica nem tratar a citação do Novo Testamento como tradução literal do Texto Massorético. A dificuldade do Salmo não torna seu eixo temático ininteligível, mas limita a segurança de algumas reconstruções.
+
+**Salmo 69 — lamento, zelo e recepção cristológica.** O orante sofre oposição e humilhação, declara zelo pela casa de Deus (v. 9), pede intervenção e termina com esperança para os necessitados e para Sião. O Novo Testamento retoma diferentes partes do Salmo: João 2:17 relaciona o zelo pela casa de Deus à ação de Jesus; João 15:25 retoma a linguagem do ódio sem causa; os relatos da paixão evocam o vinagre/bebida oferecida (v. 21); Romanos 11:9–10 retoma a linguagem imprecatoria dos vv. 22–23; Romanos 15:3 utiliza a linguagem dos opróbrios (v. 9); Atos 1:20 retoma a imagem do lugar desolado e da substituição do ocupante (v. 25). Essas releituras pertencem à interpretação canônica do Novo Testamento, mas não anulam o sentido do lamento em seu contexto original. A leitura cristológica deve ser apresentada como recepção neotestamentária, não como licença para reduzir cada verso a previsão direta e isolada.
+
+**Salmo 70 — oração urgente e tradição duplicada.** O texto é uma súplica concentrada, com pedidos de livramento, reversão da vergonha dos perseguidores e alegria dos que buscam Deus. A relação com Salmo 40:13–17 é evidente, embora a direção da dependência literária não possa ser estabelecida com certeza. A posição do Salmo 70 entre os Salmos 69 e 71 também o aproxima tematicamente das orações do necessitado e do justo perseguido. Sua brevidade não diminui a densidade: o poema articula urgência, dependência e solidariedade com os que buscam Deus.
+
+### 14.3. Resultado do bloco 61–70
+
+**Salmos 61–70: CONFERIDOS EM NÍVEL INICIAL.** Não foi identificada divergência material que exija correção imediata nas sínteses. Foi feito um ajuste editorial de precisão no subtítulo do Salmo 69. O índice temático foi ampliado para registrar a recepção de Salmo 68:18 em Efésios 4:8 e as principais retomadas de Salmo 69 no Novo Testamento.
+
+A conferência não equivale a exegese exaustiva, não certifica correspondência com textos HNK-MAV aprovados individuais e não inicia TE, TD, FE ou FE-NA.
+
+### 14.4. Fontes externas consultadas
+
+- Susan Gillingham, *Psalms Through the Centuries: A Reception History Commentary on Psalms 1–72*, vol. 2 (Wiley Blackwell, 2018), especialmente as seções sobre Salmos 61–70: https://www.slithm.edu.lk/wp-content/uploads/2022/02/psalms_through_the_enturies.pdf
+- Erich Zenger e Frank-Lothar Hossfeld, *Psalms 2: A Commentary on Psalms 51–100*, Hermeneia (Fortress Press, 2005), comentários sobre Salmos 61–70: https://www.jstor.org/stable/j.ctvb6v84t
+- Phil J. Botha, “Ascribe Power to God, Whose Majesty Is over Israel, and Whose Power Is in the Skies” (Ps 68:35): The Theological Intent of Pss 65–68 and Their Connections with the Prologue to the Psalter (Pss 1–2), *Old Testament Essays* 36/1 (2023): https://doi.org/10.17159/2312-3621/2023/v36n1a5
+- John Barton e John Muddiman (eds.), *The Oxford Bible Commentary* (Oxford University Press, 2001), seção sobre Salmos 67–68, especialmente as dificuldades de tempo verbal em Salmo 67 e os problemas textuais de Salmo 68: https://www.scriptureanalysis.com/wp-content/uploads/2023/08/The-Oxford-Bible-Commentary.pdf
+- Christian Locatell, “Translating and Exegeting Hebrew Poetry: Illustrated with Psalm 70,” *Journal of Translation* 11/1 (2015), 35–60: https://doi.org/10.54395/JOT-P46YV
+- Craig R. Koester, “Interpretation of the Psalms in the New Testament: Witness to Christ and the Human Condition,” em *Singing the Songs of the Lord in Foreign Lands: Psalms in Contemporary Lutheran Interpretation* (The Lutheran World Federation, Documentation 59/2014), especialmente a análise das retomadas de Salmo 69 no Evangelho de João: https://2017.lutheranworld.org/sites/default/files/documents/LWF-DTPW-DOC_59_Psalms.pdf
+
+---
+
+**Atualização de governança:** versão 0.8.0. O bloco 61–70 foi conferido em nível inicial. A validação inicial acumulada alcança agora Salmos 1–70 (70 de 150); permanecem pendentes os blocos 71–150. A próxima etapa é a validação de Salmos 71–80. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
