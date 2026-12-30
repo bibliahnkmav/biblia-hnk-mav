@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.9.0  
-**Status:** Minuta editorial em elaboração — nona entrega (apresentação geral e Salmos 1–82; Livros I e II concluídos e Livro III em andamento)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–82 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 1.0.0  
+**Status:** Minuta editorial em elaboração — décima entrega (apresentação geral e Salmos 1–92; Livros I e II concluídos e Livro III concluído)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–92 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -1175,7 +1175,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 **Palavras-chave:** rei, justiça, governo, pobres, oprimidos, paz, prosperidade comunitária, nações, messianismo, doxologia.
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–82)
+## 3. Índice temático — atualização cumulativa (Salmos 1–92)
 
 O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
@@ -1329,6 +1329,142 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 
 ---
 
+## 2.10. Sumário detalhado — Salmos 83–92
+### SALMO 83 — Não te cales, ó Deus
+**Subtítulo:** Clamor comunitário diante de uma coalizão que ameaça Israel.
+
+**Versículos-chave:** 83:1–5; 83:9–18.
+
+**Tema central:** Clamor comunitário diante de uma coalizão que ameaça Israel.
+
+**Tema teológico:** Deus é invocado como Senhor das nações e defensor de seu povo; a linguagem de guerra pertence ao contexto do poema e não autoriza hostilidade étnica ou violência contemporânea.
+
+**Tema terapêutico-humano:** Medo coletivo e vulnerabilidade diante de ameaças. O lamento pede proteção e justiça, sem transformar disputas pessoais em guerras sagradas.
+
+**Tema espiritual-devocional:** Apresentar ameaças reais a Deus e pedir proteção e justiça, reconhecendo sua soberania sobre os povos.
+
+**Palavras-chave:** ameaça, coalizão, proteção, justiça, nações, soberania.
+
+### SALMO 84 — Como são amáveis as tuas moradas
+**Subtítulo:** Alegria e saudade na peregrinação em direção à presença de Deus.
+
+**Versículos-chave:** 84:1–4; 84:5–7; 84:10–12.
+
+**Tema central:** Alegria e saudade na peregrinação em direção à presença de Deus.
+
+**Tema teológico:** A presença de Deus é centro da adoração e fonte de vida; a poesia não promete ausência de dificuldades.
+
+**Tema terapêutico-humano:** Saudade, pertencimento e busca por sentido. A presença divina não se reduz a espaço físico ou sensação emocional.
+
+**Tema espiritual-devocional:** Valorizar a comunhão com Deus e perseverar na caminhada confiando nele.
+
+**Palavras-chave:** presença, morada, peregrinação, saudade, adoração, comunhão.
+
+### SALMO 85 — Mostra-nos, Senhor, a tua misericórdia
+**Subtítulo:** Memória do perdão e oração por restauração, paz e justiça.
+
+**Versículos-chave:** 85:1–3; 85:4–7; 85:8–13.
+
+**Tema central:** Memória do perdão e oração por restauração, paz e justiça.
+
+**Tema teológico:** A restauração é atribuída à graça divina; misericórdia, verdade, justiça e paz permanecem unidas.
+
+**Tema terapêutico-humano:** Reconstrução após crises e esperança comunitária. Restauração não apaga responsabilidades nem apressa reparação.
+
+**Tema espiritual-devocional:** Recordar a misericórdia, pedir renovação e buscar verdade, justiça e paz.
+
+**Palavras-chave:** perdão, restauração, misericórdia, verdade, justiça, paz.
+
+### SALMO 86 — Ensina-me o teu caminho, Senhor
+**Subtítulo:** Oração de alguém necessitado que confia na misericórdia de Deus.
+
+**Versículos-chave:** 86:1–7; 86:8–10; 86:11–17.
+
+**Tema central:** Oração de alguém necessitado que confia na misericórdia de Deus.
+
+**Tema teológico:** Deus é único, grande em poder e abundante em misericórdia; a oração une dependência, louvor e transformação interior.
+
+**Tema terapêutico-humano:** Vulnerabilidade e necessidade de orientação; coração íntegro pode dialogar com coerência de valores, sem equivaler a diagnóstico.
+
+**Tema espiritual-devocional:** Pedir que Deus ensine seu caminho e forme um coração inteiro para honrar seu nome.
+
+**Palavras-chave:** oração, misericórdia, orientação, verdade, coração íntegro, proteção.
+
+### SALMO 87 — Sião, cidade de Deus e pertencimento dos povos
+**Subtítulo:** A cidade escolhida por Deus como sinal de pertença que alcança as nações.
+
+**Versículos-chave:** 87:1–3; 87:4–6; 87:7.
+
+**Tema central:** A cidade escolhida por Deus como sinal de pertença que alcança as nações.
+
+**Tema teológico:** A eleição de Sião é obra de Deus e o poema inclui povos estrangeiros; não apaga Israel nem sustenta superioridade étnica.
+
+**Tema terapêutico-humano:** Pertencimento, identidade comunitária e acolhimento de diferentes origens, respeitando o contexto do poema.
+
+**Tema espiritual-devocional:** Reconhecer Deus como fundamento do povo e não transformar identidade em desprezo por outras nações.
+
+**Palavras-chave:** Sião, pertencimento, povos, nações, identidade, comunidade.
+
+### SALMO 88 — Minha alma está cheia de aflição
+**Subtítulo:** Lamento extremo que termina sem resolução aparente.
+
+**Versículos-chave:** 88:1–3; 88:6–9; 88:13–18.
+
+**Tema central:** Lamento extremo que termina sem resolução aparente.
+
+**Tema teológico:** Deus continua sendo destinatário da oração mesmo quando o sofrimento não recebe resolução narrativa; o cânon preserva o lamento profundo.
+
+**Tema terapêutico-humano:** Sofrimento intenso, solidão e adoecimento. Não exige gratidão forçada nem final otimista; não substitui cuidado clínico ou apoio em situações de risco.
+
+**Tema espiritual-devocional:** Continuar levando a Deus a dor com honestidade, mesmo sem respostas perceptíveis.
+
+**Palavras-chave:** lamento, aflição, isolamento, doença, escuridão, abandono.
+
+### SALMO 89 — A aliança com Davi diante da aparente rejeição
+**Subtítulo:** Louvor à fidelidade de Deus e lamento pela queda da esperança monárquica.
+
+**Versículos-chave:** 89:1–4; 89:19–37; 89:38–49; 89:52.
+
+**Tema central:** Louvor à fidelidade de Deus e lamento pela queda da esperança monárquica.
+
+**Tema teológico:** A fidelidade e a promessa davídica são afirmadas enquanto a realidade parece contradizê-las; a tensão não recebe solução fácil.
+
+**Tema terapêutico-humano:** Desilusão, crise de confiança e promessa aparentemente frustrada. A fé pode expressar perplexidade.
+
+**Tema espiritual-devocional:** Recordar a fidelidade divina e apresentar a Deus aparentes contradições da experiência.
+
+**Palavras-chave:** aliança davídica, fidelidade, promessa, realeza, crise, lamento, esperança.
+
+### SALMO 90 — Ensina-nos a contar os nossos dias
+**Subtítulo:** O Deus eterno, a brevidade humana e o pedido por sabedoria.
+
+**Versículos-chave:** 90:1–6; 90:7–12; 90:13–17.
+
+**Tema central:** O Deus eterno, a brevidade humana e o pedido por sabedoria.
+
+**Tema teológico:** Deus é refúgio de geração em geração; mortalidade e responsabilidade são colocadas diante dele, pedindo graça para a obra humana.
+
+**Tema terapêutico-humano:** Finitude, prioridades, luto e sentido. Contar os dias é reconhecer limites e viver com sabedoria, não sob pânico.
+
+**Tema espiritual-devocional:** Pedir sabedoria para viver com propósito e depender da graça de Deus.
+
+**Palavras-chave:** eternidade, mortalidade, tempo, sabedoria, fragilidade, propósito.
+
+### SALMO 91 — Aquele que habita no esconderijo do Altíssimo
+**Subtítulo:** Confiança na proteção de Deus em meio aos perigos e à incerteza.
+
+**Versículos-chave:** 91:1–2; 91:3–8; 91:9–13; 91:14–16.
+
+**Tema central:** Confiança na proteção de Deus em meio aos perigos e à incerteza.
+
+**Tema teológico:** Deus é refúgio e protetor; imagens poéticas não prometem imunidade física, ausência de sofrimento ou invulnerabilidade. Ler junto ao testemunho bíblico dos justos que sofrem.
+
+**Tema terapêutico-humano:** Medo e busca por segurança. Não culpar quem adoece, sofre violência ou enfrenta perdas; não substituir medidas concretas de cuidado.
+
+**Tema espiritual-devocional:** Fazer de Deus o refúgio sem transformar fé em fórmula para controlar todos os riscos.
+
+**Palavras-chave:** refúgio, proteção, confiança, medo, abrigo, livramento, cuidado divino.
+
 ## 2.9. Sumário detalhado — Salmos 73–82
 
 ### SALMO 73 — Quando a prosperidade dos ímpios abala a fé
@@ -1481,6 +1617,21 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 
 **Palavras-chave:** juízo, autoridades, justiça, pobres, órfãos, necessitados, abuso de poder, defesa, soberania.
 
+
+| Ameaça coletiva e pedido de proteção | Sl 83:1–18 | A comunidade pede intervenção diante de uma coalizão ameaçadora. |
+| Presença de Deus e peregrinação | Sl 84:1–12 | O desejo pelas moradas do Senhor expressa alegria e pertencimento. |
+| Restauração, misericórdia e paz | Sl 85:1–13 | A memória do perdão se une ao pedido por renovação e justiça. |
+| Orientação e coração íntegro | Sl 86:1–17 | O salmista pede que Deus ensine seu caminho e una seu coração. |
+| Sião e pertencimento dos povos | Sl 87:1–7 | A cidade de Deus é celebrada em relação a povos de diversas origens. |
+| Lamento sem resolução aparente | Sl 88:1–18 | O poema preserva a oração em meio à escuridão e à ausência de alívio narrativo. |
+| Aliança davídica e crise de esperança | Sl 89:1–49 | A fidelidade prometida é colocada diante da aparente queda da monarquia. |
+| Doxologia ao fim do Livro III | Sl 89:52 | Louvor que encerra a terceira divisão do Saltério. |
+| Eternidade de Deus e mortalidade humana | Sl 90:1–12 | A brevidade da vida é contrastada com a eternidade do Senhor. |
+| Sabedoria para viver o tempo | Sl 90:12–17 | Pedido de discernimento e de firmeza para a obra humana. |
+| Refúgio e confiança em Deus | Sl 91:1–2, 9–16 | O Senhor é confessado como abrigo e proteção. |
+| Medo, perigos e esperança | Sl 91:3–13 | Imagens poéticas expressam confiança sem prometer imunidade ao sofrimento. |
+| Cuidado divino em meio à aflição | Sl 91:14–16 | A promessa destaca presença, resposta e salvação, sem cronograma universal. |
+
 ## 4. Critérios para continuidade do índice
 
 1. Não atribuir a um Salmo um tema que não esteja sustentado por seu conteúdo.
@@ -1503,9 +1654,10 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 - **Entrega 7:** Salmos 52–61 — registrada na versão 0.7.0.
 - **Entrega 8:** Salmos 62–72 e fechamento do Livro II — registrada nesta versão 0.8.0.
 - **Entrega 9:** Salmos 73–82 — registrada nesta versão 0.9.0.
-- **Próxima entrega:** Salmos 83–92, continuidade do Livro III; prosseguir em blocos organizados até o Salmo 150.
+- **Entrega 10:** Salmos 83–92 — registrada nesta versão 1.0.0.
+- **Próxima entrega:** Salmos 93–102, início do Livro IV; prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 0.9.0 registra o início do Livro III com os Salmos 73–82; o Livro II (Salmos 42–72) permanece concluído. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.0.0 conclui o Livro III (Salmos 73–89) e registra o início do Livro IV no Salmo 90. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
