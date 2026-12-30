@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 0.8.0  
-**Status:** Minuta editorial em elaboração — oitava entrega (apresentação geral e Salmos 1–72; Livros I e II concluídos)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–72 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 0.9.0  
+**Status:** Minuta editorial em elaboração — nona entrega (apresentação geral e Salmos 1–82; Livros I e II concluídos e Livro III em andamento)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–82 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -1175,7 +1175,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 **Palavras-chave:** rei, justiça, governo, pobres, oprimidos, paz, prosperidade comunitária, nações, messianismo, doxologia.
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–72)
+## 3. Índice temático — atualização cumulativa (Salmos 1–82)
 
 O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmos. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
@@ -1304,7 +1304,182 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 | Paz e bênção entre as nações | Sl 72:8–11, 17 | A esperança régia se estende aos povos e ao bem comum. |
 | Realeza e esperança messiânica | Sl 72:1–17 | O ideal do rei justo integra a esperança régia e a leitura canônica. |
 | Doxologia e encerramento do Livro II | Sl 72:18–20 | Louvor ao Senhor que encerra a segunda divisão do Saltério. |
+
+| Inveja e crise de fé diante da prosperidade injusta | Sl 73:1–17 | A comparação é confrontada pela perspectiva da presença e do juízo de Deus. |
+| Deus como porção e bem maior | Sl 73:23–28 | A comunhão com Deus sustenta o salmista em meio à perplexidade. |
+| Lamento comunitário e devastação | Sl 74:1–11 | O povo lamenta a destruição do santuário e a aparente ausência de intervenção. |
+| Memória da criação e dos atos de Deus | Sl 74:12–17 | A soberania divina é recordada em meio à crise coletiva. |
+| Soberania e juízo divino | Sl 75:1–10; 76:7–12 | Deus estabelece tempos, julga com retidão e limita a arrogância humana. |
+| Orgulho e abuso de poder | Sl 75:4–7 | A exaltação humana é confrontada pela autoridade de Deus. |
+| Justiça e proteção dos humildes | Sl 76:7–9 | A intervenção divina é celebrada como defesa dos aflitos. |
+| Angústia, insônia e perguntas difíceis | Sl 77:1–9 | O salmista apresenta a Deus sua inquietação sem ocultar a dor. |
+| Memória da fidelidade e do êxodo | Sl 77:10–20 | A recordação dos atos de Deus sustenta a busca em tempos de crise. |
+| Memória histórica e transmissão entre gerações | Sl 78:1–8 | Os feitos de Deus devem ser ensinados às próximas gerações. |
+| Rebeldia, compaixão e fidelidade | Sl 78:9–72 | A história de Israel revela infidelidade humana e persistência da misericórdia divina. |
+| Liderança e cuidado pastoral | Sl 78:70–72 | Davi é apresentado como pastor que conduz com integridade e habilidade. |
+| Luto coletivo e pedido de justiça | Sl 79:1–13 | A comunidade lamenta a devastação e pede misericórdia e intervenção. |
+| Perdão e zelo pelo nome de Deus | Sl 79:8–10 | O povo pede perdão e que Deus aja em favor de seu nome. |
+| Restauração comunitária | Sl 80:1–19 | O povo pede que o Pastor de Israel volte a manifestar sua presença. |
+| Videira e história de Israel | Sl 80:8–16 | A imagem da videira representa o povo plantado e cuidado por Deus. |
+| Libertação e memória do êxodo | Sl 81:1–10 | A celebração recorda a libertação e fundamenta o chamado à fidelidade. |
+| Escuta e resistência à voz de Deus | Sl 81:11–16 | A recusa em ouvir é contrastada com o bem que Deus desejava conceder. |
+| Justiça no exercício da autoridade | Sl 82:1–4 | Os juízes são responsabilizados por não defenderem os vulneráveis. |
+| Defesa de pobres, órfãos e necessitados | Sl 82:3–4 | A justiça divina exige proteção concreta dos desamparados. |
+| Deus como juiz supremo das nações | Sl 82:8 | O Salmo encerra pedindo que Deus julgue a terra. |
+
 ---
+
+## 2.9. Sumário detalhado — Salmos 73–82
+
+### SALMO 73 — Quando a prosperidade dos ímpios abala a fé
+**Subtítulo:** A perplexidade diante da injustiça e a renovação da perspectiva na presença de Deus.
+
+**Versículos-chave:** 73:1–3; 73:12–17; 73:21–28.
+
+**Tema central:** O salmista confessa que quase perdeu o equilíbrio ao observar a prosperidade dos arrogantes e a aparente ausência de consequências para sua maldade. Sua compreensão é transformada quando considera o destino deles diante de Deus e reafirma que o Senhor é sua porção.
+
+**Tema teológico:** A bondade de Deus para com os puros de coração é afirmada sem negar a tensão entre justiça divina e prosperidade temporária dos perversos. A presença de Deus oferece a perspectiva decisiva, e o destino último dos ímpios não deve ser confundido com sua situação momentânea.
+
+**Tema terapêutico-humano:** Comparação, inveja, frustração moral e crise de fé diante de desigualdades. O texto acolhe a perplexidade sem simplificar a injustiça nem exigir que a pessoa esconda suas perguntas.
+
+**Tema espiritual-devocional:** Levar a Deus a comparação e a confusão, buscar sua presença e reconhecer que a comunhão com Ele é mais fundamental que a vantagem aparente dos outros.
+
+**Palavras-chave:** inveja, comparação, prosperidade dos ímpios, crise de fé, justiça, santuário, presença, porção, confiança.
+
+### SALMO 74 — Lembra-te do teu povo, Senhor
+**Subtítulo:** Lamento comunitário diante da devastação do santuário e da aparente ausência de intervenção.
+
+**Versículos-chave:** 74:1–3; 74:9–17; 74:18–23.
+
+**Tema central:** A comunidade lamenta a destruição do lugar de adoração, a violência dos inimigos e a ausência de sinais de intervenção. Recorda os atos poderosos de Deus na criação e na história e pede que Ele se levante em defesa de sua causa.
+
+**Tema teológico:** O Deus que governa a criação e realizou atos de libertação é invocado como Rei e defensor da aliança. O lamento preserva a tensão entre a memória da fidelidade divina e a devastação presente, sem oferecer uma explicação simplista para o sofrimento coletivo.
+
+**Tema terapêutico-humano:** Trauma comunitário, perda de referências, destruição de espaços significativos e sensação de abandono. A oração coletiva permite expressar dor e buscar amparo sem culpabilizar automaticamente as vítimas.
+
+**Tema espiritual-devocional:** Recordar os atos de Deus, apresentar a Ele a devastação e pedir que se manifeste em favor dos vulneráveis e de sua aliança.
+
+**Palavras-chave:** lamento comunitário, devastação, santuário, aliança, memória, criação, abandono, socorro, justiça.
+
+### SALMO 75 — Deus é o juiz que estabelece e abate
+**Subtítulo:** A soberania divina diante da arrogância e do poder humano.
+
+**Versículos-chave:** 75:1–3; 75:4–7; 75:8–10.
+
+**Tema central:** A comunidade agradece a Deus e anuncia que Ele julga com retidão. Os arrogantes são advertidos a não se exaltarem, pois a elevação e o rebaixamento pertencem ao Senhor.
+
+**Tema teológico:** Deus é o juiz soberano que estabelece o tempo e a medida do julgamento. A imagem do cálice expressa juízo divino; não deve ser convertida em autorização para que pessoas reivindiquem vingança ou condenação infalível de adversários.
+
+**Tema terapêutico-humano:** Arrogância, abuso de poder, necessidade de reconhecimento e ansiedade diante de estruturas injustas. O Salmo relativiza o poder humano e chama à humildade e à responsabilidade.
+
+**Tema espiritual-devocional:** Agradecer a Deus, abandonar a arrogância e confiar que a justiça última pertence a Ele.
+
+**Palavras-chave:** juízo, soberania, justiça, arrogância, orgulho, autoridade, cálice, humildade, louvor.
+
+### SALMO 76 — Deus é temível e quebra o poder da guerra
+**Subtítulo:** A majestade do Senhor que defende os humildes e põe limites à violência.
+
+**Versículos-chave:** 76:1–4; 76:7–9; 76:10–12.
+
+**Tema central:** Deus é celebrado por sua presença em Sião e por sua intervenção contra os poderes violentos. Sua ação põe fim à arrogância dos guerreiros e faz justiça aos humildes.
+
+**Tema teológico:** O Senhor é soberano sobre reis e forças militares; sua majestade excede o poder bélico. O Salmo celebra a justiça divina e a libertação, não a glorificação da violência humana.
+
+**Tema terapêutico-humano:** Medo diante de forças ameaçadoras, abuso de poder e necessidade de proteção. A passagem sustenta esperança de justiça sem incentivar retaliação.
+
+**Tema espiritual-devocional:** Reverenciar a Deus, reconhecer os limites do poder humano e confiar que Ele pode defender os humildes.
+
+**Palavras-chave:** majestade, Sião, guerra, poder, justiça, humildes, temor, libertação, soberania.
+
+### SALMO 77 — No dia da angústia, recordo as obras do Senhor
+**Subtítulo:** A oração que atravessa a insônia e a perplexidade por meio da memória da fidelidade divina.
+
+**Versículos-chave:** 77:1–9; 77:10–15; 77:16–20.
+
+**Tema central:** O salmista busca a Deus em profunda angústia, questiona se o Senhor o rejeitou e, em seguida, volta sua memória para as obras poderosas de Deus na história, especialmente no êxodo.
+
+**Tema teológico:** A memória dos atos de Deus não apaga a angústia presente, mas oferece fundamento para continuar buscando-o. A santidade e o poder divinos são celebrados por meio da recordação de sua condução do povo.
+
+**Tema terapêutico-humano:** Insônia, sofrimento persistente, perguntas sem resposta e necessidade de reconstruir a memória em meio à crise. O movimento do Salmo não deve ser imposto como fórmula rápida para superar a angústia.
+
+**Tema espiritual-devocional:** Clamar a Deus com honestidade, recordar suas obras e permitir que a memória da fidelidade sustente a busca mesmo quando as respostas não são imediatas.
+
+**Palavras-chave:** angústia, insônia, oração, memória, perguntas, êxodo, fidelidade, santidade, esperança.
+
+### SALMO 78 — Ensinar às próximas gerações os feitos de Deus
+**Subtítulo:** Memória histórica, instrução e advertência contra a infidelidade recorrente.
+
+**Versículos-chave:** 78:1–8; 78:9–16; 78:32–39; 78:56–72.
+
+**Tema central:** O Salmo relembra a história de Israel, destacando os atos de Deus e as repetidas respostas de incredulidade e rebeldia do povo. A memória deve ser transmitida às próximas gerações para que conheçam o Senhor e não repitam a infidelidade dos antepassados.
+
+**Tema teológico:** Deus é compassivo e fiel, mesmo diante da rebeldia humana; sua aliança e seus atos devem ser ensinados e lembrados. A escolha de Davi como pastor do povo encerra a recapitulação histórica com ênfase em liderança e cuidado.
+
+**Tema terapêutico-humano:** Memória familiar e comunitária, aprendizagem entre gerações, repetição de padrões e responsabilidade na transmissão de valores. A história não deve ser usada para estigmatizar descendentes nem para reduzir povos inteiros a uma identidade de fracasso.
+
+**Tema espiritual-devocional:** Conhecer e transmitir os feitos de Deus, aprender com a história e cultivar fidelidade que alcance as próximas gerações.
+
+**Palavras-chave:** memória, gerações, ensino, história de Israel, aliança, rebeldia, compaixão, fidelidade, Davi, liderança.
+
+### SALMO 79 — Até quando, Senhor? O clamor por justiça e misericórdia
+**Subtítulo:** Oração comunitária após a profanação de Jerusalém e a devastação do povo.
+
+**Versículos-chave:** 79:1–4; 79:5–9; 79:10–13.
+
+**Tema central:** A comunidade descreve a invasão, a profanação e a humilhação sofridas, pede que Deus intervenha, perdoe os pecados do povo e faça justiça diante das nações.
+
+**Tema teológico:** O Salmo combina lamento, confissão, pedido de misericórdia e zelo pelo nome de Deus. A dor coletiva não é ocultada, e a busca por justiça é dirigida ao Senhor, não convertida em autorização para vingança pessoal.
+
+**Tema terapêutico-humano:** Luto coletivo, vergonha, violência, perda e necessidade de reparação. A oração comunitária oferece linguagem para o sofrimento compartilhado sem minimizar a devastação.
+
+**Tema espiritual-devocional:** Apresentar a Deus a dor coletiva, pedir misericórdia e justiça e buscar que seu nome seja honrado por meio de sua intervenção.
+
+**Palavras-chave:** devastação, Jerusalém, lamento, vergonha, perdão, misericórdia, justiça, nome de Deus, comunidade.
+
+### SALMO 80 — Restaura-nos, ó Deus
+**Subtítulo:** O pedido de restauração de Israel sob a imagem da videira que Deus plantou.
+
+**Versículos-chave:** 80:1–3; 80:8–13; 80:14–19.
+
+**Tema central:** O povo pede que o Pastor de Israel volte a manifestar sua presença e restaure a comunidade. A história de Israel é retratada como uma videira retirada do Egito, plantada e depois exposta à destruição.
+
+**Tema teológico:** Deus é Pastor e aquele que plantou e sustentou seu povo. A repetição do pedido por restauração revela dependência da graça divina; a imagem da videira expressa a relação histórica e pactual de Deus com Israel.
+
+**Tema terapêutico-humano:** Sensação de abandono, perda de proteção, fragilidade comunitária e desejo de reconstrução. A metáfora da restauração pode dialogar com processos de recomeço, sem prometer que toda perda será revertida da mesma forma.
+
+**Tema espiritual-devocional:** Clamar pela presença de Deus, reconhecer a dependência de sua graça e pedir restauração para a comunidade.
+
+**Palavras-chave:** restauração, Pastor, videira, Israel, presença, graça, comunidade, abandono, recomeço.
+
+### SALMO 81 — Ouve, meu povo, e não endureças o coração
+**Subtítulo:** Celebração da libertação e chamado à obediência que conduz à vida.
+
+**Versículos-chave:** 81:1–5; 81:6–10; 81:11–16.
+
+**Tema central:** O povo é convocado a celebrar a Deus, que o libertou do Egito, mas também é advertido porque não ouviu sua voz. O Senhor lamenta a resistência do povo e declara o bem que desejava conceder-lhe.
+
+**Tema teológico:** Deus é libertador e Senhor da aliança; a memória da libertação fundamenta o chamado à escuta e à fidelidade. O texto mostra a seriedade da resposta humana e a generosidade do desejo divino de sustentar seu povo.
+
+**Tema terapêutico-humano:** Resistência a orientações, padrões de autossabotagem e consequências de escolhas persistentes. A aplicação deve evitar simplificações que atribuam todo sofrimento à desobediência individual.
+
+**Tema espiritual-devocional:** Celebrar a libertação, ouvir a voz de Deus e responder com fidelidade, sem endurecer o coração.
+
+**Palavras-chave:** libertação, êxodo, celebração, escuta, obediência, aliança, resistência, provisão, fidelidade.
+
+### SALMO 82 — Deus julga os juízes e defende os vulneráveis
+**Subtítulo:** Denúncia da injustiça das autoridades e chamado à defesa dos fracos.
+
+**Versículos-chave:** 82:1–4; 82:5–8.
+
+**Tema central:** Deus se apresenta julgando aqueles que exercem autoridade e deveriam promover justiça. Eles são confrontados por favorecerem os ímpios e deixarem de defender pobres, órfãos, aflitos e necessitados.
+
+**Tema teológico:** O Senhor é o juiz supremo e exige que toda autoridade humana pratique justiça. A linguagem de “deuses” no cenário do Salmo está ligada aos destinatários da repreensão e ao exercício de autoridade; sua interpretação exige atenção ao contexto e não deve ser usada para afirmar que governantes humanos possuem divindade.
+
+**Tema terapêutico-humano:** Abuso institucional, negligência, desigualdade e vulnerabilidade diante de autoridades. O texto oferece fundamento para defender os desamparados e denunciar a injustiça, sem incitar violência.
+
+**Tema espiritual-devocional:** Avaliar o exercício da autoridade à luz da justiça de Deus, proteger os vulneráveis e pedir que o Senhor julgue retamente a terra.
+
+**Palavras-chave:** juízo, autoridades, justiça, pobres, órfãos, necessitados, abuso de poder, defesa, soberania.
 
 ## 4. Critérios para continuidade do índice
 
@@ -1327,9 +1502,10 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 - **Entrega 6:** Salmos 42–51 — registrada na versão 0.6.0.
 - **Entrega 7:** Salmos 52–61 — registrada na versão 0.7.0.
 - **Entrega 8:** Salmos 62–72 e fechamento do Livro II — registrada nesta versão 0.8.0.
-- **Próxima entrega:** Salmos 73–82, início do Livro III; prosseguir em blocos organizados até o Salmo 150.
+- **Entrega 9:** Salmos 73–82 — registrada nesta versão 0.9.0.
+- **Próxima entrega:** Salmos 83–92, continuidade do Livro III; prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 0.8.0 conclui o sumário do Livro II (Salmos 42–72). Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 0.9.0 registra o início do Livro III com os Salmos 73–82; o Livro II (Salmos 42–72) permanece concluído. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
