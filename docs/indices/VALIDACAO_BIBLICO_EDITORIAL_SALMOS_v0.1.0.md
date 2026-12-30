@@ -882,3 +882,41 @@ Esta validação não equivale a exegese exaustiva, não certifica correspondên
 ---
 
 **Atualização de governança:** versão 1.3.0. Os blocos 1–120 foram conferidos em nível inicial (120 de 150); permanecem pendentes os blocos 121–150. A próxima etapa é a validação de Salmos 121–130. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
+
+
+---
+
+## 20. Validação inicial do bloco — Salmos 121–130
+
+**Resultado:** os dez salmos foram conferidos em nível inicial. Títulos, subtítulos, versículos-chave e sínteses do sumário representam adequadamente seus movimentos centrais. Não foi identificada divergência material que exigisse reescrita das entradas. Esta etapa não certifica correspondência com textos HNK-MAV aprovados individuais e não constitui exegese exaustiva.
+
+| Salmo | Conferência e ressalva principal |
+|---|---|
+| 121 | Cântico de confiança em duas partes: declaração de auxílio (1–2) e garantia de guarda (3–8). O verbo hebraico *šāmar* (“guardar/proteger”) estrutura o poema. A proteção divina não deve ser convertida em promessa de imunidade a acidentes, enfermidades ou perdas. |
+| 122 | Cântico de Sião: alegria pela reunião para adorar, referência aos tronos davídicos e oração pela paz de Jerusalém. *Šālôm* envolve bem-estar e ordem justa, não apenas ausência de conflito. |
+| 123 | Lamento comunitário que pede misericórdia diante do desprezo. A imagem dos servos voltados às mãos de seus senhores comunica dependência e espera; não legitima abuso nem passividade diante da opressão. |
+| 124 | Ação de graças comunitária, com imagens de ameaça, dentes de predadores e armadilha rompida. O v. 8 confessa o Senhor como auxílio e Criador. |
+| 125 | Confiança figurada pela firmeza de Sião, mas o poema reconhece a presença da injustiça e pede que o domínio da impiedade não induza os justos ao mal. Não promete ausência de sofrimento. |
+| 126 | Louvor pela restauração de Sião (1–3) e súplica por nova restauração (4–6). A semeadura com lágrimas comunica esperança e perseverança, não fórmula universal de resultado ou prazo. |
+| 127 | Poema sapiencial: trabalho e vigilância dependem do Senhor (1–2); filhos são descritos como herança (3–5). “Casa” pode evocar lar e construção/empreendimento; não é necessário restringir a imagem a uma única possibilidade. |
+| 128 | Bênção associada ao temor do Senhor, retratada por trabalho, família e paz de Jerusalém. É imagem sapiencial, não padrão obrigatório de família nem garantia de prosperidade idêntica. |
+| 129 | Memória da opressão de Israel e pedido de frustração dos que odeiam Sião. A imprecação entrega o juízo a Deus; não autoriza vingança pessoal ou violência contra grupos contemporâneos. |
+| 130 | Lamento penitencial: clamor por misericórdia e perdão (1–4), seguido de espera e convocação de Israel à esperança na redenção (5–8). Não se deve atribuir automaticamente toda dor à culpa pessoal. |
+
+### Observações de conjunto
+
+Os quinze Cânticos de Subida (120–134) compartilham a superscrição hebraica *šîr hammaʿalôt*. “Subida” pode relacionar-se à peregrinação geográfica a Jerusalém; a tradição rabínica posterior também a associou aos degraus do Templo. Essas explicações pertencem à história da interpretação e não provam a ocasião original de composição de cada poema. A coleção reúne salmos de diferentes formas e provavelmente de diferentes contextos, com forte orientação para Sião, culto, comunidade e paz.
+
+Em Salmo 121, a identificação da segunda voz como sacerdote ou oficiante é possível, mas não demonstrável. Em Salmo 122, o título davídico pertence à superscrição e não determina sozinho a data. Em Salmo 126, a restauração pode ser lida no horizonte do retorno do exílio, mas a expressão hebraica também comporta sentido mais amplo de restauração da condição do povo. Em Salmo 127, a aproximação sonora entre *bānâ* (“construir”) e *bānîm* (“filhos”) une casa, trabalho e família; o poema não ensina inatividade nem desvaloriza pessoas sem filhos. Salmo 129 personifica Israel como alguém afligido desde a juventude e usa a imagem de sulcos de arado para representar violência prolongada. Em Salmo 130, o perdão conduz ao temor reverente (v. 4), e a espera do orante torna-se convocação comunitária à esperança.
+
+### Fontes consultadas
+
+- Howard N. Wallace, *Psalms*, Readings: A New Biblical Commentary (Sheffield Phoenix Press, 2009), seção “Psalms 120–134”, pp. 184–186: https://www.sbl-site.org/wp-content/uploads/2025/01/WallacePsalms.pdf
+- Nancy deClaissé-Walford, “Commentary on Psalm 121,” *Working Preacher*, sobre os Cânticos de Subida, a estrutura do Salmo 121 e o verbo *šāmar*: https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-29-3/commentary-on-psalm-121-4
+- Bruce K. Waltke, “Psalms 107–150,” *The Gospel Coalition Bible Commentary*, comentários de Salmos 121–130: https://www.thegospelcoalition.org/commentary/psalm-107-psalm-150/
+- Nancy deClaissé-Walford, “Commentary on Psalm 123,” *Working Preacher*, sobre o movimento individual-comunitário e o pedido de misericórdia: https://www.workingpreacher.org/?print-all=32699%2C32704%2C32700%2C32703%2C32701
+- Y. Choi, *The Movement Pattern of the Hebrew Psalter*, estudo acadêmico sobre a organização literária dos Cânticos de Subida: https://researchoutput.csu.edu.au/files/34633543/The_Pattern_45_Y_Choi.pdf
+
+---
+
+**Atualização de governança:** versão 1.4.0. Os blocos 1–130 foram conferidos em nível inicial (130 de 150); permanecem pendentes os blocos 131–150. A próxima etapa é a validação de Salmos 131–140. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
