@@ -1,9 +1,9 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.5.0  
-**Status:** Minuta editorial em elaboração — décima quinta entrega (apresentação geral e Salmos 1–142; Livros I, II, III e IV concluídos no sumário e Livro V em andamento)  
-**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–142 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
+**Versão:** 1.6.0  
+**Status:** Minuta editorial em elaboração — décima sexta entrega (apresentação geral e Salmos 1–150; os cinco livros concluídos no sumário)  
+**Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
 ---
@@ -2304,9 +2304,133 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 
 ---
 
-## 3. Índice temático — atualização cumulativa (Salmos 1–142)
+## 2.15. Sumário detalhado — Salmos 143–150
 
-Este índice reúne temas identificados nos Salmos 1–142. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
+### SALMO 143 — Ensina-me a fazer a tua vontade
+**Subtítulo:** Clamor por misericórdia, direção e renovação diante da aflição.
+
+**Versículos-chave:** 143:1–2; 143:5–6; 143:8–10.
+
+**Tema central:** O salmista pede que Deus ouça sua oração, reconhece que ninguém pode apresentar-se justo diante dele por mérito próprio, recorda as obras antigas do Senhor e suplica por direção e livramento.
+
+**Tema teológico:** A misericórdia divina é o fundamento do apelo. O Salmo une a consciência da fragilidade humana à confiança na fidelidade de Deus e ao pedido para aprender e praticar sua vontade.
+
+**Tema terapêutico-humano:** Angústia, sensação de esgotamento, necessidade de orientação e reconhecimento dos próprios limites. A linguagem de abatimento não deve ser transformada em diagnóstico nem usada para atribuir toda aflição a falha espiritual.
+
+**Tema espiritual-devocional:** Buscar a Deus com sinceridade, recordar sua fidelidade, pedir direção para o próximo passo e cultivar disposição para fazer sua vontade.
+
+**Palavras-chave:** misericórdia, oração, angústia, abatimento, memória, direção, vontade de Deus, renovação, livramento.
+
+### SALMO 144 — Bendito seja o Senhor, minha rocha
+**Subtítulo:** O Deus que fortalece, protege e concede bênçãos ao seu povo.
+
+**Versículos-chave:** 144:1–4; 144:5–11; 144:12–15.
+
+**Tema central:** O salmista bendiz o Senhor como rocha e aquele que prepara suas mãos para a batalha; reconhece a fragilidade humana, pede livramento e descreve a bênção de um povo que tem o Senhor como Deus.
+
+**Tema teológico:** Deus é apresentado como fonte de força, proteção e livramento. A oração real e militar do poema deve ser lida em seu contexto, sem convertê-la em promessa de triunfo bélico para projetos contemporâneos ou autorização para violência religiosa.
+
+**Tema terapêutico-humano:** Vulnerabilidade, responsabilidade diante de ameaças, busca por proteção e desejo de estabilidade familiar e comunitária. As imagens de segurança não anulam a necessidade de prudência e proteção concreta.
+
+**Tema espiritual-devocional:** Reconhecer Deus como fonte de força, pedir auxílio diante de perigos e compreender a verdadeira bênção em relação ao povo que pertence ao Senhor.
+
+**Palavras-chave:** rocha, força, proteção, livramento, fragilidade humana, guerra, bênção, família, povo de Deus.
+
+### SALMO 145 — Grande é o Senhor e digno de louvor
+**Subtítulo:** Louvor à grandeza, bondade, compaixão e governo eterno de Deus.
+
+**Versículos-chave:** 145:1–7; 145:8–13; 145:14–20.
+
+**Tema central:** O salmista louva a grandeza incomparável do Senhor, anuncia suas obras às próximas gerações e celebra sua bondade, compaixão, sustento e justiça.
+
+**Tema teológico:** Deus é grande e digno de louvor; seu reino permanece por todas as gerações. Ele é compassivo, sustenta os que caem, provê às criaturas e está perto dos que o invocam com sinceridade. O poema é um acróstico alfabético hebraico, recurso que contribui para sua forma abrangente de louvor.
+
+**Tema terapêutico-humano:** Gratidão, transmissão de memória entre gerações, reconhecimento da vulnerabilidade e esperança no cuidado de Deus. A afirmação de que o Senhor sustenta os que caem não deve ser usada para culpar quem ainda sofre ou não percebe alívio.
+
+**Tema espiritual-devocional:** Louvar a Deus por seu caráter, transmitir às próximas gerações a memória de suas obras e cultivar confiança em sua bondade e justiça.
+
+**Palavras-chave:** louvor, grandeza, reino, gerações, bondade, compaixão, sustento, justiça, acróstico.
+
+### SALMO 146 — Não coloquem a confiança nos poderosos
+**Subtítulo:** A confiança no Senhor, Criador e defensor dos vulneráveis.
+
+**Versículos-chave:** 146:1–5; 146:6–10.
+
+**Tema central:** O salmista convoca a louvar o Senhor e adverte contra depositar confiança definitiva em príncipes e seres humanos mortais. O Deus de Jacó é celebrado como Criador e defensor dos oprimidos.
+
+**Tema teológico:** O Senhor permanece fiel, faz justiça aos explorados, dá alimento aos famintos, liberta prisioneiros, abre os olhos dos cegos, levanta os abatidos e acolhe o estrangeiro, o órfão e a viúva. Sua realeza contrasta com a transitoriedade dos poderes humanos.
+
+**Tema terapêutico-humano:** Desilusão com autoridades, dependência de figuras humanas, vulnerabilidade social e necessidade de redes e estruturas justas. O texto não ensina desprezo por toda liderança ou recusa de ajuda humana; questiona a confiança absoluta em poderes passageiros.
+
+**Tema espiritual-devocional:** Louvar ao Senhor, colocar nele a confiança última e participar de práticas de justiça e cuidado com pessoas vulneráveis.
+
+**Palavras-chave:** confiança, poder humano, soberania, justiça, oprimidos, famintos, estrangeiros, órfãos, viúvas.
+
+### SALMO 147 — Ele cura os quebrantados de coração
+**Subtítulo:** Louvor ao Deus que restaura Jerusalém, sustenta os humildes e governa a criação.
+
+**Versículos-chave:** 147:1–6; 147:7–11; 147:12–20.
+
+**Tema central:** O Salmo convoca ao louvor porque Deus restaura Jerusalém, reúne os dispersos, cura os quebrantados de coração, sustenta os humildes e governa os fenômenos da criação.
+
+**Tema teológico:** O poder do Senhor sobre os astros e a natureza não o afasta dos feridos: ele conhece as estrelas e também cuida dos quebrantados. Sua satisfação não está na força militar ou física, mas nos que o temem e esperam em seu amor leal.
+
+**Tema terapêutico-humano:** Luto, feridas interiores, dispersão, reconstrução comunitária e necessidade de cuidado. A linguagem de cura expressa o cuidado de Deus no poema, mas não constitui garantia de recuperação clínica imediata nem substitui tratamento ou apoio.
+
+**Tema espiritual-devocional:** Louvar a Deus por sua grandeza e proximidade, apresentar a ele as feridas e aprender a esperar em seu amor leal.
+
+**Palavras-chave:** restauração, Jerusalém, dispersos, quebrantados, cura, humildade, criação, cuidado, esperança.
+
+### SALMO 148 — Toda a criação louve o Senhor
+**Subtítulo:** Um chamado universal ao louvor, dos céus à terra.
+
+**Versículos-chave:** 148:1–6; 148:7–14.
+
+**Tema central:** Céus, astros, elementos da natureza, animais, governantes, povos, jovens e idosos são convocados a louvar o nome do Senhor.
+
+**Tema teológico:** Toda a criação depende do Criador e é chamada a reconhecer sua majestade. A dignidade e a força do povo são relacionadas à proximidade de Deus, que exalta seu povo.
+
+**Tema terapêutico-humano:** Pertencimento, contemplação, consciência ecológica e percepção de que a vida humana integra uma realidade criada mais ampla. Essas aplicações são diálogos possíveis com o poema, não seu sentido exclusivo.
+
+**Tema espiritual-devocional:** Integrar a adoração à contemplação da criação, reconhecendo que o louvor ultrapassa a experiência individual e envolve toda a ordem criada.
+
+**Palavras-chave:** criação, louvor universal, céus, terra, natureza, povos, juventude, velhice, majestade.
+
+### SALMO 149 — Louvor, alegria e justiça
+**Subtítulo:** A celebração do povo de Deus e a linguagem de juízo contra as nações.
+
+**Versículos-chave:** 149:1–4; 149:5–9.
+
+**Tema central:** Israel é convocado a cantar um cântico novo e alegrar-se em seu Criador e Rei. O poema associa o louvor à honra concedida ao povo e apresenta linguagem de juízo contra as nações e seus governantes.
+
+**Tema teológico:** Deus se agrada de seu povo e é reconhecido como juiz soberano. As imagens de espada, vingança e sentença pertencem ao horizonte poético e histórico do Salmo; não podem ser usadas como autorização para violência privada, perseguição religiosa ou hostilidade contra povos.
+
+**Tema terapêutico-humano:** Dignidade comunitária, esperança de justiça e expressão coletiva de alegria. A busca por reparação deve ser distinguida de retaliação e não legitima agressão contra pessoas.
+
+**Tema espiritual-devocional:** Celebrar a Deus com alegria, reconhecer sua autoridade sobre a injustiça e entregar a ele o juízo, sem apropriar-se da violência descrita no poema.
+
+**Palavras-chave:** cântico novo, louvor, alegria, dignidade, povo, justiça, juízo, nações, responsabilidade.
+
+### SALMO 150 — Tudo o que tem fôlego louve ao Senhor
+**Subtítulo:** A conclusão do Saltério em uma convocação total ao louvor.
+
+**Versículos-chave:** 150:1–6.
+
+**Tema central:** O Salmo convoca a louvar a Deus em seu santuário e em seu poderoso firmamento, por seus atos e sua grandeza, com instrumentos e dança; conclui chamando tudo o que tem fôlego a louvar o Senhor.
+
+**Tema teológico:** O louvor responde à grandeza e às obras de Deus e envolve toda a comunidade dos seres viventes. Como conclusão do Saltério, o poema reúne a convocação universal à adoração.
+
+**Tema terapêutico-humano:** Expressão comunitária, celebração, participação, música e reconhecimento da vida. O louvor não deve ser imposto como negação do luto, nem usado para silenciar quem ainda sofre.
+
+**Tema espiritual-devocional:** Oferecer a Deus louvor consciente e sincero, com a totalidade da vida e em comunhão com o povo, reconhecendo-o como digno de adoração.
+
+**Palavras-chave:** louvor, adoração, santuário, atos poderosos, grandeza, música, instrumentos, dança, fôlego, conclusão do Saltério.
+
+---
+
+## 3. Índice temático — atualização cumulativa (Salmos 1–150)
+
+Este índice reúne temas identificados nos Salmos 1–150. As referências indicam ocorrência ou desenvolvimento temático; não afirmam que todos os textos tratem do assunto da mesma maneira.
 
 | Tema | Referências | Observação de indexação |
 |---|---|---|
@@ -2521,6 +2645,22 @@ Este índice reúne temas identificados nos Salmos 1–142. As referências indi
 | Solidão, clamor e refúgio | Sl 142:1–7 | O salmista apresenta a Deus sua sensação de abandono e o reconhece como refúgio. |
 | Vulnerabilidade e busca de apoio | Sl 140:12–13; 142:4–7 | Os Salmos dão voz aos aflitos e necessitados sem desestimular ajuda concreta. |
 
+| Misericórdia e direção em meio à angústia | Sl 143:1–10 | O salmista pede que Deus o ensine e o conduza diante do abatimento. |
+| Fragilidade humana e dependência de Deus | Sl 143:2–4; 144:3–4 | A condição humana é reconhecida diante da grandeza e misericórdia divinas. |
+| Deus como rocha, força e proteção | Sl 144:1–11 | O Senhor é invocado como fonte de força e livramento, no contexto de oração régia. |
+| Bênção comunitária e vida do povo | Sl 144:12–15 | A prosperidade descrita integra a imagem poética de um povo que tem o Senhor como Deus. |
+| Louvor à grandeza e ao reino de Deus | Sl 145:1–13 | A grandeza e o governo eterno do Senhor são anunciados de geração em geração. |
+| Compaixão e sustento divinos | Sl 145:8–20 | Deus é compassivo, sustenta os que caem e está perto dos que o invocam. |
+| Confiança em Deus, não nos poderosos | Sl 146:1–5 | A mortalidade humana contrasta com a fidelidade permanente do Senhor. |
+| Justiça e cuidado com vulneráveis | Sl 146:6–10 | Deus defende oprimidos, famintos, estrangeiros, órfãos e viúvas. |
+| Restauração e cuidado dos quebrantados | Sl 147:1–6 | O Senhor reúne os dispersos e cuida dos que têm o coração quebrantado. |
+| Criação e governo divino | Sl 147:4–18; 148:1–13 | O Deus que governa os astros e a natureza é digno do louvor de toda a criação. |
+| Humildade e esperança no amor leal | Sl 147:6, 10–11 | Deus sustenta os humildes e se agrada dos que esperam em seu amor. |
+| Louvor universal e pertencimento à criação | Sl 148:1–14 | Céus, terra, seres vivos e povos são convocados a louvar o Criador. |
+| Justiça e juízo entregues a Deus | Sl 149:5–9 | A linguagem de juízo do poema não autoriza violência privada ou perseguição. |
+| Alegria e expressão comunitária | Sl 149:1–5; 150:3–6 | Música, celebração e louvor aparecem como práticas comunitárias. |
+| Louvor como conclusão do Saltério | Sl 150:1–6 | O último Salmo encerra a coleção convocando tudo o que tem fôlego a louvar o Senhor. |
+
 
 
 ## 4. Critérios para continuidade do índice
@@ -2551,9 +2691,9 @@ Este índice reúne temas identificados nos Salmos 1–142. As referências indi
 - **Entrega 13:** Salmos 113–122 — registrada na versão 1.3.0.
 - **Entrega 14:** Salmos 123–132 — registrada nesta versão 1.4.0.
 - **Entrega 15:** Salmos 133–142 — registrada nesta versão 1.5.0.
-- **Próxima entrega e conclusão do conteúdo:** Salmos 143–150.
-- **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
+- **Entrega 16:** Salmos 143–150 — registrada nesta versão 1.6.0; conteúdo dos 150 Salmos concluído.
+- **Próxima etapa:** consolidação editorial geral: revisar títulos, consistência das categorias, referências, duplicações, estrutura e índice temático.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.5.0 registra a Entrega 15 (Salmos 133–142); os Livros I, II, III e IV estão concluídos no sumário e o Livro V (Salmos 107–150) permanece em andamento. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.6.0 registra a Entrega 16 (Salmos 143–150) e conclui o sumário dos 150 Salmos e o índice temático cumulativo. Os cinco livros estão contemplados. A consolidação editorial geral permanece pendente. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
