@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.6  
-**Status:** EM_REVISAO — comparação MT/LXX/Peshitta e avaliação documental de 11Q11  
+**Versão:** 0.1.7  
+**Status:** EM_REVISAO — auditoria das expansões editoriais do texto HNK-MAV  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -512,3 +512,53 @@ Fontes acadêmicas consultadas:
 - A comparação permanece provisória até a auditoria final do aparato e da bibliografia.
 
 **Registro da revisão:** v0.1.6 acrescenta a comparação com o texto siríaco da Peshitta, identifica convergências e divergências específicas e qualifica documentalmente o testemunho 11Q11. O TE continua EM_REVISAO.
+
+
+## 20. Auditoria das expansões editoriais HNK-MAV — v0.1.7
+
+### 20.1 Critério
+Esta auditoria não reabre nem altera o texto canônico aprovado. Seu objetivo é distinguir:
+1. equivalência de tradução sustentada pelo texto hebraico;
+2. explicitação idiomática necessária à leitura em português;
+3. interpretação contextual acrescentada à redação;
+4. extensão teológica/devocional que deve ficar separada do texto bíblico.
+
+Uma formulação pode ser editorialmente válida e pastoralmente útil sem ser tradução lexical direta. O TE deve tornar essa diferença transparente.
+
+### 20.2 Avaliação por versículo
+
+| Versículo | Redação HNK-MAV | Avaliação textual e editorial |
+|---|---|---|
+| 1 | “Aquele que habita no esconderijo do Altíssimo permanece debaixo da sombra do Todo-Poderoso.” | Correspondência poética próxima ao MT. “Permanece” explicita a ideia durativa associada ao verbo de pernoitar/habitar; é uma explicitação idiomática, não palavra adicional independente. |
+| 2 | “O Senhor é o meu Deus, meu abrigo e minha fortaleza. É nele que deposito minha confiança.” | “Meu abrigo e minha fortaleza” corresponde ao campo lexical de refúgio e fortaleza. “Meu Deus” explicita אֱלֹהַי (*’ĕlōhay*, “meu Deus”). “Deposito minha confiança” comunica בטח (*bāṭaḥ*) em português natural. A mudança de “direi” para declaração direta é uma opção de fluidez, não reprodução formal do verbo introdutório. |
+| 3 | “Ele livrará você da armadilha do caçador e da doença devastadora.” | “Livrará”, “armadilha” e “caçador” correspondem ao hebraico. “Doença devastadora” interpreta דֶּבֶר (*deḇer*) e הַוּוֹת (*hawwōṯ*) como ameaça de peste/calamidade; é tradução contextual defensável, embora “doença” seja mais específica que “calamidade destruidora”. A comparação com LXX e Peshitta deve permanecer na nota, não forçar harmonização. |
+| 4 | “Ele cobrirá você com Suas penas, e debaixo de Suas asas você encontrará abrigo. Sua fidelidade será seu escudo e sua proteção.” | Asas/penas, cobertura e fidelidade como escudo/proteção estão no campo imagético do MT. “Você encontrará abrigo” explicita o resultado da metáfora. “Proteção” é explicação do termo raro וְסֹחֵרָה (*wəsōḥērāh*), não certeza lexical independente. |
+| 5 | “Você não terá medo do terror que vem durante a noite, nem da flecha que voa durante o dia.” | Tradução próxima. “Que vem” é explicitação natural da relação nominal; não altera a imagem. |
+| 6 | “Você não terá medo da peste que avança na escuridão, nem da destruição que devasta ao meio-dia.” | “Peste” e “destruição” são escolhas contextuais para termos hebraicos raros. “Avança” interpreta a personificação do verbo “andar”; “que devasta” explicita a raiz verbal. Preservar a observação de que a LXX usa “demônio do meio-dia” e a Peshitta tem sua própria interpretação; nenhuma delas deve ser inserida como sentido lexical obrigatório do MT. |
+| 7 | “Mil cairão ao seu lado, e dez mil à sua direita, mas você permanecerá fora do alcance.” | A primeira parte corresponde à imagem numérica poética. “Permanecerá fora do alcance” é explicitação interpretativa do contraste e do resultado protetivo; não corresponde a uma expressão hebraica literal separada. Deve ser explicada como conclusão poética, não como promessa matemática de que nenhum dano físico alcançará o fiel. |
+| 8 | “Você verá com os próprios olhos o que acontece com aqueles que praticam o mal.” | “Ver” e “com os próprios olhos” correspondem à ênfase do hebraico. “O que acontece” interpreta a expressão de retribuição/recompensa dos ímpios; a frase deve ser explicada sem incentivar vingança ou satisfação com o sofrimento alheio. |
+| 9 | “Pois você declara: ‘O Senhor é meu refúgio’ e faz do Altíssimo a sua morada.” | O hebraico tem construção sintática difícil e mudança de pessoa. “Você declara” é inserção editorial para tornar explícita a leitura adotada; não há verbo hebraico separado equivalente a “declara” nessa forma. O TE deve apresentar a dificuldade e as opções de leitura, sem fazer parecer que a sintaxe é incontroversa. |
+| 10 | “Nenhum mal acontecerá a você, e nenhuma praga se aproximará da sua morada.” | Tradução interpretativa próxima do MT. A extensão aprovada — “nenhum mal terá a palavra final sobre sua vida...” — é explicação teológica complementar e não deve ser fundida ao versículo. A diretriz aprovada rejeita imunidade absoluta e precisa acompanhar a exposição. |
+| 11 | “Ele dará ordens aos Seus anjos a seu respeito, para que protejam você em todos os caminhos por onde andar.” | Correspondência próxima. “Por onde andar” explicita o idiomatismo “em todos os teus caminhos”. A iniciativa permanece de Deus; os anjos são agentes subordinados. |
+| 12 | “Eles sustentarão você com as mãos, para que seu pé não bata contra uma pedra.” | Correspondência próxima à imagem de carregar/sustentar com as mãos e evitar tropeço. “Bata” é idiomático em português contemporâneo; a imagem não deve ser usada para legitimar imprudência, conforme Mt 4:6–7 e Lc 4:9–12. |
+| 13 | “Você pisará sobre o leão e a cobra; vencerá a força que tenta intimidar você e o engano que procura destruir sua vida.” | A primeira oração preserva parte das imagens animais, mas o MT contém quatro termos: שַׁחַל (*šaḥal*), פֶּתֶן (*peṯen*), כְּפִיר (*kəp̄îr*) e תַּנִּין (*tannîn*). A redação HNK-MAV reúne/condensa essas imagens em “leão e cobra”. A segunda oração (“força que tenta intimidar... engano...”) é interpretação/aplicação incorporada ao versículo, não tradução lexical dos animais. A decisão aprovada deve ser preservada, mas o TE deve declarar explicitamente a condensação e a expansão. |
+| 14 | “Porque se apegou a Mim com amor, Eu o livrarei; Eu o colocarei em um lugar seguro, acima do alcance do perigo, porque conhece o Meu nome.” | “Apegou-se a Mim” corresponde ao verbo חָשַׁק (*ḥāšaq*), cujo campo inclui apegar-se/ligar-se afetivamente; “com amor” explicita a nuance relacional, mas não é palavra independente no hebraico. “Acima do alcance do perigo” desenvolve a imagem de colocar em lugar elevado/seguro (שָׂגַב, *śāgaḇ*); não deve ser apresentado como imunidade absoluta. “Conhece o Meu nome” corresponde ao hebraico, com sentido relacional no contexto. |
+| 15 | “Ele Me invocará, Eu Ouvirei e darei uma resposta; estarei com ele na angústia; Eu irei livrar e honrar aquele que Me chamar.” | O hebraico diz “ele me chamará/invocará” e “eu lhe responderei”. “Ouvirei e darei uma resposta” explicita o processo de resposta; “aquele que Me chamar” retoma a referência. A repetição é estilística e deve preservar a sequência: invocação, resposta, presença na angústia, livramento e honra. |
+| 16 | “Eu lhe darei uma vida longa e farei com que veja a Minha salvação.” | “Vida longa” é equivalente idiomático de אֹרֶךְ יָמִים (*’ōreḵ yāmîm*, “longura de dias”). “Farei com que veja” comunica o causativo “mostrarei/farei ver”. O verbo אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) acrescenta a nuance de satisfazer/saciar; a redação portuguesa atual não a explicita. O TE deve desenvolver essa nuance em nota, sem inserir uma expressão artificial no texto aprovado. |
+
+### 20.3 Síntese da auditoria
+- **Explicitações idiomáticas bem sustentadas:** vv. 1, 2, 5, 8, 11, 12 e 16.
+- **Escolhas interpretativas que exigem nota:** vv. 3, 4, 6, 7, 9, 10 e 15.
+- **Condensação/expansão interpretativa incorporada ao versículo:** v. 13.
+- **Expansão semântica relacional:** v. 14.
+- **Material complementar separado do texto:** extensão explicativa aprovada do v. 10.
+
+### 20.4 Decisões editoriais preservadas e limites exegéticos
+1. Nenhuma redação canônica é alterada nesta auditoria.
+2. As formulações aprovadas dos vv. 9, 13 e 14 permanecem no texto HNK-MAV, acompanhadas das notas que esclarecem sua natureza interpretativa.
+3. A extensão do v. 10 permanece separada do texto bíblico.
+4. A nuance de “satisfazer/saciar” no v. 16 será desenvolvida no estudo, não acrescentada automaticamente ao texto.
+5. A proteção prometida não será convertida em imunidade absoluta, pois o v. 15 inclui explicitamente a presença de Deus na angústia.
+6. A redação HNK-MAV é uma tradução editorial com explicitações interpretativas pontuais; não deve ser apresentada como tradução estritamente literal em todos os versículos.
+
+**Registro da revisão:** v0.1.7 documenta como o texto HNK-MAV aprovado se relaciona com o hebraico, identifica expansões e explicitações e preserva todas as decisões canônicas. O TE continua EM_REVISAO.
