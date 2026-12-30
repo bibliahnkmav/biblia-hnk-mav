@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.7.0  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–80 conferidos em nível inicial).  
+**Versão:** 1.8.0  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–90 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -1334,10 +1334,10 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 | Orientação e coração íntegro | Sl 86:1–17 | O salmista pede que Deus ensine seu caminho e una seu coração. |
 | Sião e pertencimento dos povos | Sl 87:1–7 | A cidade de Deus é celebrada em relação a povos de diversas origens. |
 | Lamento sem resolução aparente | Sl 88:1–18 | O poema preserva a oração em meio à escuridão e à ausência de alívio narrativo. |
-| Aliança davídica e crise de esperança | Sl 89:1–49 | A fidelidade prometida é colocada diante da aparente queda da monarquia. |
-| Doxologia ao fim do Livro III | Sl 89:52 | Louvor que encerra a terceira divisão do Saltério. |
-| Eternidade de Deus e mortalidade humana | Sl 90:1–12 | A brevidade da vida é contrastada com a eternidade do Senhor. |
-| Sabedoria para viver o tempo | Sl 90:12–17 | Pedido de discernimento e de firmeza para a obra humana. |
+| Aliança davídica e crise de esperança | Sl 89:1–51 | A fidelidade prometida é colocada diante da aparente queda da monarquia, e o poema termina com uma pergunta que permanece sem resposta explícita. |
+| Doxologia ao fim do Livro III | Sl 89:52 | Louvor que encerra a terceira divisão do Saltério; na numeração do Texto Massorético, a doxologia é o v. 53 por causa da contagem da superscrição. |
+| Eternidade de Deus e mortalidade humana | Sl 90:1–12 | A brevidade da vida é contrastada com a eternidade do Senhor; a superscrição atribui a oração a Moisés. |
+| Sabedoria para viver o tempo | Sl 90:12–17 | Pedido de discernimento, compaixão e firmeza para a obra humana. |
 | Refúgio e confiança em Deus | Sl 91:1–2, 9–16 | O Senhor é confessado como abrigo e proteção. |
 | Medo, perigos e esperança | Sl 91:3–13 | Imagens poéticas expressam confiança sem prometer imunidade ao sofrimento. |
 | Cuidado divino em meio à aflição | Sl 91:14–16 | A promessa destaca presença, resposta e salvação, sem cronograma universal. |
@@ -1464,7 +1464,7 @@ O sumário e o índice são recursos de navegação. Não substituem os estudos 
 ### SALMO 89 — A aliança com Davi diante da aparente rejeição
 **Subtítulo:** Louvor à fidelidade de Deus e lamento pela queda da esperança monárquica.
 
-**Versículos-chave:** 89:1–4; 89:19–37; 89:38–49; 89:52.
+**Versículos-chave:** 89:1–4; 89:19–37; 89:38–51; 89:52.
 
 **Tema central:** Louvor à fidelidade de Deus e lamento pela queda da esperança monárquica.
 
@@ -2585,6 +2585,14 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Restauração comunitária | Sl 80:1–19 | O povo pede que o Pastor de Israel volte a manifestar sua presença. |
 | Videira e história de Israel | Sl 80:8–16 | A imagem da videira representa o povo plantado e cuidado por Deus. |
 | Libertação e memória do êxodo | Sl 81:1–10 | A celebração recorda a libertação e fundamenta o chamado à fidelidade. |
+| Coalizão e ameaça coletiva | Sl 83:1–18 | O salmo nomeia povos e grupos que se aliam contra Israel; as identificações históricas e a datação são incertas. |
+| Peregrinação e anseio pelo santuário | Sl 84:1–12 | A alegria esperada na presença de Deus dá sentido à caminhada até Sião. |
+| Amor leal, fidelidade, justiça e paz | Sl 85:8–13 | A poesia reúne atributos divinos e bênçãos esperadas; não deve ser reduzida a fórmula de prosperidade material. |
+| Oração composta com linguagem bíblica | Sl 86:1–17 | O poema reutiliza expressões de outros Salmos e tradições bíblicas, formando uma oração de confiança e súplica. |
+| Sião e cidadania dos povos | Sl 87:4–6 | A linguagem poética associa povos estrangeiros ao registro de pertencimento à cidade de Deus; detalhes do texto são difíceis e debatidos. |
+| Lamento persistente e ausência de resposta narrada | Sl 88:1–18 | O poema termina sem reversão explícita da aflição, preservando a legitimidade canônica do lamento. |
+| Promessa davídica e crise da monarquia | Sl 89:19–51 | O poema coloca a promessa da aliança diante da humilhação do rei e da aparente ruptura; a tensão permanece aberta. |
+| Moisés e abertura do Livro IV | Sl 90:1–17 | A superscrição mosaica abre a quarta divisão do Saltério e desloca o foco da crise davídica para Deus como refúgio de gerações. |
 | Escuta e resistência à voz de Deus | Sl 81:11–16 | A recusa em ouvir é contrastada com o bem que Deus desejava conceder. |
 | Justiça no exercício da autoridade | Sl 82:1–4 | Os destinatários da repreensão são identificados de modos distintos na pesquisa; o eixo ético é a defesa dos vulneráveis. |
 | Defesa de pobres, órfãos e necessitados | Sl 82:3–4 | A justiça divina exige proteção concreta dos desamparados. |
@@ -2592,14 +2600,14 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Restauração e refrão comunitário | Sl 80:3, 7, 19 | A repetição do pedido para que Deus restaure o povo e faça brilhar sua face estrutura o lamento. |
 | Festas, calendário lunar e memória da libertação | Sl 81:1–5 | Lua nova e lua cheia aparecem no chamado festivo; a identificação com as festas do sétimo mês é provável, mas não deve ser tratada como certeza absoluta. |
 | Assembleia divina e identidade dos “elohim” | Sl 82:1–8 | A identidade dos destinatários do julgamento é debatida; as leituras incluem seres divinos e autoridades humanas. |
-| Conflito e oração por proteção | Sl 83:1–18 | A comunidade clama diante de ameaças e pede que Deus aja com justiça. |
-| Peregrinação e desejo pela presença | Sl 84:1–12 | O salmista expressa anseio pela casa e pelos átrios do Senhor. |
-| Misericórdia e restauração | Sl 85:1–13 | A memória do perdão conduz ao pedido por renovação e paz. |
+| Conflito e oração por proteção | Sl 83:1–18 | A comunidade clama diante de uma coalizão ameaçadora; a identificação histórica dos grupos e a data do poema permanecem discutidas. |
+| Peregrinação e desejo pela presença | Sl 84:1–12 | O poema expressa o anseio de peregrinos pelo santuário de Sião; o cenário litúrgico exato não pode ser reconstruído com certeza. |
+| Misericórdia e restauração | Sl 85:1–13 | A memória da restauração passada fundamenta o pedido presente e a expectativa de paz, justiça e fecundidade. |
 | Perdão e confiança em Deus | Sl 86:1–17 | O salmista pede misericórdia e reconhece a singularidade do Senhor. |
-| Sião e pertencimento dos povos | Sl 87:1–7 | A cidade de Deus é celebrada como lugar associado também a povos diversos. |
-| Lamento sem resolução imediata | Sl 88:1–18 | O Salmo mantém a expressão da aflição até o final, sem desfecho explícito. |
+| Sião e pertencimento dos povos | Sl 87:1–7 | O poema associa a cidade de Deus a povos estrangeiros; sua linguagem breve e difícil exige cautela na reconstrução de detalhes. |
+| Lamento sem resolução imediata | Sl 88:1–18 | O Salmo mantém a súplica e a aflição até o final, sem resposta divina narrada nem desfecho convencional de louvor. |
 | Aliança davídica em crise | Sl 89:1–52 | A fidelidade prometida a Davi é lembrada em meio à aparente rejeição. |
-| Mortalidade e sabedoria | Sl 90:1–17 | A brevidade da vida conduz ao pedido por sabedoria e compaixão. |
+| Mortalidade e sabedoria | Sl 90:1–17 | A brevidade da vida conduz ao pedido por sabedoria, compaixão e renovação; o Salmo abre o Livro IV e traz a única superscrição mosaica do Saltério. |
 | Refúgio e confiança em Deus | Sl 91:1–16 | Imagens de abrigo e proteção expressam confiança, não imunidade ao sofrimento. |
 | Louvor e florescimento na velhice | Sl 92:1–15 | A fidelidade de Deus é celebrada e o justo é comparado à árvore que floresce. |
 | Reinado e majestade do Senhor | Sl 93:1–5; 97:1–12; 99:1–9 | O Senhor reina sobre a criação e os povos. |
