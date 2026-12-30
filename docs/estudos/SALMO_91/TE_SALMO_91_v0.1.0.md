@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.1  
-**Status:** EM_REVISAO — minuta revisada após primeira auditoria textual e bibliográfica  
+**Versão:** 0.1.2  
+**Status:** EM_REVISAO — auditoria lexical e textual ampliada  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -217,3 +217,87 @@ A transliteração apresentada nesta minuta é uma convenção de trabalho simpl
 - A pesquisa sobre uso apotropaico e amuletos pertence principalmente à história da recepção; não deve ser retroprojetada automaticamente como sentido original do salmo.
 
 **Registro da revisão:** v0.1.1 corrige a identificação morfológica do v. 7, aprofunda a discussão do v. 9, explicita os quatro termos animais do v. 13, preserva a nuance verbal do v. 16 e qualifica as propostas de estrutura, autoria e proveniência. O TE permanece EM_REVISAO e aguarda novas etapas de auditoria e aprovação.
+
+
+## 15. Auditoria lexical e textual ampliada — revisão v0.1.2
+
+### 15.1 Versículo 3 — livramento, armadilha e calamidade
+- **יַצִּילְךָ — *yaṣṣîləḵā*:** forma verbal de נצל (*nāṣal*), no hifil, “livrar”, “resgatar”, “retirar de perigo”, com sufixo “te”. A ação é atribuída a Deus.
+- **פַּח — *paḥ*:** laço, armadilha ou cilada. **יָקוּשׁ — *yāqûš*:** caçador de aves/passarinheiro, aquele que arma a cilada. A imagem enfatiza perigo oculto.
+- **דֶּבֶר — *deḇer*:** peste, epidemia ou praga devastadora. Não se deve limitar o termo a uma doença moderna específica.
+- **הַוּוֹת — *hawwōṯ*:** forma plural ligada a ruína, calamidade ou destruição. A expressão completa é difícil e recebe traduções distintas; evitar atribuir precisão clínica ou histórica não demonstrada.
+A leitura do verso é promessa poética de livramento, não identificação de um evento epidemiológico específico.
+
+### 15.2 Versículo 4 — imagem da ave, escudo e fidelidade
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** “com sua asa/pena” ou “com suas penas”, imagem de cobertura protetora.
+- **יָסֶךְ — *yāsōḵ*:** forma verbal de סכך (*sāḵaḵ*), “cobrir”, “proteger”, “resguardar”. A imagem é de abrigo sob a proteção divina.
+- **כְּנָפָיו — *kənāp̄āw*:** “suas asas”. A metáfora de abrigo sob as asas aparece também em outros salmos e textos bíblicos; não implica que Deus seja literalmente uma ave.
+- **צִנָּה — *ṣinnāh*:** escudo grande, associado à proteção do corpo.
+- **וְסֹחֵרָה — *wəsōḥērāh*:** termo raro, tradicionalmente entendido como escudo/arma defensiva ou proteção envolvente; sua forma e relação lexical são debatidas. Não afirmar etimologia segura.
+- **אֲמִתּוֹ — *’ămittô*:** “sua fidelidade”, “sua firmeza/confiabilidade”. O sufixo remete a Deus. A fidelidade divina é comparada a equipamento de defesa; não é mera ideia abstrata de veracidade.
+O paralelismo associa cobertura sob as asas e proteção de escudo: imagens diferentes que convergem na segurança oferecida por Deus.
+
+### 15.3 Versículos 5–6 — medo, noite, dia e pestilência
+- **תִירָא — *tîrā’*:** “temerás/ter medo”; a negação abre uma sequência de perigos diante dos quais o fiel é exortado a não viver dominado pelo terror.
+- **פַּחַד — *paḥaḏ*:** terror, pavor ou ameaça aterradora; **לָיְלָה — *lāylāh*:** noite.
+- **חֵץ — *ḥēṣ*:** flecha; **יָעוּף — *yā‘ûp̄*:** “voa”, forma verbal que dá movimento à imagem da flecha; **יוֹמָם — *yômām*:** de dia/durante o dia.
+- **בָּאֹפֶל — *bā’ōp̄el*:** na escuridão ou trevas; **יַהֲלֹךְ — *yahălōḵ*:** anda, percorre ou se move. A peste é personificada como algo que percorre a escuridão.
+- **קֶטֶב — *qeṭeḇ*:** termo raro associado a destruição, pestilência ou força devastadora. **יָשׁוּד — *yāšûḏ*:** forma ligada à raiz שדד (*šāḏaḏ*), “devastar”, “destruir”. **צָהֳרָיִם — *ṣohŏrāyim*:** meio-dia.
+A Septuaginta verte a expressão final do v. 6 como “demônio do meio-dia” (*daimonion mesēmbrinon*), interpretação que personifica a ameaça. Isso é uma opção da tradição grega; não deve ser apresentada como tradução lexical obrigatória do hebraico nem como prova de que o Texto Massorético nomeia um demônio. A pesquisa de recepção mostra que essa leitura influenciou interpretações posteriores.
+
+### 15.4 Versículo 10 — mal e praga não se aproximarão
+- **תְאֻנֶּה — *tə’unnēh*:** forma verbal rara, geralmente entendida no sentido de “atingir”, “sobrevir” ou “acontecer a”. A construção é idiomática e não deve ser traduzida por uma equivalência mecânica isolada.
+- **רָעָה — *rā‘āh*:** mal, calamidade, dano ou adversidade, conforme o contexto.
+- **נֶגַע — *nega‘*:** golpe, aflição, praga ou doença; campo semântico amplo.
+- **יִקְרַב — *yiqrāḇ*:** aproximar-se, chegar perto.
+- **אֹהֶל — *’ōhel*:** tenda ou habitação.
+A força da promessa deve ser preservada. Entretanto, a leitura canônica não autoriza concluir que toda pessoa fiel estará imune a doença, violência ou morte. O v. 15 explicita que Deus estará com a pessoa na angústia. A expansão editorial do texto HNK-MAV no v. 10 deve permanecer identificada como explicação pastoral, não como conteúdo lexical adicional do hebraico.
+
+### 15.5 Versículos 11–12 — ordem divina e serviço dos anjos
+- **מַלְאָכָיו — *mal’āḵāw*:** “seus mensageiros/seus anjos”; o contexto favorece “anjos”.
+- **יְצַוֶּה — *yəṣawwēh*:** “ordenará”, “dará ordem”, da raiz צוה (*ṣāwāh*). A proteção decorre da ordem de Deus.
+- **לִשְׁמָרְךָ — *lišmārəḵā*:** “para guardar-te/proteger-te”, da raiz שמר (*šāmar*), guardar, vigiar, preservar.
+- **בְּכָל־דְּרָכֶיךָ — *bəḵol-də rāḵeḵā*:** “em todos os teus caminhos”. *Dereḵ* pode indicar caminho físico, percurso ou modo de proceder. O contexto não transforma a frase em autorização para imprudência.
+- **כַּפַּיִם — *kappayim*:** mãos/palmas, forma dual de כף (*kap̄*). **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*:** “eles te carregarão/sustentarão”, da raiz נשׂא (*nāśā’*).
+- **תִּגֹּף — *tiggōp̄*:** “batas/choques”, da raiz נגף (*nāgap̄*); **אֶבֶן — *’eḇen*:** pedra; **רֶגֶל — *regel*:** pé.
+O texto apresenta os anjos como agentes subordinados à ordem divina. A citação de Sl 91:11–12 na tentação de Jesus (Mt 4:6–7; Lc 4:9–12) estabelece um limite canônico decisivo: não se deve usar a promessa para testar Deus ou exigir intervenção enquanto se age presunçosamente.
+
+### 15.6 Versículo 14 — apego, livramento e conhecimento do nome
+- **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, ter afeição intensa ou dedicar-se. A forma verbal descreve vínculo, não simples curiosidade intelectual.
+- **וַאֲפַלְּטֵהוּ — *wa’ăpalləṭēhû*:** “e eu o livrarei”, forma causativa da raiz פלט (*pālaṭ*), livrar ou fazer escapar.
+- **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*:** “eu o colocarei em lugar alto/seguro”, da raiz שגב (*śāgaḇ*), elevar, tornar inacessível ou proteger.
+- **יָדַע — *yāḏa‘*:** conhecer. No contexto relacional bíblico, pode incluir reconhecimento, vínculo e lealdade; não significa que pronunciar ou saber uma fórmula nominal obrigue Deus a agir.
+- **שְׁמִי — *šəmî*:** “meu nome”. “Conhecer o nome” está ligado ao reconhecimento de quem Deus é e à relação com Ele.
+A promessa está ligada à relação descrita pelo próprio oráculo. Não é uma fórmula mágica nem um mecanismo de controle da ação divina.
+
+### 15.7 Versículo 15 — invocação, resposta e presença na angústia
+- **יִקְרָאֵנִי — *yiqrā’ēnî*:** “ele me chamará/invocará”, da raiz קרא (*qārā’*).
+- **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû*:** “e eu lhe responderei”, da raiz ענה (*‘ānāh*).
+- **עִמּוֹ־אָנֹכִי — *‘immô ’ānōḵî*:** “com ele [estarei] eu”; a construção enfatiza a presença pessoal de Deus.
+- **בְּצָרָה — *bəṣārāh*:** em angústia, aflição, aperto ou tribulação.
+- **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*:** “eu o livrarei/retirarei do perigo”, da raiz חלץ (*ḥālaṣ*).
+- **וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû*:** “e eu o honrarei”, da raiz כבד (*kāḇaḏ*), conferir honra ou peso/valor.
+A ordem do versículo é teologicamente importante: Deus declara primeiro “estarei com ele na angústia” e também promete livramento e honra. A presença não deve ser apagada por uma leitura que só reconheça proteção quando o sofrimento desaparece.
+
+### 15.8 Versículo 16 — plenitude de dias e salvação
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*:** literalmente “longura de dias”, expressão idiomática para vida longa.
+- **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*:** “eu o satisfarei/saciarei”, forma causativa da raiz שבע (*śāḇa‘*), estar satisfeito, saciar-se, ter plenitude.
+- **וְאַרְאֵהוּ — *wə’ar’ēhû*:** “e lhe mostrarei/farei ver”, da raiz ראה (*rā’āh*), ver.
+- **בִּישׁוּעָתִי — *bîšû‘āṯî*:** “minha salvação/meu livramento”, de ישועה (*yəšû‘āh*), com sufixo de primeira pessoa.
+A promessa completa é: Deus satisfará a pessoa com longura de dias e lhe mostrará Sua salvação. “Vida longa” não deve ser isolada da satisfação/plenitude expressa pelo verbo, nem transformada em garantia cronológica individual que ignore o restante das Escrituras.
+
+### 15.9 Relação literária com o Salmo 90
+A ligação entre Sl 90 e 91 é especialmente relevante no v. 16. Sl 90:14 pede que Deus satisfaça (*śāḇa‘*) o povo com Sua bondade leal; Sl 91:16 responde com a promessa divina de satisfazer com longura de dias. A repetição da raiz cria conexão literária entre a súplica comunitária do Salmo 90 e a resposta do oráculo no Salmo 91. A tese de Regina Cecilia Kok-Pretorius (2023) trata os Salmos 90–92 como unidade introdutória do Livro IV e discute essa relação; é uma proposta acadêmica útil, não consenso obrigatório.
+
+### 15.10 Qumran e a forma textual do Salmo 91
+O estudo de Karol Miroslav Švarc, publicado em *Studia Theologica* 27/4 e disponibilizado em 2026, examina especialmente a sintaxe de Sl 91:1–2 e 9 e a relação com a forma preservada em 11Q11. O artigo propõe uma leitura/emenda para produzir maior fluidez, mas uma proposta de reconstrução não substitui automaticamente o Texto Massorético nem deve ser incorporada ao texto HNK-MAV sem decisão editorial específica. A existência de uma forma textual qumrânica relacionada ao salmo é evidência de recepção e transmissão antigas; cada variante precisa ser avaliada individualmente, com atenção ao estado material do manuscrito e à edição crítica usada.
+
+### 15.11 Bibliografia adicional efetivamente consultada
+- Regina Cecilia Kok-Pretorius, *Remembered Space: Memory and Imagination in Psalms 90–92 and Psalms 105–106*, tese de doutorado, University of Pretoria, outubro de 2023, especialmente cap. 5, pp. 89–108. https://repository.up.ac.za/server/api/core/bitstreams/257861ae-6254-4a13-87d1-f7e2f3443cb2/content
+- Karol Miroslav Švarc, “Translation and Interpretation of Selected Verses of Psalm 91 with Regard to Its Qumran Variant in Scroll 11Q11”, *Studia Theologica* 27/4 (2025), pp. 1–21; publicado online em abril de 2026. https://doi.org/10.5507/sth.2025.015
+- Texto hebraico digital baseado no Westminster Leningrad Codex, conferido como recurso de leitura para as formas do MT; não substitui a BHS/BHQ. https://biblehub.com/bhb/psalms/91.htm
+
+### 15.12 Limites desta etapa
+A auditoria ampliou a conferência do texto hebraico e de estudos especializados, mas ainda não equivale a uma colação integral dos manuscritos de Qumran, a consulta direta de todos os léxicos acadêmicos nem à comparação completa da Peshitta. As transliterações permanecem em padrão de trabalho e devem passar por uniformização final. O estudo de Švarc e a tese de Kok-Pretorius foram consultados como fontes acadêmicas; suas propostas são identificadas como interpretações, não como fatos incontroversos.
+
+**Registro da revisão:** v0.1.2 amplia a análise lexical dos vv. 3–6, 10–12 e 14–16, aprofunda a relação entre os Salmos 90 e 91 e registra pesquisa recente sobre 11Q11. O TE continua EM_REVISAO e aguarda revisão global antes da aprovação.
