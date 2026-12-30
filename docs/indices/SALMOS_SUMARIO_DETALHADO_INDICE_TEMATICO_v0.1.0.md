@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 2.2.0  
-**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–130 conferidos em nível inicial).  
+**Versão:** 2.3.0  
+**Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial parcial em andamento (Salmos 1–140 conferidos em nível inicial).  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -2659,6 +2659,7 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 | Imprecação e clamor por justiça | Sl 137:7–9 | Linguagem extrema de indignação diante da violência; não é autorização para vingança. |
 | Gratidão e perseverança na confiança | Sl 138:1–8 | O salmista agradece pela resposta e pede que Deus complete sua obra. |
 | Conhecimento e presença de Deus | Sl 139:1–12 | Deus conhece profundamente o salmista e sua presença não é limitada pelo espaço. |
+| Clamor diante da violência e dos inimigos | Sl 139:19–22; 140:1–13 | O salmista apresenta a Deus sua indignação diante da violência e pede proteção e justiça, sem reivindicar vingança autônoma. |
 | Dignidade da vida e criação humana | Sl 139:13–18 | A vida é contemplada como obra do Criador. |
 | Exame interior e direção moral | Sl 139:23–24; 141:3–4 | O adorador pede exame do coração e vigilância sobre a fala e a conduta. |
 | Proteção diante da violência | Sl 140:1–13 | O salmista pede livramento e confia que Deus defenderá os aflitos. |
