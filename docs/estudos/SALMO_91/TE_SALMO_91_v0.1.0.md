@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.4  
-**Status:** EM_REVISAO — auditoria de formas verbais, concordância e cobertura dos versículos  
+**Versão:** 0.1.5  
+**Status:** EM_REVISAO — comparação inicial de variantes MT/LXX e controle de testemunhos  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -403,3 +403,52 @@ A matriz identifica itens a conferir e não afirma que todos já receberam anál
 A revisão v0.1.4 corrige a transliteração de *ḥāšaq* e estabelece um controle explícito das formas verbais, sujeitos e vocabulário relevante por versículo. Permanecem necessárias: (a) conferência palavra por palavra da matriz; (b) padronização definitiva da transliteração; (c) comparação documentada de variantes relevantes MT/LXX/Peshitta/11Q11; (d) cotejo das expansões HNK-MAV com o texto-base; (e) revisão bibliográfica final.
 
 **Status:** EM_REVISAO. Esta atualização não aprova o TE, não inicia TD/FE e não altera o texto canônico.
+
+
+## 18. Comparação textual inicial — Texto Massorético e Septuaginta (v0.1.5)
+
+### 18.1 Identificação e numeração
+O Salmo 91 no Texto Massorético corresponde ao Salmo 90 na numeração da Septuaginta. A LXX possui uma superscrição davídica (“louvor/cântico de Davi”) que não aparece no Texto Massorético deste salmo. A superscrição deve ser registrada como dado da tradição grega, não como prova conclusiva de autoria histórica.
+
+Fontes de conferência:
+- Texto grego de Salmo 90 (LXX = MT 91), com numeração paralela: https://greekdoc.com/DOCUMENTS/lxx/ps90.html
+- NETS, *A New English Translation of the Septuagint*, Salmo 90(91): https://ccat.sas.upenn.edu/nets/edition/24-ps-nets.pdf
+- Texto de Swete, LXX, Salmo 90: https://biblehub.com/sepd/psalms/91.htm
+
+### 18.2 Diferenças de tradução e interpretação observáveis
+| Unidade | Texto Massorético — sentido básico | Septuaginta — solução grega | Observação exegética |
+|---|---|---|---|
+| Superscrição | Sem título | Atribui o salmo a Davi | Dado da tradição grega; não estabelece autoria histórica. |
+| v. 1 | Habitar no esconderijo do Altíssimo; pernoitar à sombra de Shaddai | Habitar no auxílio do Altíssimo e alojar-se sob a proteção do Deus do céu | A LXX substitui a imagem lexical do “esconderijo” por “auxílio” e traduz Shaddai como “Deus do céu”. |
+| v. 2 | “Direi ao Senhor: meu refúgio e fortaleza… nele confiarei” | “Dirá ao Senhor… meu amparo e refúgio… nele esperarei” | A LXX altera a pessoa verbal em relação à leitura massorética tradicional e escolhe “esperar” para בטח/esperança contextual. |
+| v. 3 | Armadilha do caçador e peste/calamidade destruidora | Armadilha dos caçadores e “palavra perturbadora” (*logos tarachōdous*) | Diferença semântica importante. Não se deve harmonizar a LXX com o MT como se ambos dissessem literalmente “peste”. |
+| v. 4 | Cobertura com as penas/asas; fidelidade como escudo e proteção | Deus cobre com suas costas/ombros; sob as asas haverá esperança; a verdade o cercará como arma/escudo | A LXX oferece imagens distintas e uma interpretação mais explícita da proteção. |
+| vv. 5–6 | Terror noturno, flecha diurna, peste que anda na escuridão e devastação ao meio-dia | Medo noturno, flecha diurna, acontecimento que percorre a escuridão, acidente e “demônio do meio-dia” | “Demônio do meio-dia” é leitura grega de recepção; não é tradução lexical obrigatória de קֶטֶב. |
+| v. 7 | Mil cairão ao teu lado e dez mil à tua direita | Formulação equivalente, com escolha grega para “lado” | A imagem numérica permanece poética e hiperbólica. |
+| v. 8 | Ver o castigo/retribuição dos ímpios | Ver a retribuição dos pecadores | A LXX interpreta “ímpios” com termo grego comum para pecadores; não muda o eixo da afirmação. |
+| v. 9 | Construção difícil: “tu, YHWH, meu refúgio; fizeste do Altíssimo tua morada” (leitura massorética) | “Tu, Senhor, és minha esperança; fizeste do Altíssimo teu refúgio” | A LXX resolve a frase de modo diferente e usa “esperança”; a redação HNK-MAV explicita uma leitura interpretativa possível. |
+| v. 10 | Nenhum mal te sucederá; nenhuma praga se aproximará da tua tenda | Nenhum mal virá a ti; nenhum flagelo se aproximará da tua habitação | Correspondência geral próxima, com escolhas lexicais distintas. |
+| vv. 11–12 | Deus ordena aos seus anjos que te guardem em todos os teus caminhos; eles te sustentarão | Correspondência próxima; a LXX traz “em todos os caminhos” em sua forma grega | A aplicação de Jesus em Mt 4 e Lc 4 é decisiva para a interpretação canônica; não legitima testar Deus. |
+| v. 13 | Leão/serpente e leão jovem/monstro-serpente, conforme os quatro termos hebraicos | Áspide, basilisco, leão e dragão | A LXX preserva quatro animais, mas suas identificações não correspondem de modo simples a quatro espécies zoológicas certas. |
+| v. 14 | “Porque a mim se apegou, eu o livrarei; eu o colocarei em lugar seguro, pois conhece meu nome” | “Porque esperou em mim, eu o livrarei; eu o protegerei, pois conheceu meu nome” | A LXX interpreta חָשַׁק com o campo de esperar/confiar e שָׂגַב com o de proteger/cobrir. Não é equivalência lexical exata. |
+| v. 15 | Chamará; responderei; estarei com ele na angústia; livrarei e honrarei | Chamará; ouvirei; estarei com ele na tribulação; retirarei e glorificarei | A LXX usa “ouvirei” e “glorificarei”, interpretando a resposta divina em termos próprios. |
+| v. 16 | Com longura de dias o satisfarei e lhe mostrarei minha salvação | Com extensão de dias o encherei/saciarei e lhe mostrarei meu salvamento | Forte correspondência semântica; confirma que a ideia de satisfação/plenitude não deve ser omitida. |
+
+### 18.3 Como classificar essas diferenças
+As diferenças acima são, em primeiro lugar, diferenças entre o texto hebraico massorético e a tradução grega antiga. Algumas podem refletir interpretação do tradutor, outras podem apontar para uma Vorlage hebraica distinta; sem evidência manuscrita específica, não se deve afirmar que toda divergência prova uma variante hebraica. O estudo deve usar três categorias:
+1. **Correspondência próxima:** a LXX traduz de modo equivalente, embora com escolhas lexicais próprias.
+2. **Interpretação/tradução divergente:** a LXX explicita ou interpreta uma expressão hebraica difícil.
+3. **Possível variante de Vorlage:** somente quando houver apoio manuscrito ou argumento textual específico; deve ser indicada como hipótese, não como certeza.
+
+### 18.4 Qumran — 11Q11
+O manuscrito 11Q11 contém uma versão relacionada do Salmo 91, mas a condição fragmentária do rolo e as diferenças entre testemunhos exigem cautela. O estudo de Mika S. Pajunen, “Qumranic Psalm 91: A Structural Analysis”, compara a versão qumrânica com o Texto Massorético e observa diversas pequenas diferenças. O artigo de Karol Miroslav Švarc também examina a relação de 11Q11 com a sintaxe dos vv. 1–2 e 9. Nesta fase, não se atribuirá a 11Q11 nenhuma leitura específica sem conferir a edição/transcrição crítica do manuscrito e o aparato correspondente.
+
+Referência: Mika S. Pajunen, “Qumranic Psalm 91: A Structural Analysis”, em *The Dead Sea Scrolls and the Developmental Composition of the Psalms*, Brill. https://brill.com/previewpdf/book/edcoll/9789047442479/Bej.9789004165823.i-756_040.xml#page=1
+
+### 18.5 Peshitta — status
+A Peshitta ainda não foi colacionada diretamente nesta etapa. Não será descrita como confirmação do MT ou da LXX até que a versão siríaca seja conferida em fonte identificável, com numeração e texto registrados. A simples disponibilidade de uma transcrição digital não equivale à consulta de uma edição crítica impressa.
+
+### 18.6 Fontes e limites
+A comparação acima usa o texto grego acessível em transcrições digitais de Swete/NETS e uma apresentação paralela MT/LXX. É uma comparação inicial de tradução, não uma colação crítica completa. Para a consolidação final, verificar a edição crítica da Septuaginta (Rahlfs-Hanhart ou Göttingen, conforme disponibilidade), a Peshitta e o aparato de 11Q11. As escolhas da LXX devem ser explicadas sem reescrever o texto HNK-MAV aprovado.
+
+**Registro da revisão:** v0.1.5 acrescenta comparação sistemática inicial entre MT e LXX, distingue tradução divergente de possível variante textual e registra o status real da Peshitta e de Qumran. O TE permanece EM_REVISAO.
