@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.7  
-**Status:** EM_REVISAO — auditoria das expansões editoriais do texto HNK-MAV  
+**Versão:** 0.1.8  
+**Status:** EM_REVISAO — revisão de coerência literária, teológica e canônica  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -500,7 +500,7 @@ O testemunho também é relevante para a história de uso do salmo em contexto d
 
 Fontes acadêmicas consultadas:
 - Mika S. Pajunen, “Qumranic Psalm 91: A Structural Analysis”, em *Scripture in Transition: Essays on the Septuagint, Hebrew Bible, and Dead Sea Scrolls in Honour of Raija Sollamo* (Brill, 2008), pp. 591–605. https://brill.com/previewpdf/book/edcoll/9789047442479/Bej.9789004165823.i-756_040.xml#page=1
-- Javier? A fonte de 11Q11 usada para a leitura fragmentária também é discutida em estudos de manuscritos e em trabalhos sobre práticas apotropaicas; a reconstrução citada deve ser conferida em DJD 23 antes de se fixar cada variante.
+- A identificação bibliográfica completa da edição de 11Q11 ainda precisa ser recuperada e conferida em *Discoveries in the Judaean Desert* (DJD 23); por isso, nenhuma referência incompleta é mantida como citação bibliográfica válida.
 - Estudo acadêmico de apoio sobre 11Q11 e o Salmo 91, com transcrição do trecho 6:5 e discussão das reconstruções: https://etheses.bham.ac.uk/id/eprint/7877/4/Guerra17PhD.pdf
 - Brennan Breed, “Reception of the Psalms: The Example of Psalm 91”, em *The Oxford Handbook of the Psalms* (Oxford University Press, 2014), citado em pesquisa acadêmica sobre a recepção do salmo em 11Q11.
 
@@ -562,3 +562,71 @@ Uma formulação pode ser editorialmente válida e pastoralmente útil sem ser t
 6. A redação HNK-MAV é uma tradução editorial com explicitações interpretativas pontuais; não deve ser apresentada como tradução estritamente literal em todos os versículos.
 
 **Registro da revisão:** v0.1.7 documenta como o texto HNK-MAV aprovado se relaciona com o hebraico, identifica expansões e explicitações e preserva todas as decisões canônicas. O TE continua EM_REVISAO.
+
+
+## 21. Revisão de coerência literária, teológica e canônica — v0.1.8
+
+### 21.1 Unidade literária e progressão
+O Salmo 91 progride de uma declaração de confiança e abrigo (vv. 1–2) para a descrição poética de ameaças e proteção (vv. 3–8), retoma a confiança como fundamento da segurança (v. 9), apresenta promessas de proteção (vv. 10–13) e conclui com a fala divina em primeira pessoa (vv. 14–16).
+
+A mudança de voz no final é decisiva: os vv. 1–13 falam predominantemente sobre Deus e sobre o fiel; nos vv. 14–16, Deus mesmo declara o que fará em favor daquele que se apega a Ele, conhece Seu nome e O invoca. A conclusão não é uma fórmula humana para controlar Deus, mas uma declaração poética da fidelidade divina.
+
+### 21.2 Tensão interpretativa entre promessa e angústia
+O salmo reúne afirmações vigorosas de livramento com a declaração explícita: “estarei com ele na angústia” (v. 15). A angústia não é negada nem apagada pela promessa. Portanto:
+- vv. 3–13 não devem ser isolados do v. 15;
+- a proteção divina não deve ser reduzida a imunidade física absoluta em toda circunstância;
+- a presença de Deus na angústia é parte expressa da promessa, não uma explicação inventada para neutralizar o texto;
+- o salmo não autoriza culpar quem sofre, adoece ou enfrenta perigo, como se a adversidade provasse falta de fé;
+- a linguagem de livramento deve conservar sua força, sem ser transformada em garantia mecânica de que toda ameaça será removida imediatamente.
+
+### 21.3 O v. 10 e o alcance da promessa
+“Não acontecerá mal a você, nem praga se aproximará da sua morada” é linguagem poética de proteção abrangente. O TE deve apresentar a força real dessa declaração e, ao mesmo tempo, explicar sua leitura dentro do próprio salmo, sobretudo à luz do v. 15. A interpretação não deve apagar a promessa nem absolutizá-la como contrato individual de invulnerabilidade. O texto proclama a segurança daquele que habita em Deus, mas não fornece uma fórmula para determinar antecipadamente como, quando ou por qual meio Deus livrará cada pessoa.
+
+### 21.4 O v. 13 e as imagens animais
+Os quatro termos hebraicos do v. 13 evocam ameaças perigosas e forças que podem ser representadas por animais. A tradição grega os identifica com nomes de serpentes e animais ferozes, mas não se deve fixar equivalências zoológicas modernas sem evidência. A redação HNK-MAV aprovada condensa os animais e acrescenta uma aplicação sobre intimidação e engano. Essa aplicação pode ser desenvolvida no estudo como leitura espiritual da imagem, mas não deve ser apresentada como tradução direta dos quatro substantivos.
+
+### 21.5 O v. 14 e a relação com Deus
+A fala divina apresenta três características do fiel: apegar-se a Deus (*ḥāšaq*), conhecer Seu nome (*yāda‘ šəmî*) e invocá-Lo. Essas expressões descrevem vínculo, reconhecimento relacional e busca de Deus. Não constituem mérito humano que obrigue Deus a agir; o próprio texto apresenta o livramento como ação e promessa do Senhor. O apego não deve ser reduzido a emoção momentânea, nem “conhecer o nome” a pronunciar uma fórmula.
+
+### 21.6 O v. 16: vida, satisfação e salvação
+A promessa final reúne “longura de dias”, satisfação e visão da salvação divina. O verbo de “satisfazer” comunica plenitude/saciedade, não apenas duração cronológica. “Vida longa” é uma tradução idiomática possível para “longura de dias”, mas o TE deve explicar que a imagem de vida plena está associada à satisfação concedida por Deus. “Salvação” traduz יְשׁוּעָה (*yəšû‘āh*) e deve ser interpretada em seu contexto imediato de livramento, sem limitar toda a riqueza bíblica do termo nem importar automaticamente uma definição sistemática posterior.
+
+### 21.7 Leitura cristológica e uso do salmo nos Evangelhos
+Mateus 4:5–7 e Lucas 4:9–12 citam os vv. 11–12 no episódio da tentação de Jesus. O tentador utiliza a promessa de proteção para propor um ato de presunção; Jesus responde que não se deve pôr Deus à prova (Dt 6:16). Essa recepção canônica impede que os vv. 11–12 sejam usados para justificar imprudência, exposição deliberada ao perigo ou exigência de intervenção divina como demonstração.
+
+A leitura cristã pode relacionar o cuidado prometido no salmo à confiança em Deus e à missão de Jesus, mas deve distinguir:
+- sentido poético e contexto do Salmo 91;
+- uso do texto no relato evangélico;
+- síntese teológica cristã posterior.
+Não se deve afirmar que o salmo, em seu contexto histórico imediato, foi originalmente escrito como previsão detalhada da tentação de Jesus, sem evidência que sustente tal alegação.
+
+### 21.8 Síntese teológica controlada
+O Salmo 91 proclama que o Altíssimo é refúgio confiável, que o fiel pode habitar sob Seu cuidado e que Deus tem poder para livrar, guardar, responder, acompanhar na angústia, honrar e mostrar Sua salvação. A confiança é relacional e perseverante. A proteção não é técnica, fórmula verbal ou mecanismo de controle; tampouco é licença para imprudência. O salmo sustenta esperança real em Deus sem transformar a experiência do sofrimento em prova de abandono ou culpa.
+
+### 21.9 Auditoria de afirmações e pendências
+**Afirmações que o TE pode sustentar:**
+- Deus é apresentado como refúgio, fortaleza e protetor.
+- A confiança se expressa em habitar, apegar-se, conhecer o nome e invocar.
+- O salmo descreve ameaças concretas e simbólicas em linguagem poética intensa.
+- O texto promete proteção e livramento, e também promete presença divina na angústia.
+- O uso de Mt 4/Lc 4 rejeita a leitura presunçosa da proteção angelical.
+
+**Afirmações que o TE não deve fazer:**
+- Que o fiel nunca adoecerá, sofrerá violência ou morrerá.
+- Que uma tragédia prova ausência de fé ou pecado oculto.
+- Que recitar o salmo obriga Deus a proteger de qualquer consequência.
+- Que “demônio do meio-dia” é o significado lexical inequívoco do hebraico.
+- Que os quatro animais do v. 13 correspondem com certeza a quatro espécies zoológicas modernas.
+- Que 11Q11 prova a intenção original do salmo como fórmula exorcística.
+- Que o salmo garante vida biologicamente longa a todo indivíduo sem exceção.
+
+**Pendências para a consolidação final:**
+1. Conferir cada forma hebraica da matriz lexical diretamente no texto vocalizado e revisar morfologia e sintaxe.
+2. Estabelecer um único padrão de transliteração e aplicá-lo ao documento inteiro.
+3. Verificar com aparato crítico as diferenças MT/LXX e identificar quais são tradução e quais têm apoio textual.
+4. Revisar o texto siríaco com léxico/gramática apropriados e completar a bibliografia da Peshitta.
+5. Conferir 11Q11 em DJD 23 e corrigir a referência bibliográfica completa; não usar a nota “Javier?” ou qualquer dado incompleto.
+6. Conferir as relações canônicas e as referências cruzadas.
+7. Fazer leitura integral do TE para eliminar duplicações, inconsistências e afirmações mais fortes do que suas fontes.
+
+**Registro da revisão:** v0.1.8 conclui a revisão de coerência literária, teológica e canônica em nível interpretativo. Não representa auditoria final de todas as formas hebraicas nem aprovação editorial. O texto HNK-MAV permanece inalterado; o TE continua EM_REVISAO.
