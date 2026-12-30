@@ -1,8 +1,8 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 1.0.0  
-**Status:** Minuta editorial em elaboração — décima entrega (apresentação geral e Salmos 1–92; Livros I e II concluídos e Livro III concluído)  
+**Versão:** 1.0.1  
+**Status:** Minuta editorial em elaboração — décima entrega (apresentação geral e Salmos 1–92; Livros I e II concluídos, Livro III concluído e Livro IV iniciado)  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–92 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
 
@@ -1465,6 +1465,21 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 
 **Palavras-chave:** refúgio, proteção, confiança, medo, abrigo, livramento, cuidado divino.
 
+### SALMO 92 — É bom render graças ao Senhor
+**Subtítulo:** Louvor pela justiça de Deus, pela derrota da maldade e pelo florescimento dos justos.
+
+**Versículos-chave:** 92:1–5; 92:6–11; 92:12–15.
+
+**Tema central:** O Salmo celebra a bondade de louvar a Deus e reconhecer suas obras. Contrasta a prosperidade passageira dos perversos com o florescimento dos justos, comparados à palmeira e ao cedro, que permanecem frutíferos mesmo na velhice.
+
+**Tema teológico:** Deus é exaltado por suas obras e por sua justiça; a aparente prosperidade da maldade não representa seu destino final. A imagem do justo que floresce expressa vitalidade e permanência sob o cuidado divino, não uma garantia de saúde física ou prosperidade material contínuas.
+
+**Tema terapêutico-humano:** Gratidão, envelhecimento, perseverança e construção de sentido ao longo da vida. O texto valoriza a continuidade da fecundidade e da contribuição das pessoas idosas, sem negar limitações e necessidades de cuidado.
+
+**Tema espiritual-devocional:** Cultivar gratidão, meditar nas obras de Deus e perseverar em uma vida enraizada nele, produzindo fruto em cada etapa da existência.
+
+**Palavras-chave:** gratidão, louvor, justiça, perversidade, florescimento, perseverança, velhice, fruto, fidelidade.
+
 ## 2.9. Sumário detalhado — Salmos 73–82
 
 ### SALMO 73 — Quando a prosperidade dos ímpios abala a fé
@@ -1632,6 +1647,8 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 | Medo, perigos e esperança | Sl 91:3–13 | Imagens poéticas expressam confiança sem prometer imunidade ao sofrimento. |
 | Cuidado divino em meio à aflição | Sl 91:14–16 | A promessa destaca presença, resposta e salvação, sem cronograma universal. |
 
+| Gratidão, justiça e florescimento na velhice | Sl 92:1–15 | O justo é comparado a árvores que permanecem frutíferas sob o cuidado de Deus. |
+
 ## 4. Critérios para continuidade do índice
 
 1. Não atribuir a um Salmo um tema que não esteja sustentado por seu conteúdo.
@@ -1654,10 +1671,10 @@ O índice abaixo reúne os temas identificados nos sessenta e um primeiros Salmo
 - **Entrega 7:** Salmos 52–61 — registrada na versão 0.7.0.
 - **Entrega 8:** Salmos 62–72 e fechamento do Livro II — registrada nesta versão 0.8.0.
 - **Entrega 9:** Salmos 73–82 — registrada nesta versão 0.9.0.
-- **Entrega 10:** Salmos 83–92 — registrada nesta versão 1.0.0.
+- **Entrega 10:** Salmos 83–92 — registrada e complementada nesta versão 1.0.1.
 - **Próxima entrega:** Salmos 93–102, início do Livro IV; prosseguir em blocos organizados até o Salmo 150.
 - **Consolidação final:** revisar títulos, consistência das categorias, referências, duplicações e índice temático geral.
 
 ---
 
-**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.0.0 conclui o Livro III (Salmos 73–89) e registra o início do Livro IV no Salmo 90. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
+**Registro de governança:** esta minuta é um instrumento de sumário e indexação. A versão 1.0.1 conclui a faixa da Entrega 10 (Salmos 83–92); o Livro III (Salmos 73–89) está concluído e o Livro IV começa no Salmo 90. Não aprova nem inicia automaticamente estudos TE, TD, FE ou FE-NA. A inclusão de um tema terapêutico indica apenas uma possibilidade de diálogo responsável com a experiência humana, sempre subordinada ao sentido do Salmo.
