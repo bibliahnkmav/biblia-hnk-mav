@@ -1,13 +1,14 @@
 ---
-passagem: Efésios 2:1–6
+passagem: Efésios 2:1–9
 tipo: texto-biblico
-status: APROVADO_EDITORIALMENTE_EM_CONVERSA
+status: APROVADO_EDITORIALMENTE
 data_aprovacao: 2026-12-30
-registro_repositorio: EM_REVISAO_DOCUMENTAL
+registro_repositorio: PROPOSTA_EM_PULL_REQUEST
 ---
-# Efésios 2:1–6 — Texto HNK-MAV
 
-**Status:** os blocos 1–3 e 4–6 foram aprovados editorialmente pelo responsável em conversa de trabalho. O texto abaixo preserva a redação aprovada, incluindo expansões explicativas editoriais. Este registro não declara aprovação de TE, TD, FE ou FE-NA.
+# Efésios 2:1–9 — Texto HNK-MAV
+
+**Status:** os blocos 1–3, 4–6 e 7–9 foram aprovados editorialmente pelo responsável em conversa de trabalho. O texto abaixo preserva as redações aprovadas, incluindo expansões explicativas editoriais. Este registro não declara aprovação de TE, TD, FE ou FE-NA.
 
 ## Efésios 2:1–3
 
@@ -25,11 +26,19 @@ registro_repositorio: EM_REVISAO_DOCUMENTAL
 
 **6** Deus também nos ressuscitou juntamente com Cristo e nos fez assentar com Ele nos lugares celestiais, em Cristo Jesus. Isso significa que, por estarmos unidos a Cristo, participamos da nova vida que Ele nos concedeu e da posição celestial que Deus nos deu por meio Dele. Nossa relação com Deus não está mais fundamentada naquela antiga condição de morte espiritual, mas na nova vida que recebemos em Cristo.
 
+## Efésios 2:7–9
+
+**7** Deus fez tudo isso para mostrar, nos tempos que ainda virão, a grandeza incomparável da Sua graça. Por meio de Cristo Jesus, Ele demonstrará a riqueza extraordinária da bondade que tem por nós, revelando a grandeza da Sua graça, que não tem comparação.
+
+**8** Vocês são salvos pela graça de Deus, por meio da fé. Isso significa que a salvação é um presente que Deus nos oferece por Sua bondade. Não é algo que conseguimos produzir, merecer ou conquistar com nossos próprios esforços. Nós recebemos esse presente pela fé, confiando em Deus e naquilo que Ele fez por nós por meio de Cristo. Portanto, a salvação não vem da capacidade humana: ela é uma dádiva de Deus.
+
+**9** A salvação não é resultado das obras que realizamos, para que ninguém tenha motivo de se orgulhar ou pensar que conseguiu salvar a si mesmo. Ninguém pode considerar suas próprias ações como pagamento ou merecimento pela salvação. Ela não é uma recompensa que conquistamos, mas um presente que recebemos de Deus.
+
 ## Proveniência e limites
 
 - **Origem:** comparação e revisão editorial realizadas em conversa do projeto Bíblia HNK-MAV.
-- **Aprovação:** Efésios 2:1–3 e 2:4–6 receberam aprovação explícita do responsável. O bloco 2:7–9 permanece proposta não aprovada e não foi incluído.
+- **Aprovação:** Efésios 2:1–3, 2:4–6 e 2:7–9 receberam aprovação explícita do responsável. A expressão “bondade que tem por nós” foi adotada em substituição a “bondade para conosco”, por ser mais natural no português brasileiro contemporâneo.
 - **Expansões editoriais:** as explicações incorporadas ao texto foram aprovadas no escopo editorial desta redação; não devem ser tratadas como equivalentes palavra por palavra do texto grego. A análise detalhada de cada expansão deve constar no histórico de revisão.
-- **Fontes comparativas:** ACF, Vida do Pai e AMP foram consideradas no processo descrito na conversa. Este arquivo não reproduz extensamente traduções protegidas nem substitui o registro analítico das consultas efetivas.
+- **Fontes comparativas:** ACF, Vida do Pai e AMP foram consideradas na revisão de 2:7–9. As observações linguísticas foram organizadas a partir do texto grego e devem permanecer distinguíveis das expansões editoriais.
 - **Limite:** aprovação do texto bíblico não aprova TE, TD, FE ou FE-NA.
-- **Próxima etapa:** auditoria linguística/editorial e validação documental antes de integrar os textos à main.
+- **Próxima etapa:** continuar a revisão de Efésios 2:10 em bloco próprio, sem alterar os versículos já aprovados.
