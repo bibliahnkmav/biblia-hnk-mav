@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.3  
-**Status:** EM_REVISAO — revisão global de cobertura lexical e consistência  
+**Versão:** 0.1.4  
+**Status:** EM_REVISAO — auditoria de formas verbais, concordância e cobertura dos versículos  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -276,7 +276,7 @@ A força da promessa deve ser preservada. Entretanto, a leitura canônica não a
 O texto apresenta os anjos como agentes subordinados à ordem divina. A citação de Sl 91:11–12 na tentação de Jesus (Mt 4:6–7; Lc 4:9–12) estabelece um limite canônico decisivo: não se deve usar a promessa para testar Deus ou exigir intervenção enquanto se age presunçosamente.
 
 ### 15.6 Versículo 14 — apego, livramento e conhecimento do nome
-- **כִּי בִי חָשַׁק — *kî ḇî ḥāšaḵ*:** “porque se apegou a mim/porque pôs em mim seu amor”. A preposição בִּי (*ḇî*, “em mim”) é parte importante da expressão e não deve ser omitida na exposição.
+- **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*:** “porque se apegou a mim/porque pôs em mim seu amor”. A preposição בִּי (*ḇî*, “em mim”) é parte importante da expressão e não deve ser omitida na exposição.
 - **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, ter afeição intensa ou dedicar-se. A forma verbal descreve vínculo, não simples curiosidade intelectual.
 - **וַאֲפַלְּטֵהוּ — *wa’ăpalləṭēhû*:** “e eu o livrarei”, forma causativa da raiz פלט (*pālaṭ*), livrar ou fazer escapar.
 - **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*:** “eu o colocarei em lugar alto/seguro”, da raiz שגב (*śāgaḇ*), elevar, tornar inacessível ou proteger.
@@ -327,7 +327,7 @@ Referência de conferência: Berean Hebrew Bible, baseada no Westminster Leningr
 ### 16.2 Cobertura lexical complementada
 A seção 5 foi ampliada para não deixar de fora verbos e expressões centrais dos vv. 1–8: permanecer/pernoitar (*yitlonan*), dizer (*’omar*), refúgio e fortaleza pessoais (*maḥsî*, *ûməṣûḏāṯî*), confiar (*’eḇṭaḥ-bô*), livrar (*yaṣṣîlḵā*), cobrir (*yāsōḵ*), asas, escudo, fidelidade, terror noturno, flecha diurna, escuridão e devastação ao meio-dia.
 
-A seção 5.6 foi complementada com a expressão integral **כִּי בִי חָשַׁק — *kî ḇî ḥāšaḵ*** (“porque se apegou a mim/pôs em mim seu amor”), para preservar a preposição “em mim” que estrutura a fala divina.
+A seção 5.6 foi complementada com a expressão integral **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** (“porque se apegou a mim/pôs em mim seu amor”), para preservar a preposição “em mim” que estrutura a fala divina.
 
 ### 16.3 Ajustes de transliteração e tipografia
 - Corrigido o espaço indevido em *bəḵol-dərāḵeḵā*.
@@ -345,3 +345,61 @@ O v. 6 merece cuidado especial: a Septuaginta interpreta a ameaça do meio-dia c
 Esta revisão não equivale a uma auditoria completa de cada palavra dos 16 versículos, nem a uma comparação crítica integral entre MT, LXX, Peshitta e testemunhos de Qumran. As seções 5 e 15 registram os termos selecionados por relevância exegética, mas o TE final ainda deverá incluir uma tabela de variantes textuais relevantes e uma revisão de consistência entre cada afirmação e sua fonte.
 
 **Registro da revisão:** v0.1.3 amplia a cobertura lexical dos vv. 1–8, corrige transliterações e reforça a distinção entre texto hebraico, interpretação da Septuaginta e história da recepção. O estudo permanece EM_REVISAO.
+
+
+## 17. Auditoria de formas verbais, concordância e cobertura — v0.1.4
+
+### 17.1 Correção de transliteração no v. 14
+A forma **חָשַׁק** deve ser transliterada *ḥāšaq*, com consoante final *q* (ק), e não *ḥāšaḵ*. A expressão **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** significa “porque se apegou a mim / porque pôs em mim seu afeto”. A grafia foi corrigida nesta versão. O lema e a forma flexionada devem permanecer distinguíveis.
+
+### 17.2 Formas verbais que precisam ser lidas em sua frase
+A análise lexical deve evitar listar apenas raízes quando a forma concreta no versículo altera pessoa, aspecto, voz ou relação sintática. Para a revisão final, ficam destacados:
+- v. 1 **יִתְלוֹנָן — *yit·lōnān***: forma verbal que descreve pernoitar/permanecer; a análise deve considerar sua construção e não reduzi-la a “morar” sem explicar a imagem noturna.
+- v. 2 **אֹמַר — *’ōmar*** e **אֶבְטַח — *’eḇṭaḥ***: primeira pessoa, “direi” e “confiarei”.
+- v. 3 **יַצִּילְךָ — *yaṣṣîlḵā***: forma causativa, “ele te livrará”; **מִדֶּבֶר — *middéḇer*** e a expressão **מִקֶּטֶב הַוּוֹת — *miqqeṭeḇ hawwōṯ*** requerem atenção à construção completa, não apenas ao significado isolado dos substantivos.
+- v. 4 **יָסֶךְ — *yāsōḵ***: forma verbal da imagem de cobrir/proteger; **תַּחַת — *taḥaṯ*** introduz “debaixo de”.
+- vv. 5–6 **תִירָא — *tîrā’***, **יָעוּף — *yā‘ûp̄***, **יַהֲלֹךְ — *yahălōḵ*** e **יָשׁוּד — *yāšûḏ*** devem ser analisados em suas orações poéticas, inclusive com a repetição de “não temerás”.
+- v. 7 **יִפֹּל — *yippōl***: “cairá”; **יִגָּשׁ — *yiggāš***: “chegará/aproximar-se-á”. A imagem numérica não descreve uma estatística.
+- v. 8 **תַּבִּיט — *tabbîṭ*** e **תִּרְאֶה — *tir’eh***: formas de olhar/ver, dirigidas ao interlocutor; a frase expressa contemplação do destino dos ímpios, não convocação à vingança.
+- v. 9 **שַׂמְתָּ — *śamtā***: “puseste/estabeleceste”, segunda pessoa masculina singular; sua relação com *maḥsî* é a dificuldade sintática central.
+- v. 10 **תְאֻנֶּה — *tə’unnēh*** e **יִקְרַב — *yiqrāḇ***: não devem ser tratados como equivalentes simples; a primeira forma é rara e a frase tem construção idiomática.
+- vv. 11–12 **יְצַוֶּה — *yəṣawwēh***, **לִשְׁמָרְךָ — *lišmārəḵā***, **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** e **תִּגֹּף — *tiggōp̄***: registrar Deus como sujeito de “ordenará” e os anjos como sujeitos de “carregarão/sustentarão”.
+- v. 13 **תִּדְרֹךְ — *tidrōḵ*** e **תִּרְמֹס — *tirmōs***: “pisarás/esmagarás” e “calcarás”; são imagens de domínio sobre ameaças.
+- v. 14 **חָשַׁק — *ḥāšaq***, **אֲפַלְּטֵהוּ — *’ăpalləṭēhû***, **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*** e **יָדַע — *yāḏa‘***: vínculo, livramento, proteção em lugar elevado e conhecimento relacional.
+- v. 15 **יִקְרָאֵנִי — *yiqrā’ēnî***, **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû***, **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*** e **וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû***: invocar, responder, livrar e honrar.
+- v. 16 **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*** e **וְאַרְאֵהוּ — *wə’ar’ēhû***: satisfazer/saciar e fazer ver/mostrar.
+
+Esta lista é uma matriz de verificação das formas relevantes, não uma análise morfológica exaustiva de cada partícula, preposição, sufixo e acento poético.
+
+### 17.3 Auditoria de concordância e sujeito
+Na revisão final, conferir explicitamente quem pratica cada ação. O salmo alterna declarações sobre o fiel, fala dirigida ao fiel e fala de Deus. Em especial:
+- vv. 3–6: o sujeito das ações protetoras é Deus, ainda que o sujeito gramatical de algumas orações poéticas seja a ameaça personificada.
+- vv. 11–12: Deus ordena; os anjos executam o serviço de guardar e sustentar.
+- vv. 14–16: Deus fala em primeira pessoa e promete agir em favor daquele que se apega a Ele, conhece Seu nome e O invoca.
+Não transferir para o ser humano a agência que o texto atribui a Deus, nem atribuir autonomia aos anjos.
+
+### 17.4 Controle de completude por versículo
+A revisão lexical passa a usar a seguinte matriz de controle:
+- v. 1: יֹשֵׁב, סֵתֶר, עֶלְיוֹן, צֵל, שַׁדַּי, יִתְלוֹנָן.
+- v. 2: אֹמַר, יְהוָה, מַחְסִי, מְצוּדָתִי, אֱלֹהַי, אֶבְטַח.
+- v. 3: יַצִּילְךָ, פַּח, יָקוּשׁ, דֶּבֶר, הַוּוֹת.
+- v. 4: אֶבְרָתוֹ, יָסֶךְ, כְּנָפָיו, צִנָּה, סֹחֵרָה, אֲמִתּוֹ.
+- v. 5: תִירָא, פַּחַד, לָיְלָה, חֵץ, יָעוּף, יוֹמָם.
+- v. 6: אֹפֶל, יַהֲלֹךְ, קֶטֶב, יָשׁוּד, צָהֳרָיִם.
+- v. 7: יִפֹּל, אֶלֶף, רְבָבָה, מִצִּדְּךָ, מִימִינֶךָ.
+- v. 8: רַק, בְּעֵינֶיךָ, תַּבִּיט, שִׁלֻּמַת, רְשָׁעִים, תִּרְאֶה.
+- v. 9: מַחְסִי, עֶלְיוֹן, שַׂמְתָּ, מָעוֹן.
+- v. 10: לֹא־תְאֻנֶּה, רָעָה, נֶגַע, יִקְרַב, אֹהֶל.
+- v. 11: מַלְאָכָיו, יְצַוֶּה, לִשְׁמָרְךָ, דְּרָכֶיךָ.
+- v. 12: כַּפַּיִם, יִשָּׂאוּנְךָ, תִּגֹּף, אֶבֶן, רֶגֶל.
+- v. 13: שַׁחַל, פֶּתֶן, כְּפִיר, תַּנִּין, תִּדְרֹךְ, תִּרְמֹס.
+- v. 14: חָשַׁק, פָּלַט, שָׂגַב, יָדַע, שְׁמִי.
+- v. 15: קָרָא, עָנָה, צָרָה, חָלַץ, כָּבֵד.
+- v. 16: אֹרֶךְ יָמִים, שָׂבַע, רָאָה, יְשׁוּעָה.
+
+A matriz identifica itens a conferir e não afirma que todos já receberam análise individual completa. Ela servirá para a auditoria final contra o texto hebraico vocalizado e as versões antigas.
+
+### 17.5 Limite e próxima revisão
+A revisão v0.1.4 corrige a transliteração de *ḥāšaq* e estabelece um controle explícito das formas verbais, sujeitos e vocabulário relevante por versículo. Permanecem necessárias: (a) conferência palavra por palavra da matriz; (b) padronização definitiva da transliteração; (c) comparação documentada de variantes relevantes MT/LXX/Peshitta/11Q11; (d) cotejo das expansões HNK-MAV com o texto-base; (e) revisão bibliográfica final.
+
+**Status:** EM_REVISAO. Esta atualização não aprova o TE, não inicia TD/FE e não altera o texto canônico.
