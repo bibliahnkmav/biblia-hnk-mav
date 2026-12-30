@@ -1,7 +1,7 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 2.4.0  
+**Versão:** 2.5.0  
 **Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial inicial concluída para os Salmos 1–150; exegese aprofundada e cotejo integral dos textos canônicos HNK-MAV permanecem pendentes.  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
@@ -2698,7 +2698,7 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 
 **Nota de numeração — Salmos 9–10:** o sumário mantém a numeração hebraica tradicional (Texto Massorético), que apresenta os Salmos 9 e 10 como composições numeradas separadamente. Há testemunhos antigos, especialmente a Septuaginta, que os contam como uma unidade (Salmo 9 na numeração grega), em razão de sua continuidade temática e de características de acróstico alfabético. A divisão adotada no sumário não nega essa relação literária; referências em fontes que seguem a numeração grega/latina podem exigir conversão.
 
-## 5. Próximas entregas previstas
+## 5. Histórico de entregas e situação atual
 
 - **Entrega 1:** Salmos 1–10 — registrada na versão 0.1.0.
 - **Entrega 2:** Salmos 11–20 — registrada na versão 0.2.0.
@@ -2718,10 +2718,10 @@ Este índice reúne temas identificados nos Salmos 1–150. As referências indi
 - **Entrega 16:** Salmos 143–150 — registrada nesta versão 1.6.0; conteúdo dos 150 Salmos concluído.
 - **Auditoria estrutural:** concluída na versão 1.6.1 — 150 títulos únicos, campos padronizados em todas as entradas, índice com referências aos 150 Salmos e tabela sem interrupções de formatação.
 - **Validação bíblico-editorial:** iniciada na versão 1.6.2; cotejo inicial dos Salmos 23 e 91 e validação do bloco 1–10 registrados em `VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`.
-- **Validação bíblico-editorial:** blocos 1–60 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 41–60 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
-- **Validação bíblico-editorial:** blocos 1–70 conferidos em nível inicial; a validação integral dos 150 Salmos permanece pendente. A conferência dos blocos 61–70 não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
-- **Validação bíblico-editorial:** blocos 1–110 conferidos em nível inicial; permanecem pendentes os blocos 111–150. A conferência não equivale a cotejo com redações canônicas HNK-MAV aprovadas individuais.
-- **Próxima etapa:** validação dos Salmos 111–120, mantendo a distinção entre textos HNK-MAV aprovados e testemunhos bíblicos de comparação.
+- **Validação bíblico-editorial inicial:** concluída para os blocos 1–150, conforme relatório relacionado, versão interna 1.6.0. A conclusão é preliminar e não equivale a exegese exaustiva nem a cotejo integral com redações canônicas HNK-MAV aprovadas individuais.
+- **Auditoria editorial geral do sumário e índice:** registrada em `AUDITORIA_EDITORIAL_SUMARIO_INDICE_SALMOS_v1.0.0.md`, versão 1.0.0, com situação técnica concluída e aprovação editorial ainda pendente.
+- **Situação atual:** cobertura dos 150 Salmos e do índice confirmada; permanecem como etapas futuras a conferência aprofundada das referências de versículos contra textos-base identificados e a eventual revisão editorial das duas etiquetas temáticas repetidas, sem alteração automática.
+- **Próxima etapa:** decidir a prioridade entre aprofundar a auditoria das referências e iniciar, mediante protocolo e aprovação, estudos TE de passagens selecionadas. Esta seção não inicia estudos automaticamente.
 
 ---
 
@@ -2733,7 +2733,7 @@ A auditoria estrutural foi realizada após a conclusão do conteúdo dos 150 Sal
 
 - **Cobertura do sumário:** 150 títulos identificados, sem Salmos ausentes ou títulos duplicados.
 - **Padronização:** todas as 150 entradas contêm subtítulo, versículos-chave, tema central, tema teológico, tema terapêutico-humano, tema espiritual-devocional e palavras-chave.
-- **Índice temático:** 233 linhas temáticas; referências identificadas para todos os Salmos 1–150.
+- **Índice temático:** 233 linhas temáticas na versão auditada à época; referências identificadas para todos os Salmos 1–150. O quantitativo atual é 248 linhas de conteúdo, conforme a auditoria editorial registrada na versão 2.5.0.
 - **Formatação:** tabela do índice contínua, com cabeçalho único e sem linhas em branco interrompendo sua estrutura.
 - **Estrutura documental:** uma seção de índice, uma seção de critérios, uma seção de cronograma e seções de sumário numeradas em sequência.
 
@@ -2879,4 +2879,33 @@ A validação inicial do bloco **Salmos 101–110** foi concluída e registrada 
 - **Proveniência e limite:** conferência do sumário e do índice com o texto bíblico de referência e comentários/estudos acadêmicos. Não constitui cotejo de redações canônicas HNK-MAV aprovadas individuais para Salmos 101–110, nem exegese exaustiva. Nenhum texto canônico foi alterado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.
 - **Relatório detalhado:** `docs/indices/VALIDACAO_BIBLICO_EDITORIAL_SALMOS_v0.1.0.md`, versão 1.2.0.
 
-**Próxima etapa:** validação inicial de Salmos 111–120.
+**Registro histórico:** na data desta atualização intermediária, a próxima etapa prevista era a validação inicial de Salmos 111–120. Os blocos posteriores, 111–150, foram concluídos e estão registrados nas seções posteriores do relatório de validação.
+
+
+---
+
+## 15. Auditoria editorial geral — versão 2.5.0
+
+A auditoria geral examinou a estrutura do sumário, a cobertura das entradas, a consistência formal do índice temático, a numeração das referências de Salmos, a coerência global das categorias e a atualidade das informações de governança. O relatório completo está em `docs/indices/AUDITORIA_EDITORIAL_SUMARIO_INDICE_SALMOS_v1.0.0.md`.
+
+### 15.1. Resultado estrutural
+
+- 150 cabeçalhos de Salmo, em sequência contínua de 1 a 150, sem ausência ou duplicação.
+- Todas as entradas apresentam título no cabeçalho e os sete campos descritivos previstos: subtítulo, versículos-chave, tema central, tema teológico, tema terapêutico-humano, tema espiritual-devocional e palavras-chave.
+- O índice temático contém 248 linhas de conteúdo, além do cabeçalho.
+- As referências do índice abrangem todos os Salmos de 1 a 150; não foram encontrados números de Salmo fora desse intervalo.
+- Duas etiquetas temáticas se repetem em linhas distintas, mas apontam para conjuntos de referências diferentes. A repetição não é duplicação de linha nem falha estrutural; eventual refinamento de nomenclatura fica como proposta editorial.
+
+### 15.2. Correções de atualidade documental
+
+As instruções de continuidade da seção 5 foram atualizadas para refletir a conclusão dos 150 blocos. A indicação intermediária de que a próxima etapa seria 111–120 foi preservada como registro histórico, mas explicitamente identificada como tal. O quantitativo de 233 linhas da auditoria estrutural anterior foi mantido como dado histórico daquela versão e distinguido do total atual de 248 linhas.
+
+### 15.3. Limites da auditoria
+
+A conferência numérica verifica a presença de referências a Salmos 1–150, mas não certifica, por si só, que cada intervalo de versículos respeita o limite de versículos do respectivo Salmo em todas as tradições de numeração. O cotejo integral dessas referências com uma edição bíblica-base identificada permanece como etapa própria. O repositório consultado contém textos HNK-MAV aprovados individuais localizados para Salmos 23 e 91; a auditoria não presume a existência de textos canônicos aprovados para as outras 148 passagens.
+
+A coerência temática foi examinada em nível editorial e de indexação, aproveitando a validação inicial já registrada. Não equivale a nova exegese exaustiva dos 150 poemas nem substitui a validação individual de cada texto canônico.
+
+### 15.4. Status e preservação
+
+Esta auditoria é uma entrega técnica documental, não uma aprovação editorial do conteúdo bíblico ou dos estudos. Nenhum texto canônico foi alterado. Nenhum TE, TD, FE ou FE-NA foi iniciado ou aprovado. A revisão das duas etiquetas temáticas repetidas permanece como possibilidade de melhoria, não aplicada nesta versão.
