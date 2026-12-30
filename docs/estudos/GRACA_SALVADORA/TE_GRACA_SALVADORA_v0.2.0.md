@@ -19,7 +19,7 @@ approval: "AS explícito do responsável em 2026-12-30"
 **Status documental:** consolidação registrada; conferência bibliográfica e colação textual sistemática permanecem pendentes.  
 **Escopo:** um único TE integrado, organizado em sete partes. Os antigos Cadernos 1–6 são fontes preliminares incorporadas criticamente, não estudos paralelos nem autoridades doutrinárias independentes.
 
-> **Nota de proveniência:** esta versão registra o manuscrito único de sete partes aprovado pelo responsável. A organização preserva sua estrutura temática, eixos, síntese e ressalvas. A conferência final de edições, páginas, aparatos e testemunhos textuais ainda deverá ser completada; por isso, não se declara auditoria bibliográfica integral nem colação completa da Peshitta Original, do Texto Massorético, da Septuaginta ou do aparato crítico grego.
+> **Nota de proveniência e fidelidade documental:** o responsável aprovou explicitamente, em 30/12/2026, o manuscrito consolidado de sete partes apresentado no chat. O texto deste arquivo foi recomposto para registro no GitHub a partir do conteúdo recuperável e do resumo estruturado desse manuscrito; portanto, é uma consolidação documental fiel ao escopo, aos sete eixos, às conclusões e às ressalvas recuperadas, mas **não deve ser tratado como transcrição literal palavra por palavra da resposta aprovada no chat**. Recomenda-se conferência editorial do arquivo no PR antes do merge. A conferência final de edições, páginas, aparatos e testemunhos textuais ainda deverá ser completada; por isso, não se declara auditoria bibliográfica integral nem colação completa da Peshitta Original, do Texto Massorético, da Septuaginta ou do aparato crítico grego.
 
 ---
 
