@@ -4,8 +4,8 @@ study_model: FE
 title: "Medo e Fé — Confiar em Deus sem fingir que não sentimos medo"
 version: 0.1.0
 date: 2026-12-31
-status: MINUTA_PARA_REVISAO
-approval: PENDENTE_DE_APROVACAO
+status: APROVADO
+approval: APROVADO
 foundation_te: docs/estudos/TEMATICOS/MEDO_E_FE/TE_MEDO_E_FE_v0.2.0.md
 foundation_td: docs/estudos/TEMATICOS/MEDO_E_FE/TD_MEDO_E_FE_v0.1.0.md
 branch: estudos/medo-e-fe-te
@@ -18,7 +18,7 @@ duration_minutes: 18
 
 **Modelo:** FE — Focado para Espiritualidade  
 **Versão:** 0.1.0  
-**Status:** MINUTA PARA REVISÃO — NÃO APROVADA  
+**Status:** APROVADO  
 **Duração prevista:** 18 minutos  
 **Público:** geral  
 **Fundamento:** TE — Medo e Fé v0.2.0 e TD — Medo e Fé v0.1.0.
@@ -195,7 +195,7 @@ Se houver necessidade de reduzir a exposição para 15 minutos, mantenha a abert
 
 - **TE de fundamento:** Medo e Fé v0.2.0 — aprovado.
 - **TD de fundamento:** Medo e Fé v0.1.0 — aprovado.
-- **Status deste FE:** minuta para revisão; não aprovado.
+- **Status deste FE:** aprovado pelo responsável em 31/12/2026.
 - **Duração planejada:** 18 minutos; máximo de 20 minutos.
 - **Público:** geral.
 - **Linguagem:** simples, natural e acessível a pessoas sem formação bíblica ou teológica.
