@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.28  
+**Versão:** 0.1.29  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -34,7 +34,7 @@ Uma estrutura tripartida também é possível: vv. 1–2 como confissão; vv. 3�
 O movimento teológico não é simplesmente “perigo removido”; o poema culmina na declaração divina: “estarei com ele na angústia” (v. 15). A presença na angústia é parte explícita da promessa.
 
 ## 5. Texto original e observações linguísticas iniciais
-Texto principal de análise: Texto Massorético hebraico. A transliteração abaixo é simplificada e deverá ser uniformizada na revisão final. Os significados são contextuais, não substituem a análise lexical completa.
+Texto principal de análise: Texto Massorético hebraico. A transliteração abaixo segue a convenção acadêmica adotada na seção 34; variantes históricas ainda identificadas serão uniformizadas na revisão final. Os significados são contextuais, não substituem a análise lexical completa.
 
 ### 5.1 Versículos 1–2: habitar e confiar
 - **יֹשֵׁב — *yōšēḇ*:** particípio de “sentar-se, permanecer, habitar”. No contexto, descreve permanência, não visita ocasional.
@@ -44,7 +44,7 @@ Texto principal de análise: Texto Massorético hebraico. A transliteração aba
 - **צֵל — *ṣēl*:** sombra; imagem de abrigo e proteção.
 - **מַחְסֶה — *maḥseh*:** refúgio, abrigo.
 - **מְצוּדָה — *məṣûḏāh*:** fortaleza, lugar fortificado.
-- **יִתְלוֹנָן — *yit·lōnān*:** imperfeito yiqtol, 3ª pessoa masculina singular, padrão Hithpolel, da raiz לון/לין (*lûn/lîn*), “passar a noite, pernoitar, hospedar-se”. A imagem é de permanecer sob a sombra do Todo-Poderoso. A identificação como Hithpolel é corroborada por análises morfológicas do WLC/OSHB e por gramática hebraica; não confundir com a forma mais genérica “reflexiva/intensiva”.
+- **יִתְלוֹנָן — *yitlōnān*:** imperfeito yiqtol, 3ª pessoa masculina singular, padrão Hithpolel, da raiz לון/לין (*lûn/lîn*), “passar a noite, pernoitar, hospedar-se”. A imagem é de permanecer sob a sombra do Todo-Poderoso. A identificação como Hithpolel é corroborada por análises morfológicas do WLC/OSHB e por gramática hebraica; não confundir com a forma mais genérica “reflexiva/intensiva”.
 - **אֹמַר — *’ōmar*:** “direi” ou “digo”, forma verbal de אמר (*’āmar*). Introduz a confissão pessoal do v. 2.
 - **מַחְסִי — *maḥsî*:** “meu refúgio”, substantivo מַחְסֶה (*maḥseh*) com sufixo de primeira pessoa.
 - **וּמְצוּדָתִי — *ûməṣûḏāṯî*:** “e minha fortaleza”, da palavra מְצוּדָה (*məṣûḏāh*), com sufixo “minha”.
@@ -1708,3 +1708,50 @@ A inspeção das seções 5.1, 5.2, 27.1–27.3, das tabelas lexicais e do hist�
 Esta auditoria reconcilia as afirmações internas e identifica correções editoriais necessárias para os vv. 1–4. A conferência lexical e morfológica foi confrontada com as fontes digitais OSHB/WLC e referências gramaticais já registradas no documento, mas ainda não houve colação integral, palavra por palavra, com uma edição crítica impressa do Texto Massorético nem consulta direta a BDB/HALOT. Por isso, as análises dependentes de יָסֶךְ e de termos raros permanecem provisórias.
 
 **Status:** TE Salmo 91 v0.1.28 — EM_REVISAO. Auditoria cruzada dos vv. 1–4 registrada; correções estruturais e uniformização do corpo principal ainda serão aplicadas em etapa editorial controlada. Texto canônico HNK-MAV inalterado.
+
+
+## 42. Auditoria cruzada dos vv. 5–8 — reconciliação de formas e análises — v0.1.29
+
+### 42.1 v. 5 — לֹא־תִירָא מִפַּחַד לָיְלָה
+- **לֹא־תִירָא — *lō-tîrā’*:** forma verbal Qal yiqtol, 2ª pessoa masculina singular, da raiz ירא (*yārē’*), precedida pela negação לֹא (*lō’*). O sentido no contexto é “não temerás”; a forma é dirigida ao interlocutor do salmo.
+- **מִפַּחַד — *mippaḥaḏ*:** מִן (*min*, “de/por causa de”) assimilado à פ inicial de פַּחַד (*paḥaḏ*), substantivo “terror/pavor”. Não confundir o substantivo com a raiz verbal “temer”.
+- **לָיְלָה — *lāylāh*:** “noite”; a expressão descreve o terror noturno, não necessariamente um evento sobrenatural específico.
+- **מֵחֵץ — *mēḥēṣ*:** “da flecha”; preposição מִן assimilada + חֵץ (*ḥēṣ*).
+- **יָעוּף — *yā‘ûp̄*:** Qal yiqtol, 3ª pessoa masculina singular, de עוף (*‘ûp̄*), “voar”. O sujeito é “flecha”.
+- **יוֹמָם — *yômām*:** “de dia/durante o dia”. O paralelismo noite/dia comunica abrangência poética do perigo.
+
+### 42.2 v. 6 — מִדֶּבֶר ... בָּאֹפֶל ... מִקֶּטֶב
+- **מִדֶּבֶר — *middéḇer* (forma provisória a corrigir):** a forma corrente do documento mistura acento de português com a transliteração. A apresentação acadêmica deve ser *middéḇer* apenas se a convenção escolhida marcar o acento dessa maneira; como a seção 34 não estabeleceu acento prosódico, preferir *middeḇer* ou explicitar regra uniforme. A forma hebraica é מִדֶּבֶר, preposição מִן assimilada + דֶּבֶר (“peste/praga”). Não confundir transliteração acadêmica com acentuação ortográfica portuguesa.
+- **בָּאֹפֶל — *bā’ōp̄el*:** בְּ (“em/na”) + אֹפֶל (“escuridão”), com a forma vocalizada e a contração representadas na transliteração. Significa “na escuridão”.
+- **יַהֲלֹךְ — *yahălōḵ*:** Qal yiqtol, 3ª pessoa masculina singular, de הלך (*hālaḵ*), “andar/caminhar”. O sujeito pode ser a ameaça personificada descrita poeticamente.
+- **מִקֶּטֶב — *miqqeṭeḇ*:** preposição מִן assimilada + קֶטֶב (*qeṭeḇ*), termo raro associado a devastação/pestilência. Não transformar a palavra, por si só, em nome próprio de entidade demoníaca.
+- **יָשׁוּד — *yāšûḏ*:** Qal yiqtol, 3ª pessoa masculina singular, da raiz שדד (*šāḏaḏ*), “devastar/assolar”. O sujeito é a força devastadora poeticamente descrita.
+- **צָהֳרָיִם — *ṣohŏrāyim*:** “meio-dia”. O conjunto expressa perigo que assola em pleno dia.
+
+### 42.3 v. 7 — יִפֹּל מִצִּדְּךָ אֶלֶף...
+- **יִפֹּל — *yippōl*:** Qal yiqtol, 3ª pessoa masculina singular, de נפל (*nāpal*), “cair”. A forma introduz a imagem de milhares caindo ao redor.
+- **אֶלֶף — *’elep̄*:** “mil”; **רְבָבָה — *rəḇāḇāh*:** “dez mil/miríade”. Os números têm força poética e não devem ser tratados como previsão estatística.
+- **מִצִּדְּךָ — *miṣṣiddəḵā*:** מִן assimilado + צַד (*ṣaḏ*, “lado”) + sufixo 2ms; “ao teu lado/de teu lado”.
+- **מִימִינֶךָ — *mîmînəḵā*:** מִן assimilado + יָמִין (*yāmîn*, “direita”) + sufixo 2ms; “à tua direita”.
+- **אֵלֶיךָ — *’ēleḵā*:** “a ti/para ti”; **לֹא יִגָּשׁ — *lō’ yiggāš*:** “não se aproximará”, com יִגָּשׁ como forma Qal yiqtol 3ms de נגשׁ (*nāgaš*), aproximar-se. O sujeito é aquilo que foi descrito como ameaça.
+
+### 42.4 v. 8 — רַק בְּעֵינֶיךָ תַבִּיט...
+- **רַק — *raq*:** somente, apenas.
+- **בְּעֵינֶיךָ — *bə‘ênêḵā*:** “com teus olhos”; בְּ + עַיִן (*‘ayin*, “olho”) em forma dual construta com sufixo 2ms. O dual é compatível com a referência aos dois olhos.
+- **תַבִּיט — *taḇḇîṭ*:** Hifil yiqtol, 2ª pessoa masculina singular, de נבט (*nāḇaṭ*), “olhar/observar”. No contexto, o interlocutor verá o resultado descrito.
+- **וְשִׁלֻּמַת — *wəšillumaṯ*:** “e a retribuição”; forma nominal relacionada a שלם (*šālam*), com sentido de pagamento/retribuição. A construção exata deve ser mantida ligada ao complemento seguinte.
+- **רְשָׁעִים — *rəšā‘îm*:** “ímpios”, plural de רָשָׁע (*rāšā‘*).
+- **תִּרְאֶה — *tir’eh*:** Qal yiqtol, 2ª pessoa masculina singular, de ראה (*rā’āh*), “ver”. A repetição de ver/observar reforça a cena, mas não autoriza aplicação vingativa.
+
+### 42.5 Contradições e correções editoriais identificadas
+1. A nota do v. 6 usa *middéḇer*, forma que introduz acento agudo não explicado pela convenção acadêmica. A forma será uniformizada depois de fixar explicitamente o tratamento de acento e sílaba tônica em toda a transliteração.
+2. A nota inicial do v. 5 apresenta *lō-tîrā’* como “não temerás”, mas deve explicitar que a forma é 2ms, não 3ms nem infinitivo.
+3. A seção 28.1 já fornece análise morfológica de *yā‘ûp̄*; a seção 5.2 deve ser harmonizada com ela, evitando duplicação com diferenças de terminologia.
+4. O documento deve manter separadas as formas do v. 7 (*miṣṣiddəḵā*, *mîmînəḵā*) e suas decomposições morfológicas, sem inserir “mão” no texto.
+5. As seções 5.2, 15.2, 28.2 e 33 repetem o debate sobre *qeṭeḇ* e *wəsōḥērāh*. Na consolidação final, manter uma exposição principal e remeter as demais a notas de histórico.
+6. A nota sobre יָהֲלֹךְ deve ser conferida na vocalização exata do MT usado; a forma citada no documento é יַהֲלֹךְ, e a transliteração *yahălōḵ* deve acompanhar essa vocalização sem variação.
+
+### 42.6 Limites e encaminhamento
+As análises dos vv. 5–8 foram reconciliadas com as tabelas morfológicas e com as notas já existentes no documento. Termos raros e questões de acentuação/transliteração permanecem explicitamente pendentes quando não há base suficiente para uma decisão. Não se afirma que houve colação integral com BHS/BHQ ou consulta direta a BDB/HALOT nesta etapa.
+
+**Status:** TE Salmo 91 v0.1.29 — EM_REVISAO. Auditoria cruzada dos vv. 5–8 registrada. A normalização do corpo principal ainda requer aplicação controlada das correções identificadas. Texto canônico HNK-MAV inalterado.
