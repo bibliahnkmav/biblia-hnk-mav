@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.19  
+**Versão:** 0.1.20  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1379,3 +1379,36 @@ A bibliografia de Pajunen registra outro testemunho de Salmo 91 em Qumran, 4Q84,
 - Septuaginta, Salmo 90 (correspondente ao MT Salmo 91), texto grego consultado digitalmente; a conferência de aparato crítico de Rahlfs-Hanhart permanece pendente.
 
 **Status:** TE Salmo 91 v0.1.19 — EM_REVISAO. A comparação textual preliminar foi documentada, mas ainda requer conferência do aparato crítico, colação integral da Peshitta e verificação direta das variantes de 11Q11/4Q84 antes da aprovação final.
+
+
+## 33. Auditoria focal das formas lexicais pendentes — v0.1.20
+
+### 33.1 v. 4 — יָסֶךְ (*yāseḵ*)
+A forma יָסֶךְ (*yāseḵ*) é analisada como Hifil yiqtol, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), “cobrir, proteger, abrigar/sombrear”. O sujeito é o Senhor; o destinatário aparece em לָךְ (*lāḵ*, “para ti”). A tradução contextual “Ele te cobrirá/protegerá” comunica a imagem. A análise não deve ser confundida com o verbo סכך em outra vocalização ou com uma forma de raiz diferente. Rashi explica a forma como “te cobrirá”, e léxicos/interlineares consultados também a relacionam ao campo de cobrir/proteger.
+
+### 33.2 v. 4 — וְסֹחֵרָה (*wəsōḥērāh*)
+O substantivo סֹחֵרָה (*sōḥērāh*) ocorre apenas aqui no Texto Massorético. A interpretação tradicional o entende como escudo/broquel, algo que envolve ou circunda. A nota da NET Bible registra que HALOT, considerando cognatos, propõe “muro/parede” em vez de um segundo tipo de escudo. A associação com צִנָּה (*ṣinnāh*, escudo grande) e o contexto de proteção favorecem a ideia geral de defesa envolvente; não permitem afirmar com certeza se a imagem específica é um broquel, uma proteção circular ou um muro defensivo. A redação do TE deve conservar a incerteza lexical e explicar o efeito poético: a fidelidade de Deus é apresentada como proteção que envolve.
+
+### 33.3 v. 6 — קֶטֶב (*qeṭeḇ*)
+O substantivo קֶטֶב (*qeṭeḇ*) significa destruição, ruína ou calamidade devastadora; aparece em paralelismo com דֶּבֶר (*deḇer*, peste/pestilência). A tradição grega traduz a expressão com δαιμονίου μεσημβρινοῦ (*daimoníou mesēmbrinoû*, “demônio do meio-dia”), interpretação antiga que personifica ou especifica a ameaça. Essa leitura grega é relevante para a história da interpretação, mas não corresponde ao significado lexical direto demonstrável de קֶטֶב no Texto Massorético. O TE não deve declarar que o hebraico diz “demônio”, nem descartar a dimensão histórica da interpretação grega. Formulação recomendada: “a calamidade destruidora que assola ao meio-dia”; em nota, registrar a personificação presente na LXX.
+
+### 33.4 v. 10 — תְּאֻנֶּה (*tə’unnēh*)
+A forma é rara e sua análise não é inteiramente uniforme nas ferramentas consultadas. Uma análise morfológica a identifica como Pual yiqtol, 3ª pessoa feminina singular, relacionada à raiz אָנָה (*’ānāh*), com sentido contextual “sobrevir/acontecer/atingir”. Outra tradição lexicográfica registra a forma sob uma raiz rara associada a encontrar/encontrar-se oportunamente. Como o sujeito é רָעָה (*rā‘āh*, “mal/calamidade”), feminino singular, a tradução contextual “não sobrevirá a você” é adequada; porém, a raiz e a nuance exata devem permanecer assinaladas como discutidas até consulta direta de léxicos acadêmicos completos e aparato crítico. Não afirmar que a análise está definitivamente resolvida.
+
+### 33.5 Critérios de redação e correção
+1. No v. 4, manter “cobrir/proteger” para יָסֶךְ (*yāseḵ*) e apresentar “escudo envolvente/proteção que circunda” como sentido geral de וְסֹחֵרָה (*wəsōḥērāh*), com nota sobre a alternativa “muro”.
+2. No v. 6, manter “calamidade destruidora” para קֶטֶב (*qeṭeḇ*) no plano lexical do MT; registrar “demônio do meio-dia” exclusivamente como leitura da LXX.
+3. No v. 10, manter “não sobrevirá” como tradução contextual, explicitando que a classificação morfológica/etimológica de תְּאֻנֶּה (*tə’unnēh*) ainda exige confirmação em léxicos especializados.
+4. Não transformar as alternativas lexicais em variantes do texto canônico sem evidência manuscrita.
+5. As notas linguísticas devem distinguir lema, forma flexionada, transliteração, morfologia e sentido contextual.
+
+### 33.6 Fontes efetivamente consultadas nesta auditoria
+- Rashi, comentário a Salmo 91:4, para a explicação tradicional de יָסֶךְ e סֹחֵרָה.
+- NET Bible, nota textual/tradutória a Salmo 91:4, para a discussão “broquel/escudo” versus “muro” em וְסֹחֵרָה.
+- Interlinear/lexical de Salmo 91:4, para a análise de יָסֶךְ como forma de סכך e seu campo semântico.
+- Interlinear/lexical de Salmo 91:10, que apresenta análise Pual de תְּאֻנֶּה relacionada a אָנָה; ferramenta lexical alternativa registra análise diferente, razão pela qual a incerteza foi preservada.
+- Léxico de קֶטֶב e análise de Salmo 91:6, para “destruição/ruína/calamidade” em paralelo com peste.
+
+**Limite:** as consultas acima são ferramentas e recursos digitais, não substituem consulta direta às edições críticas completas de BDB, HALOT e DCH. A classificação de תְּאֻנֶּה permanece explicitamente provisória.
+
+**Status:** TE Salmo 91 v0.1.20 — EM_REVISAO. Esta auditoria resolve a redação recomendada de quatro formas pendentes, sem alegar que todas as questões filológicas estejam definitivamente encerradas.
