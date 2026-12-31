@@ -228,3 +228,163 @@ O parágrafo seguinte (4:19–21) conecta o amor a Deus ao amor concreto ao irm�
 - A análise de Gênesis 3 e Salmo 56 é preliminar e ainda requer comparação de comentários especializados e testemunhos antigos.
 
 **Status mantido:** EM_ELABORACAO. O TE não está concluído nem aprovado; TD e FE continuam não iniciados.
+
+
+## 13. Terceira etapa — medo diante de ameaça, vulnerabilidade e pressão humana
+
+### 13.1. Gênesis 15:1 — “Não temas, Abrão”
+
+**Texto hebraico:** אַל־תִּירָא אַבְרָם אָנֹכִי מָגֵן לָךְ  
+**Transliteração:** *ʾal-tîrāʾ ʾAḇrām, ʾānōḵî māgēn lāḵ*  
+**Sentido:** “Não temas, Abrão; Eu sou escudo para ti”.
+
+A expressão אַל־תִּירָא (*ʾal-tîrāʾ*) combina a partícula negativa אַל (*ʾal*) com a forma verbal de ירא (*yrʾ*), em uma proibição/ordem negativa dirigida a Abrão. O enunciado não termina na ordem: a razão oferecida é a identidade e a ação protetora de Deus — “Eu sou escudo para ti” — seguida da declaração sobre a recompensa.
+
+**Contexto literário:** Gênesis 15 começa com “depois destas coisas”, ligando a cena ao capítulo 14, no qual Abrão resgata Ló e enfrenta reis. Em seguida, o diálogo revela a preocupação de Abrão com a ausência de descendência e com o herdeiro de sua casa (15:2–3). O texto não declara explicitamente, em 15:1, qual pensamento específico provocou o temor. A ameaça de represália é uma interpretação possível presente em algumas tradições exegéticas judaicas, mas não deve ser afirmada como a única explicação do narrador.
+
+**Teologia do texto:** a palavra de encorajamento está fundamentada na promessa de proteção e na relação de aliança que será desenvolvida na unidade. “Não temas” não é uma fórmula autônoma de positividade; está ancorada no que Deus declara ser e fazer em favor de Abrão.
+
+**Limite:** não transformar a promessa específica a Abrão em garantia indiscriminada de que todo fiel estará protegido de qualquer dano físico.
+
+### 13.2. Êxodo 14:10–14 — medo diante de perigo concreto
+
+**Texto hebraico de 14:10 (trecho):** וַיִּירְאוּ מְאֹד וַיִּצְעֲקוּ בְנֵי־יִשְׂרָאֵל אֶל־יְהוָה  
+**Transliteração:** *wayyîreʾû meʾōḏ wayyiṣʿaqû ḇənê yiśrāʾēl ʾel-YHWH*  
+**Sentido:** “E tiveram muito medo; então os filhos de Israel clamaram ao Senhor”.
+
+A forma וַיִּירְאוּ (*wayyîreʾû*) é Qal wayyiqtol, terceira pessoa masculina plural, da raiz ירא. O intensificador מְאֹד (*meʾōḏ*, “muito”) ressalta a intensidade da reação. O versículo apresenta, lado a lado, medo intenso e clamor ao Senhor. A narrativa não descreve o medo como inexistente ou imaginário: o exército egípcio os perseguia e o mar estava diante deles.
+
+**Movimento narrativo:**
+1. Israel vê os egípcios aproximando-se e sente grande medo (v. 10).
+2. O povo clama ao Senhor (v. 10).
+3. Em seguida, dirige a Moisés uma reclamação marcada por ironia e percepção de morte iminente (vv. 11–12).
+4. Moisés responde com uma convocação a não temer, permanecer firme e observar a salvação do Senhor (v. 13).
+5. O texto anuncia a ação divina e ordena ao povo que avance (vv. 13–15).
+
+**Distinção importante:** o clamor a Deus e a reclamação contra Moisés aparecem na mesma cena. O texto permite observar respostas diferentes que emergem da mesma situação de medo. Não se deve, porém, concluir que o simples fato de clamar prova maturidade espiritual, nem que toda reclamação posterior seja explicada apenas pela emoção.
+
+**Contexto teológico:** a narrativa destaca a iniciativa e o poder de YHWH na libertação de Israel, em continuidade com o conflito entre YHWH e Faraó. A ordem “não temais” está ligada à intervenção salvadora específica narrada nesse evento.
+
+**Limite:** o episódio não autoriza prometer que todo perigo contemporâneo será removido de modo miraculoso ou imediato.
+
+### 13.3. Deuteronômio 31:6–8 — coragem fundada na presença e fidelidade de Deus
+
+**Expressões hebraicas centrais:**
+- חִזְקוּ וְאִמְצוּ (*ḥizqû weʾimṣû*): “sede fortes e corajosos”.
+- לֹא תִירְאוּ (*lōʾ tîreʾû*): “não temais”.
+- לֹא יַרְפְּךָ וְלֹא יַעַזְבֶךָ (*lōʾ yarpeḵā welōʾ yaʿazḇeḵā*): “não te deixará nem te abandonará”, conforme o sentido da construção.
+
+O discurso está situado na transição de liderança de Moisés para Josué e na entrada de Israel na terra prometida. Em 31:6, a exortação é dirigida ao povo; em 31:7–8, Moisés dirige palavras a Josué diante de Israel. A promessa da presença de Deus acompanha a comissão e a responsabilidade de conduzir o povo.
+
+O verbo ירא aparece em uma construção negativa dirigida à comunidade. O texto também utiliza outro verbo, ערץ (*ʿāraṣ*), no sentido de ficar aterrorizado/amedrontado, mostrando que a exortação reúne termos próximos, mas não idênticos.
+
+**Fundamento da coragem:** o povo não é chamado a confiar em sua autossuficiência. A razão explícita é que YHWH vai com eles e não os abandonará; Josué recebe a mesma garantia no contexto de sua missão.
+
+**Limite hermenêutico:** a promessa está inserida na aliança e na missão histórica de Israel. A aplicação cristã pode extrair o princípio teológico da fidelidade e presença de Deus, mas deve evitar apagar o contexto original ou transformar o texto em garantia de sucesso em qualquer empreendimento individual.
+
+### 13.4. Provérbios 29:25 — o laço do medo humano
+
+**Texto hebraico:** חֶרְדַּת אָדָם יִתֵּן מוֹקֵשׁ וּבוֹטֵחַ בַּיהוָה יְשֻׂגָּב  
+**Transliteração:** *ḥerdaṯ ʾāḏām yittēn môqēš, ûḇôṭēaḥ baYHWH yeśuggāḇ*.
+
+A expressão חֶרְדַּת אָדָם (*ḥerdaṯ ʾāḏām*) pode ser traduzida como “o medo do homem”, “o terror que uma pessoa sente” ou “os temores de alguém”, conforme a interpretação da relação construtiva. A tradução não deve ser fixada sem reconhecer a discussão. O substantivo חֶרְדָּה (*ḥerdāh*) pertence ao campo de tremor, terror ou medo intenso; não é o substantivo יִרְאָה (*yirʾāh*).
+
+A segunda linha contrasta a situação com וּבוֹטֵחַ בַּיהוָה (*ûḇôṭēaḥ baYHWH*), “mas aquele que confia no Senhor”, seguido de יְשֻׂגָּב (*yeśuggāḇ*), forma verbal passiva/reflexiva com sentido de ser posto em lugar seguro, elevado ou protegido.
+
+**Questão de tradução e interpretação:** a versão tradicional “o temor dos homens arma laços” interpreta אָדָם como referência ao medo de outras pessoas ou à pressão humana. A tradução da JPS em Sefaria oferece “os medos de uma pessoa tornam-se uma armadilha” e registra em nota a alternativa “medo de outras pessoas”. Rashi propõe ainda uma leitura interpretativa ligada ao medo de praticar caridade e acabar necessitado. Essas opções mostram que o provérbio é mais complexo do que uma única paráfrase.
+
+**Síntese prudente:** o provérbio adverte que o medo humano pode tornar-se armadilha, em contraste com a segurança daquele que confia em YHWH. A aplicação ao medo da opinião, ameaça ou aprovação de outras pessoas é tradicional e plausível, mas a amplitude de אָדָם deve ser explicitada.
+
+**Limite:** não transformar o provérbio em censura a toda cautela social, nem supor que a pessoa que sofre intimidação seja culpada por sua situação.
+
+### 13.5. Isaías 41:8–13 — “Não temas, porque Eu sou contigo”
+
+**Texto hebraico de 41:10 (trecho):** אַל־תִּירָא כִּי עִמְּךָ־אָנִי  
+**Transliteração:** *ʾal-tîrāʾ kî ʿimməḵā-ʾānî*  
+**Sentido:** “Não temas, porque Eu estou contigo”.
+
+A passagem identifica o destinatário como Israel/Jacó, servo escolhido, descendência de Abraão (vv. 8–9). O imperativo “não temas” é seguido de razões explícitas: Deus está com o povo, é seu Deus, o fortalece, ajuda e sustenta. O v. 13 retoma a exortação e a promessa de auxílio.
+
+**Contexto literário:** Isaías 41 integra uma seção em que YHWH desafia as nações e os ídolos, reafirma sua soberania e encoraja Israel. O “tu” do texto é, no primeiro plano, o Israel coletivo personificado como Jacó, não uma promessa originalmente dirigida de modo isolado a qualquer indivíduo moderno.
+
+**Teologia:** a coragem é fundamentada na eleição, na relação pactual e na ação sustentadora de Deus. A imagem de segurar a mão direita expressa cuidado e apoio, não uma garantia de que o povo nunca atravessará adversidade.
+
+**Limite de aplicação:** a leitura cristã pode relacionar o caráter fiel de Deus a outras promessas bíblicas, mas não deve transferir automaticamente cada detalhe histórico de Israel para qualquer situação pessoal sem considerar o desenvolvimento canônico e o contexto.
+
+### 13.6. Marcos 4:35–41 — medo durante a tempestade e temor após a calmaria
+
+A narrativa apresenta duas ocorrências distintas do campo lexical do medo:
+- Em 4:40, Jesus pergunta: Τί δειλοί ἐστε; (*Tí deiloí este?*), “Por que sois medrosos/temerosos?” A forma δειλοί (*deiloí*) é adjetivo nominativo masculino plural, relacionado a δειλός (*deilós*).
+- Em 4:41, os discípulos ἐφοβήθησαν φόβον μέγαν (*ephobḗthēsan phóbon mégan*), literalmente “temeram grande temor”, expressão intensiva que descreve a reação deles depois que o vento cessa e o mar se acalma.
+
+**Estrutura narrativa:**
+1. Jesus propõe atravessar para a outra margem (v. 35).
+2. Surge grande tempestade e as ondas ameaçam encher o barco (v. 37).
+3. Jesus dorme; os discípulos o despertam com uma pergunta que expressa aflição e aparente acusação de indiferença (v. 38).
+4. Jesus repreende o vento e ordena ao mar que se cale; sobrevém grande calmaria (v. 39).
+5. Jesus pergunta por que estão amedrontados e se ainda não têm fé (v. 40).
+6. Os discípulos sentem grande temor e perguntam quem é aquele a quem até o vento e o mar obedecem (v. 41).
+
+**Observação teológica:** o relato não reduz o medo a uma emoção sem objeto: a tempestade é descrita como perigosa. A pergunta de Jesus, porém, avalia a resposta dos discípulos diante de sua presença e autoridade. O contraste narrativo entre “grande tempestade”, “grande calmaria” e “grande temor” também desloca a atenção do perigo natural para a identidade e autoridade de Jesus.
+
+**Distinção lexical:** δειλοί em 4:40 e ἐφοβήθησαν φόβον em 4:41 não são a mesma forma gramatical nem exercem a mesma função narrativa. O primeiro termo aparece na pergunta corretiva de Jesus; o segundo descreve a reação de assombro reverente/temor dos discípulos diante do acontecimento. O contexto deve decidir a nuance, sem presumir que toda ocorrência de φόβος seja negativa.
+
+**Limite:** não usar a pergunta de Jesus para condenar indistintamente quem sente medo diante de perigo real. A repreensão se dirige aos discípulos naquela situação e deve ser interpretada no contexto da revelação da autoridade de Jesus.
+
+### 13.7. Mateus 26:36–46 — angústia de Jesus no Getsêmani
+
+Mateus não emprega nesta unidade φόβος (*phóbos*) nem δειλία (*deilía*) para descrever Jesus. O evangelista utiliza vocabulário de tristeza e profunda angústia:
+- λυπεῖσθαι (*lypeîsthai*): entristecer-se, experimentar tristeza.
+- ἀδημονεῖν (*adēmoneîn*): estar profundamente angustiado, aflito ou perturbado.
+- περίλυπός (*perílypos*): profundamente triste; em 26:38, “minha alma está profundamente triste até a morte”.
+
+Jesus pede que os discípulos permaneçam e vigiem com Ele, ora ao Pai e expressa o desejo de que o cálice passe, subordinando sua vontade à vontade do Pai (vv. 39, 42, 44). O texto apresenta sofrimento e angústia diante da paixão iminente, mas não usa o vocábulo específico “medo”.
+
+**Importância para o estudo:** esta passagem deve ser incluída como testemunho da realidade da angústia humana de Jesus diante do sofrimento, mas não deve ser classificada lexicalmente como “medo” sem qualificação. É correto dizer que o texto descreve tristeza profunda e angústia; dizer que Mateus afirma explicitamente “Jesus sentiu medo” ultrapassaria o vocabulário do texto.
+
+**Contexto cristológico e teológico:** a oração de Jesus expressa relação filial, submissão e obediência em meio à angústia. Sua humanidade não é apresentada como insensibilidade emocional. A passagem não autoriza equiparar angústia a pecado ou fraqueza moral.
+
+**Comparação sinótica necessária:** Marcos 14:33–34 usa ἐκθαμβεῖσθαι (*ekthambeîsthai*, estar profundamente tomado de assombro/angústia) e ἀδημονεῖν (*adēmoneîn*); Lucas 22:44 descreve agonia e oração intensa, com questões textuais próprias. As diferenças devem ser estudadas sem harmonização artificial.
+
+## 14. Fontes acrescentadas na terceira etapa
+
+21. **Sefaria / JPS 2023.** Gênesis 15:1 e texto hebraico. URL: https://www.sefaria.org/Genesis.15.1?lang2=en&with=Commentary. Consultado em 2026-12-31. Contribuição: texto hebraico, tradução e contexto imediato de 15:1–3.
+22. **Ad Fontes Library.** Gênesis 15:1, comparação do Texto Massorético, Septuaginta e Targum. URL: https://adfonteslibrary.org/genesis-15. Consultado em 2026-12-31. Contribuição: comparação textual inicial; a forma grega da LXX μὴ φοβοῦ (*mē phoboû*) confirma que a tradução grega emprega o campo de φοβέομαι.
+23. **Mechon-Mamre.** Êxodo 14, texto hebraico e tradução. URL: https://www.mechon-mamre.org/p/pt/pt0214.htm. Consultado em 2026-12-31. Contribuição: conferência do texto de 14:9–14, especialmente a forma וַיִּירְאוּ מְאֹד e a sequência do clamor.
+24. **TheTorah.com.** “YHWH Battles the Egyptians with a Fiery Cloud”. URL: https://www.thetorah.com/article/yhwh-battles-the-egyptians-with-a-fiery-cloud. Consultado em 2026-12-31. Contribuição: leitura literária da localização de Israel, do perigo e da forma da reclamação; interpretação acadêmica secundária que será confrontada com comentários adicionais.
+25. **Chabad / Tanakh Online.** Deuteronômio 31, texto hebraico e comentários. URL: https://www.chabad.org/library/bible_cdo/aid/9995/jewish/Chapter-31.htm. Consultado em 2026-12-31. Contribuição: conferência do texto de 31:6–8 e contexto da transição de Moisés para Josué.
+26. **Estudo acadêmico em PDF, preview de obra publicada pela De Gruyter.** Discussão das fórmulas de coragem em Deuteronômio 31 e Josué 1. URL: https://api.pageplace.de/preview/DT0400.9783110343366_A25632328/preview-9783110343366_A25632328.pdf. Consultado em 2026-12-31. Contribuição: comparação literária das fórmulas חזק ואמץ e das proibições de temer/desanimar; identificação bibliográfica completa ainda precisa ser recuperada.
+27. **Sefaria / JPS 2023.** Provérbios 29:25, texto hebraico e nota de tradução. URL: https://www.sefaria.org/Proverbs.29.25?lang2=en&with=all. Consultado em 2026-12-31. Contribuição: registra a tradução “os medos de uma pessoa” e a alternativa “medo de outras pessoas”.
+28. **Mechon-Mamre.** Provérbios 29, texto hebraico e tradução. URL: https://www.mechon-mamre.org/p/pt/pt2829.htm. Consultado em 2026-12-31. Contribuição: conferência do texto massorético de 29:25 e tradução tradicional “fear of man”.
+29. **Chabad / Rashi.** Provérbios 29:25, comentário tradicional. URL: https://www.chabad.org/library/bible_cdo/aid/16400/jewish/Chapter-29.htm. Consultado em 2026-12-31. Contribuição: registro de leituras interpretativas judaicas distintas para חרדת אדם; não é evidência de que uma delas seja o único sentido lexical.
+30. **Sefaria / JPS 2023.** Isaías 41:8–13, texto hebraico e tradução. URL: https://www.sefaria.org/Isaiah.41.8-9. Consultado em 2026-12-31. Contribuição: identificação do destinatário como Israel/Jacó, servo escolhido, e leitura contextual da promessa de presença e auxílio.
+31. **SBL Greek New Testament.** Mateus 26:36–46, texto grego. Bible Gateway. URL: https://www.biblegateway.com/passage/?search=Matthew+26%3A36-46&version=SBLGNT. Consultado em 2026-12-31. Contribuição: conferência das formas λυπεῖσθαι, ἀδημονεῖν e περίλυπος.
+32. **Greek New Testament analytical text.** Mateus 26, análise morfológica e comparação sinótica. URL: https://greekdoc.github.io/nt-poly/mt26.html. Consultado em 2026-12-31. Contribuição: apoio morfológico e identificação do vocabulário de Getsêmani; fonte digital secundária.
+33. **Ezra P. Gould.** *A Critical and Exegetical Commentary on the Gospel According to St. Mark* (ICC), seção Marcos 4:35–41. Cópia digital consultada: https://www.gospelstudies.org.uk/biblicalstudies/pdf/e-books/gould_ezra-p/mark-icc_gould.pdf. Consultado em 2026-12-31. Contribuição: comentário sobre δειλοί em 4:40, a pergunta de Jesus e o grande temor dos discípulos em 4:41. Fonte histórica de comentário crítico, a ser cotejada com estudos atuais.
+
+**Limitação bibliográfica:** algumas fontes digitais são repositórios, previews ou comentários antigos. Foram identificadas como fontes secundárias e não substituem edições críticas, léxicos acadêmicos atuais ou monografias especializadas. A referência De Gruyter ainda precisa de identificação bibliográfica completa antes da versão final.
+
+## 15. Síntese provisória dos padrões observados
+
+O corpus analisado até aqui mostra pelo menos seis situações que não devem ser confundidas:
+
+1. **Medo associado à exposição e à transgressão:** Gênesis 3.
+2. **Temor em contexto de promessa e vulnerabilidade:** Gênesis 15.
+3. **Medo diante de ameaça física concreta:** Êxodo 14.
+4. **Medo que pode tornar-se armadilha sob pressão humana:** Provérbios 29:25, com discussão lexical.
+5. **Angústia profunda diante do sofrimento iminente:** Mateus 26; o texto de Mateus não a nomeia lexicalmente como φόβος.
+6. **Temor/assombro diante da autoridade revelada de Jesus:** Marcos 4:41, diferente da reação amedrontada censurada em 4:40.
+
+Esses padrões impedem uma definição simplista. O medo pode ser reação diante de perigo, experiência ligada à vulnerabilidade, resposta à exposição, ou elemento de uma situação em que o texto avalia a confiança e a conduta. O significado e a avaliação moral precisam ser estabelecidos em cada unidade.
+
+## 16. Pendências atualizadas
+
+- Fazer análise detalhada de formas verbais e sintaxe em Gênesis 15:1; Êxodo 14:10; Deuteronômio 31:6–8; Provérbios 29:25 e Isaías 41:10–13 com léxicos acadêmicos.
+- Identificar integralmente a obra De Gruyter consultada no preview.
+- Consultar comentários críticos contemporâneos sobre Êxodo 14, Deuteronômio 31, Isaías 40–48 e Marcos 4.
+- Fazer comparação sinótica de Mateus 26, Marcos 14 e Lucas 22, incluindo variantes textuais de Lucas 22:43–44.
+- Consultar Peshitta e Septuaginta de forma controlada, registrando edição e texto efetivamente conferidos.
+- Comparar traduções HNK-MAV, AMP, ACF e KJV-PT após fixar as unidades e as questões textuais.
+- Realizar auditoria de todas as referências, transliterações, morfologia e conclusões antes de consolidar o TE.
+
+**Status mantido:** EM_ELABORACAO. O TE não está concluído nem aprovado; TD e FE continuam não iniciados.
