@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.21  
+**Versão:** 0.1.22  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -37,42 +37,42 @@ O movimento teológico não é simplesmente “perigo removido”; o poema culmi
 Texto principal de análise: Texto Massorético hebraico. A transliteração abaixo é simplificada e deverá ser uniformizada na revisão final. Os significados são contextuais, não substituem a análise lexical completa.
 
 ### 5.1 Versículos 1–2: habitar e confiar
-- **יֹשֵׁב — *yōšēḇ* (yóshev):** particípio de “sentar-se, permanecer, habitar”. No contexto, descreve permanência, não visita ocasional.
-- **סֵתֶר — *sēṯer* (seter):** esconderijo, lugar oculto ou abrigo. A imagem não deve ser apagada por uma paráfrase genérica.
-- **עֶלְיוֹן — *‘Elyōn* (Elyon):** Altíssimo; título que enfatiza a supremacia de Deus.
-- **שַׁדַּי — *Šadday* (Shaddai):** designação divina tradicionalmente traduzida Todo-Poderoso; a etimologia é discutida e não deve ser usada como prova isolada de um significado.
-- **צֵל — *ṣēl* (tsel):** sombra; imagem de abrigo e proteção.
-- **מַחְסֶה — *maḥseh* (machseh):** refúgio, abrigo.
-- **מְצוּדָה — *məṣûḏāh* (metsudah):** fortaleza, lugar fortificado.
+- **יֹשֵׁב — *yōšēḇ*:** particípio de “sentar-se, permanecer, habitar”. No contexto, descreve permanência, não visita ocasional.
+- **סֵתֶר — *sēṯer*:** esconderijo, lugar oculto ou abrigo. A imagem não deve ser apagada por uma paráfrase genérica.
+- **עֶלְיוֹן — *‘elyōn*:** Altíssimo; título que enfatiza a supremacia de Deus.
+- **שַׁדַּי — *šadday*:** designação divina tradicionalmente traduzida Todo-Poderoso; a etimologia é discutida e não deve ser usada como prova isolada de um significado.
+- **צֵל — *ṣēl*:** sombra; imagem de abrigo e proteção.
+- **מַחְסֶה — *maḥseh*:** refúgio, abrigo.
+- **מְצוּדָה — *məṣûḏāh*:** fortaleza, lugar fortificado.
 - **יִתְלוֹנָן — *yit·lōnān*:** imperfeito yiqtol, 3ª pessoa masculina singular, padrão Hithpolel, da raiz לון/לין (*lûn/lîn*), “passar a noite, pernoitar, hospedar-se”. A imagem é de permanecer sob a sombra do Todo-Poderoso. A identificação como Hithpolel é corroborada por análises morfológicas do WLC/OSHB e por gramática hebraica; não confundir com a forma mais genérica “reflexiva/intensiva”.
-- **אֹמַר — *’ōmar* (omar):** “direi” ou “digo”, forma verbal de אמר (*’āmar*). Introduz a confissão pessoal do v. 2.
-- **מַחְסִי — *maḥsî* (machsi):** “meu refúgio”, substantivo מַחְסֶה (*maḥseh*) com sufixo de primeira pessoa.
-- **וּמְצוּדָתִי — *ûməṣûḏāṯî* (umetsudati):** “e minha fortaleza”, da palavra מְצוּדָה (*məṣûḏāh*), com sufixo “minha”.
-- **אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô* (evtach-bo):** “confiarei nele”, da raiz בטח (*bāṭaḥ*). A confiança é relação de dependência, não mecanismo para controlar Deus.
+- **אֹמַר — *’ōmar*:** “direi” ou “digo”, forma verbal de אמר (*’āmar*). Introduz a confissão pessoal do v. 2.
+- **מַחְסִי — *maḥsî*:** “meu refúgio”, substantivo מַחְסֶה (*maḥseh*) com sufixo de primeira pessoa.
+- **וּמְצוּדָתִי — *ûməṣûḏāṯî*:** “e minha fortaleza”, da palavra מְצוּדָה (*məṣûḏāh*), com sufixo “minha”.
+- **אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô*:** “confiarei nele”, da raiz בטח (*bāṭaḥ*). A confiança é relação de dependência, não mecanismo para controlar Deus.
 
 ### 5.2 Versículos 3–8: livramento e perigos
-- **יַצִּילְךָ — *yaṣṣîləḵā* (yatsilkha):** “ele te livrará”, forma do hifil da raiz נצל (*nāṣal*), com sufixo de segunda pessoa masculina singular.
-- **מִפַּח — *mippaḥ* (mipach):** “da armadilha/laço”; a preposição מִן (*min*, “de”) aparece assimilada à consoante seguinte.
-- **פַּח — *paḥ* (pach):** armadilha ou laço; imagem de perigo oculto.
-- **יָקוּשׁ — *yāqûš* (yaqush):** caçador/passarinheiro, aquele que arma a cilada.
-- **דֶּבֶר — *deḇer* (dever):** peste ou epidemia; no contexto, perigo devastador.
-- **הַוּוֹת — *hawwōṯ* (havot):** ruína, destruição ou calamidade; a combinação do v. 3 é expressão poética cuja nuance exata requer cotejo lexical.
-- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô* (be'evrato):** “com sua asa/pena”, imagem de cobertura protetora.
-- **יָסֶךְ — *yāsēḵ* (yasokh):** “cobrirá/protegerá”, da raiz סכך (*sāḵaḵ*).
-- **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw* (vetachat-kenafav):** “e debaixo de suas asas”; כָּנָף (*kānāp̄*) significa asa, extremidade ou aba. É metáfora de abrigo.
-- **צִנָּה — *ṣinnāh* (tsinnah):** escudo grande, proteção defensiva.
-- **וְסֹחֵרָה — *wəsōḥērāh* (vesocherah):** termo raro associado a escudo ou proteção envolvente; a interpretação lexical é discutida.
-- **אֲמִתּוֹ — *’ămittô* (amito):** “sua fidelidade/firmeza”, de אֱמֶת (*’ĕmeṯ*). No v. 4, a fidelidade de Deus é comparada a escudo e proteção.
-- **לֹא־תִירָא — *lō-tîrā’* (lo-tira):** “não temerás”, da raiz ירא (*yārē’*).
-- **מִפַּחַד לָיְלָה — *mippaḥaḏ lāylāh* (mipachad laylah):** “do terror da noite”; פַּחַד (*paḥaḏ*) é terror/pavor e לַיְלָה (*lāylāh*) é noite.
-- **מֵחֵץ יָעוּף יוֹמָם — *mēḥēṣ yā‘ûp̄ yômām* (mechets ya'uf yomam):** “da flecha que voa de dia”; חֵץ (*ḥēṣ*) é flecha, יָעוּף (*yā‘ûp̄*) “voa” e יוֹמָם (*yômām*) “de dia”.
-- **בָּאֹפֶל יַהֲלֹךְ — *bā’ōp̄el yahălōḵ* (ba'ofel yahalokh):** “que anda na escuridão”; אֹפֶל (*’ōp̄el*) é escuridão e הָלַךְ (*hālaḵ*) é andar/caminhar.
-- **מִקֶּטֶב יָשׁוּד צָהֳרָיִם — *miqqeṭeḇ yāšûḏ ṣohŏrāyim* (miqetev yashud tsohorayim):** “da devastação que assola ao meio-dia”. קֶטֶב (*qeṭeḇ*) é termo raro ligado a devastação/pestilência; יָשׁוּד (*yāšûḏ*) relaciona-se a שדד (*šāḏaḏ*), devastar; צָהֳרָיִם (*ṣohŏrāyim*) significa meio-dia.
-- **מִצִּדְּךָ — *miṣṣiddəḵā* (mitsiddekha):** “ao teu lado”; **מִימִינֶךָ — *mîmînəḵā* (miminékha):** “à tua direita”. A forma do versículo não é *ṣiddāh* nem contém aqui o substantivo isolado *yāḏ*. Mil e dez mil funcionam como números poéticos de grande escala; não como cálculo estatístico.
+- **יַצִּילְךָ — *yaṣṣîləḵā*:** “ele te livrará”, forma do hifil da raiz נצל (*nāṣal*), com sufixo de segunda pessoa masculina singular.
+- **מִפַּח — *mippaḥ*:** “da armadilha/laço”; a preposição מִן (*min*, “de”) aparece assimilada à consoante seguinte.
+- **פַּח — *paḥ*:** armadilha ou laço; imagem de perigo oculto.
+- **יָקוּשׁ — *yāqûš*:** caçador/passarinheiro, aquele que arma a cilada.
+- **דֶּבֶר — *deḇer*:** peste ou epidemia; no contexto, perigo devastador.
+- **הַוּוֹת — *hawwōṯ*:** ruína, destruição ou calamidade; a combinação do v. 3 é expressão poética cuja nuance exata requer cotejo lexical.
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** “com sua asa/pena”, imagem de cobertura protetora.
+- **יָסֶךְ — *yāsēḵ*:** “cobrirá/protegerá”, da raiz סכך (*sāḵaḵ*).
+- **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw*:** “e debaixo de suas asas”; כָּנָף (*kānāp̄*) significa asa, extremidade ou aba. É metáfora de abrigo.
+- **צִנָּה — *ṣinnāh*:** escudo grande, proteção defensiva.
+- **וְסֹחֵרָה — *wəsōḥērāh*:** termo raro associado a escudo ou proteção envolvente; a interpretação lexical é discutida.
+- **אֲמִתּוֹ — *’ămittô*:** “sua fidelidade/firmeza”, de אֱמֶת (*’ĕmeṯ*). No v. 4, a fidelidade de Deus é comparada a escudo e proteção.
+- **לֹא־תִירָא — *lō-tîrā’*:** “não temerás”, da raiz ירא (*yārē’*).
+- **מִפַּחַד לָיְלָה — *mippaḥaḏ lāylāh*:** “do terror da noite”; פַּחַד (*paḥaḏ*) é terror/pavor e לַיְלָה (*lāylāh*) é noite.
+- **מֵחֵץ יָעוּף יוֹמָם — *mēḥēṣ yā‘ûp̄ yômām*:** “da flecha que voa de dia”; חֵץ (*ḥēṣ*) é flecha, יָעוּף (*yā‘ûp̄*) “voa” e יוֹמָם (*yômām*) “de dia”.
+- **בָּאֹפֶל יַהֲלֹךְ — *bā’ōp̄el yahălōḵ*:** “que anda na escuridão”; אֹפֶל (*’ōp̄el*) é escuridão e הָלַךְ (*hālaḵ*) é andar/caminhar.
+- **מִקֶּטֶב יָשׁוּד צָהֳרָיִם — *miqqeṭeḇ yāšûḏ ṣohŏrāyim*:** “da devastação que assola ao meio-dia”. קֶטֶב (*qeṭeḇ*) é termo raro ligado a devastação/pestilência; יָשׁוּד (*yāšûḏ*) relaciona-se a שדד (*šāḏaḏ*), devastar; צָהֳרָיִם (*ṣohŏrāyim*) significa meio-dia.
+- **מִצִּדְּךָ — *miṣṣiddəḵā*:** “ao teu lado”; **מִימִינֶךָ — *mîmînəḵā*:** “à tua direita”. A forma do versículo não é *ṣiddāh* nem contém aqui o substantivo isolado *yāḏ*. Mil e dez mil funcionam como números poéticos de grande escala; não como cálculo estatístico.
 - O v. 8 apresenta a observação do destino dos ímpios. Não deve ser convertido em incentivo à vingança nem em autorização para celebrar o sofrimento alheio.
 
 ### 5.3 Versículos 9–13: morada, anjos e animais
-- **מַחְסִי — *maḥsî* (machsi):** “meu refúgio”, com sufixo de primeira pessoa. No v. 9, a redação HNK-MAV explicita uma leitura sintática possível: “Pois você declara: ‘O Senhor é meu refúgio’...”. A construção e a mudança de pessoa são debatidas; a explicitação “declara” é editorial, não palavra expressa no hebraico.
+- **מַחְסִי — *maḥsî*:** “meu refúgio”, com sufixo de primeira pessoa. No v. 9, a redação HNK-MAV explicita uma leitura sintática possível: “Pois você declara: ‘O Senhor é meu refúgio’...”. A construção e a mudança de pessoa são debatidas; a explicitação “declara” é editorial, não palavra expressa no hebraico.
 - **מָעוֹן — *mā‘ōn* (maon):** morada, habitação ou refúgio. Retoma o campo de habitar do v. 1.
 - **נֶגַע — *nega‘* (nega):** golpe, aflição, praga ou doença, conforme contexto; não se deve reduzir automaticamente a uma categoria clínica moderna.
 - **אֹהֶל — *’ōhel* (ohel):** tenda, habitação. A tradução “morada” comunica a função da imagem.
@@ -1478,3 +1478,20 @@ A pronúncia aproximada em português, quando útil ao leitor, deve aparecer em 
 A inspeção do documento identificou mistura de transliteração acadêmica com pronúncia aproximada em português em algumas notas iniciais, enquanto as seções posteriores usam mais consistentemente sinais acadêmicos. A norma acima estabelece o padrão para as próximas revisões, mas **não declara que as 1.000+ ocorrências de transliteração já foram todas corrigidas**. Para evitar correções automáticas que possam corromper formas flexionadas ou raízes, a normalização integral deverá ser feita por passagens controladas, conferindo cada forma com o hebraico vocalizado.
 
 **Status:** TE Salmo 91 v0.1.21 — EM_REVISAO. Norma editorial de transliteração estabelecida; normalização integral de todas as ocorrências ainda pendente. Nenhuma alteração foi feita no texto canônico HNK-MAV.
+
+
+## 35. Normalização controlada da transliteração — vv. 1–4 — v0.1.22
+
+Foi executada a primeira passagem editorial controlada sobre as notas linguísticas dos vv. 1–4. O trabalho removeu pronúncias aproximadas em português que estavam misturadas à transliteração acadêmica, mantendo a forma hebraica vocalizada e a transliteração como elementos distintos.
+
+### Critérios aplicados
+- As pronúncias aproximadas entre parênteses foram retiradas quando estavam funcionando como duplicação informal da transliteração.
+- Foram preservadas as formas hebraicas, as transliterações acadêmicas e as explicações contextuais.
+- Não foram alteradas as interpretações lexicais nem as conclusões teológicas nesta passagem.
+- A forma hebraica e a transliteração foram mantidas juntas para permitir conferência direta.
+- Esta etapa não equivale a uma nova colação do Texto Massorético nem a uma validação independente de cada análise morfológica.
+
+### Resultado e limite
+Foram normalizados os itens que continham mistura explícita de transliteração e pronúncia aproximada nos vv. 1–4. As demais formas desses versículos, assim como os vv. 5–16, ainda precisam de conferência individual. A tabela de referência da seção 34 permanece como norma orientadora e não deve ser tomada como prova de que todas as ocorrências já estejam uniformizadas.
+
+**Status:** TE Salmo 91 v0.1.22 — EM_REVISAO. Primeira passagem controlada concluída para os vv. 1–4; próximos blocos ainda pendentes. Nenhuma alteração no texto canônico.
