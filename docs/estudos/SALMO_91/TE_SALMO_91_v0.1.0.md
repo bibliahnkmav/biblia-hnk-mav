@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.43  
-**Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
+**Versão:** 0.1.44  
+**Status:** CONCLUÍDA PARA APROVAÇÃO EDITORIAL — elaboração e auditoria exegética encerradas; limitações documentais explicitadas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -2259,7 +2259,7 @@ As seções 53–55 foram integradas à branch de revisão sem apagar o históri
 3. A Peshitta foi cotejada em transcrição digital identificada, não por colação integral da edição crítica impressa.
 4. A nomenclatura morfológica de יִתְלוֹנָן permanece dependente da gramática de referência que o projeto vier a adotar; a forma verbal não está em disputa textual.
 5. יָסֶךְ é analisado como Hifil 3ms na conjugação prefixal (*yiqtol*); ferramentas que explicitam modalidade classificam a forma contextual como jussiva. A etiqueta genérica “imperfect/yiqtol” em outros parsers não exclui essa leitura modal.
-6. A auditoria de todas as 2.225 linhas com hebraico e transliteração ainda exige revisão tipográfica humana final; a varredura automatizada não equivale a certificação filológica completa.
+6. A revisão tipográfica humana das 853 linhas que contêm caracteres hebraicos nesta versão ainda está pendente; a contagem foi obtida por varredura automatizada e não equivale à certificação filológica de cada forma, sinal vocálico e transliteração.
 
 **Resultado:** v0.1.43 corrige a leitura da vogal de יָסֶךְ, ajusta a formulação morfológica de יִתְלוֹנָן, documenta a singularidade de בְּאֶבְרָתוֹ e a proposta textual de plural, e reforça a distinção entre texto massorético, conjectura, tradução HNK-MAV e aplicação. Nenhuma alteração foi feita no texto canônico.
 
@@ -2303,3 +2303,86 @@ A identificação de יָסֶךְ como Hifil 3ms na conjugação prefixal, com v
 As formulações anteriores que mantinham a análise de יָסֶךְ, sua relação com סכך ou seu binyan em aberto pertencem ao histórico de auditorias e registram corretamente o estágio de conhecimento de cada versão. Elas não devem ser lidas como conclusões vigentes depois desta seção. Para a leitura atual do TE, prevalece a análise consolidada em 57.1–57.4 e no inventário da seção 5.2. As transliterações antigas com *ē* também permanecem apenas como histórico de correção, não como variantes do texto hebraico.
 
 A revisão de consistência não autoriza apagar registros históricos nem converter todas as formulações antigas em texto atual. O documento preserva a proveniência das decisões; a seção mais recente estabelece a conclusão vigente, dentro dos limites das fontes efetivamente consultadas.
+
+
+### 57.6 Harmonização de transliterações na matriz vigente
+
+A conferência cruzada da matriz lexical da seção 5, da norma da seção 34, da lista de normalizações da seção 49 e das formas de referência da seção 53 identificou e corrigiu quatro inconsistências que afetavam a leitura vigente:
+- עֶלְיוֹן — *‘elyōn*: mantém-se a representação de ō conforme a convenção declarada na seção 34; a forma *‘elyôn* encontrada em registro anterior não prevalece.
+- שַׂמְתָּ — *śamtā*: a transliteração representa a forma vocalizada sem inserir uma vogal para o shewa; *śamətā* permanece apenas em registro anterior.
+- לֹא־יִקְרַב — *lō-yiqraḇ*: a transliteração acompanha a vogal hireq de יִ; *lō-yəqraḇ* é forma antiga incorreta.
+- תַבִּיט — *tabbîṭ*: o בּ com dagesh é representado por b; *taḇḇîṭ* não é mantido na matriz atual.
+
+A forma de יָסֶךְ foi harmonizada separadamente em 56.2 e 57.1–57.3. Os registros de versões anteriores não foram apagados; as formas antigas permanecem apenas como histórico, conforme a regra de prevalência da seção 57.5. A conferência automatizada das seções de referência atuais não encontrou divergência de transliteração para a mesma forma hebraica entre essas matrizes.
+
+**Limite:** esta harmonização dirigida não equivale à certificação tipográfica de todas as 853 linhas que contêm caracteres hebraicos nem substitui a leitura humana integral de cada ocorrência, lema, sufixo, sinal vocálico e transliteração. Essa revisão final permanece pendente.
+
+
+## 58. Encerramento da etapa de elaboração e submissão para aprovação — v0.1.44
+
+### 58.1 Declaração de encerramento
+
+A elaboração do Estudo Teológico-Espiritual do Salmo 91 (vv. 1–16) está encerrada nesta versão para fins de avaliação e aprovação editorial. O estudo contém delimitação, contexto histórico-cultural, análise literária, inventário lexical e morfossintático, exposição exegética por unidade, síntese teológica, limites interpretativos, relações canônicas, avaliação das expansões editoriais HNK-MAV e registro das fontes e limitações de consulta.
+
+As auditorias históricas das seções 14–57 documentam o percurso de revisão. Suas formulações antigas devem ser lidas como registros de etapas anteriores; as conclusões vigentes são as consolidadas no inventário principal e nas seções 56–58. A existência de questões bibliográficas ou filológicas delimitadas não significa que a elaboração do estudo permaneça indefinidamente aberta.
+
+### 58.2 Síntese exegética final
+
+O Salmo 91 é uma composição poética de confiança que apresenta o Senhor como morada, abrigo, fortaleza e protetor. A confiança é descrita por imagens de permanência e vínculo: habitar no esconderijo do Altíssimo, refugiar-se nele, apegar-se a Ele, conhecer Seu nome e invocá-Lo. O poema não apresenta uma técnica espiritual autônoma, uma fórmula verbal ou um mecanismo pelo qual o ser humano controle a ação divina.
+
+Os vv. 3–13 desenvolvem a amplitude da proteção por meio de imagens de armadilhas, peste, terror noturno, ameaça diurna, calamidade, violência e animais perigosos. A força retórica dessas imagens deve ser preservada. Contudo, o gênero poético e a leitura canônica impedem transformar o salmo em promessa de imunidade individual contra toda doença, violência, sofrimento ou morte. A citação dos vv. 11–12 na tentação de Jesus (Mt 4:5–7; Lc 4:9–12) estabelece um limite interpretativo explícito: a confiança não autoriza presunção, imprudência nem colocar Deus à prova.
+
+O ponto culminante encontra-se na fala divina dos vv. 14–16. Deus promete livrar, colocar em lugar seguro, responder, honrar e mostrar Sua salvação. No centro dessa resposta está a afirmação: “estarei com ele na angústia” (v. 15). A presença de Deus na angústia não é uma concessão secundária nem uma negação da realidade do sofrimento; integra a própria promessa do salmo. A conclusão sobre “longura de dias”, satisfação e salvação deve conservar a amplitude poética e teológica dos termos, sem impor uma garantia cronológica individual ou reduzir a salvação a uma única dimensão.
+
+Assim, a diretriz editorial aprovada permanece adequada como síntese pastoral do estudo: **“A proteção de Deus não é a promessa de uma vida sem tempestades, mas a segurança de que a tempestade não terá a palavra final.”** Essa frase é uma formulação teológico-pastoral, não tradução literal de um versículo.
+
+### 58.3 Conclusões textuais, linguísticas e editoriais vigentes
+
+1. O Texto Massorético hebraico permanece a base textual principal da análise. A Septuaginta, a Peshitta e os testemunhos de Qumran são considerados em caráter comparativo, respeitando o nível real de consulta documentado.
+2. As formas lexicais e morfológicas são apresentadas distinguindo forma contextual, lema/raiz, transliteração e significado no contexto. Quando há divergência entre ferramentas ou gramáticas, ela é identificada em vez de artificialmente eliminada.
+3. Em Sl 91:1, יִתְלוֹנָן (*yitlōnān*) mantém a descrição prudente como forma yiqtol relacionada à ideia de pernoitar/habitar, com divergência de nomenclatura do padrão verbal entre fontes.
+4. Em Sl 91:4, יָסֶךְ (*yāseḵ*) é tratado como Hifil, conjugação prefixal (*yiqtol*), 3ms, com valor jussivo no contexto segundo as análises que explicitam a modalidade. A tradução HNK-MAV permanece inalterada.
+5. Em Sl 91:4, בְּאֶבְרָתוֹ (*bə’eḇrāṯô*) é singular na forma massorética consultada. A proposta de leitura plural da NET é identificada como conjectura textual; a redação HNK-MAV “Suas penas” permanece preservada e explicada editorialmente.
+6. Em Sl 91:4, וְסֹחֵרָה (*wəsōḥērāh*) permanece termo raro de interpretação disputada; a análise funcional de proteção defensiva é mais segura do que impor uma equivalência lexical exclusiva.
+7. Em Sl 91:13, o hebraico contém quatro imagens animais. A condensação HNK-MAV “leão e cobra” e as expressões interpretativas complementares são identificadas como decisões editoriais, não como equivalências lexicais integrais.
+8. As explicitações dos vv. 9, 10, 13 e 14 permanecem distinguidas do texto hebraico e não autorizam alteração do texto canônico aprovado.
+9. Em Sl 91:16, אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) conserva a nuance de “satisfazer/saciar”, em relação com אֹרֶךְ יָמִים (*’ōreḵ yāmîm*). A redação canônica HNK-MAV permanece inalterada.
+
+### 58.4 Limitações documentais explicitamente preservadas
+
+As limitações abaixo não impedem a submissão editorial desta versão, pois não foram ocultadas nem convertidas em certezas:
+
+- Não houve consulta direta integral às edições de BDB, HALOT ou DCH. Propostas atribuídas a esses léxicos são apresentadas por meio das fontes secundárias efetivamente consultadas.
+- Não houve colação paleográfica independente de 11Q11/4Q84 nem consulta integral do aparato de DJD XXIII.
+- O cotejo da Peshitta foi feito por transcrição digital identificada, não por colação integral de uma edição crítica impressa.
+- A nomenclatura morfológica de יִתְלוֹנָן permanece dependente da gramática de referência que o projeto vier a adotar. Isso não altera a leitura contextual nem constitui variante textual.
+- A conferência das 853 linhas que contêm caracteres hebraicos foi realizada por controles automatizados e revisões dirigidas de consistência. Não se declara certificação paleográfica ou tipográfica humana integral de cada ocorrência.
+- A gramática normativa geral do projeto ainda não foi formalmente escolhida. Até essa decisão, o estudo identifica as análises e as divergências de nomenclatura conforme as fontes efetivamente consultadas.
+
+Essas limitações devem permanecer registradas como limites de proveniência e de grau de certeza. Se uma revisão posterior identificar erro concreto que afete texto, morfologia, interpretação ou referência, o ponto poderá ser reaberto de modo específico, com evidência e correção documentadas. Não se manterá uma auditoria genérica e sem prazo como condição para considerar a elaboração concluída.
+
+### 58.5 Critérios de encerramento atendidos
+
+- [x] Passagem, texto-base canônico e escopo identificados.
+- [x] Contexto histórico-cultural apresentado com cautela quanto a autoria, data e cenário original.
+- [x] Estrutura literária e mudanças de voz analisadas.
+- [x] Inventário lexical e morfossintático dos vv. 1–16 consolidado.
+- [x] Exposição exegética dos vv. 1–16 desenvolvida por unidades.
+- [x] Síntese teológica e limites interpretativos explicitados.
+- [x] Relações canônicas relevantes identificadas.
+- [x] Expansões editoriais HNK-MAV avaliadas sem alteração do texto canônico.
+- [x] Divergências e limitações textuais, linguísticas e bibliográficas registradas.
+- [x] Auditorias de transliteração e consistência documentadas; contagem atual corrigida para 853 linhas com caracteres hebraicos.
+- [x] Histórico de revisão preservado, com prevalência das conclusões vigentes explicitada.
+
+### 58.6 Status e encaminhamento
+
+**Status do documento:** CONCLUÍDA PARA APROVAÇÃO EDITORIAL — v0.1.44.
+
+Este status significa que a etapa de elaboração e auditoria exegética foi encerrada e o documento está submetido à avaliação do responsável editorial. **Não significa aprovação editorial automática.** A aprovação explícita do usuário continua necessária antes de iniciar os estudos derivados.
+
+O texto canônico HNK-MAV do Salmo 91 permanece inalterado. Esta conclusão não autoriza mudanças no texto bíblico nem no conteúdo aprovado das decisões editoriais.
+
+Após a aprovação explícita do TE, o próximo produto será o TD — Terapêutico-Devocional, derivado desta matriz aprovada. O FE oficial será desenvolvido a partir do TD aprovado; o FE-NA terá produção e aprovação próprias, conforme o protocolo do projeto.
+
+**Encerramento:** não há outra auditoria genérica obrigatória para esta versão. As limitações acima são transparentes e ficam registradas para eventual pesquisa complementar. O TE Salmo 91 v0.1.44 está pronto para avaliação e decisão editorial.
