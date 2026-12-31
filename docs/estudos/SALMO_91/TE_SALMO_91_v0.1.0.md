@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.22  
+**Versão:** 0.1.23  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1495,3 +1495,23 @@ Foi executada a primeira passagem editorial controlada sobre as notas linguísti
 Foram normalizados os itens que continham mistura explícita de transliteração e pronúncia aproximada nos vv. 1–4. As demais formas desses versículos, assim como os vv. 5–16, ainda precisam de conferência individual. A tabela de referência da seção 34 permanece como norma orientadora e não deve ser tomada como prova de que todas as ocorrências já estejam uniformizadas.
 
 **Status:** TE Salmo 91 v0.1.22 — EM_REVISAO. Primeira passagem controlada concluída para os vv. 1–4; próximos blocos ainda pendentes. Nenhuma alteração no texto canônico.
+
+
+## 36. Normalização controlada da transliteração — vv. 5–8 — v0.1.23
+
+Foi realizada a segunda passagem controlada nas notas lexicais, concentrada nas formas hebraicas dos vv. 5–8. A revisão removeu pronúncias aproximadas em português que apareciam junto à transliteração acadêmica e manteve as formas vocalizadas e seus significados contextuais.
+
+### Formas abrangidas
+- v. 3, forma verbal de livramento **יַצִּילְךָ — *yaṣṣîləḵā***, cuja nota abre a unidade lexical dos vv. 3–8.
+- v. 3, armadilha, laço e passarinheiro: *mippaḥ*, *paḥ* e *yāqûš*.
+- v. 3, peste e calamidade: *deḇer* e *hawwōṯ*.
+- v. 4, asa, cobertura e escudo: *bə’eḇrāṯô*, *yāsēḵ*, *wətaḥaṯ-kənāp̄āw*, *ṣinnāh*, *wəsōḥērāh* e *’ămittô*.
+- vv. 5–6, temor, noite, flecha, escuridão e devastação: *lō-tîrā’*, *mippaḥaḏ lāylāh*, *mēḥēṣ yā‘ûp̄ yômām*, *bā’ōp̄el yahălōḵ* e *miqqeṭeḇ yāšûḏ ṣohŏrāyim*.
+- v. 7, localização “ao teu lado” e “à tua direita”: *miṣṣiddəḵā* e *mîmînəḵā*.
+
+### Controle de qualidade
+A intervenção foi tipográfica/editorial: retirar pronúncias informais duplicadas, sem substituir as formas hebraicas ou reescrever a análise lexical. As formas *miṣṣiddəḵā* e *mîmînəḵā* foram preservadas exatamente como já corrigidas na auditoria do v. 7.
+
+**Limite:** a seção lexical agrupa vv. 3–8; por isso, uma forma do v. 3 (*yaṣṣîləḵā*) foi incluída nesta passagem, embora a etapa editorial tenha sido denominada bloco vv. 5–8. A normalização não equivale a nova colação independente de cada forma com uma edição crítica do Texto Massorético.
+
+**Status:** TE Salmo 91 v0.1.23 — EM_REVISAO. Segunda passagem controlada registrada; próximos blocos: vv. 9–13 e vv. 14–16. Texto canônico HNK-MAV inalterado.
