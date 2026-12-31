@@ -2014,7 +2014,7 @@ A revisão da seção 5 e dos registros de auditoria identificou as seguintes fo
 - לֹא־תִירָא — *lō-tîrā’*;
 - מִקֶּטֶב — *miqqeṭeḇ*;
 - מִימִינֶךָ — *mîmînəḵā*;
-- תַבִּיט — *taḇḇîṭ*;
+- תַבִּיט — *tabbîṭ*;
 - מְעוֹנֶךָ — *mə‘ōneḵā*;
 - לֹא־תְאֻנֶּה — *lō-tə’unnēh*;
 - מַלְאָכָיו — *mal’āḵāw*;
