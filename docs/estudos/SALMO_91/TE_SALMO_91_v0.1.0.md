@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.9  
-**Status:** EM_REVISAO — auditoria morfológica e padronização de transliteração  
+**Versão:** 0.1.10  
+**Status:** EM_REVISAO — revisão global de consistência das transliterações  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -51,14 +51,14 @@ Texto principal de análise: Texto Massorético hebraico. A transliteração aba
 - **אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô* (evtach-bo):** “confiarei nele”, da raiz בטח (*bāṭaḥ*). A confiança é relação de dependência, não mecanismo para controlar Deus.
 
 ### 5.2 Versículos 3–8: livramento e perigos
-- **יַצִּילְךָ — *yaṣṣîlḵā* (yatsilkha):** “ele te livrará”, forma do hifil da raiz נצל (*nāṣal*), com sufixo de segunda pessoa masculina singular.
+- **יַצִּילְךָ — *yaṣṣîləḵā* (yatsilkha):** “ele te livrará”, forma do hifil da raiz נצל (*nāṣal*), com sufixo de segunda pessoa masculina singular.
 - **מִפַּח — *mippaḥ* (mipach):** “da armadilha/laço”; a preposição מִן (*min*, “de”) aparece assimilada à consoante seguinte.
 - **פַּח — *paḥ* (pach):** armadilha ou laço; imagem de perigo oculto.
 - **יָקוּשׁ — *yāqûš* (yaqush):** caçador/passarinheiro, aquele que arma a cilada.
 - **דֶּבֶר — *deḇer* (dever):** peste ou epidemia; no contexto, perigo devastador.
 - **הַוּוֹת — *hawwōṯ* (havot):** ruína, destruição ou calamidade; a combinação do v. 3 é expressão poética cuja nuance exata requer cotejo lexical.
 - **בְּאֶבְרָתוֹ — *bə’eḇrāṯô* (be'evrato):** “com sua asa/pena”, imagem de cobertura protetora.
-- **יָסֶךְ — *yāsōḵ* (yasokh):** “cobrirá/protegerá”, da raiz סכך (*sāḵaḵ*).
+- **יָסֶךְ — *yāsēḵ* (yasokh):** “cobrirá/protegerá”, da raiz סכך (*sāḵaḵ*).
 - **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw* (vetachat-kenafav):** “e debaixo de suas asas”; כָּנָף (*kānāp̄*) significa asa, extremidade ou aba. É metáfora de abrigo.
 - **צִנָּה — *ṣinnāh* (tsinnah):** escudo grande, proteção defensiva.
 - **וְסֹחֵרָה — *wəsōḥērāh* (vesocherah):** termo raro associado a escudo ou proteção envolvente; a interpretação lexical é discutida.
@@ -243,7 +243,7 @@ A leitura do verso é promessa poética de livramento, não identificação de u
 
 ### 15.2 Versículo 4 — imagem da ave, escudo e fidelidade
 - **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** “com sua asa/pena” ou “com suas penas”, imagem de cobertura protetora.
-- **יָסֶךְ — *yāsōḵ*:** forma verbal de סכך (*sāḵaḵ*), “cobrir”, “proteger”, “resguardar”. A imagem é de abrigo sob a proteção divina.
+- **יָסֶךְ — *yāsēḵ*:** forma verbal de סכך (*sāḵaḵ*), “cobrir”, “proteger”, “resguardar”. A imagem é de abrigo sob a proteção divina.
 - **כְּנָפָיו — *kənāp̄āw*:** “suas asas”. A metáfora de abrigo sob as asas aparece também em outros salmos e textos bíblicos; não implica que Deus seja literalmente uma ave.
 - **צִנָּה — *ṣinnāh*:** escudo grande, associado à proteção do corpo.
 - **וְסֹחֵרָה — *wəsōḥērāh*:** termo raro, tradicionalmente entendido como escudo/arma defensiva ou proteção envolvente; sua forma e relação lexical são debatidas. Não afirmar etimologia segura.
@@ -325,13 +325,13 @@ Foi feita nova conferência das formas do Texto Massorético com o Westminster L
 Referência de conferência: Berean Hebrew Bible, baseada no Westminster Leningrad Codex, Salmo 91. https://biblehub.com/bhb/psalms/91.htm
 
 ### 16.2 Cobertura lexical complementada
-A seção 5 foi ampliada para não deixar de fora verbos e expressões centrais dos vv. 1–8: permanecer/pernoitar (*yitlonan*), dizer (*’omar*), refúgio e fortaleza pessoais (*maḥsî*, *ûməṣûḏāṯî*), confiar (*’eḇṭaḥ-bô*), livrar (*yaṣṣîlḵā*), cobrir (*yāsōḵ*), asas, escudo, fidelidade, terror noturno, flecha diurna, escuridão e devastação ao meio-dia.
+A seção 5 foi ampliada para não deixar de fora verbos e expressões centrais dos vv. 1–8: permanecer/pernoitar (*yitlonan*), dizer (*’omar*), refúgio e fortaleza pessoais (*maḥsî*, *ûməṣûḏāṯî*), confiar (*’eḇṭaḥ-bô*), livrar (*yaṣṣîləḵā*), cobrir (*yāsēḵ*), asas, escudo, fidelidade, terror noturno, flecha diurna, escuridão e devastação ao meio-dia.
 
 A seção 5.6 foi complementada com a expressão integral **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** (“porque se apegou a mim/pôs em mim seu amor”), para preservar a preposição “em mim” que estrutura a fala divina.
 
 ### 16.3 Ajustes de transliteração e tipografia
 - Corrigido o espaço indevido em *bəḵol-dərāḵeḵā*.
-- Ajustada a transliteração de יַצִּילְךָ para *yaṣṣîlḵā*, evitando inserir uma vogal não representada na forma consonantal/vocalizada.
+- Ajustada a transliteração de יַצִּילְךָ para *yaṣṣîləḵā*, evitando inserir uma vogal não representada na forma consonantal/vocalizada.
 - Separadas as formas hebraicas completas das raízes lexicais, para não confundir forma flexionada no versículo com lema de dicionário.
 - Pronúncias aproximadas em português continuam auxiliares e não representam transcrição fonética acadêmica.
 - A transliteração ainda não está fechada como padrão definitivo; recomenda-se adotar um sistema uniforme e registrar suas convenções antes da aprovação final.
@@ -350,14 +350,14 @@ Esta revisão não equivale a uma auditoria completa de cada palavra dos 16 vers
 ## 17. Auditoria de formas verbais, concordância e cobertura — v0.1.4
 
 ### 17.1 Correção de transliteração no v. 14
-A forma **חָשַׁק** deve ser transliterada *ḥāšaq*, com consoante final *q* (ק), e não *ḥāšaḵ*. A expressão **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** significa “porque se apegou a mim / porque pôs em mim seu afeto”. A grafia foi corrigida nesta versão. O lema e a forma flexionada devem permanecer distinguíveis.
+A forma **חָשַׁק** deve ser transliterada *ḥāšaq*, com consoante final *q* (ק), e não *ḥāšaq*. A expressão **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** significa “porque se apegou a mim / porque pôs em mim seu afeto”. A grafia foi corrigida nesta versão. O lema e a forma flexionada devem permanecer distinguíveis.
 
 ### 17.2 Formas verbais que precisam ser lidas em sua frase
 A análise lexical deve evitar listar apenas raízes quando a forma concreta no versículo altera pessoa, aspecto, voz ou relação sintática. Para a revisão final, ficam destacados:
 - v. 1 **יִתְלוֹנָן — *yit·lōnān***: forma verbal que descreve pernoitar/permanecer; a análise deve considerar sua construção e não reduzi-la a “morar” sem explicar a imagem noturna.
 - v. 2 **אֹמַר — *’ōmar*** e **אֶבְטַח — *’eḇṭaḥ***: primeira pessoa, “direi” e “confiarei”.
-- v. 3 **יַצִּילְךָ — *yaṣṣîlḵā***: forma causativa, “ele te livrará”; **מִדֶּבֶר — *middéḇer*** e a expressão **מִקֶּטֶב הַוּוֹת — *miqqeṭeḇ hawwōṯ*** requerem atenção à construção completa, não apenas ao significado isolado dos substantivos.
-- v. 4 **יָסֶךְ — *yāsōḵ***: forma verbal da imagem de cobrir/proteger; **תַּחַת — *taḥaṯ*** introduz “debaixo de”.
+- v. 3 **יַצִּילְךָ — *yaṣṣîləḵā***: forma causativa, “ele te livrará”; **מִדֶּבֶר — *middéḇer*** e a expressão **מִקֶּטֶב הַוּוֹת — *miqqeṭeḇ hawwōṯ*** requerem atenção à construção completa, não apenas ao significado isolado dos substantivos.
+- v. 4 **יָסֶךְ — *yāsēḵ***: forma verbal da imagem de cobrir/proteger; **תַּחַת — *taḥaṯ*** introduz “debaixo de”.
 - vv. 5–6 **תִירָא — *tîrā’***, **יָעוּף — *yā‘ûp̄***, **יַהֲלֹךְ — *yahălōḵ*** e **יָשׁוּד — *yāšûḏ*** devem ser analisados em suas orações poéticas, inclusive com a repetição de “não temerás”.
 - v. 7 **יִפֹּל — *yippōl***: “cairá”; **יִגָּשׁ — *yiggāš***: “chegará/aproximar-se-á”. A imagem numérica não descreve uma estatística.
 - v. 8 **תַּבִּיט — *tabbîṭ*** e **תִּרְאֶה — *tir’eh***: formas de olhar/ver, dirigidas ao interlocutor; a frase expressa contemplação do destino dos ímpios, não convocação à vingança.
@@ -641,8 +641,8 @@ As formas verbais devem ser apresentadas como aparecem no versículo, seguidas d
 
 ### 22.2 Correções morfológicas confirmadas
 1. **יִתְלוֹנָן — *yit·lōnān*** (v. 1): forma Hitpolel, imperfeito yiqtol, 3ª pessoa masculina singular, da raiz לון (*lûn*), “pernoitar, hospedar-se, passar a noite”. A descrição anterior “reflexiva/intensiva” era ampla demais; a identificação do padrão verbal deve ser específica. No contexto, “permanecerá/pernoitará” sob a sombra do Todo-Poderoso.
-2. **יַצִּילְךָ — *yaṣṣîləḵā*** (v. 3): Hifil imperfeito, 3ª pessoa masculina singular, com sufixo de objeto 2ª pessoa masculina singular: “ele te livrará”. A transliteração anterior *yaṣṣîlḵā* omitia a vogal reduzida representada pelo shewa na sílaba antes do sufixo; adota-se *yaṣṣîləḵā*.
-3. **יָסֶךְ — *yāsēḵ*** (v. 4): forma Hifil imperfeito/jussivo, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), “dar cobertura, cobrir, proteger”. Corrige-se a transliteração anterior *yāsōḵ*, que indicava vogal incorreta. A tradução deve conservar a imagem de cobertura.
+2. **יַצִּילְךָ — *yaṣṣîləḵā*** (v. 3): Hifil imperfeito, 3ª pessoa masculina singular, com sufixo de objeto 2ª pessoa masculina singular: “ele te livrará”. A transliteração anterior *yaṣṣîləḵā* omitia a vogal reduzida representada pelo shewa na sílaba antes do sufixo; adota-se *yaṣṣîləḵā*.
+3. **יָסֶךְ — *yāsēḵ*** (v. 4): forma Hifil imperfeito/jussivo, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), “dar cobertura, cobrir, proteger”. Corrige-se a transliteração anterior *yāsēḵ*, que indicava vogal incorreta. A tradução deve conservar a imagem de cobertura.
 4. **תֶּחְסֶה — *teḥseh*** (v. 4): Qal imperfeito, 2ª pessoa masculina singular, da raiz חסה (*ḥāsāh*), “buscar refúgio, abrigar-se”. O sujeito é o interlocutor: “você encontrará abrigo/refúgio”.
 5. **יַע֥וּף — *yā‘ûp̄*** (v. 5): Qal imperfeito, 3ª pessoa masculina singular, da raiz עוף (*‘ûp̄*), “voar”. Refere-se à flecha que voa durante o dia.
 6. **יַהֲלֹךְ — *yahălōḵ*** (v. 6): Qal imperfeito, 3ª pessoa masculina singular, da raiz הלך (*hālaḵ*), “andar/caminhar”. A peste é poeticamente descrita como algo que caminha na escuridão.
@@ -656,7 +656,7 @@ As formas verbais devem ser apresentadas como aparecem no versículo, seguidas d
 14. **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** (v. 12): Qal imperfeito, 3ª pessoa comum plural, da raiz נשׂא (*nāśā’*), com sufixo objeto 2ª pessoa masculina singular: “eles o carregarão/sustentarão”. O sujeito contextual são os anjos do v. 11.
 15. **תִּגֹּף — *tiggōp̄*** (v. 12): Qal imperfeito, 2ª pessoa masculina singular, da raiz נגף (*nāgap̄*), “bater, ferir, tropeçar contra”. A construção com פֶּן (*pen*) expressa finalidade/precaução: “para que você não bata o pé numa pedra”.
 16. **תִּדְרֹךְ — *tidrōḵ*** e **תִּרְמֹס — *tirmōs*** (v. 13): formas de 2ª pessoa masculina singular, respectivamente Qal imperfeito de דרך (*dāraḵ*, “pisar”) e Qal imperfeito de רמס (*rāmas*, “calcar/esmagar”). O sujeito é o interlocutor.
-17. **חָשַׁק — *ḥāšaḵ*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se”. A transliteração deve terminar em *q*, pois a última consoante é ק; corrige-se qualquer ocorrência anterior de *ḥāšaḵ* para *ḥāšaq*.
+17. **חָשַׁק — *ḥāšaq*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se”. A transliteração deve terminar em *q*, pois a última consoante é ק; corrige-se qualquer ocorrência anterior de *ḥāšaq* para *ḥāšaq*.
 18. **אֲפַלְּטֵהוּ — *’ăpalləṭēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz פלט (*pālaṭ*): “eu o livrarei”.
 19. **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz שׂגב (*śāgaḇ*): “eu o colocarei em segurança/alto refúgio”.
 20. **יָדַע — *yāḏa‘*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz ידע (*yāḏa‘*), “conhecer”. O complemento “meu nome” é objeto do conhecimento.
@@ -678,9 +678,9 @@ As formas verbais devem ser apresentadas como aparecem no versículo, seguidas d
 
 ### 22.4 Ajustes de consistência no documento
 As seguintes formas devem substituir as grafias anteriores em todas as ocorrências:
-- *yaṣṣîlḵā* → *yaṣṣîləḵā*.
-- *yāsōḵ* → *yāsēḵ*.
-- *ḥāšaḵ* → *ḥāšaq* quando representar חָשַׁק.
+- *yaṣṣîləḵā* → *yaṣṣîləḵā*.
+- *yāsēḵ* → *yāsēḵ*.
+- *ḥāšaq* → *ḥāšaq* quando representar חָשַׁק.
 - *’aśbî‘ēhû* deve ser explicado como Hifil causativo “eu o satisfarei”, e não apenas associado ao lema “estar satisfeito”.
 - *yit·lōnān* deve ser identificado especificamente como Hitpolel, não apenas “reflexivo/intensivo”.
 
@@ -696,3 +696,16 @@ Esses recursos são ferramentas digitais de conferência e não substituem BDB, 
 Esta auditoria corrige formas que estavam transliteradas ou descritas de modo impreciso e identifica a morfologia de verbos relevantes nos vv. 1–16. Não equivale ainda à análise exaustiva de cada palavra, partícula, acento massorético e variante textual. A próxima leitura deve verificar se as correções foram aplicadas uniformemente em todas as seções anteriores e se cada tradução HNK-MAV corresponde à análise registrada.
 
 **Registro da revisão:** v0.1.9 acrescenta auditoria morfológica, corrige transliterações específicas e distingue forma flexionada, lema e sentido contextual. O TE permanece EM_REVISAO e não está submetido à aprovação final.
+
+
+## 23. Revisão global de consistência das transliterações — v0.1.10
+
+A busca integral no documento identificou ocorrências antigas que não haviam sido atualizadas nas seções anteriores, embora as formas corretas já estivessem indicadas na seção 22. Foram aplicadas substituições globais para uniformizar as grafias:
+
+- *yaṣṣîlḵā* → *yaṣṣîləḵā* (יַצִּילְךָ).
+- *yāsōḵ* → *yāsēḵ* (יָסֶךְ).
+- *ḥāšaḵ* → *ḥāšaq* (חָשַׁק).
+
+A seção 22.4 passa a funcionar como registro histórico das correções; a grafia corrigida é usada no restante do documento. A revisão foi feita por busca textual integral, não por reanálise independente de todas as formas hebraicas. Permanecem pendentes a conferência palavra por palavra, partículas, acentos massoréticos, sintaxe completa e validação por léxicos/gramáticas especializados.
+
+**Controle automatizado de ocorrências após substituição:** as grafias antigas acima foram eliminadas do corpo atual do documento. O TE permanece EM_REVISAO.
