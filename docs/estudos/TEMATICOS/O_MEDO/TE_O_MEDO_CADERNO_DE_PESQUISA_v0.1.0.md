@@ -494,15 +494,19 @@ A LXX também repete em 31:8 a exortação **μὴ φοβοῦ μηδὲ δει�
 
 **Avaliação:** a pluralidade de expressões gregas é uma explicitação tradutória/interpretativa. Não deve ser retrovertida como se fossem três lexemas comprovadamente presentes no hebraico. O contexto continua sendo a transição de Moisés para Josué e a missão coletiva de Israel, não uma promessa irrestrita de êxito individual.
 
-### 20.4. Provérbios 29:25 — diferença substancial da LXX
+### 20.4. Provérbios 29:25 — divergência da primeira linha e convergência LXX/Peshitta
 
-O MT apresenta o provérbio: “O medo/terror do ser humano torna-se uma armadilha; mas quem confia no Senhor será colocado em segurança/exaltado” (a primeira expressão hebraica, חֶרְדַּת אָדָם, admite discussão quanto à relação entre medo sentido por alguém e medo de outras pessoas).
+O MT apresenta: חֶרְדַּת אָדָם יִתֵּן מוֹקֵשׁ — *ḥerdaṯ ʾāḏām yittēn môqēš*, aproximadamente “o medo/terror do ser humano põe uma armadilha”. A expressão inicial admite discussão sobre se significa o medo experimentado por uma pessoa ou o medo de outras pessoas.
 
-A LXX de Provérbios, conforme a edição Rahlfs seguida pela tradução NETS, não oferece nesse ponto uma sentença grega independente que corresponda diretamente ao provérbio massorético “o medo do ser humano é uma armadilha”. Em sua sequência de Provérbios 29:24–26, a tradução grega incorpora a ideia de pessoas que “ficaram com medo e sentiram vergonha diante de pessoas” à descrição de quem, tendo ouvido a proposta de um juramento, não revela o que sabe; em seguida, fala daquele que confia no Senhor e será alegrado/salvo. O versículo seguinte trata de pessoas que buscam o favor dos governantes.
+A LXX, na edição de Rahlfs e na apresentação NETS, preserva em 29:25 a oração sobre pessoas que, “temendo e envergonhando-se diante de pessoas”, tropeçaram (φοβηθέντες καὶ αἰσχυνθέντες ἀνθρώπους ὑπεσκελίσθησαν). Em seguida, apresenta: **ἀσέβεια ἀνδρὶ δίδωσιν σφάλμα** (*asébeia andrì dídōsin sphálma*), “a impiedade dá ao homem um tropeço”, seguida da afirmação de que aquele que confia no Senhor será salvo. Portanto, a LXX não omite simplesmente o provérbio: ela transmite uma formulação diferente da primeira linha massorética, enquanto a referência a medo e vergonha aparece na mesma unidade, relacionada ao contexto do testemunho não revelado.
 
-Johann Cook caracteriza a tradução grega de Provérbios como frequentemente muito livre, com acréscimos, omissões, alterações de ordem e atividade exegética do tradutor. O próprio NETS observa reorganizações significativas na parte final do livro. Portanto, a diferença aqui não pode ser tratada como simples equivalência lexical nem como prova automática de uma Vorlage hebraica diferente.
+A Peshitta apresentada pela Igreja Ortodoxa Siríaca lê: **ܥܰܘܠܶܗ ܕܓܰܒܪܳܐ ܥܳܒܶܕ ܠܶܗ ܬܽܘܩܰܠܬܳܐ** — *ʿawleh d-gabrā ʿāḇeḏ leh tuqaltā*, em tradução de trabalho: “a iniquidade do homem faz-lhe um tropeço”. O segundo membro fala daquele que se apoia no Senhor e será fortalecido. A forma siríaca **ܥܰܘܠܶܗ** (*ʿawleh*) pertence ao campo semântico de injustiça/iniquidade, não ao campo ordinário de medo. A forma exata e sua análise morfológica ainda precisam ser confirmadas em léxico e gramática de siríaco clássico; a tradução acima é provisória.
 
-**Resultado:** a LXX parece interpretar o medo/vergonha no contexto de ocultar informação diante de pessoas, aproximando-o da situação descrita no provérbio anterior. O MT preserva a formulação proverbial concisa sobre o medo humano como armadilha e a confiança no Senhor como segurança. A divergência deve permanecer visível na análise, sem harmonização artificial.
+**Convergência importante:** LXX e Peshitta apresentam, na primeira linha, formulações relacionadas à impiedade/iniquidade e ao tropeço, em contraste com o MT, que traz medo/terror e armadilha. A semelhança semântica entre as versões antigas é significativa e merece investigação. Ela pode refletir uma tradição textual hebraica diferente, uma interpretação compartilhada ou alguma relação na história da transmissão; os dados consultados ainda não permitem escolher entre essas hipóteses. Não se deve afirmar dependência direta da Peshitta em relação à LXX, nem reconstruir uma Vorlage hebraica específica sem evidência manuscrita e bibliografia especializada.
+
+A tradução grega de Provérbios tem perfil reconhecidamente livre, com acréscimos, omissões e reorganizações, como explica Johann Cook na introdução do NETS. Essa característica recomenda cautela, mas não elimina a relevância da convergência entre a LXX e a Peshitta neste versículo.
+
+**Resultado provisório:** manter a leitura massorética como base da exegese do MT; registrar em aparato comparativo que LXX e Peshitta convergem numa formulação de impiedade/iniquidade que causa tropeço; não harmonizar os testemunhos nem declarar resolvida a origem da divergência.
 
 ### 20.5. Isaías 41:8–13
 
@@ -526,9 +530,9 @@ Na sequência, contudo, a LXX traduz a expressão hebraica **אַל־תִּשְ�
 A comparação ampliada confirma que Provérbios 29:25 é o caso textual mais delicado do corpus do Antigo Testamento. O MT, a LXX e a apresentação siríaca consultada não devem ser alinhados como se transmitissem a mesma frase com simples diferenças estilísticas.
 
 1. **MT:** חֶרְדַּת אָדָם (*ḥerdaṯ ʾāḏām*) — expressão associada a medo/terror humano, seguida da imagem da armadilha.
-2. **LXX:** não conserva o provérbio massorético como sentença independente equivalente; desloca a referência ao medo e à vergonha para o contexto do homem que não testemunha/revela o que sabe por receio diante de pessoas.
-3. **Peshitta na página peshitta.eu:** a forma anteriormente transcrita foi apresentada como “iniquidade do homem faz-lhe um tropeço”, seguida de confiança/apoio no Senhor e fortalecimento. Essa leitura difere lexicalmente de חֶרְדַּת (*ḥerdaṯ*).
-4. **Limite atual:** ainda não foi feita colação de manuscritos siríacos nem consulta a uma edição crítica com aparato para esse versículo. Assim, “variante de Vorlage”, “interpretação do tradutor” e “tradição textual” permanecem hipóteses em investigação, não conclusões.
+2. **LXX:** em 29:25, além da frase sobre pessoas que temeram e sentiram vergonha diante de outras pessoas, apresenta **ἀσέβεια ἀνδρὶ δίδωσιν σφάλμα** — “a impiedade dá ao homem um tropeço”. Essa primeira linha diverge do MT e converge semanticamente com a formulação siríaca.
+3. **Peshitta:** a apresentação da Igreja Ortodoxa Siríaca confirma o texto **ܥܰܘܠܶܗ ܕܓܰܒܪܳܐ ܥܳܒܶܕ ܠܶܗ ܬܽܘܩܰܠܬܳܐ**, “a iniquidade do homem faz-lhe um tropeço”. A página peshitta.eu registra forma equivalente, embora a edição-base ainda não esteja identificada.
+4. **Limite atual:** ainda não foi feita colação de manuscritos hebraicos e siríacos nem consulta suficiente a edições críticas e estudos especializados para decidir se a convergência LXX/Peshitta reflete Vorlage diferente, interpretação compartilhada ou história de transmissão. Essas explicações permanecem hipóteses, não conclusões.
 
 A consulta paralela a outra apresentação digital da Peshitta exibiu uma redação diferente no entorno de Provérbios 29:25. Como a correspondência de edição, manuscrito-base, vocalização e numeração não foi demonstrada, essa divergência entre plataformas não será usada para escolher uma forma nem para inferir uma história textual. Ela reforça a necessidade de identificar a edição e os testemunhos antes de formular conclusão.
 
@@ -554,3 +558,38 @@ A consulta paralela a outra apresentação digital da Peshitta exibiu uma redaç
 - Prosseguir para síntese teológica global e auditoria final somente após a conclusão dessas verificações e das demais pendências lexicais.
 
 **Status mantido:** EM_ELABORACAO. A comparação da LXX foi acrescentada ao caderno; o TE não está concluído nem submetido à aprovação. TD e FE permanecem não iniciados.
+
+
+## 24. Sexta etapa — correção da comparação de Provérbios 29:25
+
+A releitura do texto grego de Rahlfs e da tradução NETS, agora com atenção à numeração interna, exige corrigir a descrição anterior da LXX. A frase sobre medo e vergonha diante de pessoas pertence à unidade grega de 29:25, mas não substitui a segunda formulação que vem em seguida. A LXX inclui também **ἀσέβεια ἀνδρὶ δίδωσιν σφάλμα** (*asébeia andrì dídōsin sphálma*), “a impiedade dá ao homem um tropeço”, seguida de “aquele que confia no Senhor será salvo”. Portanto, a formulação anterior de que a LXX não preservava uma sentença correspondente e apenas deslocava o medo para o contexto anterior estava incompleta e deve ser considerada superada pela análise da seção 20.4.
+
+### 24.1. Comparação agora confirmada
+
+- **Texto Massorético:** “o medo/terror do ser humano põe uma armadilha”.
+- **Septuaginta:** “temendo e sentindo vergonha diante de pessoas, tropeçaram”; depois, “a impiedade dá ao homem um tropeço”; quem confia no Senhor será salvo.
+- **Peshitta:** “a iniquidade do homem faz-lhe um tropeço”; quem se apoia no Senhor será fortalecido.
+
+A LXX e a Peshitta convergem na ideia de impiedade/iniquidade associada a tropeço, enquanto o MT apresenta medo/terror associado a armadilha. O vocabulário grego **ἀσέβεια** (*asébeia*) significa impiedade/irreverência; **σφάλμα** (*sphálma*) denota erro, queda ou tropeço. O siríaco **ܥܰܘܠܶܗ** (*ʿawleh*) é associado ao campo de injustiça/iniquidade, e **ܬܽܘܩܰܠܬܳܐ** (*tuqaltā*) à ideia de tropeço/obstáculo, tradução que ainda requer conferência lexicográfica especializada.
+
+### 24.2. Implicações para a crítica textual
+
+A convergência semântica das versões antigas é um dado relevante, mas não prova por si só uma Vorlage hebraica comum diferente do MT. É necessário examinar:
+1. se há testemunhos hebraicos antigos que sustentem uma leitura distinta;
+2. como a LXX de Provérbios traduz חֶרְדַּת אָדָם e termos próximos em outros lugares;
+3. a possibilidade de interpretação exegética do tradutor grego;
+4. a história textual da Peshitta de Provérbios e sua relação com o texto hebraico e com tradições gregas;
+5. a forma exata, vocalização e análise morfológica do siríaco em edições críticas.
+
+**Conclusão provisória:** a convergência LXX/Peshitta deve ser destacada no TE como divergência textual/interpretativa importante, mas sua origem permanece indeterminada. A exegese do MT continuará baseada na forma massorética, com a nota comparativa das versões antigas.
+
+### 24.3. Fontes acrescentadas
+
+49. **Igreja Ortodoxa Siríaca de Antioquia.** Peshitta, Provérbios 29. URL: https://syriacorthodox.church/bible/proverbs/29/. Consultado em 2026-12-31. Contribuição: confirmação independente da forma siríaca de 29:25, com a expressão ܥܰܘܠܶܗ ܕܓܰܒܪܳܐ e o termo ܬܽܘܩܰܠܬܳܐ; a página não fornece aparato crítico nem identifica explicitamente a edição manuscrita-base.
+50. **Deutsche Bibelgesellschaft.** Septuaginta, edição de Rahlfs-Hanhart, Provérbios 29:24–27. URL: https://www.die-bibel.de/en/bible/LXX%2CVUL/PRO.29. Consultado em 2026-12-31. Contribuição: confirmação da sequência grega de 29:25, incluindo φοβηθέντες καὶ αἰσχυνθέντες e ἀσέβεια ἀνδρὶ δίδωσιν σφάλμα.
+51. **BiblIndex.** Septuaginta, Provérbios 29:24–26, texto grego e transliteração. URL: https://dapytains.biblindex.org/en/bible/septuaginta/pr-29. Consultado em 2026-12-31. Contribuição: conferência paralela da sequência e das formas gregas.
+52. **Apostolic Codex.** Jennings, *Lexicon to the Syriac New Testament*, verbete ܥܰܘܠܐ. URL: https://apostoliccodex.com/library/dictionary/syriac-lexicon/e/e. Consultado em 2026-12-31. Contribuição: campo semântico de injustiça/iniquidade; fonte lexical originalmente voltada ao siríaco do Novo Testamento, útil como apoio, mas não substitui léxico do siríaco clássico do Antigo Testamento.
+53. **Assyrian Languages.** Verbete ܥܵܘܠܵܐ, com referência a Oraham. URL: https://www.assyrianlanguages.org/sureth/dosearch.php?language=id&searchkey=10160. Consultado em 2026-12-31. Contribuição: campo semântico de injustiça, ato injusto, iniquidade; dicionário de apoio, não edição crítica nem gramática histórica.
+54. **Revised Version / Encyclopaedia Biblica.** Provérbios 29:25, apresentação comparativa de fontes. URL: https://revisedversion.encyclopaediabiblica.com/verse/Prov.29.25. Consultado em 2026-12-31. Contribuição: confirmação adicional do texto siríaco da Peshitta; a análise automatizada de alinhamento é auxiliar e não substitui colação textual.
+
+**Status mantido:** EM_ELABORACAO. A seção corrige e aprofunda a comparação; não conclui nem submete o TE à aprovação.
