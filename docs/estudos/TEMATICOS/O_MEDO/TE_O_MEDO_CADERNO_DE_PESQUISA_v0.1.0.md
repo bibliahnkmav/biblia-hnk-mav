@@ -747,3 +747,40 @@ A raiz דאג (*dʾg*) e seus derivados podem expressar preocupação/ansiedade,
 A síntese teológica deve preservar a leitura contextual de 1 João 4:17–19, mas mencionar a existência de uma leitura mais abrangente. O campo lexical hebraico deve ser apresentado como plural e contextual, sem reduzir o vocabulário bíblico a ירא, פחד e דאג. A conclusão central do TE permanece válida: medo, preocupação, reverência e angústia não são categorias automaticamente equivalentes.
 
 **Status mantido:** EM_ELABORACAO. Esta etapa corrige uma simplificação interpretativa e amplia a fundamentação lexical. Ainda falta a auditoria integral das afirmações, do corpus e das referências antes de submeter o TE à aprovação.
+
+
+## 28. Décima etapa — auditoria contextual de Marcos 4:35–41 e Isaías 41:8–13
+
+### 28.1. Marcos 4:35–41: dois vocábulos e duas reações narrativas
+
+A distinção lexical já registrada deve ser mantida, mas a interpretação da reação final dos discípulos requer apresentar mais de uma leitura:
+
+- Em 4:40, Jesus pergunta por que os discípulos são **δειλοί** (*deiloí*), “medrosos/covardes”, e questiona sua falta de fé. O termo recebe aqui força corretiva no contexto da reação durante a tempestade.
+- Em 4:41, o narrador emprega **ἐφοβήθησαν φόβον μέγαν** (*ephobḗthēsan phóbon mégan*), literalmente “temeram um grande temor”. O objeto imediato da reação é a autoridade de Jesus, manifestada sobre o vento e o mar, e a pergunta narrativa é “Quem é este?”.
+- Há comentaristas que interpretam o segundo temor como assombro ou reverência diante de uma manifestação de poder divino; outros destacam a ambiguidade e a continuidade do medo, sem concluir que ele seja uma resposta madura de fé. O comentário de Clifton Black em Working Preacher aproxima o temor final do assombro diante de manifestações divinas; outro comentário de Working Preacher observa que esse temor não é necessariamente o oposto da fé, em contraste com a covardia repreendida no versículo 40. Um comentário do Center for Excellence in Preaching também distingue o medo/covardia interna de 4:40 do terror/assombro provocado pela manifestação de Jesus em 4:41.
+
+**Formulação recomendada:** “Marcos emprega dois termos em sequência: Jesus repreende os discípulos como δειλοί (*deiloí*) durante a tempestade; depois, o narrador diz que eles sentiram grande φόβος (*phóbos*) diante da autoridade de Jesus. O segundo temor pode ser compreendido como assombro reverente, mas essa interpretação deve ser apresentada como leitura contextual, não como equivalência lexical automática nem como conclusão indiscutível.”
+
+**Limite:** não usar o episódio para afirmar que todo medo demonstra falta de fé. A repreensão de Jesus dirige-se à resposta dos discípulos nessa narrativa específica; a aplicação precisa considerar o gênero narrativo, a função cristológica do milagre e a pergunta final sobre a identidade de Jesus.
+
+### 28.2. Isaías 41:8–13: destinatário e horizonte histórico
+
+A identificação de Israel/Jacó como destinatário explícito permanece correta. O texto está dentro de Isaías 40–48, em uma seção que trata da identidade de YHWH, da eleição de Israel e da comparação com as nações e seus ídolos. Isaías 41:8–9 nomeia Israel/Jacó como servo escolhido e descendência de Abraão; os imperativos “não temas” em 41:10 e 41:13 se dirigem a esse destinatário coletivo.
+
+A pesquisa consultada situa Isaías 40–55 em relação ao exílio e à esperança de restauração, mas a datação e os modelos de composição do livro devem ser tratados com precisão e bibliografia própria. Não é necessário resolver todas as questões de autoria/datação para reconhecer o destinatário literário explícito de 41:8–13.
+
+**Formulação recomendada:** “A promessa de presença e auxílio em Isaías 41:8–13 é dirigida explicitamente a Israel/Jacó, o servo escolhido no contexto da controvérsia sobre a soberania de YHWH e da esperança de restauração. A aplicação pastoral pode extrair princípios sobre a fidelidade de Deus, mas deve identificar a passagem como promessa pactual dirigida primeiro ao povo de Israel, sem transformá-la em garantia irrestrita de proteção individual contra toda adversidade.”
+
+### 28.3. Fontes acrescentadas
+
+65. **Black, C. Clifton.** “Commentary on Mark 4:35–41.” *Working Preacher*, Luther Seminary. URL: https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-12-2/commentary-on-mark-435-41-6. Contribuição: distingue a repreensão aos discípulos em 4:40 e o grande temor em 4:41, interpretando este último como assombro diante da autoridade de Jesus.
+66. **Working Preacher.** “Commentary on Mark 4:35–41.” URL: https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-12-2/commentary-on-mark-435-41. Contribuição: observa que o medo final não é necessariamente o oposto da fé e compara o uso de φόβος em outras cenas de Marcos.
+67. **Center for Excellence in Preaching.** “Mark 4:35–41.” URL: https://cepreaching.org/commentary/2024-06-17/mark-435-41-4/. Contribuição: análise homilética da distinção entre δειλοί (*deiloí*) e φόβος (*phóbos*); fonte pastoral-acadêmica de apoio, não edição crítica.
+68. **Fantuzzo, Christopher J.** Tese de doutorado, seção “Isaiah 41:8–16: Out of Mesopotamia I called My Servant”. URL: https://eprints.glos.ac.uk/2401/1/Fantuzzo%20Christopher%20J%20PHD%20THESIS_Redacted%20for%20signature%20only.pdf. Contribuição: identifica Israel/Jacó como servo coletivo em Isaías 41:8 e situa a passagem no contexto literário de Isaías 40–42.
+69. **Society for Old Testament Study / The Scottish Episcopal Institute (SAET).** “Exile: History, Interpretation, and Theology.” URL: https://saet.ac.uk/Christianity/ExileHistoryInterpretationandTheology. Contribuição: contextualização dos textos do servo em Isaías e registro da identificação de Israel como servo em Isaías 41:8–9.
+
+### 28.4. Resultado da auditoria desta etapa
+
+A análise de Marcos 4 deve distinguir o medo repreendido durante a tempestade do temor que surge após a manifestação de autoridade de Jesus, mantendo aberta a interpretação do segundo. Isaías 41 deve continuar sendo aplicado com atenção ao destinatário coletivo Israel/Jacó e ao horizonte de restauração. Não há necessidade de alterar a tese global do TE, mas essas qualificações devem aparecer no texto final.
+
+**Status mantido:** EM_ELABORACAO. A auditoria contextual prossegue; o TE ainda não está concluído nem submetido à aprovação.
