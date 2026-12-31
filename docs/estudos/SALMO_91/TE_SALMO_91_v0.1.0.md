@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.34  
+**Versão:** 0.1.35  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1950,3 +1950,45 @@ Na seção 5.3, a expressão בְּכָל־דְּרָכֶיךָ passa a ser tran
 A conferência digital reforça a correspondência básica do inventário hebraico com o texto vocalizado consultado e documenta pontos relevantes da LXX. Não encerra as questões morfológicas e lexicais raras nem substitui léxicos especializados ou edições críticas. Permanecem necessárias a uniformização final da transliteração e a verificação bibliográfica das fontes secundárias.
 
 **Status:** TE Salmo 91 v0.1.34 — EM_REVISAO. Conferência digital do MT e cotejo exploratório da LXX registrados; pendente auditoria de léxicos, transliteração integral e revisão bibliográfica final. Texto canônico HNK-MAV inalterado.
+
+
+## 48. Auditoria lexical especializada: termos raros e construções difíceis — v0.1.35
+
+### 48.1 Salmo 91:4 — וְסֹחֵרָה (*wəsōḥērāh*)
+A palavra ocorre apenas neste contexto bíblico e é lexicalmente difícil (*hapax legomenon*). A tradição de tradução a relaciona a um escudo pequeno/arredondado ou a uma proteção que envolve; há proposta de relação com a ideia de circundar, enquanto HALOT é citado na literatura acadêmica com a possibilidade “muro”. McKelvey registra a dificuldade, a proposta de HALOT (“wall”), a discussão de A. A. Macintosh sobre a raiz סחר e a tradição do Targum que emprega termo para escudo arredondado. A decisão segura é não afirmar uma etimologia fechada. No poema, a palavra está em paralelismo com צִנָּה (*ṣinnāh*, escudo grande), reforçando a imagem de proteção. A tradução HNK-MAV e sua explicação devem preservar o sentido protetor sem transformar uma hipótese lexical em certeza.
+
+### 48.2 Salmo 91:6 — קֶטֶב (*qeṭeḇ*)
+O substantivo designa devastação, calamidade ou peste destruidora. É raro e aparece em poucos textos bíblicos, entre eles Dt 32:24, Is 28:2 e Os 13:14. O paralelismo com דֶּבֶר (*deḇer*, peste) favorece a leitura de uma ameaça mortal/epidêmica, mas a recepção antiga, especialmente a Septuaginta, também desenvolveu interpretação demonológica para a ameaça do meio-dia. Portanto:
+- **sentido lexical/contextual provável:** devastação destruidora, possivelmente pestilência;
+- **história da interpretação:** a tradição grega associa a expressão a um espírito/demônio do meio-dia;
+- **limite:** não afirmar que o hebraico, por si só, identifica קֶטֶב como nome próprio de um demônio. A leitura demonológica pertence à história interpretativa e pode dialogar com a concepção antiga de personificação das forças destrutivas.
+
+### 48.3 Salmo 91:9 — sintaxe e mudança de interlocutor
+A sequência hebraica é difícil: כִּי־אַתָּה יְהוָה מַחְסִי עֶלְיוֹן שַׂמְתָּ מְעוֹנֶךָ. A forma מַחְסִי (*maḥsî*) é “meu refúgio”, enquanto שַׂמְתָּ (*śamətā*) é Qal qatal 2ms, “puseste/fizeste”. Há diferentes propostas para organizar a fala:
+1. leitura que mantém a confissão em primeira pessoa dirigida a YHWH e entende a continuação como mudança para segunda pessoa;
+2. leitura que considera o versículo uma declaração sobre Deus e o fiel;
+3. interpretação tradicional que supre mentalmente “tu disseste”;
+4. leitura que acompanha a solução da Septuaginta, que apresenta “teu refúgio” em vez de “meu refúgio” em parte da tradição textual.
+A forma consonantal/vocalizada do Texto Massorético não contém um verbo explícito equivalente a “declarar/dizer” antes de “YHWH é meu refúgio”. Assim, a expressão HNK-MAV “você declara” deve permanecer marcada como explicitação editorial de uma leitura sintática possível, não como tradução literal. A transição de interlocutor pode ser recurso poético deliberado, como ocorre em outros pontos do salmo.
+
+### 48.4 Salmo 91:10 — תְּאֻנֶּה (*tə’unnēh*)
+A forma em לֹא־תְאֻנֶּה (*lō-tə’unnēh*) é rara e de análise lexical/morfológica discutida. O contexto favorece “sobrevir”, “atingir” ou “acontecer a alguém”, com רָעָה (*rā‘āh*) como sujeito: “nenhum mal/calamidade te sobrevirá”. Não se deve afirmar uma raiz e um padrão verbal como absolutamente certos sem registrar a divergência dos léxicos. A explicação HNK-MAV deve se apoiar no sentido contextual, sem construir doutrina a partir da etimologia incerta.
+
+### 48.5 Salmo 91:13 — שַׁחַל, פֶּתֶן, כְּפִיר, תַּנִּין
+O versículo reúne quatro imagens: שַׁחַל (*šaḥal*), animal leonino/leão; פֶּתֶן (*peṯen*), serpente; כְּפִיר (*kəp̄îr*), leão jovem; תַּנִּין (*tannîn*), criatura serpentina ou monstruosa na linguagem poética. A identificação zoológica moderna exata não é segura em todos os casos. A redação HNK-MAV aprovada condensa a sequência em “leão e cobra”; isso pode comunicar a oposição geral entre feras e serpentes, mas não deve ser descrito como tradução lexical exaustiva. A explicação sobre intimidação e engano é aplicação interpretativa, não significado inerente de cada substantivo.
+
+### 48.6 Salmo 91:1 — יִתְלוֹנָן (*yitlōnān*)
+A forma é tradicionalmente relacionada à raiz לון/לין, com sentido de pernoitar, passar a noite ou alojar-se. O contexto de “sombra” favorece a imagem de repouso/permanência durante a noite. A tradução “habitará” comunica permanência, mas pode atenuar a nuance noturna da forma. Não se deve reduzir o verbo a uma promessa de residência física em um santuário, pois a identificação do cenário cultual é hipótese interpretativa, não dado explícito.
+
+### 48.7 Resultado da auditoria especializada
+A literatura acadêmica consultada confirma que as dificuldades não são apenas de transliteração: há termos raros, construções sintáticas disputadas e diferentes histórias de recepção. A seção lexical deve manter as qualificações acima. Nenhuma das hipóteses discutidas autoriza alterar o texto canônico HNK-MAV nesta etapa.
+
+**Fontes consultadas nesta auditoria:**
+- Matthias Henze, “God Shelters the Faithful: The Prayer of Psalm 91”, TheTorah.com (14 maio 2020), especialmente discussão de vv. 1–6 e das leituras demonológicas de v. 6: https://thetorah.com/article/god-shelters-the-faithful-the-prayer-of-psalm-91.
+- Michael G. McKelvey, *Moses, David and the High Kingship of Yahweh: A Canonical Study of Book IV of the Psalter* (tese de doutorado, University of Aberdeen, 2008), discussão de Sl 91 e nota sobre סחרה, com referência a HALOT, BDB e A. A. Macintosh: https://pureadmin.uhi.ac.uk/ws/portalfiles/portal/3067935/Mike_McKelvey_Thesis.pdf.
+- Elchanan Samet, “Psalm 91 (Part 1): The ‘Song to Counter Evil’”, Torat Har Etzion (20 jan. 2016), especialmente a análise da alternância de vozes e da sintaxe de v. 9: https://www.etzion.org.il/en/tanakh/ketuvim/sefer-tehillim/psalm-91-part-1-song-counter-evil.
+- Concordy, interlinear e análise gramatical de Sl 91:6 e 91:9, utilizados como ferramentas auxiliares de consulta, não como autoridade lexical independente: https://concordy.org/psa/91/6 e https://concordy.org/psa/91/9.
+
+**Limite bibliográfico:** McKelvey cita HALOT, BDB e Macintosh, mas isso não significa que as edições originais desses léxicos ou o artigo de Macintosh tenham sido consultados diretamente nesta etapa. O uso é indireto, por meio da discussão acadêmica de McKelvey. BDB/HALOT continuam pendentes de consulta direta.
+
+**Status:** TE Salmo 91 v0.1.35 — EM_REVISAO. Auditoria especializada dos principais termos raros e da sintaxe de v. 9 registrada; pendente revisão integral das transliterações e conferência direta das referências lexicográficas disponíveis. Texto canônico HNK-MAV inalterado.
