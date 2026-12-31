@@ -2,7 +2,7 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-AUD-SALMOS-001  
-**Versão:** 1.1.0  
+**Versão:** 1.2.0  
 **Status:** CONCLUÍDA TECNICAMENTE — AGUARDANDO APROVAÇÃO EDITORIAL  
 **Data:** 30/12/2026  
 **Escopo:** auditoria geral do sumário detalhado e do índice temático dos 150 Salmos.  
@@ -176,7 +176,7 @@ A auditoria não atesta a exatidão de cada intervalo de versículos, não subst
 ### 11.1. Método
 
 - Foram examinadas as 248 linhas de conteúdo do índice.
-- Foram extraídas e verificadas 335 unidades de referência a Salmos, abrangendo os 150 Salmos.
+- Foram extraídas e verificadas 363 segmentos de referência a Salmos, abrangendo os 150 Salmos.
 - Referências a outros livros bíblicos, citadas em notas de recepção neotestamentária, foram identificadas como referências externas e não contadas como referências do Saltério.
 - Para cada referência de Salmo, foram conferidos o número do capítulo, o primeiro versículo, o último versículo e a ordem do intervalo.
 - O limite máximo de cada capítulo foi comparado à contagem publicada para a BSB.
