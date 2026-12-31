@@ -2,7 +2,7 @@
 content_id: HNK-MAV-TE-TEMATICO-FE-LOTE-A-001
 study_model: TE
 title: "A Fé — Lote A: inventário de fontes e conferência dos textos-base"
-version: 0.1.0
+version: 0.2.0
 date: 2026-12-31
 status: EM_ELABORACAO
 approval: NAO_APROVADO
@@ -13,6 +13,8 @@ scope: "Inventário verificável de edições e recursos textuais; distinção e
 
 # A FÉ
 ## Lote A — inventário de fontes e conferência dos textos-base
+
+**Atualização 0.2.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
 
 **Status:** caderno de pesquisa; não é o TE final e não possui aprovação editorial.  
 **Versão:** 0.1.0.  
@@ -184,3 +186,87 @@ A edição de Leiden do NT siríaco e a tradição textual da Peshitta precisam 
 - Variantes do NT: consulta direta a NA28/UBS5, quando disponível, e registro do que não puder ser verificado.
 
 **Controle editorial:** este caderno não é TE final, não altera texto bíblico canônico e não autoriza TD, FE ou FE-NA.
+
+
+## 9. Atualização da conferência textual — 0.2.0
+
+Esta atualização acrescenta passagens que puderam ser consultadas em recursos eletrônicos acessíveis. A classificação permanece deliberadamente conservadora: quando a página não identifica de forma suficiente a edição-base ou não disponibiliza aparato, o registro não a eleva à condição de edição crítica conferida.
+
+### 9.1. Texto hebraico — Gênesis 15 em Mechon-Mamre
+
+Foi consultado Gênesis 15 em hebraico no portal Mechon-Mamre:
+
+https://www.mechon-mamre.org/p/pt/pt0115.htm
+
+A página apresenta o texto hebraico vocalizado e tradução inglesa paralela. Em Gn 15:6, a leitura exibida é וְהֶאֱמִן בַּיהוָה וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה. Isso permite confirmar visualmente a sequência consonantal/vocalizada usada na investigação preliminar, incluindo a forma verbal הֶאֱמִן e o sufixo feminino em וַיַּחְשְׁבֶהָ.
+
+**Limite de proveniência:** a página consultada não deve ser citada como BHS nem como aparato crítico da BHS. É uma transcrição hebraica online de texto massorético, útil para leitura e conferência preliminar. A identificação exata de sua edição-base e a consulta da BHS permanecem pendentes.
+
+### 9.2. Septuaginta — Habacuque 2:4 em Rahlfs–Hanhart
+
+Foi consultado Habacuque 2 na transcrição da Deutsche Bibelgesellschaft, identificada pela própria página como *Septuaginta*, Alfred Rahlfs, segunda edição revista por Robert Hanhart, © 2006.
+
+Fonte:
+https://www.die-bibel.de/bibel/LXX/HAB.2
+
+A leitura exibida em Hc 2:4 inclui: ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται (“mas o justo viverá por minha fé/fidelidade”, conforme a interpretação da expressão). O dado importante para o cotejo é que a LXX apresenta μου (“minha”), enquanto o Texto Massorético tradicional traz כְּאֱמוּנָתוֹ, normalmente traduzido “por sua fidelidade/fé”. A diferença de pessoa/pronome é relevante para a recepção do texto no NT e não deve ser apagada numa harmonização.
+
+**Limite:** texto de leitura consultado; aparato crítico impresso de Rahlfs–Hanhart não consultado. A análise da relação entre a forma da LXX e as citações do NT pertence ao Lote B.
+
+### 9.3. Peshitta do Antigo Testamento — Habacuque 2
+
+Foi consultada a página eletrônica de Habacuque 2 em siríaco:
+
+https://www.peshitta.eu/ot/habakkuk/2.html
+
+Em Hc 2:4, a página apresenta a expressão ܒܗܝܡܢܘܬܐ (*b-haymānūṯā*, transliteração aproximada), termo siríaco associado a fé/fidelidade/confiabilidade. O versículo é apresentado como “o justo viverá por sua fé/fidelidade” na estrutura da página, mas a morfologia e o valor exato do sufixo/pronome devem ser conferidos com gramática e edição identificadas antes de uma conclusão exegética.
+
+**Limite de proveniência:** o portal identifica o texto como Peshitta, mas a página de capítulo não informa, no trecho consultado, edição crítica, manuscrito-base ou aparato. Assim, registra-se como **testemunho siríaco eletrônico preliminar**, não como conferência da edição crítica de Leiden.
+
+### 9.4. Peshitta do Novo Testamento — Romanos 3
+
+Foi consultado Romanos 3 em siríaco:
+
+https://www.peshitta.eu/nt/romans/3.html
+
+Em Rm 3:3, o texto eletrônico contém ܗܰܝܡܳܢܽܘܬܶܗ ܕܰܐܠܳܗܳܐ (*haymānūṯeh d-ʾAlāhā*, transliteração aproximada), expressão correspondente a “fidelidade/confiabilidade de Deus” no contexto da pergunta paulina sobre a infidelidade de alguns e a fidelidade de Deus. A ocorrência é relevante como dado lexical siríaco, mas não resolve o debate grego de πίστις Χριστοῦ em Rm 3:22.
+
+**Limite de proveniência:** página eletrônica identificada como Peshitta NT, sem identificação suficiente da edição crítica ou do aparato na página consultada. Deve ser tratada como testemunho de leitura preliminar, não como base para afirmações sobre variantes manuscritas.
+
+### 9.5. Recursos adicionais identificados para o cotejo siríaco
+
+- Índice do Antigo Testamento siríaco: https://www.peshitta.eu/ot.html
+- Índice do Novo Testamento siríaco: https://www.peshitta.eu/nt.html
+- Peshitta Online, edição acadêmica do Antigo Testamento, Peshitta Institute/Brill: https://scholarlyeditions.brill.com/library/urn:cts:syrLit:SyrBible/
+- ETCBC, documentação de proveniência da transcrição eletrônica: https://github.com/ETCBC/peshitta/blob/master/docs/about.md
+
+A edição de Leiden continua sendo o recurso crítico prioritário para o AT. A transcrição do portal peshitta.eu permite inspeção preliminar, mas não substitui o texto crítico nem seu aparato.
+
+## 10. Matriz atualizada de conferência
+
+| Fonte | Passagem efetivamente consultada | Resultado | Limite |
+|---|---|---|---|
+| Texto hebraico online, Mechon-Mamre | Gn 15:1–6, com atenção a 15:6 | Sequência hebraica de וְהֶאֱמִן e וַיַּחְשְׁבֶהָ visível | Não identificado como BHS; aparato não consultado |
+| LXX Rahlfs–Hanhart, Deutsche Bibelgesellschaft | Gn 15:6 | ἐπίστευσεν Αβραμ τῷ θεῷ | Aparato não consultado |
+| LXX Rahlfs–Hanhart, Deutsche Bibelgesellschaft | Hc 2:1–4 | ἐκ πίστεώς μου em 2:4 | Aparato não consultado |
+| SBLGNT | Rm 3:22 | διὰ πίστεως Ἰησοῦ Χριστοῦ | Não resolve a interpretação do genitivo |
+| SBLGNT | Ef 2:8–10 | Sequência de χάρις, πίστις, τοῦτο, δῶρον e obras | Aparato NA28/UBS5 não consultado |
+| Peshitta eletrônica, peshitta.eu | Hc 2:4 | Forma com ܗܝܡܢܘܬܐ | Edição crítica/manuscrito-base não identificados na página |
+| Peshitta eletrônica, peshitta.eu | Rm 3:3 | ܗܝܡܢܘܬܗ ܕܐܠܗܐ | Edição crítica/manuscrito-base não identificados na página |
+| BHS | Nenhuma passagem conferida diretamente | Edição identificada | Texto e aparato da edição ainda pendentes |
+| NA28 / UBS5 | Nenhuma passagem conferida diretamente | Edições identificadas | Texto e aparatos ainda pendentes |
+| Peshitta Leiden AT | Nenhuma passagem conferida diretamente | Edição crítica identificada | Acesso e cotejo das passagens ainda pendentes |
+
+## 11. Resultado do avanço e pendências reais
+
+O Lote A avançou na conferência de texto de leitura em Gn 15:6 e Hc 2:4 da LXX, Gn 15:6 em uma transcrição hebraica online, Hc 2:4 e Rm 3:3 em uma transcrição siríaca online, além das duas passagens gregas já registradas.
+
+Ainda **não** foram realizados:
+- cotejo sistemático de todas as passagens do corpus na BHS;
+- consulta ao aparato da BHS;
+- consulta aos aparatos NA28 e UBS5 para as variantes listadas;
+- cotejo sistemático das passagens da LXX em Rahlfs–Hanhart;
+- cotejo das passagens da Peshitta na edição crítica de Leiden;
+- identificação de edição crítica específica para o NT siríaco consultado.
+
+A próxima etapa do Lote A deve priorizar a obtenção de acesso verificável às edições críticas e seus aparatos. Não se deve declarar o Lote A concluído enquanto as pendências que afetam diretamente as variantes e os textos-chave permanecerem sem registro ou justificativa de indisponibilidade.
