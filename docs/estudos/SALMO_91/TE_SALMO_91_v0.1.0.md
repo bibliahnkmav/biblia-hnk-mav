@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.33  
-**Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
+**Versão:** 0.1.34  
+**Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -163,8 +163,8 @@ A diretriz editorial aprovada para esta passagem permanece: **“A proteção de
 
 ## 11. Fontes e rastreabilidade inicial
 ### Fontes bíblicas e textuais
-- Texto Massorético: base da análise hebraica; a revisão final deverá registrar a edição consultada.
-- Septuaginta, Salmo 90 na numeração grega: consultar edição crítica e comparar especialmente vv. 9, 13 e superscrição.
+- Texto Massorético: conferência integral do Salmo 91 realizada na apresentação hebraica online de Mechon-Mamre (https://www.mechon-mamre.org/p/pt/pt2691.htm), com os 16 versículos vocalizados. A página é um testemunho digital de consulta; não substitui a identificação e colação de uma edição crítica impressa.
+- Septuaginta: cotejo exploratório do Salmo 90 na numeração grega, correspondente ao Salmo 91 no Texto Massorético, por transcrição digital do texto grego e tradução de Brenton (https://greekdoc.com/DOCUMENTS/lxx-eng/ps90.html; https://openscrollproject.org/app/lxx/PSA-90). Não equivale à consulta de uma edição crítica.
 - Peshitta: consultar edição crítica ou testemunho digital identificável; não alegar colação de manuscrito não realizada.
 - HNK-MAV: texto aprovado e registros editoriais do repositório.
 
@@ -1918,3 +1918,35 @@ As referências bíblicas e bibliográficas listadas na seção 11 ainda precisa
 A exposição e a síntese teológica estão coerentes com a tese central e com os limites interpretativos estabelecidos. Não foi identificado motivo para reabrir o texto canônico HNK-MAV nesta etapa. Entretanto, as pendências filológicas e bibliográficas acima impedem declarar o TE como tecnicamente encerrado ou pronto para aprovação final.
 
 **Status:** TE Salmo 91 v0.1.33 — EM_REVISAO. Auditoria final de coerência interna concluída; pendente conferência documental e filológica final. Texto canônico HNK-MAV inalterado. TD, FE e FE-NA não iniciados.
+
+
+## 47. Conferência do texto-base hebraico e cotejo exploratório da LXX — v0.1.34
+
+### 47.1 Texto Massorético
+Foi realizada conferência integral dos 16 versículos com a apresentação hebraica vocalizada de Mechon-Mamre. A sequência dos versículos e as formas hebraicas centrais utilizadas na seção 5 correspondem ao texto apresentado nessa fonte digital. O cotejo confirma, entre outros pontos:
+- v. 7: מִצִּדְּךָ (*miṣṣiddəḵā*) e מִימִינֶךָ (*mîmînəḵā*), sem substantivo יָד (*yāḏ*, “mão”) no versículo;
+- v. 9: כִּי־אַתָּה יְהוָה מַחְסִי עֶלְיוֹן שַׂמְתָּ מְעוֹנֶךָ, construção cuja sintaxe permanece difícil;
+- v. 13: שַׁחַל (*šaḥal*), פֶּתֶן (*peṯen*), כְּפִיר (*kəp̄îr*) e תַּנִּין (*tannîn*), quatro substantivos/imagens;
+- v. 14: וַאֲפַלְּטֵהוּ (*wa’ăpalləṭēhû*), forma com Piel e sufixo objeto;
+- v. 15: עִמּוֹ אָנֹכִי בְצָרָה, “com ele estou/estarei na angústia”, cuja força é explicitada pela sequência;
+- v. 16: אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*), forma causativa relacionada a שבע, “saciar/satisfazer”.
+
+Referência digital consultada: Mechon-Mamre, “Psalms Chapter 91”, https://www.mechon-mamre.org/p/pt/pt2691.htm. A página apresenta o hebraico vocalizado e tradução inglesa. Não foi possível, por essa consulta, certificar variantes manuscritas nem substituir uma edição crítica do texto hebraico.
+
+### 47.2 Septuaginta
+Foi feito cotejo exploratório com uma transcrição digital do Salmo 90 da Septuaginta (numeração grega), correspondente ao Salmo 91 do Texto Massorético. O cotejo confirma que a tradição grega:
+- apresenta superscrição davídica;
+- oferece uma solução interpretativa diferente para a sintaxe do v. 9;
+- usa no v. 6 uma expressão que pode ser traduzida “demônio/espírito maligno do meio-dia”, em contraste com a formulação hebraica ligada à devastação;
+- apresenta quatro imagens animais no v. 13, com escolhas gregas próprias;
+- preserva no v. 16 a ideia de satisfazer com longura de dias e mostrar a salvação.
+
+Fontes digitais de cotejo: GreekDoc, “Psalm 90 (91)”, https://greekdoc.com/DOCUMENTS/lxx-eng/ps90.html; Open Scroll Project, “Psalm 90 – Septuagint in English”, https://openscrollproject.org/app/lxx/PSA-90. Trata-se de conferência exploratória, não de colação crítica da Septuaginta.
+
+### 47.3 Ajuste de transliteração
+Na seção 5.3, a expressão בְּכָל־דְּרָכֶיךָ passa a ser transliterada *bəḵol-dərāḵeḵā*, sem hífen interno espúrio entre a partícula e a palavra. O hífen externo representa a unidade gráfica/acentual adotada para a expressão.
+
+### 47.4 Resultado e limites
+A conferência digital reforça a correspondência básica do inventário hebraico com o texto vocalizado consultado e documenta pontos relevantes da LXX. Não encerra as questões morfológicas e lexicais raras nem substitui léxicos especializados ou edições críticas. Permanecem necessárias a uniformização final da transliteração e a verificação bibliográfica das fontes secundárias.
+
+**Status:** TE Salmo 91 v0.1.34 — EM_REVISAO. Conferência digital do MT e cotejo exploratório da LXX registrados; pendente auditoria de léxicos, transliteração integral e revisão bibliográfica final. Texto canônico HNK-MAV inalterado.
