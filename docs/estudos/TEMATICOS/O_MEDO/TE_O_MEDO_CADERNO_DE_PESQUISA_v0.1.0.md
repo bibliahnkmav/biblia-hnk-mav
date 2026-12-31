@@ -784,3 +784,42 @@ A pesquisa consultada situa Isaías 40–55 em relação ao exílio e à esperan
 A análise de Marcos 4 deve distinguir o medo repreendido durante a tempestade do temor que surge após a manifestação de autoridade de Jesus, mantendo aberta a interpretação do segundo. Isaías 41 deve continuar sendo aplicado com atenção ao destinatário coletivo Israel/Jacó e ao horizonte de restauração. Não há necessidade de alterar a tese global do TE, mas essas qualificações devem aparecer no texto final.
 
 **Status mantido:** EM_ELABORACAO. A auditoria contextual prossegue; o TE ainda não está concluído nem submetido à aprovação.
+
+
+## 29. Décima primeira etapa — auditoria de Gênesis 15:1, Deuteronômio 31:6–8 e 2 Timóteo 1:6–8
+
+### 29.1. Gênesis 15:1 — não identificar uma causa que o narrador não declara
+
+A forma אַל־תִּירָא (*ʾal-tîrāʾ*) é uma proibição/exortação negativa construída com a partícula אַל (*ʾal*) e a forma verbal de ירא (*yrʾ*). A ordem é seguida pela autodeclaração divina: “Eu sou teu escudo” e pela promessa de recompensa.
+
+O contexto literário aproxima Gênesis 15 da narrativa anterior, especialmente dos acontecimentos de Gênesis 14. A possibilidade de Abrão temer represália após o conflito com os reis é uma hipótese contextual plausível, mas o narrador não declara explicitamente que essa era a causa de seu medo. O texto não deve ser parafraseado como se registrasse um pensamento específico de Abrão.
+
+**Formulação recomendada:** “Deus dirige a Abrão a ordem de não temer e fundamenta a palavra em sua própria presença e proteção. O contexto anterior de conflito torna possível que Abrão estivesse vulnerável a represálias, mas essa causa não é explicitada pelo narrador.”
+
+### 29.2. Deuteronômio 31:6–8 — coragem em uma transição pactual e comunitária
+
+O trecho está situado no encerramento da liderança de Moisés e na transição para Josué, quando Israel se prepara para entrar na terra. Em 31:6, a exortação é dirigida ao povo; em 31:7–8, Moisés fala a Josué diante de Israel. A coragem é vinculada à presença de YHWH e à continuidade da missão.
+
+O imperativo “não temais” não é uma promessa genérica de que cada indivíduo jamais sofrerá dano. É uma palavra dirigida a Israel e a Josué no contexto da travessia, da sucessão de liderança e da fidelidade de Deus à missão pactual.
+
+**Formulação recomendada:** “Moisés encoraja Israel e Josué a permanecerem fortes e corajosos porque YHWH irá com eles e não os abandonará. A promessa está ligada à missão histórica do povo e à transição de liderança; sua aplicação deve preservar esse contexto.”
+
+### 29.3. 2 Timóteo 1:6–8 — não reduzir δειλία a toda experiência emocional de medo
+
+A expressão πνεῦμα δειλίας (*pneûma deilías*) é traduzida de modo adequado como “espírito de covardia” ou “disposição covarde”, em contraste com poder, amor e domínio próprio/disciplina. O contexto imediato é o chamado de Paulo a Timóteo para reavivar o dom, não se envergonhar do testemunho do Senhor e participar dos sofrimentos pelo evangelho.
+
+O comentário de Cambridge registra δειλίας como leitura dos principais manuscritos e menciona δουλείας (*douleías*, “escravidão”) em alguns manuscritos cursivos, provavelmente por assimilação a Romanos 8:15. A variante deve ser mencionada em nota textual, mas não altera a leitura adotada no texto principal, apoiada pelos testemunhos principais.
+
+**Formulação recomendada:** “Paulo encoraja Timóteo a não recuar covardemente diante das responsabilidades e do sofrimento ligados ao testemunho cristão. O versículo não ensina que toda sensação involuntária de medo seja pecado nem que a presença do Espírito torne o cristão emocionalmente imune ao medo.”
+
+### 29.4. Fontes acrescentadas
+
+70. **Arnold, Bill T.** *Genesis: New Cambridge Bible Commentary*, comentário sobre Gênesis 15:1. Prévia digital: https://www.uecf.net/books/10/Genesis-New-Cambridge-Bible-Commentary-Arnold-Bill-T-Z-lib-org.pdf. Contribuição: relaciona a promessa de proteção ao contexto anterior de conflito e à necessidade de refúgio de Abrão; comentário acadêmico usado como apoio contextual.
+71. **The Gospel Coalition Biblical-Theological Commentary.** Gary Millar, *Deuteronomy*, seção Deuteronômio 31:1–8. URL: https://www.thegospelcoalition.org/commentary/deuteronomy/. Contribuição: situa Deuteronômio 31 na transição de liderança de Moisés para Josué e na exortação de coragem ao povo.
+72. **Cambridge Greek Testament Commentary.** 2 Timothy 1:7. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/2-timothy/1/7. Contribuição: registra δειλίας como leitura dos principais manuscritos, variante δουλείας em alguns cursivos e o sentido de covardia no contexto da missão de Timóteo.
+
+### 29.5. Resultado da auditoria desta etapa
+
+Gênesis 15:1 não deve receber uma causa psicológica não declarada para o medo de Abrão; Deuteronômio 31:6–8 deve preservar a transição de liderança e o destinatário comunitário; 2 Timóteo 1:7 deve ser aplicado ao contexto do testemunho e sofrimento cristãos, sem transformar δειλία em sinônimo de toda emoção de medo.
+
+**Status mantido:** EM_ELABORACAO. As três passagens receberam qualificação contextual adicional. A auditoria integral do corpus e das referências ainda precisa ser concluída antes da apresentação do TE para aprovação.
