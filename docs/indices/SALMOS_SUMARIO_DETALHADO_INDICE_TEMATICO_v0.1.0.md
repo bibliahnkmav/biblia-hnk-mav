@@ -1,7 +1,7 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 2.6.0  
+**Versão:** 2.7.0  
 **Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial inicial concluída para os Salmos 1–150; exegese aprofundada e cotejo integral dos textos canônicos HNK-MAV permanecem pendentes.  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
@@ -2915,7 +2915,7 @@ Esta auditoria é uma entrega técnica documental, não uma aprovação editoria
 
 ## 16. Conferência de limites das referências — versão 2.6.0
 
-Foi realizada uma conferência automatizada das referências de Salmos constantes nas 248 linhas do índice temático, utilizando como controle de contagem a tabela de versículos por Salmo da Berean Standard Bible (BSB), publicada pela Cento e identificada como baseada no texto BSB. Foram examinadas 335 unidades de referência a Salmos, distribuídas pelos 150 poemas.
+Foi realizada uma conferência automatizada das referências de Salmos constantes nas 248 linhas do índice temático, utilizando como controle de contagem a tabela de versículos por Salmo da Berean Standard Bible (BSB), publicada pela Cento e identificada como baseada no texto BSB. Foram examinadas 363 segmentos de referência a Salmos, distribuídas pelos 150 poemas.
 
 **Resultado do controle BSB:** não foram identificados intervalos de Salmos que ultrapassem o último versículo informado para o respectivo Salmo nessa tabela. Os limites inicial/final, a ordem dos intervalos e a numeração dos capítulos também foram verificados. Referências a outros livros bíblicos presentes em notas de recepção neotestamentária foram excluídas da contagem de referências do Saltério.
 
