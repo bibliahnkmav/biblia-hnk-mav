@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.11  
-**Status:** EM_REVISAO — auditoria lexical e morfossintática por versículo  
+**Versão:** 0.1.12  
+**Status:** EM_REVISAO — revisão crítica de termos raros e pontos morfológicos controversos  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -885,3 +885,83 @@ Partículas e afixos devem ser analisados mesmo quando não recebem nota individ
 Foi construída uma matriz de análise lexical e morfossintática para os vv. 1–16, incluindo partículas, sufixos e construções relevantes. A matriz identifica pontos firmes e pontos ainda controversos. Não se declara encerrada a auditoria de cada lexema: os itens raros, a análise de algumas formas verbais e a comparação com léxicos acadêmicos continuam pendentes.
 
 **Registro:** v0.1.11 acrescenta a primeira matriz versículo a versículo de formas lexicais e morfossintáticas, com critérios de distinção entre forma, lema, função e sentido contextual. O TE permanece EM_REVISAO.
+
+
+## 25. Revisão crítica dos termos raros e pontos morfológicos controversos — v0.1.12
+
+### 25.1 Fontes adicionais efetivamente consultadas
+- Mechon-Mamre, texto hebraico vocalizado e tradução de Salmo 91: https://www.mechon-mamre.org/p/pt/pt2691.htm
+- Sefaria, Tanakh com acentuação massorética e tradução JPS 2023: https://www.sefaria.org/Psalms.91
+- Steinsaltz Center, comentário hebraico ao Salmo 91: https://steinsaltz-center.org/he/portal/library/Nakh/Psalms/chapter/91
+- NTIB, interlinear hebraico com lemas e referências lexicais: https://ntib.org/OT/Psalms_91.html
+- Rashi sobre Salmo 91: https://torahsages.com/library/tanach/rashi/tehilim/91/
+
+Essas fontes fornecem texto, traduções e comentários de tradições distintas. Não são equivalentes a uma consulta direta às edições impressas de BDB, HALOT ou DCH. As propostas lexicais abaixo são, portanto, apresentadas com graus de segurança e sem alegar encerramento lexicográfico.
+
+### 25.2 Termos raros e decisões provisórias
+
+**א. יִתְלוֹנָן — *yit·lōnān* (v. 1)**
+- Raiz: לון / לין (*lûn/lîn*), “passar a noite, pernoitar, hospedar-se”.
+- O contexto favorece “pernoitar/estabelecer-se sob a sombra”, com valor de permanência.
+- A classificação morfológica encontrada em recursos digitais não é uniforme: aparecem descrições como forma intensiva/reflexiva e análises específicas do tipo Hithpalpel. Não fixar “Hitpolel” como classificação definitiva sem aparato morfológico de referência. A seção 22.2 e a seção 24.4 já sinalizam a cautela; esta seção passa a ser a orientação editorial.
+- Tradução contextual possível: “permanecerá/pernoitará”; “habitará” é idiomático, mas pode enfraquecer a nuance de passar a noite.
+
+**ב. יָסֵךְ — *yāsēḵ* (v. 4)**
+- Raiz: סכך (*sāḵaḵ*), campo semântico de cobrir, proteger, fazer sombra/abrigo.
+- O sentido contextual “cobrirá/protegerá” é sustentado pela imagem das asas e pela explicação tradicional “fará sombra/cobrirá”.
+- A classificação de binyan e a análise da forma curta devem ser mantidas como provisórias até conferência em gramática e aparato morfológico especializado. Não repetir a afirmação anterior de que a forma é certamente Hifil sem demonstrar a análise.
+
+**ג. יָקוּשׁ — *yāqûš* (v. 3)**
+- No contexto de מִפַּח יָקוּשׁ (*mippaḥ yāqûš*), a leitura nominal “armadilha do passarinheiro/caçador de aves” é a mais adequada.
+- Não tratar a forma como verbo finito. A imagem é de armadilha preparada por quem captura aves.
+- A redação “armadilha do caçador” é compreensível, embora “passarinheiro” seja mais específico e tradicional.
+
+**ד. הַוּוֹת — *hawwōṯ* (v. 3)**
+- Forma plural associada a calamidade, ruína, destruição ou desastre.
+- Em הַוּוֹת דֶּבֶר, a relação sintática e semântica admite traduções como “peste destruidora”, “praga devastadora” ou “calamidade destruidora”.
+- “Doença devastadora” na HNK-MAV é uma interpretação contextual mais estreita, pois transforma a imagem de calamidade em doença. A decisão canônica não será alterada nesta etapa; o TD/FE não deve usar essa expressão para formular diagnóstico médico ou restringir a amplitude do termo.
+
+**ה. וְסֹחֵרָה — *wəsōḥērāh* (v. 4)**
+- Termo raro associado por traduções e comentários a uma proteção que envolve/cerca, a um escudo ou a uma peça defensiva.
+- O paralelismo com צִנָּה (*ṣinnāh*, escudo grande) e a leitura de “proteção envolvente” são apoiados por versões e comentários judaicos, inclusive Steinsaltz e a JPS 2023.
+- “Broquel”, “escudo pequeno”, “armadura” ou “muralha” não devem ser tratados como equivalentes certos. A formulação mais prudente no TE é “termo raro que provavelmente reforça a imagem de proteção defensiva/abrangente”.
+
+**ו. קֶטֶב — *qeṭeḇ* (v. 6)**
+- Substantivo raro associado a devastação, destruição ou força destrutiva; em tradições antigas também recebeu personificação.
+- No paralelismo com דֶּבֶר (*deḇer*, peste), a ideia geral é uma ameaça devastadora que assola ao meio-dia.
+- “Demônio do meio-dia” é uma interpretação da Septuaginta e da recepção antiga, não o significado lexical inequívoco do substantivo hebraico. A redação HNK-MAV “destruição” é contextual e defensável.
+
+**ז. שִׁלֻּמַת — *šillumaṯ* (v. 8)**
+- Substantivo ligado ao campo de pagamento, retribuição ou recompensa.
+- A construção “retribuição dos ímpios” é mais precisa do que uma paráfrase vaga como “o que acontece com eles”.
+- O versículo descreve o observador vendo a retribuição dos ímpios; não autoriza prazer cruel no sofrimento alheio.
+
+**ח. תְּאֻנֶּה — *tə’unnēh* (v. 10)**
+- A forma é rara e sua análise morfológica não deve ser afirmada sem aparato confiável.
+- A tradição exegética judaica registra o sentido “acontecer/suceder” (Rashi comenta “não acontecerá”); traduções modernas também a vertem como “acontecerá/atingirá”.
+- A hipótese anterior de derivação de פגע (*pāga‘*) não está suficientemente demonstrada e deve ser retirada como afirmação. O TE deve registrar a forma como difícil, apresentar o sentido contextual “não sucederá/não sobrevirá”, e deixar a análise de raiz/binyan em aberto até consulta especializada.
+
+**ט. Animais de v. 13**
+- שַׁחַל (*šaḥal*): leão/animal feroz, identificação geral segura, espécie precisa incerta.
+- פֶּתֶן (*peṯen*): serpente venenosa, frequentemente traduzida como áspide/cobra; não determinar espécie moderna.
+- כְּפִיר (*kəp̄îr*): leão jovem.
+- תַּנִּין (*tannîn*): criatura serpentina ou monstruosa; tradução varia conforme contexto.
+- O paralelismo contém quatro imagens, organizadas em dois pares. A redação HNK-MAV condensada em “leão e cobra” é editorial e não deve ser apresentada como reprodução de cada substantivo hebraico.
+
+### 25.3 Correções à matriz anterior
+1. A seção 22.2 não deve declarar categoricamente que יִתְלוֹנָן é Hitpolel; usar “forma verbal da raiz לון/לין, com classificação de padrão a confirmar”.
+2. A seção 22.3 não deve classificar יָסֶךְ como Hifil sem justificativa morfológica; manter “forma verbal de סכך, padrão a confirmar”.
+3. A seção 24.3, v. 10, deve retirar a hipótese de que תְּאֻנֶּה deriva certamente de פגע. Registrar a forma e o sentido contextual, sem fechar a raiz.
+4. A seção 24.3, v. 3, deve identificar יָקוּשׁ como designação nominal do passarinheiro/caçador de aves.
+5. A expressão הַוּוֹת דֶּבֶר deve ser explicada com amplitude semântica, observando que “doença devastadora” é opção editorial mais estreita.
+6. O documento deve distinguir “evidência lexical”, “tradição interpretativa” e “opção de tradução” sempre que tratar de קֶטֶב e וְסֹחֵרָה.
+
+### 25.4 Estado da auditoria
+A revisão resolve parte das afirmações excessivamente categóricas e melhora o tratamento de termos raros. Permanecem pendentes:
+- consulta direta a BDB, HALOT ou DCH, em edições identificadas;
+- confirmação morfológica de יִתְלוֹנָן, יָסֵךְ e תְּאֻנֶּה em gramática/obra especializada;
+- revisão integral das formas e acentos massoréticos;
+- colação crítica documentada de MT, LXX, Peshitta e 11Q11;
+- uniformização final de todas as seções do documento, retirando afirmações antigas contraditórias e não apenas acrescentando ressalvas posteriores.
+
+**Registro:** v0.1.12 acrescenta revisão crítica de termos raros, documenta fontes adicionais efetivamente consultadas e corrige hipóteses morfológicas insuficientemente sustentadas. O TE permanece EM_REVISAO.
