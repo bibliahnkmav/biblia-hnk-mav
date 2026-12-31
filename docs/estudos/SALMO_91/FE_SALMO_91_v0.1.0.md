@@ -1,7 +1,7 @@
 ---
 content_id: HNK-MAV-FE-PSA-091
 study_model: FE
-version: 0.1.0
+version: 0.1.1
 status: EM_REVISAO
 passage_id: PSA-091
 passage_reference: Salmo 91:1–16
@@ -13,7 +13,7 @@ date: 2026-12-31
 responsible: Ministério Amor e Verdade — responsável editorial
 audience: publico-geral
 identity: devocional-profetico-pastoral
-estimated_duration_minutes: 20
+estimated_duration_minutes: 15
 decision: DEC-2026-12-20-005
 ---
 
@@ -30,7 +30,8 @@ decision: DEC-2026-12-20-005
 - **Mensagem central:** o Senhor é morada, refúgio e proteção; a confiança nele não significa ausência de angústia, pois o próprio Deus declara: “estarei com ele na angústia” (v. 15).
 - **TE aprovado utilizado:** HNK-MAV-TE-PSA-091, v0.1.44.
 - **TD aprovado utilizado:** HNK-MAV-TD-PSA-091, v0.1.1.
-- **Duração total prevista:** 20 minutos.
+- **Duração estimada:** aproximadamente 12–15 minutos, conforme o ritmo de fala, a leitura bíblica e as pausas.
+- **Limite máximo:** 20 minutos.
 
 ## 2. Texto bíblico
 
@@ -48,14 +49,16 @@ Utilizar a redação canônica aprovada, vv. 1–16, incluindo a extensão expli
 
 ## 4. Roteiro com tempo
 
-| Bloco | Tempo | Função |
+A distribuição abaixo é uma referência de condução para uma mensagem de aproximadamente 15 minutos. O tempo efetivo pode variar conforme a leitura do texto bíblico, a velocidade de fala e as pausas. A duração nunca deve ultrapassar 20 minutos.
+
+| Bloco | Tempo de referência | Função |
 |---|---:|---|
 | Abertura e conexão | 2 min | Apresentar a busca humana por segurança e introduzir o salmo |
-| Exposição bíblica | 6 min | Percorrer os movimentos do poema e suas imagens |
-| Desenvolvimento devocional | 5 min | Aprofundar morada, confiança e presença na angústia |
-| Aplicação pastoral | 5 min | Convidar à confiança acompanhada de prudência e cuidado |
+| Exposição bíblica | 6 min | Percorrer os três movimentos do poema e suas imagens |
+| Aplicação pastoral | 3 min | Convidar à confiança acompanhada de prudência e cuidado |
 | Conclusão e oração | 2 min | Retomar a verdade central e orar |
-| **Total** | **20 min** | |
+| Leitura bíblica, transições e pausas | 2 min | Reservar espaço para a leitura e a condução oral |
+| **Total de referência** | **15 min** | **Estimativa, não cronometragem comprovada** |
 
 ## 5. Introdução
 
@@ -79,7 +82,7 @@ O texto não termina dizendo que a pessoa de fé jamais enfrentará angústia. N
 - **Texto:** o poema menciona armadilhas, peste, terror noturno, flechas durante o dia, calamidades, quedas, asas, escudo, anjos e animais perigosos.
 - **Verdade bíblica:** o salmo proclama Deus como protetor diante de ameaças. Suas imagens não devem ser enfraquecidas, mas também não devem ser convertidas em promessa individual de que nada doloroso poderá acontecer.
 - **Desenvolvimento devocional:** a figura do escudo comunica proteção; a imagem das asas comunica abrigo. O texto anuncia a fidelidade de Deus como fundamento da confiança. Entretanto, a própria Escritura estabelece um limite importante: quando Jesus foi tentado a lançar-se do templo, a promessa de proteção angelical foi usada para tentá-Lo a colocar Deus à prova (Mt 4:5–7; Lc 4:9–12). Jesus rejeitou essa presunção.
-  
+
   Portanto, confiar em Deus não é procurar o perigo, desprezar cuidados ou agir irresponsavelmente esperando que Deus impeça todas as consequências. A fé caminha junto com a sabedoria. Podemos orar e também buscar proteção, orientação, tratamento e ajuda responsável.
 - **Transição:** depois de apresentar as imagens de proteção, o salmo termina com algo ainda mais pessoal: o próprio Deus fala e revela o que fará por aquele que se apega a Ele.
 
@@ -88,7 +91,7 @@ O texto não termina dizendo que a pessoa de fé jamais enfrentará angústia. N
 - **Texto:** nos versículos finais, Deus declara que livrará, colocará em lugar seguro, responderá, estará com a pessoa na angústia, a honrará e lhe mostrará Sua salvação.
 - **Verdade bíblica:** a promessa não se limita à retirada do perigo. Deus afirma Sua presença: “com ele estou Eu na angústia” — עִמּוֹ אָנֹכִי בְצָרָה (*‘immô ’ānōḵî ḇəṣārāh*).
 - **Desenvolvimento devocional:** essa declaração não trata a angústia como sinal automático de fracasso espiritual. Deus não diz que estará presente somente depois que a pessoa conseguir resolver tudo ou demonstrar que nunca sentiu medo. O texto oferece uma palavra de presença no meio da aflição.
-  
+
   O verbo חָשַׁק (*ḥāšaq*), no v. 14, descreve aquele que se apega ou se liga a Deus com afeição. A confiança é relacional. E, no v. 16, a linguagem de satisfazer ou saciar — אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) — comunica plenitude, sem transformar a promessa em garantia de riqueza ou de uma quantidade ilimitada de anos.
 - **Transição:** se Deus é refúgio e está presente na angústia, nossa resposta não é negar a realidade, mas voltar-nos para Ele com confiança e dar os passos de sabedoria que estão ao nosso alcance.
 
@@ -125,7 +128,7 @@ Livra-nos de julgar quem sofre e faz de nós pessoas que oferecem presença, esc
 - **Cuidados interpretativos:** preservar as imagens poéticas; observar a mudança de voz nos vv. 14–16; dar destaque à presença de Deus na angústia; manter a distinção entre texto hebraico e expansões interpretativas aprovadas da HNK-MAV.
 - **O que evitar afirmar:** que o cristão nunca adoecerá, sofrerá violência ou morrerá; que toda angústia decorre de falta de fé; que os anjos garantem imunidade; que o salmo promete riqueza ou longevidade biológica ilimitada; que alguém deve se expor ao risco para provar confiança em Deus.
 - **Fontes essenciais:** TE Salmo 91 v0.1.44; TD Salmo 91 v0.1.1; texto canônico HNK-MAV aprovado; Mt 4:5–7 e Lc 4:9–12.
-- **Nota de execução:** o roteiro foi distribuído em blocos para até 20 minutos. O pregador deve respeitar o tempo e não acrescentar testemunhos, promessas ou aplicações que alterem os limites interpretativos do estudo.
+- **Nota de execução:** a previsão de 12–15 minutos é uma estimativa editorial, não resultado de cronometragem oral. O pregador deve realizar uma leitura completa, incluindo o texto bíblico, e conferir o tempo real. A mensagem deve permanecer dentro do limite máximo de 20 minutos, sem acrescentar testemunhos, promessas ou aplicações que alterem os limites interpretativos do estudo.
 
 ## 11. Checklist
 
@@ -137,8 +140,9 @@ Livra-nos de julgar quem sofre e faz de nós pessoas que oferecem presença, esc
 - [x] Aplicações coerentes com o TD.
 - [x] Proclamação/exortação não apresentada como revelação particular.
 - [x] Linguagem oral natural.
-- [ ] Tempo cronometrado e até 20 minutos — estimativa editorial de 20 minutos; aguarda leitura oral cronometrada.
+- [x] Previsão editorial ajustada para aproximadamente 12–15 minutos, mantendo 20 minutos como limite máximo.
+- [ ] Leitura oral completa cronometrada — pendente.
 - [ ] Outra pessoa consegue apresentar sem improvisação essencial — aguarda validação de leitura.
 - [ ] Aprovação própria do FE registrada.
 
-**Status editorial:** EM_REVISAO. Esta minuta deriva do TE v0.1.44 e do TD v0.1.1, ambos aprovados. O FE ainda não está aprovado e não deve ser tratado como versão final até revisão e aprovação editorial próprias.
+**Status editorial:** EM_REVISAO. Esta versão v0.1.1 deriva do TE v0.1.44 e do TD v0.1.1, ambos aprovados. A estimativa de duração foi corrigida, mas o FE ainda não está aprovado e não deve ser tratado como versão final até a cronometragem, validação e aprovação editorial próprias.
