@@ -680,10 +680,10 @@ As formas verbais devem ser apresentadas como aparecem no versículo, seguidas d
 - **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*** (v. 16): construção nominal “longura de dias”; não é forma verbal.
 
 ### 22.4 Ajustes de consistência no documento
-As seguintes formas devem substituir as grafias anteriores em todas as ocorrências:
-- *yaṣṣîləḵā* → *yaṣṣîləḵā*.
-- *yāsēḵ* → *yāsēḵ*.
-- *ḥāšaq* → *ḥāšaq* quando representar חָשַׁק.
+Esta lista registra propostas de normalização da revisão v0.1.9. Dois pares foram originalmente escritos de modo tautológico e, portanto, não documentam uma alteração efetiva:
+- *yaṣṣîləḵā* → *yaṣṣîləḵā*: registro tautológico; a forma foi mantida, não modificada.
+- *ḥāšaq* → *ḥāšaq*: registro tautológico; a forma foi mantida, não modificada.
+- *yāsēḵ* era a transliteração então adotada; a auditoria da vocalização da BHS na seção 56.2 corrigiu a forma vigente para *yāseḵ*. A grafia anterior permanece apenas como histórico de revisão.
 - *’aśbî‘ēhû* deve ser explicado como Hifil causativo “eu o satisfarei”, e não apenas associado ao lema “estar satisfeito”.
 - *yit·lōnān* deve ser identificado como forma verbal da raiz לון/לין, com padrão verbal ainda a confirmar; não rotular como Hitpolel sem apoio morfológico especializado.
 
