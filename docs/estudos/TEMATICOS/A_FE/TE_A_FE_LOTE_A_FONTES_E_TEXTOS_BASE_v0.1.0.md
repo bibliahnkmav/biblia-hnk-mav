@@ -2,7 +2,7 @@
 content_id: HNK-MAV-TE-TEMATICO-FE-LOTE-A-001
 study_model: TE
 title: "A Fé — Lote A: inventário de fontes e conferência dos textos-base"
-version: 0.3.0
+version: 0.4.0
 date: 2026-12-31
 status: EM_ELABORACAO
 approval: NAO_APROVADO
@@ -14,10 +14,10 @@ scope: "Inventário verificável de edições e recursos textuais; distinção e
 # A FÉ
 ## Lote A — inventário de fontes e conferência dos textos-base
 
-**Atualização 0.3.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
+**Atualização 0.4.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
 
 **Status:** caderno de pesquisa; não é o TE final e não possui aprovação editorial.  
-**Versão interna:** 0.3.0.  
+**Versão interna:** 0.4.0.  
 **Data da atualização:** 31/12/2026.  
 **Branch:** `estudos/a-fe-te`.
 
@@ -420,3 +420,115 @@ O Lote A avançou de forma concreta em duas frentes:
 - revisar a proveniência de cada recurso eletrônico e evitar classificar transcrição derivada como edição crítica consultada.
 
 **Controle editorial:** versão 0.3.0, caderno de pesquisa, EM_ELABORACAO, NAO_APROVADO. Não é TE final e não autoriza a produção de TD, FE ou FE-NA.
+
+## 13. Atualização da conferência — 0.4.0
+
+### 13.1. Êxodo 14 na Septuaginta — cotejo de Rahlfs–Hanhart
+
+Foi obtida consulta direta ao texto de leitura da **Septuaginta, edição de Alfred Rahlfs, segunda edição revista por Robert Hanhart (2006), Deutsche Bibelgesellschaft**, na plataforma die-bibel.de. A identificação da edição aparece ao final do capítulo consultado. O texto foi conferido especialmente em Êx 14:10–14 e 14:30–31.
+
+Fonte primária de leitura:
+https://www.die-bibel.de/en/bible/LXX/EXO.14
+
+A página institucional apresenta a identificação editorial: *Septuaginta*, ed. Alfred Rahlfs, segunda edição revista, ed. Robert Hanhart, © 2006 Deutsche Bibelgesellschaft. O mesmo capítulo foi confrontado com a transcrição Rahlfs da Koine Bible, como controle secundário de leitura:
+https://thekoinebible.com/text/rahlfs/exodus/14.html
+
+**Êxodo 14:10 — medo diante da ameaça concreta**
+A LXX lê: ἐφοβήθησαν σφόδρα (*ephobḗthēsan sphódra*), “temeram muito/intensamente”, seguida de ἀνεβόησαν (*anebóēsan*), “clamaram”, em direção ao Senhor. O texto grego apresenta o medo como reação à aproximação do exército egípcio, não como uma abstração ou prova isolada de ausência de fé.
+
+**Êxodo 14:13–14 — coragem, posição e ação divina**
+A fala de Moisés começa com Θαρσεῖτε (*tharseîte*), imperativo plural de θαρσέω, “tende coragem / recobrai ânimo”; segue στῆτε (*stḗte*), “permanecei de pé / ficai firmes”, e o imperativo ὁρᾶτε (*horâte*), “vede”, a σωτηρία (*sōtēría*), “salvação/livramento”, que vem de Deus. No v. 14, κύριος πολεμήσει περὶ ὑμῶν (*kýrios polemḗsei perí hymôn*), “o Senhor combaterá por vós”, e o povo deverá aquietar-se/silenciar-se (σιγήσετε, *sigḗsete*).
+
+Observação: o imperativo de coragem não apaga o medo descrito no v. 10; ele é pronunciado dentro da crise. Também não deve ser convertido em fórmula geral que prometa a todo fiel um livramento físico idêntico.
+
+**Êxodo 14:31 — temor do Senhor e fé após o acontecimento**
+A LXX lê: ἐφοβήθη δὲ ὁ λαὸς τὸν κύριον (*ephobḗthē dè ho laòs tòn ký rion*, “e o povo temeu o Senhor”) e ἐπίστευσαν τῷ θεῷ καὶ Μωυσῇ τῷ θεράποντι αὐτοῦ (*epísteusan tō̂ theō̂ kaì Mōyseî tō̂ therapónti autoû*, “e creram/confiaram em Deus e em Moisés, seu servo”).
+
+Dois pontos exegéticos:
+1. O verbo da família φοβέομαι aparece no v. 10 para o medo intenso diante dos egípcios e no v. 31 para o temor do Senhor. O objeto e o contexto mudam a função semântica: o primeiro descreve terror diante de ameaça; o segundo integra a resposta reverente ao reconhecimento da ação divina.
+2. O verbo πιστεύω aparece no v. 31 para a confiança/crença do povo após ver a grande ação de YHWH. O texto não diz que a fé foi uma força mental que produziu a abertura do mar; na sequência narrativa, a confiança é relatada em resposta à ação salvadora já realizada.
+
+A redação grega do v. 31 inclui tanto Deus quanto Moisés, “seu servo”, como complementos de πιστεύω. Isso não equipara Moisés a Deus: a aposição “seu servo” explicita a posição subordinada de Moisés na narrativa.
+
+**Limite textual:** esta consulta verifica o texto de leitura de Rahlfs–Hanhart. Não foi consultado o aparato crítico de Göttingen para Êxodo; não se afirma que variantes manuscritas da LXX tenham sido exaustivamente examinadas.
+
+Fontes de conferência:
+- Deutsche Bibelgesellschaft, LXX Rahlfs–Hanhart, Êx 14:10–31: https://www.die-bibel.de/en/bible/LXX/EXO.14
+- The Koine Bible, Rahlfs Septuagint, Êx 14: https://thekoinebible.com/text/rahlfs/exodus/14.html
+- STEP Bible, índice da Septuaginta Rahlfs morfologicamente marcada: https://www.stepbible.org/version.jsp?version=LXX
+
+### 13.2. BHS — verificação específica de Deuteronômio 1:32 e Números 14:11
+
+Foi feita conferência adicional das formas hebraicas relevantes em transcrições digitais do texto massorético. A consulta confirma as formas, mas a proveniência de cada recurso precisa permanecer explícita.
+
+**Deuteronômio 1:32**
+Texto: וּבַדָּבָר הַזֶּה אֵינְכֶם מַאֲמִינִם בַּיהוָה אֱלֹהֵיכֶם׃
+Transliteração: *ûḇaddāḇār hazzeh ʾênḵem maʾămînîm baYHWH ʾĕlōhêḵem*.
+A forma מַאֲמִינִם (*maʾămînîm*) é particípio Hifil masculino plural de אמן, em construção negativa: “neste assunto, não estais crendo/confiando em YHWH, vosso Deus”. O contexto imediato é a memória da condução divina no deserto e da promessa de entrada na terra; não se trata de ausência de informação, mas da resposta do povo à palavra e aos atos já testemunhados.
+
+Fontes:
+- Texto hebraico de Deuteronômio 1:32, transcrição digital: https://www.widercanon.com/bhs/dt/1/
+- Texto hebraico com versículo e forma vocalizada: https://www.chabad.org/torah-texts/9965/Tanakh-The-Hebrew-Bible/Torah-The-Pentateuch/Devarim-Deuteronomy/Chapter-1
+- Registro bibliográfico de BHS em PDF, com Dt 1:32: https://www.famigliedellavisitazione.it/wp/wp-content/uploads/Lectio/Archivi/BIBBIA_EBRAICA_STUTTGARTENSIA_%28BHS%29.pdf
+
+**Números 14:11**
+A formulação do texto massorético é עַד־אָנָה לֹא יַאֲמִינוּ בִי (*ʿad-ʾānāh lōʾ yaʾămînû bî*), “até quando não crerão/confiarão em mim?”. A forma יַאֲמִינוּ (*yaʾămînû*) é Hifil imperfeito, terceira pessoa masculina plural, de אמן. O contexto associa a pergunta divina à recusa reiterada do povo em confiar, apesar dos sinais realizados. O versículo não deve ser deslocado para condenar toda experiência de medo ou dúvida em qualquer situação.
+
+Fonte de conferência textual: https://www.sefaria.org/Numbers.14.11
+
+**Classificação:** conferência de texto hebraico vocalizado em recursos digitais; não é declaração de consulta direta ao aparato BHS. O PDF que se identifica como BHS fornece uma confirmação adicional para Deuteronômio 1, mas não foi possível documentar, nesta sessão, cotejo completo de todas as páginas relevantes da edição impressa.
+
+### 13.3. Peshitta Leiden — identificação bibliográfica e limite de acesso
+
+A busca bibliográfica confirmou que o volume pertinente a Êxodo é:
+
+*The Old Testament in Syriac according to the Peshiṭta Version*, Part I, Fascicle 1: *Preface; Genesis; Exodus* (Leiden: E. J. Brill, 1977), preparado pelo Peshitta Institute; a seção de Êxodo foi preparada por M. D. Koster.
+
+Registros bibliográficos independentes:
+- Syriaca.org, registro da edição e da seção de Êxodo: https://syriaca.org/cbss/V22DFMLS
+- Syri.ac, bibliografia anotada, volume 1.1, Leiden 1977: https://syri.ac/bibliography/1290517557
+- Google Books, registro bibliográfico do volume: https://books.google.com/books/about/The_Old_Testament_in_Syriac_according_to.html?id=QrER0gEACAAJ
+
+A plataforma Brill confirma que Peshitta Online é a primeira edição acadêmica do texto siríaco do AT e que apresenta evidência dos manuscritos antigos conhecidos, além de introduções aos livros:
+https://scholarlyeditions.brill.com/peso/
+
+A plataforma Brill utiliza identificadores CTS e disponibiliza exportação do texto e XML TEI a partir do visualizador, conforme sua documentação:
+https://scholarlyeditions.brill.com/about/identifiers/
+https://scholarlyeditions.brill.com/faq/
+
+**Resultado de acesso:** a página de coleção e o catálogo do recurso foram localizados, e a existência de Êxodo na coleção foi confirmada; entretanto, o visualizador não expôs nesta sessão o texto siríaco de Êxodo 14 nem o aparato correspondente em formato legível. Portanto, não se registra consulta direta ao texto crítico de Peshitta Leiden nesta atualização.
+
+**Implicação para o Lote A:** a edição correta está identificada e o caminho de acesso está estabelecido, mas o cotejo textual efetivo permanece pendente. Não usar as formas do portal peshitta.eu como substitutas do texto crítico Leiden.
+
+### 13.4. NA28 — acesso e disponibilidade documental
+
+Foi localizada a edição digital comercial da NA28 com aparato crítico, publicada pela Deutsche Bibelgesellschaft e distribuída em plataforma Verbum/Logos. A descrição confirma que a edição contém texto grego morfologicamente marcado, marcadores de aparato e aparato crítico propriamente dito:
+https://verbum.com/product/29980/nestle-aland-greek-new-testament-28th-edition-with-critical-apparatus
+
+**Resultado de acesso:** a existência da edição digital com aparato está confirmada, mas o acesso ao conteúdo não foi obtido nesta sessão. A nota textual NET permanece fonte secundária para as variantes de Mc 1:14; Mc 9:29; Jo 20:31; Rm 10:17 e Hb 10:37–38. Não registrar consulta direta à NA28.
+
+A UBS5 também permanece sem consulta direta ao aparato. A identificação editorial e a distinção de finalidade em relação à NA28 já estão registradas na atualização 0.3.0.
+
+### 13.5. Matriz de situação — alterações desta atualização
+
+| Frente | Novo resultado | Classificação atual | Pendência |
+|---|---|---|---|
+| LXX Êx 14 | Rahlfs–Hanhart, vv. 10–14 e 30–31 conferidos; edição identificada | Texto de leitura da edição identificada | Aparato Göttingen e cotejo mais amplo de variantes |
+| BHS Dt 1:32 | Forma מַאֲמִינִם conferida em transcrições digitais e PDF identificado como BHS | Texto massorético digital; conferência preliminar | Conferência do aparato e controle de edição |
+| BHS Nm 14:11 | Forma יַאֲמִינוּ conferida em texto hebraico vocalizado | Texto massorético digital; conferência preliminar | Conferência em BHS identificada e aparato |
+| Peshitta Leiden Êxodo | Volume 1.1 (1977), com Êxodo preparado por M. D. Koster, identificado | Edição bibliograficamente confirmada; texto crítico não acessado | Ler Êx 14 no visualizador ou volume e registrar variantes |
+| NA28 | Edição digital com aparato identificada | Acesso comercial identificado; conteúdo não consultado | Obter acesso e conferir unidades prioritárias |
+| UBS5 | Edição identificada anteriormente | Aparato não consultado | Obter acesso e conferir unidades prioritárias |
+
+### 13.6. Avaliação e pendências
+
+O avanço desta atualização é substantivo: Êxodo 14 agora possui cotejo direto do texto de leitura de Rahlfs–Hanhart em pontos centrais para o tema da fé. O texto grego deixa visível a sequência narrativa: medo intenso e clamor (v. 10), exortação à coragem e à contemplação do livramento de Deus (vv. 13–14), e, após a ação divina, temor do Senhor e confiança em Deus e em Moisés, seu servo (v. 31). Essa sequência impede uma leitura simplista segundo a qual a presença inicial do medo seria incompatível com a fé.
+
+Permanecem pendentes:
+- acesso efetivo ao texto crítico Leiden da Peshitta para Êxodo 14 e às passagens pertinentes;
+- aparato NA28 e UBS5, ou documentação de indisponibilidade final e decisão metodológica sobre fontes secundárias;
+- aparato BHS e cotejo integral das formas-chave;
+- ampliação da LXX para as outras passagens do corpus, quando a variante ou a tradução grega puder alterar a análise;
+- conferência de proveniência, edição e limitações de cada testemunho eletrônico.
+
+**Controle editorial:** versão interna 0.4.0, caderno de pesquisa, EM_ELABORACAO, NAO_APROVADO. O Lote A permanece aberto. Não é TE final e não autoriza a produção de TD, FE ou FE-NA.
