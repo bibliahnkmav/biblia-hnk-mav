@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.16  
+**Versão:** 0.1.17  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1181,3 +1181,70 @@ Os vv. 9–10 retomam a imagem de Deus como refúgio e morada, seguidos pela afi
 6. A presente seção não propõe mudança ao texto canônico HNK-MAV; identifica análise lexical, sintaxe e explicitação editorial.
 
 **Resultado:** os vv. 9–12 receberam análise lexical e morfossintática ampliada. Permanecem pendentes a auditoria dos vv. 13–16, a revisão global de transliteração e morfologia e a colação documentada dos testemunhos antigos. O TE continua EM_REVISAO.
+
+
+## 30. Auditoria lexical e morfossintática dos vv. 13–16 — v0.1.17
+
+### 30.1 v. 13 — עַל־שַׁחַל וָפֶתֶן תִּדְרֹךְ...
+**Texto hebraico (MT):** עַל־שַׁחַל וָפֶתֶן תִּדְרֹךְ תִּרְמֹס כְּפִיר וְתַנִּין
+
+- **עַל — *‘al***: preposição “sobre/por cima de”. Introduz os animais sobre os quais o destinatário é descrito como caminhando.
+- **שַׁחַל — *šaḥal***: substantivo masculino singular, designação poética de um leão, possivelmente um leão feroz. A identificação zoológica exata não deve ser ampliada além do que o termo permite.
+- **וָפֶתֶן — *wā-p̄eṯen***: conjunção וְ (*wə*, “e”) com vocalização condicionada pelo contexto fonético + פֶּתֶן (*peṯen*), substantivo masculino singular, “áspide/serpente venenosa”. A espécie específica é incerta.
+- **תִּדְרֹךְ — *tidrōḵ***: Qal imperfeito yiqtol, 2ª pessoa masculina singular, da raiz דרך (*dāraḵ*), “pisar, caminhar, trilhar”. “Pisarás/caminharás sobre”.
+- **תִּרְמֹס — *tirmōs***: Qal imperfeito yiqtol, 2ª pessoa masculina singular, da raiz רמס (*rāmas*), “pisar, esmagar, calcar”. Intensifica a imagem de domínio sobre o perigo.
+- **כְּפִיר — *kəp̄îr***: substantivo masculino singular, “leão jovem”, frequentemente entendido como leão novo e vigoroso.
+- **וְתַנִּין — *wə-tannîn***: conjunção + תַּנִּין (*tannîn*), substantivo que pode designar grande serpente, monstro marinho ou criatura ameaçadora em linguagem poética. Aqui aparece em paralelo com animais perigosos; “serpente” ou “dragão” são opções interpretativas, mas nenhuma deve ser tratada como identificação zoológica segura.
+
+**Sintaxe e imagem:** dois pares de animais — leão/serpente e leão jovem/*tannîn* — compõem uma imagem poética de perigo extremo subjugado. Os verbos “pisar” e “esmagar” comunicam domínio e proteção. O versículo não deve ser usado como autorização para testar a proteção divina, manipular animais perigosos ou praticar atos imprudentes. A linguagem é poética e deve ser interpretada dentro do salmo e do conjunto canônico.
+
+### 30.2 v. 14 — כִּי בִי חָשַׁק וַאֲפַלְּטֵהוּ...
+**Texto hebraico (MT):** כִּי בִי חָשַׁק וַאֲפַלְּטֵהוּ אֲשַׂגְּבֵהוּ כִּי־יָדַע שְׁמִי
+
+- **כִּי — *kî***: conjunção causal/explicativa, “porque/pois”. Introduz a fala divina que fundamenta a promessa.
+- **בִי — *bî***: preposição בְּ (*bə*, “em”) com sufixo 1ª pessoa comum singular: “em mim”. O objeto do apego/afeição é Deus.
+- **חָשַׁק — *ḥāšaḵ***: Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaḵ*), “apegar-se, afeiçoar-se, unir-se por afeição/desejo”. O perfeito apresenta a atitude como estabelecida: “apegou-se a mim”. Não deve ser reduzido a uma emoção passageira.
+- **וַאֲפַלְּטֵהוּ — *wa’ăp̄alləṭēhû***: וְ + Piel coortativo/forma volitiva de primeira pessoa singular da raiz פלט (*pālaṭ*, “escapar, livrar”), com sufixo objeto 3ª pessoa masculina singular: “e eu o livrarei”. A forma expressa a resposta de Deus; a análise exata da sequência verbal deve ser considerada no encadeamento poético.
+- **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû***: Piel imperfeito/forma volitiva de primeira pessoa singular da raiz שׂגב (*śāgaḇ*, “pôr em lugar alto, tornar inacessível, proteger em segurança”), com sufixo objeto 3ª pessoa masculina singular: “eu o colocarei em segurança/num lugar elevado”. A imagem é de proteção e segurança, não necessariamente de exaltação social.
+- **כִּי־יָדַע — *kî-yāḏa‘***: כִּי (“porque”) + Qal perfeito 3ª pessoa masculina singular da raiz ידע (*yāḏa‘*, “conhecer”). “Porque conheceu”.
+- **שְׁמִי — *šəmî***: שֵׁם (*šēm*, “nome”) com sufixo 1ª pessoa singular: “meu nome”. No contexto bíblico, conhecer o nome de Deus envolve reconhecer Sua identidade e relacionar-se com Ele; não é fórmula mágica nem simples pronúncia de um nome.
+
+**Sintaxe e teologia:** Deus apresenta duas razões relacionadas para Sua resposta: a pessoa se apega a Ele e conhece Seu nome. O conhecimento é relacional e fiel, não domínio de uma fórmula. Os verbos de livrar e colocar em segurança são promessas na fala divina do salmo, não autorização para reivindicar controle sobre Deus.
+
+### 30.3 v. 15 — יִקְרָאֵנִי וְאֶעֱנֵהוּ...
+**Texto hebraico (MT):** יִקְרָאֵנִי וְאֶעֱנֵהוּ עִמּוֹ־אָנֹכִי בְצָרָה אֲחַלְּצֵהוּ וַאֲכַבְּדֵהוּ
+
+- **יִקְרָאֵנִי — *yiqrā’ēnî***: Qal imperfeito yiqtol, 3ª pessoa masculina singular, da raiz קרא (*qārā’*, “chamar, clamar, invocar”), com sufixo objeto 1ª pessoa singular: “ele me chamará/invocará”.
+- **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû***: וְ + Qal imperfeito/coortativo de primeira pessoa singular da raiz ענה (*‘ānāh*, “responder”), com sufixo objeto 3ª pessoa masculina singular: “e eu lhe responderei”.
+- **עִמּוֹ — *‘immô***: preposição עִם (*‘im*, “com”) com sufixo 3ª pessoa masculina singular: “com ele”.
+- **אָנֹכִי — *’ānōḵî***: pronome independente de primeira pessoa singular, “eu”. A presença do pronome reforça a declaração: “Eu estou com ele”.
+- **בְצָרָה — *ḇəṣārāh***: בְּ (“em”) + צָרָה (*ṣārāh*, “angústia, aflição, aperto”), substantivo feminino singular: “na angústia”.
+- **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû***: Piel imperfeito/forma volitiva de primeira pessoa singular da raiz חלץ (*ḥālaṣ*, “retirar, resgatar, livrar”), com sufixo objeto 3ª pessoa masculina singular: “eu o livrarei/resgatarei”.
+- **וַאֲכַבְּדֵהוּ — *wa’ăḵabbəḏēhû***: וְ + Piel imperfeito/forma volitiva de primeira pessoa singular da raiz כבד (*kāḇaḏ*, “ser pesado; honrar, conferir honra”), com sufixo objeto 3ª pessoa masculina singular: “e eu o honrarei”.
+
+**Sintaxe e centro pastoral:** a sequência progride de clamor e resposta para uma declaração central: “Eu estou com ele na angústia”. A presença divina não é apresentada como simples ausência de sofrimento; o próprio versículo situa Deus com a pessoa dentro da aflição. Livramento e honra fazem parte da resposta prometida, mas o texto não permite definir antecipadamente a forma, o momento ou a experiência individual de cada livramento.
+
+### 30.4 v. 16 — אֹרֶךְ יָמִים אַשְׂבִּיעֵהוּ...
+**Texto hebraico (MT):** אֹרֶךְ יָמִים אַשְׂבִּיעֵהוּ וְאַרְאֵהוּ בִּישׁוּעָתִי
+
+- **אֹרֶךְ — *’ōreḵ***: substantivo masculino singular, “comprimento, duração, extensão”. Em construção com יָמִים, “longura/duração de dias”.
+- **יָמִים — *yāmîm***: plural de יוֹם (*yôm*, “dia”), “dias”. A expressão אֹרֶךְ יָמִים (*’ōreḵ yāmîm*) é idiomática: “longa vida/muitos dias”.
+- **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû***: Hifil imperfeito/coortativo de primeira pessoa singular da raiz שׂבע (*śāḇa‘*, “estar satisfeito, fartar-se”), com sufixo objeto 3ª pessoa masculina singular: “eu o satisfarei/fartarei”. O verbo comunica conceder plenitude/satisfação; não é, por si só, promessa de prosperidade material ilimitada.
+- **וְאַרְאֵהוּ — *wə’ar’ēhû***: וְ + Hifil imperfeito/coortativo de primeira pessoa singular da raiz ראה (*rā’āh*, “ver”), com sufixo objeto 3ª pessoa masculina singular: “e lhe mostrarei/farei ver”.
+- **בִּישׁוּעָתִי — *bîšû‘āṯî***: בְּ (“em/por meio de”) + יְשׁוּעָה (*yəšû‘āh*, “salvação, livramento, vitória”) com sufixo 1ª pessoa singular: “minha salvação/meu livramento”. O termo pode designar libertação concreta e ação salvadora de Deus; não deve ser limitado automaticamente a uma formulação posterior de soteriologia, embora possa integrar a leitura canônica mais ampla da salvação.
+
+**Síntese:** o salmo termina com a promessa divina de vida prolongada/satisfatória e de contemplar o livramento de Deus. A expressão “minha salvação” mantém a iniciativa em Deus: é Ele quem mostra Sua ação salvadora. A aplicação cristã pode relacionar o tema à redenção em Cristo no contexto canônico, mas deve distinguir esse desenvolvimento teológico do sentido lexical imediato de יְשׁוּעָה no salmo.
+
+### 30.5 Síntese exegética dos vv. 13–16
+O v. 13 encerra as imagens de perigo extremo com linguagem de domínio e proteção. Nos vv. 14–16, a voz divina assume o primeiro plano e explica a promessa: apego a Deus, conhecimento de Seu nome, clamor, resposta e presença na angústia. O centro pastoral do encerramento não é uma fórmula de invulnerabilidade, mas a declaração “Eu estou com ele na angústia”, seguida das promessas de livramento, honra, vida e contemplação da salvação divina.
+
+### 30.6 Controle de interpretação e limites
+1. As imagens de leões, serpentes e *tannîn* não devem ser convertidas automaticamente em catálogo de demônios ou instrução de confronto espiritual.
+2. חָשַׁק (*ḥāšaḵ*) descreve apego/afeição firme a Deus; não significa que a pessoa controla Deus por sua devoção.
+3. יָדַע (*yāḏa‘*) e שֵׁם (*šēm*) devem ser entendidos relacionalmente no contexto, não como conhecimento mágico de uma pronúncia secreta.
+4. “Eu estou com ele na angústia” impede que as promessas anteriores sejam interpretadas como negação da realidade do sofrimento.
+5. “Longura de dias” e “minha salvação” devem ser explicadas dentro da poesia de confiança e do contexto canônico, sem prometer longevidade cronológica idêntica a todos os fiéis.
+6. A leitura cristológica/canônica é legítima como desenvolvimento teológico, mas não deve apagar o sentido histórico-literário do salmo.
+7. Não se propõe qualquer alteração ao texto canônico HNK-MAV.
+
+**Resultado:** os vv. 13–16 receberam análise lexical e morfossintática ampliada. Com isso, todos os versículos do salmo possuem agora seções de auditoria lexical detalhada; permanecem pendentes a revisão global, a conferência de formas verbais e transliterações, a documentação mais completa da comparação com testemunhos antigos e a auditoria final de fontes. O TE continua EM_REVISAO.
