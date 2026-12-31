@@ -27,11 +27,11 @@ branch: estudos/a-fe-te
 ### Focado para Espiritualidade — FE oficial
 
 **Versão:** 1.1.0  
-**Status:** MINUTA REVISADA — aguardando aprovação.  
+**Status:** MINUTA REVISADA — linguagem simplificada para o público geral.  
 **Fundamentação:** TE — A Fé v1.0.0 e TD — A Fé v1.0.0, ambos aprovados em 31/12/2026.  
 **Duração planejada:** até 20 minutos.  
 **Público:** geral.  
-**Identidade:** devocional, pastoral e de ensino bíblico. A mensagem anuncia e ensina o que está nas Escrituras; não apresenta previsões nem revelações particulares.  
+**Identidade:** devocional-profético-pastoral. “Profético” significa proclamação e exortação fundamentadas nas Escrituras, não previsões nem revelações particulares.  
 **Natureza:** estudo temático; reúne diferentes passagens bíblicas para apresentar o assunto.
 
 ---
@@ -66,7 +66,7 @@ O pregador deve consultar a redação canônica aprovada na Bíblia HNK-MAV. As 
 - **Verdade bíblica central:** a fé é uma resposta de confiança a Deus, que se revela e age. Ela não é força da mente nem uma ferramenta para controlar os resultados.
 - **Convite devocional:** falar com Deus com sinceridade sobre a realidade que estamos vivendo e continuar caminhando com Ele.
 - **Ênfase pastoral:** não devemos usar os momentos de fraqueza, as perguntas ou o sofrimento para medir a fé de alguém ou condená-lo.
-- **Proclamação e convite:** confiar em Deus, receber seu favor, mostrar a fé por meio do amor e continuar seguindo Jesus.
+- **Proclamação e convite:** confiar em Deus, receber sua graça, expressar a fé por meio do amor e continuar seguindo Jesus.
 - **Limites:** não prometer cura, prosperidade, livramento ou resultado específico; não afirmar que sofrimento ou dúvida provam falta de fé; não transformar boas obras em mérito para comprar a salvação.
 
 ## 4. Roteiro com tempo
@@ -132,15 +132,15 @@ Hebreus 11 também nos ensina que não podemos medir a fé apenas pelo que conse
 
 **Textos:** Efésios 2:8–10; Tiago 2:14–26; Hebreus 12:1–3.
 
-Efésios ensina que somos salvos pela graça de Deus, por meio da fé. Não conquistamos a salvação por nossos próprios méritos e não temos motivo para nos orgulhar. O mesmo texto ensina que, em Cristo, fomos chamados a praticar boas obras.
+Efésios ensina que somos salvos pela graça de Deus, por meio da fé. Não conquistamos a salvação por nossos próprios méritos e não temos motivo para nos orgulhar. O mesmo texto ensina que, em Cristo, Deus nos criou para praticarmos boas obras.
 
 Tiago chama a atenção para uma fé que fica apenas nas palavras: a pessoa vê alguém precisando de ajuda, mas não faz o que está ao seu alcance para ajudar.
 
-Esses textos não ensinam que podemos comprar a salvação com nossas obras. Ensinam que quem recebe o favor de Deus deve aprender a amar, obedecer e ajudar quem precisa.
+Esses textos não ensinam que podemos comprar a salvação com nossas obras. Ensinam que quem recebe a graça de Deus deve aprender a amar, obedecer e ajudar quem precisa.
 
 A fé também nos ensina a continuar. Hebreus 12 nos chama a seguir em frente, mantendo os olhos em Jesus. Continuar não significa nunca se cansar, nunca pedir ajuda ou ficar em uma situação perigosa. Significa continuar buscando a Deus e dando passos responsáveis, mesmo quando é preciso ter paciência.
 
-**Verdade bíblica:** nossas obras não compram a salvação. A fé verdadeira aparece no amor e na decisão de continuar seguindo a Deus.
+**Verdade bíblica:** nossas obras não compram a salvação. A fé viva se expressa no amor e na decisão de continuar seguindo a Deus.
 
 **Frase para marcar:** A fé que recebe a graça aprende a expressar essa graça em amor.
 
@@ -162,7 +162,7 @@ Não pressione ninguém a relatar experiências pessoais. Não transforme a apli
 
 A fé bíblica não é uma promessa de que nunca enfrentaremos dificuldades. Também não é uma obrigação de parecer forte o tempo inteiro.
 
-A fé é confiar em Deus. Por meio dela, podemos apresentar nossas perguntas, receber seu favor, praticar o amor e continuar caminhando com esperança.
+A fé é confiar em Deus. Podemos apresentar nossas perguntas a Ele, receber sua graça, praticar o amor e continuar caminhando com esperança.
 
 Talvez nem todas as circunstâncias tenham mudado. Talvez algumas respostas ainda não tenham chegado. Mas não precisamos transformar a espera em culpa, nem medir o amor de Deus apenas pelo resultado imediato.
 
@@ -248,9 +248,12 @@ A participação é voluntária. Não solicite relatos íntimos nem exponha pess
 |---|---|---|---|
 | 0.1.0 | 31/12/2026 | Primeira minuta integral do FE oficial | SUBSTITUÍDA |
 | 0.2.0 | 31/12/2026 | Adequação ao template FE oficial, explicitação do caráter temático, roteiro cronometrado e revisão pastoral | SUBSTITUÍDA |
-| 1.0.0 | 31/12/2026 | Aprovação editorial explícita do responsável | APROVADO — preservada |\n| 1.1.0 | 31/12/2026 | Revisão de linguagem para facilitar a compreensão por público leigo; preservação do conteúdo bíblico e da estrutura teológica | MINUTA PARA REVISÃO |
+| 1.0.0 | 31/12/2026 | Aprovação editorial explícita do responsável | APROVADO — preservada |
+| 1.1.0 | 31/12/2026 | Revisão de linguagem para facilitar a compreensão por público leigo; preservação do conteúdo bíblico e da estrutura teológica | MINUTA PARA REVISÃO |
 
 **Status atual desta minuta:** MINUTA_PARA_REVISAO — a versão 1.0.0 permanece como a versão anteriormente aprovada.
 
 A versão 1.0.0 foi aprovada pelo responsável em 31/12/2026 e permanece preservada. Esta minuta 1.1.0 apresenta uma revisão de linguagem, sem alterar a fundamentação na TE — A Fé v1.0.0 e no TD — A Fé v1.0.0, ambos aprovados. O tempo planejado continua sendo de até 20 minutos; o ensaio oral cronometrado ainda é uma verificação prática recomendada. O FE-NA é uma modalidade diferente e não faz parte desta revisão.
-\n\n**Nota de revisão:** a versão 1.1.0 simplifica a linguagem do FE para o público geral, mantendo a fundamentação na TE e no TD aprovados, as referências bíblicas, as aplicações e as salvaguardas teológicas. A versão 1.0.0 permanece preservada como aprovada; esta nova edição aguarda avaliação e aprovação próprias.\n
+
+
+**Nota de revisão:** esta versão simplifica a linguagem para o público geral. A fundamentação na TE e no TD aprovados, as referências bíblicas, as aplicações e as salvaguardas teológicas foram preservadas. A versão 1.0.0 permanece preservada como aprovada; a versão 1.1.0 aguarda aprovação editorial própria.
