@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.29  
+**Versão:** 0.1.30  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1755,3 +1755,56 @@ Esta auditoria reconcilia as afirmações internas e identifica correções edit
 As análises dos vv. 5–8 foram reconciliadas com as tabelas morfológicas e com as notas já existentes no documento. Termos raros e questões de acentuação/transliteração permanecem explicitamente pendentes quando não há base suficiente para uma decisão. Não se afirma que houve colação integral com BHS/BHQ ou consulta direta a BDB/HALOT nesta etapa.
 
 **Status:** TE Salmo 91 v0.1.29 — EM_REVISAO. Auditoria cruzada dos vv. 5–8 registrada. A normalização do corpo principal ainda requer aplicação controlada das correções identificadas. Texto canônico HNK-MAV inalterado.
+
+
+## 43. Auditoria cruzada dos vv. 9–13 — reconciliação lexical e morfossintática — v0.1.30
+
+### 43.1 v. 9 — כִּי־אַתָּה יְהוָה מַחְסִי עֶלְיוֹן שַׂמְתָּ מְעוֹנֶךָ
+- **מַחְסִי — *maḥsî*:** substantivo מַחְסֶה (*maḥseh*, “refúgio”) com sufixo de 1ª pessoa comum singular, “meu refúgio”. Não confundir a forma sufixada com o lema.
+- **עֶלְיוֹן — *‘elyôn*:** “Altíssimo”, adjetivo substantivado/título. No contexto, refere-se a Deus.
+- **שַׂמְתָּ — *śamətā*:** Qal qatal, 2ª pessoa masculina singular, da raiz שׂים (*śîm*), “pôr/colocar”; “puseste/fizeste”. A forma verbal é dirigida a Deus.
+- **מְעוֹנֶךָ — *mə‘ōneḵā*:** substantivo מָעוֹן (*mā‘ōn*, “morada/habitação”) com sufixo 2ms, “tua morada”. A construção do versículo admite discussão sintática; não apagar a tensão entre a declaração “Tu és meu refúgio” e “fizeste do Altíssimo tua morada”.
+
+### 43.2 v. 10 — לֹא־תְאֻנֶּה אֵלֶיךָ רָעָה וְנֶגַע לֹא־יִקְרַב בְּאָהֳלֶךָ
+- **לֹא־תְאֻנֶּה — *lō-tə’unnēh*:** forma verbal cuja análise morfológica/etimológica é discutida. Manter o sentido contextual “não sobrevirá/atingirá”, sem afirmar uma derivação como incontroversa.
+- **אֵלֶיךָ — *’ēleḵā*:** preposição אֶל (*’el*, “a/para”) com sufixo 2ms, “a ti/contra ti”.
+- **רָעָה — *rā‘āh*:** substantivo “mal, calamidade, dano”; aqui, mal/calamidade, não necessariamente maldade moral.
+- **וְנֶגַע — *wənega‘*:** conjunção + נֶגַע (*nega‘*), “golpe, aflição, praga/flagelo”. Evitar impor categoria médica moderna.
+- **לֹא־יִקְרַב — *lō-yəqraḇ*:** Qal yiqtol, 3ms, da raiz קרב (*qāraḇ*), “aproximar-se”. Sujeito: נֶגַע (*nega‘*).
+- **בְּאָהֳלֶךָ — *bə’ohŏleḵā*:** preposição בְּ + אֹהֶל (*’ōhel*, “tenda”) com sufixo 2ms, “em tua tenda/habitação”. A imagem não exige identificação automática com o tabernáculo.
+
+### 43.3 v. 11 — כִּי מַלְאָכָיו יְצַוֶּה־לָּךְ...
+- **מַלְאָכָיו — *mal’āḵāw*:** plural de מַלְאָךְ (*mal’āḵ*, “mensageiro”) com sufixo 3ms, “seus mensageiros”. No contexto, agentes celestiais, traduzidos tradicionalmente “anjos”.
+- **יְצַוֶּה — *yəṣawweh*:** Piel yiqtol, 3ms, da raiz צוה (*ṣāwāh*), “ordenar/instruir”. Deus é o sujeito da ação.
+- **לָּךְ — *lāḵ*:** preposição לְ com sufixo 2ms, “a ti/para ti”.
+- **לִשְׁמָרְךָ — *lišmārəḵā*:** לְ + infinitivo construto Qal de שמר (*šāmar*, “guardar/proteger”) + sufixo objeto 2ms, “para te guardar”.
+- **בְּכָל־דְּרָכֶיךָ — *bəḵol-də-rāḵeḵā*:** בְּ (“em”) + כֹּל (“todo”) + דֶּרֶךְ (*dereḵ*, “caminho/percurso”) plural com sufixo 2ms, “em todos os teus caminhos”. A expressão não deve ser usada para legitimar imprudência ou exigir proteção divina em qualquer decisão.
+
+### 43.4 v. 12 — עַל־כַּפַּיִם יִשָּׂאוּנְךָ...
+- **עַל־כַּפַּיִם — *‘al-kappayim*:** “sobre as palmas das mãos”; כַּפַּיִם (*kappayim*) é dual/plural dual de כַּף (*kap̄*, “palma da mão”), com preposição עַל.
+- **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*:** forma verbal Qal yiqtol, 3ª pessoa comum plural, da raiz נשׂא (*nāśā’*, “levantar/carregar”), com sufixo objeto 2ms: “eles te carregarão/sustentarão”. O sujeito retoma os anjos do v. 11. Não confundir o lema *nāśā’* com a forma efetiva do versículo.
+- **פֶּן־תִּגֹּף — *pen-tiggōp̄*:** פֶּן (*pen*, “para que não”) + forma verbal Qal yiqtol, 2ms, da raiz נגף (*nāgap̄*), “bater/ferir/tropeçar contra”; no contexto, “para que não batas”.
+- **בָּאֶבֶן — *bā’eḇen*:** בְּ + אֶבֶן (*’eḇen*, “pedra”), “contra uma pedra/na pedra”.
+- **רַגְלֶךָ — *ragleḵā*:** רֶגֶל (*regel*, “pé”) com sufixo 2ms, “teu pé”.
+
+### 43.5 v. 13 — עַל־שַׁחַל וָפֶתֶן תִּדְרֹךְ...
+- **שַׁחַל — *šaḥal*:** designação poética de leão/animal feroz; espécie exata não demonstrável apenas pelo termo.
+- **וָפֶתֶן — *wāpeṯen*:** conjunção וְ + פֶּתֶן (*peṯen*), serpente venenosa/áspide em traduções tradicionais; espécie moderna incerta.
+- **תִּדְרֹךְ — *tidrōḵ*:** Qal yiqtol, 2ms, da raiz דרך (*dāraḵ*), “pisar/colocar o pé sobre”.
+- **תִּרְמֹס — *tirmōs*:** Qal yiqtol, 2ms, da raiz רמס (*rāmas*), “pisar/esmagar”.
+- **כְּפִיר — *kəp̄îr*:** leão jovem.
+- **וְתַנִּין — *wətannîn*:** conjunção + תַּנִּין (*tannîn*), criatura serpentina ou monstruosa em linguagem poética; não fixar espécie zoológica.
+- A redação HNK-MAV aprovada condensa quatro imagens animais em “leão e cobra” e acrescenta uma interpretação sobre intimidação e engano. Essa expansão deve ser identificada no TE como interpretação editorial, não como tradução literal de cada substantivo hebraico. Não alterar o texto canônico sem autorização.
+
+### 43.6 Correções e ressalvas de consistência
+1. **יְצַוֶּה — *yəṣawweh*** deve permanecer identificado como Piel yiqtol, não como Qal.
+2. **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** é a forma flexionada do v. 12; *nāśā’* é o lema. As duas formas não são intercambiáveis.
+3. **מַלְאָכָיו — *mal’āḵāw*** significa literalmente “seus mensageiros”; “anjos” é a tradução contextual adequada neste cenário, não o único significado lexical do substantivo em todos os textos.
+4. **תְּאֻנֶּה — *tə’unnēh*** continua com análise incerta. Preservar a tradução contextual sem apresentar etimologia fechada.
+5. Os quatro animais do v. 13 devem ser apresentados em conjunto quando o objetivo for explicar o texto hebraico; a versão HNK-MAV condensada deve ser descrita como decisão editorial interpretativa.
+6. As expressões “declara” (v. 9) e “força que tenta intimidar/engano” (v. 13) não correspondem a lexemas independentes no hebraico. São expansões interpretativas HNK-MAV e devem continuar identificadas como tais.
+
+### 43.7 Limites da auditoria
+A revisão reconcilia as análises internas e registra as formas flexionadas e os lemas separadamente. Não constitui colação independente com BHS/BHQ nem substitui consulta direta a gramáticas e léxicos críticos. As questões marcadas como incertas permanecem abertas.
+
+**Status:** TE Salmo 91 v0.1.30 — EM_REVISAO. Auditoria cruzada dos vv. 9–13 registrada; resta aplicar as correções consolidadas ao corpo principal, revisar vv. 14–16 e executar a auditoria final integral. Texto canônico HNK-MAV inalterado.
