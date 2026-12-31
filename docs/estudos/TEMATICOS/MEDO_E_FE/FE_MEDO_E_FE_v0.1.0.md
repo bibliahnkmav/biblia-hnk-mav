@@ -200,5 +200,4 @@ Se houver necessidade de reduzir a exposição para 15 minutos, mantenha a abert
 - **Público:** geral.
 - **Linguagem:** simples, natural e acessível a pessoas sem formação bíblica ou teológica.
 - **Integridade:** não altera texto canônico e preserva as conclusões e salvaguardas do TE e do TD.
-- **Próxima etapa:** revisão e aprovação específica do FE oficial.
-- **FE-NA:** modalidade separada, ainda não produzida nem aprovada.
+- **Próxima etapa:** FE oficial aprovado; o FE-NA segue como modalidade separada, em minuta para revisão e aprovação próprias.
