@@ -4,8 +4,8 @@ study_model: FE
 title: "O Medo — Quando o medo aparece, a fé pode permanecer"
 version: 1.1.0
 date: 2026-12-31
-status: EM_REVISAO
-approval: PENDENTE_DE_NOVA_APROVACAO
+status: APROVADO
+approval: APROVADO_PELO_RESPONSAVEL_EM_2026-12-31
 scope: apoio ao pregador; exposição devocional-profético-pastoral para público geral
 duration_minutes: 15-20
 foundation_te: docs/estudos/TEMATICOS/O_MEDO/TE_O_MEDO_v1.0.0.md
@@ -20,7 +20,7 @@ branch: estudos/o-medo-te-pesquisa
 
 **Modelo:** FE — Focado para Espiritualidade  
 **Versão:** 1.1.0  
-**Status:** EM REVISÃO — minuta com linguagem simplificada  
+**Status:** APROVADO PELO RESPONSÁVEL EM 31/12/2026 — revisão de linguagem simples  
 **Duração prevista:** 15 a 20 minutos  
 **Público:** geral  
 **Fundamento:** TE — O Medo v1.0.0 e TD — O Medo v1.0.0, ambos aprovados.
@@ -189,11 +189,11 @@ Em nome de Jesus. Amém.
 **Limites:** este roteiro é apoio para apresentar uma mensagem bíblica de até 20 minutos. Não é previsão particular, diagnóstico, tratamento ou promessa de eliminação do medo. Não presume dependência química, recuperação ou participação em NA. Não utiliza os 12 Passos nem fala em nome de qualquer irmandade.
 
 **Status da versão 1.0.0:** APROVADO — preservado.  
-**Status da versão 1.1.0:** EM REVISÃO — nova aprovação pendente.  
+**Status da versão 1.1.0:** APROVADO PELO RESPONSÁVEL EM 31/12/2026.  
 **Aprovação anterior:** registrada para a versão 1.0.0 em 31/12/2026.  
 **Texto canônico:** não alterado.
 
-A versão 1.0.0 permanece preservada como edição aprovada. Esta versão 1.1.0 é uma revisão de linguagem e aguarda aprovação própria.
+A versão 1.0.0 permanece preservada como edição anteriormente aprovada. A versão 1.1.0 recebeu aprovação editorial explícita do responsável em 31/12/2026.
 
 
 ### Registro da revisão — v1.1.0
@@ -202,4 +202,4 @@ A versão 1.0.0 permanece preservada como edição aprovada. Esta versão 1.1.0 
 - Termos técnicos foram substituídos por palavras comuns ou explicados no próprio texto.
 - Foram preservados o sentido das passagens, as distinções entre medo, preocupação, angústia e temor do Senhor, e os limites de aplicação.
 - O texto bíblico canônico, o TE e o TD não foram alterados.
-- A versão 1.0.0 permanece preservada como aprovada; esta versão aguarda aprovação editorial própria.
+- A versão 1.0.0 permanece preservada como aprovada; a versão 1.1.0 foi aprovada editorialmente pelo responsável em 31/12/2026.
