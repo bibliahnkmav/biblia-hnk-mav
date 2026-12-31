@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.39  
+**Versão:** 0.1.40  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -659,7 +659,7 @@ As formas verbais devem ser apresentadas como aparecem no versículo, seguidas d
 14. **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** (v. 12): Qal imperfeito, 3ª pessoa comum plural, da raiz נשׂא (*nāśā’*), com sufixo objeto 2ª pessoa masculina singular: “eles o carregarão/sustentarão”. O sujeito contextual são os anjos do v. 11.
 15. **תִּגֹּף — *tiggōp̄*** (v. 12): Qal imperfeito, 2ª pessoa masculina singular, da raiz נגף (*nāgap̄*), “bater, ferir, tropeçar contra”. A construção com פֶּן (*pen*) expressa finalidade/precaução: “para que você não bata o pé numa pedra”.
 16. **תִּדְרֹךְ — *tidrōḵ*** e **תִּרְמֹס — *tirmōs*** (v. 13): formas de 2ª pessoa masculina singular, respectivamente Qal imperfeito de דרך (*dāraḵ*, “pisar”) e Qal imperfeito de רמס (*rāmas*, “calcar/esmagar”). O sujeito é o interlocutor.
-17. **חָשַׁק — *ḥāšaq*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se”. A transliteração deve terminar em *q*, pois a última consoante é ק; corrige-se qualquer ocorrência anterior de *ḥāšaq* para *ḥāšaq*.
+17. **חָשַׁק — *ḥāšaq*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se”. A transliteração deve terminar em *q*, pois a última consoante é ק; a forma correta é *ḥāšaq*; a nota anterior que dizia “*ḥāšaq* para *ḥāšaq*” é um erro de redação, não uma correção real.
 18. **אֲפַלְּטֵהוּ — *’ăpalləṭēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz פלט (*pālaṭ*): “eu o livrarei”.
 19. **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz שׂגב (*śāgaḇ*): “eu o colocarei em segurança/alto refúgio”.
 20. **יָדַע — *yāḏa‘*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz ידע (*yāḏa‘*), “conhecer”. O complemento “meu nome” é objeto do conhecimento.
@@ -2052,7 +2052,7 @@ A varredura automatizada das ocorrências hebraicas e transliterações no arqui
 - *bəḵol-də-rāḵeḵā* → *bəḵol-dərāḵeḵā*;
 - *yəṣawweh* → *yəṣawwēh*;
 - *p̄eṯen* → *peṯen*, coerente com a consoante פּ com dagesh;
-- formas com conjunção וְ/וָ que não estavam presentes na forma hebraica citada foram normalizadas para os lemas/itens efetivamente analisados: פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*).
+- as formas de פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*) devem ser citadas com a conjunção וְ quando ela estiver efetivamente presente na sequência do versículo; ao tratar do vocábulo isoladamente, usar o lema sem conjunção. Não confundir forma contextual com lema.
 
 **Limite da varredura:** o documento contém centenas de ocorrências hebraicas, incluindo citações, transliterações, variantes históricas e registros de correção. Uma busca automatizada localiza padrões e inconsistências formais, mas não comprova sozinha a exatidão de cada transliteração ou análise morfológica. Por isso, esta versão registra correções objetivas e mantém pendente a leitura humana comparativa de todas as ocorrências com o texto hebraico-base. Registros históricos de formas anteriores não devem ser interpretados como formas vigentes.
 
@@ -2127,3 +2127,31 @@ Em caso de conflito entre inventário vigente e histórico de auditorias:
 Esta passada localizou conflitos e duplicações, mas não realizou ainda uma reescrita integral de todas as 792 linhas com caracteres hebraicos. Uma parcela expressiva delas é citação de fonte, comparação textual ou histórico editorial, que exige tratamento distinto. A etapa seguinte deverá ser uma reconciliação editorial dirigida: corrigir apenas os conflitos que afetam o conteúdo vigente, preservando o histórico e verificando cada forma com o texto-base.
 
 **Status:** TE Salmo 91 v0.1.39 — EM_REVISAO. Segunda passada concluída como diagnóstico de consistência; reconciliação dirigida e revisão bibliográfica final pendentes. Texto canônico HNK-MAV inalterado.
+
+
+## 53. Reconciliação dirigida das transliterações e do histórico — v0.1.40
+
+### 53.1 Formas vigentes estabelecidas
+Após a leitura comparativa das ocorrências, ficam estabelecidas como formas de referência:
+- יִתְלוֹנָן — *yitlōnān* (v. 1). O ponto médio de *yit·lōnān* é apenas silábico e não integra a convenção adotada. A análise Hithpolel é a análise morfológica atualmente adotada no inventário, mas o histórico registra que houve cautela anterior; não apresentar a divergência como se fossem duas formas hebraicas diferentes.
+- מִדֶּבֶר — *middeḇer* (v. 3). A transliteração corrida representa a assimilação da consoante final de מִן (*min*) diante de ד; a análise morfológica pode explicar a composição מִן + דֶּבֶר sem inserir hífen na forma corrida.
+- יָסֶךְ — *yāsēḵ* (v. 4), conforme a vocalização registrada no texto-base consultado. A associação com סכך permanece proposta lexical, e a análise morfológica fina não está encerrada. A ocorrência alternativa יָסֵךְ em registros antigos deve ser conferida contra a edição-base e não tratada automaticamente como variante textual.
+- שַׂמְתָּ — *śamtā* (v. 9), Qal qatal 2ms de שׂים (*śîm*). A morfologia da forma está suficientemente identificada; a sintaxe do versículo permanece discutida.
+- יְצַוֶּה — *yəṣawwēh* (v. 11), Piel yiqtol 3ms de צוה (*ṣāwāh*). *yəṣawweh* é variante tipográfica antiga sem marcação da vogal longa, não outra forma hebraica.
+- חָשַׁק — *ḥāšaq* (v. 14), Qal qatal 3ms. A consoante final é ק (*q*), não כ (*ḵ*). A sequência *ḥāšaq → ḥāšaq* é erro tautológico de redação, não histórico de correção válido.
+
+### 53.2 Distinção entre forma contextual e lema
+A forma hebraica deve ser transcrita exatamente como aparece no versículo. Quando uma conjunção ou preposição estiver ligada à palavra, a transliteração da forma contextual deve incluí-la; quando o estudo estiver tratando do vocábulo como lema, deve removê-la e identificá-la como lema. Isso se aplica especialmente às formas com וְ no v. 13 e à forma וּמְצוּדָתִי no v. 2.
+
+### 53.3 Reconciliação do histórico
+As notas antigas não foram apagadas. Para impedir que sejam confundidas com a análise vigente:
+- ocorrências de *yit·lōnān* são registros de separação silábica antiga; a forma editorial corrente é *yitlōnān*;
+- *mid-deḇer* e *middéḇer* são grafias antigas/inconsistentes; a forma corrente é *middeḇer*;
+- *yəṣawweh* é grafia simplificada antiga; a forma corrente é *yəṣawwēh*;
+- *ḥāšaḵ* é erro de transliteração de ק; a forma corrente é *ḥāšaq*;
+- afirmações antigas que tratam a raiz de יָסֶךְ como definitivamente estabelecida devem ser lidas à luz da ressalva atual: a associação proposta com סכך permanece provisória.
+
+### 53.4 Limite de conclusão
+Esta reconciliação resolve a prevalência editorial e corrige a descrição de conflitos identificados. Não equivale a uma colação crítica independente de todas as 792 linhas com manuscritos e edições acadêmicas. Permanecem pendentes: confirmar a vocalização da forma do v. 4 diretamente na edição-base que será declarada oficial; conferir todas as formas com conjunções no v. 13; e concluir a revisão bibliográfica das análises raras.
+
+**Status:** TE Salmo 91 v0.1.40 — EM_REVISAO. Reconciliação editorial dirigida registrada; pendentes conferência da vocalização de יָסֶךְ, formas contextuais do v. 13 e revisão bibliográfica final. Texto canônico HNK-MAV inalterado.
