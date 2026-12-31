@@ -573,7 +573,7 @@ O cotejo da forma citada mostra:
 - Gl 3:11: ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται — sem μου.
 - Hb 10:38: ὁ δὲ δίκαιός μου ἐκ πίστεως ζήσεται — com μου.
 
-A forma de Hebreus se aproxima da LXX Rahlfs–Hanhart de Hc 2:4, que apresenta ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται; Romanos e Gálatas apresentam a citação sem o pronome. As citações devem ser estudadas em seus argumentos próprios: evangelho e justiça em Romanos; Lei, fé e promessa em Gálatas; perseverança e não retroceder em Hebreus.
+Hebreus e a LXX de Hc 2:4 incluem μου, mas sua posição sintática difere: na LXX, πίστεώς μου (“minha fé/fidelidade”); em Hb 10:38, δίκαιός μου (“meu justo”) na sequência do texto grego. Romanos e Gálatas apresentam a citação sem o pronome. A presença do mesmo pronome não deve ser tratada como identidade sintática. As citações devem ser estudadas em seus argumentos próprios: evangelho e justiça em Romanos; Lei, fé e promessa em Gálatas; perseverança e não retroceder em Hebreus.
 
 **Limite:** foram consultados os textos gregos de leitura apresentados como NA28. Não foi consultado o aparato crítico de NA28 nem o aparato UBS5. A consulta ao texto principal não resolve, por si, a história textual nem a sintaxe disputada de Hb 10:38. O caderno específico é:
 `TE_A_FE_LOTE_A_HABACUQUE_2_4_CITACOES_NT_v0.1.0.md`.
