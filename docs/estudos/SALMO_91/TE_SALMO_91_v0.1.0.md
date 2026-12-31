@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.39  
+**Versão:** 0.1.43  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -43,7 +43,7 @@ Texto principal: Texto Massorético hebraico. As entradas distinguem forma efeti
 - **עֶלְיוֹן — *‘elyōn*:** Altíssimo, título que enfatiza a supremacia divina.
 - **שַׁדַּי — *šadday*:** designação divina tradicionalmente traduzida Todo-Poderoso; etimologia discutida.
 - **צֵל — *ṣēl*:** sombra, imagem de abrigo e proteção.
-- **יִתְלוֹנָן — *yitlōnān*:** yiqtol 3ms, analisado como Hithpolel da raiz לון/לין (*lûn/lîn*), passar a noite/pernoitar. “Habitar” é tradução contextual possível.
+- **יִתְלוֹנָן — *yitlōnān*:** yiqtol 3ms, relacionado à raiz לון/לין (*lûn/lîn*), com sentido de passar a noite/pernoitar. A nomenclatura do padrão varia entre fontes (Hithpolel, Hithpalpel/Hitpalpel e Hitpael); até que a gramática de referência do projeto seja fixada, descrever a forma como reflexiva/iterativa, sem tratar essas nomenclaturas como variantes do texto. “Habitar” é tradução contextual possível, mas pode atenuar a nuance noturna.
 - **מַחְסֶה — *maḥseh*:** refúgio/abrigo; **מַחְסִי — *maḥsî***, no v. 2, é “meu refúgio”, com sufixo 1cs.
 - **מְצוּדָה — *məṣûḏāh*:** fortaleza/lugar fortificado; **וּמְצוּדָתִי — *ûməṣûḏāṯî***, “e minha fortaleza”.
 - **אֹמַר — *’ōmar*:** forma de אמר (*’āmar*), dizer; “direi/digo”, conforme a tradução.
@@ -55,8 +55,8 @@ Texto principal: Texto Massorético hebraico. As entradas distinguem forma efeti
 - **יָקוּשׁ — *yāqûš*:** passarinheiro/caçador que arma laços.
 - **דֶּבֶר — *deḇer*:** peste/praga; **מִדֶּבֶר — *middeḇer*** inclui a preposição מִן assimilada.
 - **הַוּוֹת — *hawwōṯ*:** ruínas/calamidades; expressão poética de nuance lexical difícil.
-- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** com sua asa/pena; imagem de cobertura protetora.
-- **יָסֶךְ — *yāsēḵ*:** “cobrirá/protegerá”, associado à raiz סכך (*sāḵaḵ*); análise morfológica ainda provisória.
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** literalmente “com sua pena/asa”, forma singular no Texto Massorético. A nota da NET registra a proposta de ler o sufixo como plural, supondo omissão de י por haplografia diante do י inicial da palavra seguinte; trata-se de proposta textual, não da forma exibida pela BHS. A tradução HNK-MAV “Suas penas” deve ser entendida como opção idiomática/poética ou como aproximação dessa proposta, não como reprodução numérica exata da forma massorética.
+- **יָסֶךְ — *yāseḵ*:** forma verbal cujo sentido contextual é “cobrir/proteger”. A associação com סכך (*sāḵaḵ*) é sustentada por recursos lexicais consultados, mas o binyan e a análise morfológica fina permanecem provisórios. A BHS digital consultada exibe segol sob ס; por isso, a transliteração desta forma é *yāseḵ*, não *yāsēḵ*.
 - **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw*:** debaixo de suas asas; כָּנָף (*kānāp̄*) pode significar asa, extremidade ou aba.
 - **צִנָּה — *ṣinnāh*:** escudo grande; **וְסֹחֵרָה — *wəsōḥērāh*** é termo raro, associado a proteção envolvente, de interpretação discutida.
 - **אֲמִתּוֹ — *’ămittô*:** אֱמֶת (*’ĕmeṯ*, verdade/firmeza/fidelidade) com sufixo 3ms: sua fidelidade/firmeza.
@@ -659,7 +659,7 @@ As formas verbais devem ser apresentadas como aparecem no versículo, seguidas d
 14. **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** (v. 12): Qal imperfeito, 3ª pessoa comum plural, da raiz נשׂא (*nāśā’*), com sufixo objeto 2ª pessoa masculina singular: “eles o carregarão/sustentarão”. O sujeito contextual são os anjos do v. 11.
 15. **תִּגֹּף — *tiggōp̄*** (v. 12): Qal imperfeito, 2ª pessoa masculina singular, da raiz נגף (*nāgap̄*), “bater, ferir, tropeçar contra”. A construção com פֶּן (*pen*) expressa finalidade/precaução: “para que você não bata o pé numa pedra”.
 16. **תִּדְרֹךְ — *tidrōḵ*** e **תִּרְמֹס — *tirmōs*** (v. 13): formas de 2ª pessoa masculina singular, respectivamente Qal imperfeito de דרך (*dāraḵ*, “pisar”) e Qal imperfeito de רמס (*rāmas*, “calcar/esmagar”). O sujeito é o interlocutor.
-17. **חָשַׁק — *ḥāšaq*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se”. A transliteração deve terminar em *q*, pois a última consoante é ק; corrige-se qualquer ocorrência anterior de *ḥāšaq* para *ḥāšaq*.
+17. **חָשַׁק — *ḥāšaq*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se”. A transliteração deve terminar em *q*, pois a última consoante é ק; a forma correta é *ḥāšaq*. A nota anterior que dizia “*ḥāšaq* para *ḥāšaq*” é erro de redação, não uma correção real.
 18. **אֲפַלְּטֵהוּ — *’ăpalləṭēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz פלט (*pālaṭ*): “eu o livrarei”.
 19. **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz שׂגב (*śāgaḇ*): “eu o colocarei em segurança/alto refúgio”.
 20. **יָדַע — *yāḏa‘*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz ידע (*yāḏa‘*), “conhecer”. O complemento “meu nome” é objeto do conhecimento.
@@ -2052,7 +2052,7 @@ A varredura automatizada das ocorrências hebraicas e transliterações no arqui
 - *bəḵol-də-rāḵeḵā* → *bəḵol-dərāḵeḵā*;
 - *yəṣawweh* → *yəṣawwēh*;
 - *p̄eṯen* → *peṯen*, coerente com a consoante פּ com dagesh;
-- formas com conjunção וְ/וָ que não estavam presentes na forma hebraica citada foram normalizadas para os lemas/itens efetivamente analisados: פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*).
+- no v. 13, as formas contextuais do Texto Massorético são וָפֶתֶן (*wāpeṯen*) e וְתַנִּין (*wətannîn*); ao tratar dos vocábulos isoladamente, usar os lemas פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*). Não confundir forma contextual com lema.
 
 **Limite da varredura:** o documento contém centenas de ocorrências hebraicas, incluindo citações, transliterações, variantes históricas e registros de correção. Uma busca automatizada localiza padrões e inconsistências formais, mas não comprova sozinha a exatidão de cada transliteração ou análise morfológica. Por isso, esta versão registra correções objetivas e mantém pendente a leitura humana comparativa de todas as ocorrências com o texto hebraico-base. Registros históricos de formas anteriores não devem ser interpretados como formas vigentes.
 
@@ -2127,3 +2127,140 @@ Em caso de conflito entre inventário vigente e histórico de auditorias:
 Esta passada localizou conflitos e duplicações, mas não realizou ainda uma reescrita integral de todas as 792 linhas com caracteres hebraicos. Uma parcela expressiva delas é citação de fonte, comparação textual ou histórico editorial, que exige tratamento distinto. A etapa seguinte deverá ser uma reconciliação editorial dirigida: corrigir apenas os conflitos que afetam o conteúdo vigente, preservando o histórico e verificando cada forma com o texto-base.
 
 **Status:** TE Salmo 91 v0.1.39 — EM_REVISAO. Segunda passada concluída como diagnóstico de consistência; reconciliação dirigida e revisão bibliográfica final pendentes. Texto canônico HNK-MAV inalterado.
+
+
+## 53. Reconciliação dirigida das transliterações e do histórico — v0.1.40
+
+### 53.1 Formas vigentes estabelecidas
+Após a leitura comparativa das ocorrências, ficam estabelecidas como formas de referência:
+- יִתְלוֹנָן — *yitlōnān* (v. 1). O ponto médio de *yit·lōnān* é apenas silábico e não integra a convenção adotada. A análise Hithpolel é a análise morfológica atualmente adotada no inventário, mas o histórico registra que houve cautela anterior; não apresentar a divergência como se fossem duas formas hebraicas diferentes.
+- מִדֶּבֶר — *middeḇer* (v. 3). A transliteração corrida representa a assimilação da consoante final de מִן (*min*) diante de ד; a análise morfológica pode explicar a composição מִן + דֶּבֶר sem inserir hífen na forma corrida.
+- יָסֶךְ — *yāseḵ* (v. 4), conforme a vocalização exibida na apresentação digital da BHS consultada: segol sob ס. A associação semântica com סכך (*sāḵaḵ*) é apoiada por recursos lexicais, mas o binyan e a análise morfológica fina permanecem em aberto. As grafias anteriores com *ē* decorrem de leitura incorreta do sinal vocálico nesta revisão e não devem ser tratadas como variante textual.
+- שַׂמְתָּ — *śamtā* (v. 9), Qal qatal 2ms de שׂים (*śîm*). A morfologia da forma está suficientemente identificada; a sintaxe do versículo permanece discutida.
+- יְצַוֶּה — *yəṣawwēh* (v. 11), Piel yiqtol 3ms de צוה (*ṣāwāh*). *yəṣawweh* é variante tipográfica antiga sem marcação da vogal longa, não outra forma hebraica.
+- חָשַׁק — *ḥāšaq* (v. 14), Qal qatal 3ms. A consoante final é ק (*q*), não כ (*ḵ*). A sequência *ḥāšaq → ḥāšaq* é erro tautológico de redação, não histórico de correção válido.
+
+### 53.2 Distinção entre forma contextual e lema
+A forma hebraica deve ser transcrita exatamente como aparece no versículo. Quando uma conjunção ou preposição estiver ligada à palavra, a transliteração da forma contextual deve incluí-la; quando o estudo estiver tratando do vocábulo como lema, deve removê-la e identificá-la como lema. Isso se aplica especialmente às formas com וְ no v. 13 e à forma וּמְצוּדָתִי no v. 2.
+
+### 53.3 Reconciliação do histórico
+As notas antigas não foram apagadas. Para impedir que sejam confundidas com a análise vigente:
+- ocorrências de *yit·lōnān* são registros de separação silábica antiga; a forma editorial corrente é *yitlōnān*;
+- *mid-deḇer* e *middéḇer* são grafias antigas/inconsistentes; a forma corrente é *middeḇer*;
+- *yəṣawweh* é grafia simplificada antiga; a forma corrente é *yəṣawwēh*;
+- *ḥāšaḵ* é erro de transliteração de ק; a forma corrente é *ḥāšaq*;
+- afirmações antigas que tratam a raiz de יָסֶךְ como definitivamente estabelecida devem ser lidas à luz da ressalva atual: a associação proposta com סכך permanece provisória.
+
+### 53.4 Limite de conclusão
+Esta reconciliação resolve a prevalência editorial e corrige a descrição de conflitos identificados. Não equivale a uma colação crítica independente de todas as 792 linhas com manuscritos e edições acadêmicas. Permanecem pendentes: confirmar a vocalização da forma do v. 4 diretamente na edição-base que será declarada oficial; conferir todas as formas com conjunções no v. 13; e concluir a revisão bibliográfica das análises raras.
+
+**Status:** TE Salmo 91 v0.1.40 — EM_REVISAO. Reconciliação editorial dirigida registrada; pendentes conferência da vocalização de יָסֶךְ, formas contextuais do v. 13 e revisão bibliográfica final. Texto canônico HNK-MAV inalterado.
+
+
+## 54. Conferência da vocalização de יָסֶךְ e reconciliação definitiva das formas do v. 13 — v0.1.41
+
+### 54.1 Salmo 91:4 — יָסֶךְ
+A apresentação da BHS consultada em die-bibel.de registra יָ֣סֶךְ, com segol sob ס, confirmando a transliteração editorial *yāseḵ* (não *yāsəḵ* nem *yāsōḵ*). A forma está vocalizada no texto-base massorético consultado. A identificação semântica “cobrir/proteger” é sustentada pelo contexto e pela tradição lexical, mas a análise da raiz e da forma verbal deve continuar acompanhada de nota de cautela. O léxico eletrônico associado ao interlinear identifica a raiz 5526, “to overshadow, screen, cover”; essa consulta auxilia, mas não substitui BDB/HALOT diretamente.
+
+### 54.2 Salmo 91:13 — formas contextuais completas
+A conferência da BHS e de testemunhos digitais do texto massorético confirma que o versículo contém as formas com conjunção:
+- עַל־שַׁחַל וָפֶתֶן — *‘al-šaḥal wāpeṯen*;
+- תִּדְרֹךְ תִּרְמֹס כְּפִיר וְתַנִּין — *tidrōḵ tirmōs kəp̄îr wətannîn*.
+
+Portanto, a forma contextual não deve ser reduzida a *peṯen* e *tannîn* quando o estudo transcrever a sequência integral do versículo. Os lemas continuam sendo פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*). A forma וָפֶתֶן apresenta a conjunção waw com vocalização condicionada pelo contexto fonético; não deve ser normalizada mecanicamente para וְפֶתֶן. A forma וְתַנִּין conserva a conjunção *wə-*.
+
+A versão 0.1.37 havia descrito incorretamente essas formas com conjunção como se não pertencessem ao versículo. Essa afirmação fica expressamente corrigida por esta versão. O registro anterior permanece no histórico de desenvolvimento, mas não é orientação vigente.
+
+### 54.3 Fontes de conferência
+- Biblia Hebraica Stuttgartensia (BHS), Salmo 91, transcrição digital apresentada por die-bibel.de: https://www.die-bibel.de/en/bible/BHS/PSA.91.
+- Sefaria, Miqra according to the Masorah, Salmo 91:13: https://www.sefaria.org/Psalms.91.13/.
+- Interlinear Study Bible, Salmo 91:13, com comparação de BHS, Aleppo Codex e Westminster Leningrad Codex: https://www.studylight.org/interlinear-study-bible/hebrew/psalms/91-13.html.
+- BibleHub Lexicon, Salmo 91:4: https://biblehub.com/lexicon/psalms/91-4.htm.
+
+**Limite bibliográfico:** a BHS foi consultada em apresentação digital do texto, sem aparato crítico completo. A consulta confirma a vocalização e a forma massorética exibidas, mas não constitui colação manuscrita independente. A identificação da raiz de יָסֶךְ ainda deve ser conferida diretamente em léxicos acadêmicos impressos ou digitais licenciados.
+
+**Status:** TE Salmo 91 v0.1.41 — EM_REVISAO. Vocalização de יָסֶךְ conferida na apresentação digital da BHS; formas contextuais com conjunção do v. 13 corrigidas. A correção de v0.1.37 fica superada. Texto canônico HNK-MAV inalterado.
+
+
+## 55. Auditoria bibliográfica especializada — fontes lexicais e gramaticais — v0.1.42
+
+### 55.1 Fontes primárias de conferência textual
+- Mechon-Mamre disponibiliza o texto hebraico do Salmo 91 com vocalização massorética e tradução inglesa. É útil para conferência do texto exibido, mas não substitui uma edição crítica com aparato.
+- Sefaria disponibiliza o texto massorético e a tradução JPS revisada (2023), útil como cotejo de tradução e forma textual.
+- A apresentação digital da BHS em die-bibel.de foi usada anteriormente para conferir a vocalização de יָסֶךְ; não houve consulta ao aparato crítico impresso.
+
+### 55.2 Fontes gramaticais e lexicais auxiliares
+- O interlinear de Concordy apresenta יֹשֵׁב como particípio Qal masculino singular de ישׁב e יִתְלוֹנָן como forma Hitpael imperfeita 3ms da raiz לון. Isso confirma o sentido de permanecer/pernoitar, mas a nomenclatura do padrão verbal deve ser harmonizada com gramáticas que descrevem verbos geminados/duplicados.
+- David M. Clemens, responsável pela chave de respostas Key: Supplementary Exercises for Introducing Biblical Hebrew by Allen P. Ross (seção 34.6, p. 237), classifica יִתְלוֹנָן como Hithpolel imperfect 3ms, forma de verbo cuja terceira radical é reduplicada. Assim, não se deve apresentar “Hitpael” e “Hithpolel” como se fossem duas formas textuais distintas: são análises/terminologias gramaticais que precisam ser explicadas conforme o sistema adotado. Para a edição HNK-MAV, manter provisoriamente “forma imperfeita 3ms do padrão reflexivo/iterativo de לון/לין”, registrando a nomenclatura específica em nota técnica.
+- Para יָסֶךְ, o interlinear NTIB registra o lema/raiz H5526 e o sentido “cover”; a apresentação massorética de Mechon-Mamre e Sefaria confirma a forma יָסֶךְ. Essa convergência sustenta a tradução contextual “cobrir”, mas não resolve por si só toda a discussão morfológica.
+- Para וְסֹחֵרָה, fontes de tradução e estudos apresentam “buckler”, “rampart”, “encircling shield” e “wall”. A JPS 2023 escolhe “encircling shield”; o interlinear NTIB escolhe “wall”. A entrada deve conservar a incerteza lexical e explicar a função protetora no paralelismo com צִנָּה, sem fixar uma equivalência única.
+- Para יִתְלוֹנָן, a tradução “abide” ou “spend the night/lodge” é sustentada por fontes interlineares e pela tradição de tradução; “habitará” é aceitável como equivalência contextual, mas perde a nuance noturna.
+
+### 55.3 Fontes acadêmicas de contexto e interpretação
+- Matthias Henze, “God Shelters the Faithful: The Prayer of Psalm 91”, TheTorah.com, para história interpretativa, imagens protetoras e leituras antigas.
+- Michael G. McKelvey, *Moses, David and the High Kingship of Yahweh: A Canonical Study of Book IV of the Psalter* (tese, University of Aberdeen, 2008), para a discussão de סֹחֵרָה e bibliografia lexical secundária.
+- Phil J. Botha, “Psalm 91 and its Wisdom Connections”, *Old Testament Essays* 25/2 (2012), para estrutura, vozes e relações sapienciais.
+- Estudo acadêmico de Reuben M. Katz, “A Suggested Translation of Psalm 91:1–2”, para a dificuldade sintática dos vv. 1–2 e o fato de que as traduções envolvem decisões interpretativas.
+
+### 55.4 Limites de consulta e transparência bibliográfica
+Nesta etapa foram consultadas apresentações digitais do texto hebraico, ferramentas interlineares, estudos acadêmicos e materiais gramaticais auxiliares. Não foram consultadas diretamente, em suas edições integrais, as entradas impressas de BDB, HALOT, DCH ou os volumes críticos da BHS. Quando McKelvey cita BDB/HALOT ou outros léxicos, isso permanece consulta indireta através do autor secundário. Portanto, não registrar “BDB consultado” ou “HALOT consultado” como fonte diretamente examinada.
+
+### 55.5 Ajustes técnicos necessários antes da aprovação
+1. Rever a descrição morfológica de יִתְלוֹנָן e adotar uma formulação que não confunda nomenclaturas de padrões reflexivos/iterativos.
+2. Rever יָסֶךְ e não inferir toda a morfologia apenas do número Strong ou da tradução interlinear.
+3. Manter וְסֹחֵרָה como termo raro de tradução discutida, com apresentação de alternativas.
+4. Confirmar se as referências de gramática e estudos acadêmicos estão completas na bibliografia final (autor, título, instituição/periódico, ano e páginas quando disponíveis).
+5. Fazer uma leitura final de cada nota para distinguir sentido lexical, função poética e aplicação teológica.
+
+**Fontes digitais examinadas nesta etapa:**
+- Mechon-Mamre, Psalm 91: https://www.mechon-mamre.org/p/pt/pt2691.htm.
+- Sefaria, Psalms 91, Hebrew/Masorah e JPS 2023: https://www.sefaria.org/Psalms.91.
+- Concordy, Psalm 91:1: https://concordy.org/psa/91/1.
+- NTIB, Psalms 91 interlinear: https://ntib.org/OT/Psalms_91.html.
+- David M. Clemens, Key: Supplementary Exercises for Introducing Biblical Hebrew by Allen P. Ross, seção 34.6, p. 237: https://www.regent-college.edu/media/regent/content-assets/documents/pdfdocument/archive/Ross-SupplementaryExercises-Key.pdf.
+- Botha, “Psalm 91 and Wisdom”, *Old Testament Essays* 25/2 (2012): https://scielo.org.za/pdf/ote/v25n2/02.pdf.
+- Katz, “A Suggested Translation of Psalm 91:1–2”, *Jewish Bible Quarterly*: https://jbqnew.jewishbible.org/assets/Uploads/291/291_Jbqkatz1.pdf.
+
+**Status:** TE Salmo 91 v0.1.42 — EM_REVISAO. Auditoria bibliográfica especializada registrada com transparência sobre fontes diretas e indiretas. Pendentes ajustes morfológicos, bibliografia completa e revisão final de exposição. Texto canônico HNK-MAV inalterado.
+
+## 56. Auditoria integrada e correções de precisão — v0.1.43
+
+### 56.1 Salmo 91:1 — יִתְלוֹנָן (*yitlōnān*)
+A forma permanece identificada como yiqtol 3ms, com sentido contextual de pernoitar, passar a noite ou alojar-se. As fontes consultadas não empregam uma nomenclatura uniforme para o padrão verbal: o material de Clemens/Ross utiliza Hithpolel, enquanto o interlinear de Concordy apresenta Hitpael. A divergência é de classificação/terminologia gramatical, não de texto hebraico. Até a definição de uma gramática normativa para o projeto, a exposição principal usará “forma reflexiva/iterativa”, registrando as classificações específicas em nota e sem declarar consenso.
+
+### 56.2 Salmo 91:4 — יָסֶךְ (*yāseḵ*)
+A apresentação digital da BHS em die-bibel.de exibe יָ֣סֶךְ, com segol sob ס. A transliteração adotada nesta versão é *yāseḵ*. A grafia יָסֵךְ e a transliteração *yāsēḵ*, adotadas na redação anterior da seção 54.1 na v0.1.42 e repetidas em registros derivados, resultaram de leitura incorreta do sinal vocálico e ficam corrigidas nesta versão. Não são variantes textuais demonstradas.
+
+O sentido “cobrir/proteger” é sustentado pela imagem das asas e por recursos lexicais que associam a forma ao campo semântico de סכך (*sāḵaḵ*; Strong H5526). Essa associação semântica não basta para estabelecer, por si só, o binyan ou toda a análise morfológica. O TE não afirmará Hifil nem outro padrão verbal como conclusão encerrada sem fonte gramatical especializada que demonstre o parsing.
+
+### 56.3 Salmo 91:4 — בְּאֶבְרָתוֹ (*bə’eḇrāṯô*) e a tradução “Suas penas”
+O texto massorético apresentado na BHS traz a forma singular בְּאֶבְרָתוֹ, “com sua pena/asa”. A NET registra uma proposta textual de leitura plural, supondo que um י final tenha sido omitido por haplografia diante do י inicial da palavra seguinte. Essa proposta deve ser identificada como conjectura textual, não como forma efetivamente vocalizada no MT consultado. A redação HNK-MAV “Suas penas” permanece inalterada; o TE explicará que ela não reproduz formalmente o número gramatical do MT e pode ser lida como opção idiomática/poética ou como aproximação da proposta textual indicada.
+
+### 56.4 Salmo 91:4 — וְסֹחֵרָה (*wəsōḥērāh*)
+O termo continua sendo tratado como raro e de interpretação disputada. A nota da NET apresenta a tradição de “broquel/escudo pequeno” associada a BDB e a proposta “muro/parede” atribuída a HALOT com base em cognatos. Como BDB e HALOT não foram consultados diretamente, a bibliografia deve atribuir essas propostas à nota da NET ou a estudos secundários efetivamente lidos; não declarar consulta direta aos léxicos. A conclusão exegética segura permanece funcional: a palavra participa da imagem de proteção defensiva ao lado de צִנָּה (*ṣinnāh*), sem que uma equivalência lexical única seja imposta.
+
+### 56.5 Salmo 91:9, 10, 13 e 14 — controle das expansões HNK-MAV
+- **v. 9:** “você declara” é explicitação editorial para organizar a sintaxe difícil; não corresponde a um verbo expresso no Texto Massorético.
+- **v. 10:** a extensão “nenhum mal terá a palavra final” permanece material complementar aprovado, separado do texto do versículo. Não deve ser fundida à tradução nem usada para apagar a força da promessa.
+- **v. 13:** o MT contém quatro imagens animais; “leão e cobra” é condensação editorial. “A força que tenta intimidar” e “o engano que procura destruir sua vida” são aplicação interpretativa, não glosas lexicais dos quatro substantivos.
+- **v. 14:** “acima do alcance do perigo” desenvolve a imagem de colocar em lugar alto/seguro; é explicitação interpretativa, não sequência lexical literal independente.
+
+Essas decisões não autorizam alterar o texto canônico nesta etapa.
+
+### 56.6 Salmo 91:16 — satisfação e vida longa
+A análise de אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) como Hifil yiqtol 1cs com sufixo objeto 3ms permanece sustentada por recurso de parsing consultado. A nuance “eu o satisfarei/saciarei” deve ser preservada na exposição, em paralelo a אֹרֶךְ יָמִים (*’ōreḵ yāmîm*, “longura de dias”). A redação canônica “Eu lhe darei uma vida longa” permanece inalterada; o TE não deve reduzir a linha a duração cronológica nem inserir uma formulação artificial no texto bíblico.
+
+### 56.7 Correções de histórico e proveniência bibliográfica
+As seções 53–55 foram integradas à branch de revisão sem apagar o histórico de versões anteriores. A chave de exercícios citada na seção 55 deve ser atribuída a David M. Clemens como preparador/autor da chave, identificando Allen P. Ross como autor do manual-base Introducing Biblical Hebrew. O artigo de Botha deve ser citado pelo título completo “Psalm 91 and its Wisdom Connections”.
+
+### 56.8 Limites que permanecem
+1. Não houve consulta direta às edições integrais de BDB, HALOT ou DCH.
+2. Não houve colação paleográfica independente de 11Q11/4Q84 nem consulta integral do aparato crítico de DJD XXIII.
+3. A Peshitta foi cotejada em transcrição digital identificada, não por colação integral da edição crítica impressa.
+4. A nomenclatura morfológica de יִתְלוֹנָן permanece dependente da gramática de referência que o projeto vier a adotar; a forma verbal não está em disputa textual.
+5. A análise morfológica fina de יָסֶךְ permanece aberta, embora a vocalização exibida pela BHS digital e o sentido contextual “cobrir/proteger” estejam documentados.
+6. A auditoria de todas as 2.225 linhas com hebraico e transliteração ainda exige revisão tipográfica humana final; a varredura automatizada não equivale a certificação filológica completa.
+
+**Resultado:** v0.1.43 corrige a leitura da vogal de יָסֶךְ, ajusta a formulação morfológica de יִתְלוֹנָן, documenta a singularidade de בְּאֶבְרָתוֹ e a proposta textual de plural, e reforça a distinção entre texto massorético, conjectura, tradução HNK-MAV e aplicação. Nenhuma alteração foi feita no texto canônico.
+
+**Status:** TE Salmo 91 v0.1.43 — EM_REVISAO. Revisão bibliográfica e exegética integrada em andamento; pendentes verificação bibliográfica final, revisão tipográfica humana completa e aprovação explícita do TE. TD, FE e FE-NA continuam bloqueados até aprovação do TE.
