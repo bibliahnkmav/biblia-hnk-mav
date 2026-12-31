@@ -55,8 +55,8 @@ Texto principal: Texto Massorético hebraico. As entradas distinguem forma efeti
 - **יָקוּשׁ — *yāqûš*:** passarinheiro/caçador que arma laços.
 - **דֶּבֶר — *deḇer*:** peste/praga; **מִדֶּבֶר — *middeḇer*** inclui a preposição מִן assimilada.
 - **הַוּוֹת — *hawwōṯ*:** ruínas/calamidades; expressão poética de nuance lexical difícil.
-- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** literalmente “com sua pena/asa”, forma singular no Texto Massorético. A nota da NET registra a proposta de ler o sufixo como plural, supondo omissão de י por haplografia diante do י inicial da palavra seguinte; trata-se de proposta textual, não da forma exibida pela BHS. A tradução HNK-MAV “Suas penas” deve ser entendida como opção idiomática/poética ou como aproximação dessa proposta, não como reprodução numérica exata da forma massorética.
-- **יָסֶךְ — *yāseḵ*:** forma verbal cujo sentido contextual é “cobrir/proteger”. A associação com סכך (*sāḵaḵ*) é sustentada por recursos lexicais consultados, mas o binyan e a análise morfológica fina permanecem provisórios. A BHS digital consultada exibe segol sob ס; por isso, a transliteração desta forma é *yāseḵ*, não *yāsēḵ*.
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** literalmente “com sua pena/asa”, forma singular no Texto Massorético. A NET propõe que se leia o plural, entendendo que o י final do sufixo que indicaria essa leitura plural caiu por haplografia diante do י inicial da palavra seguinte. É uma conjectura textual, não a forma efetivamente exibida pela BHS. A tradução HNK-MAV “Suas penas” permanece compatível com a leitura plural proposta pela NET, mas não reproduz a forma singular do MT tal como transmitida.
+- **יָסֶךְ — *yāseḵ*:** forma verbal cujo sentido contextual é “cobrir/proteger”. A forma é analisada como Hifil yiqtol 3ms de סכך (*sāḵaḵ*), com sentido contextual “cobrir/proteger”. Recursos de parsing também a classificam como jussivo 3ms; a distinção modal entre yiqtol e jussivo deve ser tratada conforme a gramática adotada e o contexto sintático. A BHS digital consultada exibe segol sob ס; por isso, a transliteração é *yāseḵ*, não *yāsēḵ*.
 - **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw*:** debaixo de suas asas; כָּנָף (*kānāp̄*) pode significar asa, extremidade ou aba.
 - **צִנָּה — *ṣinnāh*:** escudo grande; **וְסֹחֵרָה — *wəsōḥērāh*** é termo raro, associado a proteção envolvente, de interpretação discutida.
 - **אֲמִתּוֹ — *’ămittô*:** אֱמֶת (*’ĕmeṯ*, verdade/firmeza/fidelidade) com sufixo 3ms: sua fidelidade/firmeza.
@@ -2231,10 +2231,10 @@ A forma permanece identificada como yiqtol 3ms, com sentido contextual de pernoi
 ### 56.2 Salmo 91:4 — יָסֶךְ (*yāseḵ*)
 A apresentação digital da BHS em die-bibel.de exibe יָ֣סֶךְ, com segol sob ס. A transliteração adotada nesta versão é *yāseḵ*. A grafia יָסֵךְ e a transliteração *yāsēḵ*, adotadas na redação anterior da seção 54.1 na v0.1.42 e repetidas em registros derivados, resultaram de leitura incorreta do sinal vocálico e ficam corrigidas nesta versão. Não são variantes textuais demonstradas.
 
-O sentido “cobrir/proteger” é sustentado pela imagem das asas e por recursos lexicais que associam a forma ao campo semântico de סכך (*sāḵaḵ*; Strong H5526). Essa associação semântica não basta para estabelecer, por si só, o binyan ou toda a análise morfológica. O TE não afirmará Hifil nem outro padrão verbal como conclusão encerrada sem fonte gramatical especializada que demonstre o parsing.
+O sentido “cobrir/proteger” é sustentado pela imagem das asas e pela associação lexical com סכך (*sāḵaḵ*; Strong H5526). A análise morfológica Hifil, 3ª pessoa masculina singular, é corroborada pelo parsing do ETCBC/STEPBible e pela entrada lexical H5526 reproduzida no Blue Letter Bible. A classificação modal aparece como imperfect/yiqtol em alguns recursos e jussive em outros; portanto, a identificação do binyan e da pessoa/número está bem sustentada, enquanto a nuance modal permanece sujeita à análise sintática.
 
 ### 56.3 Salmo 91:4 — בְּאֶבְרָתוֹ (*bə’eḇrāṯô*) e a tradução “Suas penas”
-O texto massorético apresentado na BHS traz a forma singular בְּאֶבְרָתוֹ, “com sua pena/asa”. A NET registra uma proposta textual de leitura plural, supondo que um י final tenha sido omitido por haplografia diante do י inicial da palavra seguinte. Essa proposta deve ser identificada como conjectura textual, não como forma efetivamente vocalizada no MT consultado. A redação HNK-MAV “Suas penas” permanece inalterada; o TE explicará que ela não reproduz formalmente o número gramatical do MT e pode ser lida como opção idiomática/poética ou como aproximação da proposta textual indicada.
+O texto massorético apresentado na BHS traz a forma singular בְּאֶבְרָתוֹ, “com sua pena/asa”. A NET propõe que se leia o plural e explica que o י final do sufixo que indicaria essa leitura plural teria caído por haplografia diante do י inicial da palavra seguinte. A nota deve ser descrita com essa cautela, sem reconstruir além do que a fonte afirma a morfologia exata da forma conjecturada. Trata-se de conjectura textual, não da forma efetivamente vocalizada no MT consultado. A redação HNK-MAV “Suas penas” permanece inalterada; o TE explicará que ela não reproduz formalmente o número gramatical do MT e pode ser lida como opção idiomática/poética ou como aproximação da proposta textual indicada.
 
 ### 56.4 Salmo 91:4 — וְסֹחֵרָה (*wəsōḥērāh*)
 O termo continua sendo tratado como raro e de interpretação disputada. A nota da NET apresenta a tradição de “broquel/escudo pequeno” associada a BDB e a proposta “muro/parede” atribuída a HALOT com base em cognatos. Como BDB e HALOT não foram consultados diretamente, a bibliografia deve atribuir essas propostas à nota da NET ou a estudos secundários efetivamente lidos; não declarar consulta direta aos léxicos. A conclusão exegética segura permanece funcional: a palavra participa da imagem de proteção defensiva ao lado de צִנָּה (*ṣinnāh*), sem que uma equivalência lexical única seja imposta.
@@ -2258,9 +2258,31 @@ As seções 53–55 foram integradas à branch de revisão sem apagar o históri
 2. Não houve colação paleográfica independente de 11Q11/4Q84 nem consulta integral do aparato crítico de DJD XXIII.
 3. A Peshitta foi cotejada em transcrição digital identificada, não por colação integral da edição crítica impressa.
 4. A nomenclatura morfológica de יִתְלוֹנָן permanece dependente da gramática de referência que o projeto vier a adotar; a forma verbal não está em disputa textual.
-5. A análise morfológica fina de יָסֶךְ permanece aberta, embora a vocalização exibida pela BHS digital e o sentido contextual “cobrir/proteger” estejam documentados.
+5. A análise de יָסֶךְ como Hifil 3ms está corroborada por recursos lexicais e de parsing; a nuance modal (yiqtol/imperfecto ou jussivo) deve ser fixada com a gramática de referência do projeto.
 6. A auditoria de todas as 2.225 linhas com hebraico e transliteração ainda exige revisão tipográfica humana final; a varredura automatizada não equivale a certificação filológica completa.
 
 **Resultado:** v0.1.43 corrige a leitura da vogal de יָסֶךְ, ajusta a formulação morfológica de יִתְלוֹנָן, documenta a singularidade de בְּאֶבְרָתוֹ e a proposta textual de plural, e reforça a distinção entre texto massorético, conjectura, tradução HNK-MAV e aplicação. Nenhuma alteração foi feita no texto canônico.
 
 **Status:** TE Salmo 91 v0.1.43 — EM_REVISAO. Revisão bibliográfica e exegética integrada em andamento; pendentes verificação bibliográfica final, revisão tipográfica humana completa e aprovação explícita do TE. TD, FE e FE-NA continuam bloqueados até aprovação do TE.
+
+
+## 57. Complemento da auditoria morfológica e correção da nota textual — v0.1.43
+
+### 57.1 יָסֶךְ (*yāseḵ*) — análise verbal
+A revisão complementar encontrou convergência suficiente para identificar a forma como Hifil, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), com sentido “cobrir/proteger”. O léxico H5526 reproduzido pelo Blue Letter Bible classifica יָסֶךְ לָךְ em Salmo 91:4 como Hiphil imperfect 3ms; o recurso de parsing do ETCBC/STEPBible identifica a forma como Hifil 3ms, com classificação modal jussiva. Assim, a redação principal do inventário deixa de manter o binyan em aberto. A distinção entre yiqtol/imperfecto e jussivo será tratada como questão de modalidade e sintaxe, não como dúvida sobre o binyan, pessoa ou número.
+
+Fontes consultadas:
+- Blue Letter Bible, Hebrew Lexicon H5526, com a entrada de BDB reproduzida: https://www.blueletterbible.org/lexicon/h5526/nasb95/wlc/0-2/.
+- See the Bible, Psalm 91:4, análise da forma e referência lexical: https://seethebible.org/bible/psalms/91/4.
+- NEPE/STEPBible, Salmo 91:4, código morfológico ETCBC HVhj3ms: https://search.nepebrasil.org/interlinear/?chapter=91&livro=19&verse=4.
+
+### 57.2 בְּאֶבְרָתוֹ (*bə’eḇrāṯô*) — precisão da conjectura textual
+A nota da NET propõe que se leia o plural, afirmando que o י final do sufixo que indicaria essa leitura plural teria caído por haplografia diante do י inicial da palavra seguinte. Como a nota não exige que o TE reconstrua por conta própria toda a morfologia da forma conjecturada, esta revisão mantém a descrição no nível da proposta textual registrada. A forma do MT permanece singular na apresentação da BHS. A redação canônica HNK-MAV “Suas penas” não foi alterada.
+
+Fonte:
+- NET Bible, Psalm 91:4, nota textual: https://www.biblegateway.com/passage/?search=Psalm+91%3A4&version=NET.
+
+### 57.3 Status da revisão
+A identificação do binyan de יָסֶךְ foi fortalecida por evidência lexical e morfológica convergente. A questão modal permanece aberta à análise sintática. A explicação da proposta textual sobre בְּאֶבְרָתוֹ foi ajustada para reproduzir com precisão a nota da NET, sem extrapolar a reconstrução morfológica. Nenhuma alteração foi feita no texto canônico.
+
+**Status:** TE Salmo 91 v0.1.43 — EM_REVISAO. Complemento de auditoria registrado; permanecem pendentes a harmonização modal com a gramática de referência, a conferência bibliográfica final e a revisão tipográfica humana integral. TD, FE e FE-NA continuam aguardando aprovação explícita do TE.
