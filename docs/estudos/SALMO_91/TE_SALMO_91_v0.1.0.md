@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.13  
+**Versão:** 0.1.14  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -44,7 +44,7 @@ Texto principal de análise: Texto Massorético hebraico. A transliteração aba
 - **צֵל — *ṣēl* (tsel):** sombra; imagem de abrigo e proteção.
 - **מַחְסֶה — *maḥseh* (machseh):** refúgio, abrigo.
 - **מְצוּדָה — *məṣûḏāh* (metsudah):** fortaleza, lugar fortificado.
-- **יִתְלוֹנָן — *yit·lōnān* (yitlonan):** forma verbal reflexiva/intensiva da raiz לון (*lûn*), “passar a noite”, “pernoitar”, “permanecer hospedado”. A imagem é de permanecer sob a sombra do Todo-Poderoso.
+- **יִתְלוֹנָן — *yit·lōnān*:** imperfeito yiqtol, 3ª pessoa masculina singular, padrão Hithpolel, da raiz לון/לין (*lûn/lîn*), “passar a noite, pernoitar, hospedar-se”. A imagem é de permanecer sob a sombra do Todo-Poderoso. A identificação como Hithpolel é corroborada por análises morfológicas do WLC/OSHB e por gramática hebraica; não confundir com a forma mais genérica “reflexiva/intensiva”.
 - **אֹמַר — *’ōmar* (omar):** “direi” ou “digo”, forma verbal de אמר (*’āmar*). Introduz a confissão pessoal do v. 2.
 - **מַחְסִי — *maḥsî* (machsi):** “meu refúgio”, substantivo מַחְסֶה (*maḥseh*) com sufixo de primeira pessoa.
 - **וּמְצוּדָתִי — *ûməṣûḏāṯî* (umetsudati):** “e minha fortaleza”, da palavra מְצוּדָה (*məṣûḏāh*), com sufixo “minha”.
@@ -640,8 +640,8 @@ Para esta revisão, adota-se transliteração acadêmica simplificada, mantendo 
 As formas verbais devem ser apresentadas como aparecem no versículo, seguidas do lema/raiz e da análise morfológica. Não confundir forma flexionada com raiz lexical.
 
 ### 22.2 Correções morfológicas confirmadas
-1. **יִתְלוֹנָן — *yit·lōnān*** (v. 1): forma verbal da raiz לון/לין (*lûn/lîn*), “pernoitar, hospedar-se, passar a noite”. No contexto, “permanecerá/pernoitará” sob a sombra do Todo-Poderoso. A classificação específica do padrão verbal permanece em aberto, pois os recursos digitais consultados não são uniformes.
-2. **יַצִּילְךָ — *yaṣṣîləḵā*** (v. 3): Hifil imperfeito, 3ª pessoa masculina singular, com sufixo de objeto 2ª pessoa masculina singular: “ele te livrará”. A transliteração anterior *yaṣṣîləḵā* omitia a vogal reduzida representada pelo shewa na sílaba antes do sufixo; adota-se *yaṣṣîləḵā*.
+1. **יִתְלוֹנָן — *yit·lōnān*** (v. 1): imperfeito yiqtol, 3ª pessoa masculina singular, padrão Hithpolel, da raiz לון/לין (*lûn/lîn*), “pernoitar, hospedar-se, passar a noite”. A classificação é corroborada pelo parsing OSHB/WLC e por material gramatical especializado consultado. O sentido contextual é “permanecerá/pernoitará” sob a sombra do Todo-Poderoso.
+2. **יַצִּילְךָ — *yaṣṣîləḵā*** (v. 3): Hifil imperfeito, 3ª pessoa masculina singular, com sufixo de objeto 2ª pessoa masculina singular: “ele te livrará”. A transliteração *yaṣṣîləḵā* é mantida. A nota anterior sobre uma suposta omissão da vogal reduzida era contraditória, pois repetia a mesma forma antes e depois; ela fica formalmente retificada.
 3. **יָסֶךְ — *yāsēḵ*** (v. 4): forma verbal da raiz סכך (*sāḵaḵ*), no campo semântico de cobrir/proteger. O padrão verbal e a análise da forma curta permanecem provisórios até confirmação em gramática e aparato morfológico especializado.
 4. **תֶּחְסֶה — *teḥseh*** (v. 4): Qal imperfeito, 2ª pessoa masculina singular, da raiz חסה (*ḥāsāh*), “buscar refúgio, abrigar-se”. O sujeito é o interlocutor: “você encontrará abrigo/refúgio”.
 5. **יַע֥וּף — *yā‘ûp̄*** (v. 5): Qal imperfeito, 3ª pessoa masculina singular, da raiz עוף (*‘ûp̄*), “voar”. Refere-se à flecha que voa durante o dia.
@@ -994,3 +994,55 @@ Esta seção consolida as decisões vigentes e prevalece sobre formulações ant
 As principais contradições explícitas sobre יִתְלוֹנָן, יָסֵךְ e תְּאֻנֶּה foram removidas das formulações de análise corrente e subordinadas a decisões provisórias claras. O registro histórico é preservado, com precedência editorial definida. A auditoria ainda não está concluída: faltam consulta direta a léxicos/gramáticas acadêmicos identificados, colação textual documentada e revisão integral das ocorrências de cada forma no corpo do TE.
 
 **Registro:** v0.1.13 reconcilia as decisões linguísticas vigentes, corrige a nota tipográfica de חָשַׁק e estabelece precedência explícita para resolver divergências entre seções históricas. O TE permanece EM_REVISAO.
+
+
+## 27. Auditoria focal dos vv. 1–4 e revisão de evidências — v0.1.14
+
+### 27.1 v. 1 — יֹשֵׁב בְּסֵתֶר עֶלְיוֹן ... יִתְלוֹנָן
+- **יֹשֵׁב — *yōšēḇ***: particípio ativo Qal, masculino singular, da raiz ישׁב (*yāšaḇ*), “sentar-se, habitar, permanecer”. A forma funciona substantivamente: “aquele que habita”.
+- **בְּסֵתֶר — *bə-sēṯer***: preposição בְּ (*bə*, “em”) + סֵתֶר (*sēṯer*, “abrigo/esconderijo”), masculino singular em estado construto. A relação com עֶלְיוֹן expressa “no abrigo do Altíssimo”.
+- **עֶלְיוֹן — *‘elyōn***: adjetivo masculino singular substantivado/título divino, “Altíssimo”. No sintagma, completa a relação construta.
+- **בְּצֵל — *bə-ṣēl***: preposição בְּ + צֵל (*ṣēl*, “sombra”), masculino singular em estado construto: “à sombra de”.
+- **שַׁדַּי — *Šadday***: nome/título divino. A tradução tradicional “Todo-Poderoso” é consolidada na tradição, mas a etimologia permanece discutida; não fundamentar doutrina em etimologia especulativa.
+- **יִתְלוֹנָן — *yit·lōnān***: imperfeito yiqtol, 3ª pessoa masculina singular, Hithpolel, raiz לון/לין (*lûn/lîn*), “pernoitar/hospedar-se”. A imagem verbal acrescenta a ideia de passar a noite/permanecer, não apenas visitar um abrigo. Esta análise é agora adotada como a mais bem sustentada entre as fontes consultadas.
+
+### 27.2 v. 2 — וְאֹמַר לַיהוָה מַחְסִי וּמְצוּדָתִי...
+- **וְאֹמַר — *wə’ōmar***: conjunção וְ (*wə*, “e”) + Qal imperfeito 1ª pessoa comum singular de אמר (*’āmar*), “direi”. A forma pode ser traduzida em português presente por valor discursivo, mas a forma hebraica é imperfeita.
+- **לַיהוָה — *la-YHWH***: לְ (*lə*, “a/para”) assimilado diante do nome divino. A função exata da preposição é discutida no contexto do verbo “dizer”; não forçar automaticamente “direi ao Senhor” ou “direi a respeito do Senhor” sem reconhecer a discussão sintática.
+- **מַחְסִי — *maḥsî***: substantivo “refúgio” com sufixo 1ª pessoa comum singular, “meu refúgio”.
+- **וּמְצוּדָתִי — *û-məṣûḏāṯî***: conjunção וְ + מְצוּדָה (*məṣûḏāh*, “fortaleza/refúgio fortificado”) + sufixo 1ª pessoa singular, “e minha fortaleza”.
+- **אֱלֹהַי — *’ĕlōhay***: אֱלֹהִים (*’ĕlōhîm*, “Deus”) com sufixo 1ª pessoa singular, “meu Deus”.
+- **אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô***: Qal imperfeito 1ª pessoa comum singular de בטח (*bāṭaḥ*, “confiar/estar seguro”), seguido da preposição בְּ com sufixo 3ª pessoa masculina singular, “nele”. A confiança é verbalizada como dependência do próprio Deus.
+
+### 27.3 v. 3 — כִּי הוּא יַצִּילְךָ מִפַּח יָקוּשׁ...
+- **כִּי — *kî***: conjunção causal/explicativa, “pois/porque”.
+- **הוּא — *hû’***: pronome independente 3ª pessoa masculina singular, “ele”. Sua presença pode conferir ênfase, mas não se deve exagerar a ideia de “Ele mesmo” como se fosse a única leitura possível.
+- **יַצִּילְךָ — *yaṣṣîləḵā***: Hifil imperfeito 3ª pessoa masculina singular da raiz נצל (*nāṣal*), com sufixo objeto 2ª pessoa masculina singular: “ele te livrará”.
+- **מִפַּח — *mippaḥ***: מִן (*min*, “de”) assimilado a פַּח (*paḥ*, “armadilha/laço”): “da armadilha”.
+- **יָקוּשׁ — *yāqûš***: substantivo masculino singular, “passarinheiro/apanhador de aves”, agente que prepara a armadilha; não é verbo finito neste contexto. A expressão completa é “armadilha do passarinheiro”.
+- **מִדֶּבֶר — *mid-deḇer***: מִן assimilado + דֶּבֶר (*deḇer*, “peste/pestilência”): “da peste”.
+- **הַוּוֹת — *hawwōṯ***: substantivo plural/forma poética ligada a ruína, calamidade ou destruição. A construção הַוּוֹת דֶּבֶר é compacta e admite traduções interpretativas como “peste destruidora” ou “calamidade devastadora”; a HNK-MAV deve ser descrita como opção contextual, não como equivalência palavra por palavra.
+
+### 27.4 v. 4 — בְּאֶבְרָתוֹ יָסֶךְ לָךְ...
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô***: preposição בְּ + substantivo אֵבֶר/אֶבְרָה (*’ēḇer/’eḇrāh*, “asa/pena/pinão”) + sufixo 3ª pessoa masculina singular, “com sua asa/pena”. A imagem é de cobertura protetora.
+- **יָסֶךְ — *yāsēḵ***: forma verbal da raiz סכך (*sāḵaḵ*), “cobrir/proteger”. A forma e o sentido são reconhecidos nas ferramentas interlineares consultadas; o binyan e a análise morfológica fina permanecem pendentes de confirmação em gramática de referência. Não afirmar Hifil nem outro padrão como certeza nesta versão.
+- **לָךְ — *lāḵ***: לְ (*lə*, “a/para”) + sufixo 2ª pessoa masculina singular, “a você/para você”.
+- **וְתַחַת־כְּנָפָיו — *wə-taḥaṯ-kənāp̄āw***: וְ (“e”) + תַּחַת (“debaixo de”) + כָּנָף (*kānāp̄*, “asa”) plural + sufixo 3ª pessoa masculina singular, “suas asas”.
+- **תֶּחְסֶה — *teḥseh***: Qal imperfeito 2ª pessoa masculina singular da raiz חסה (*ḥāsāh*), “buscar abrigo/refugiar-se”.
+- **צִנָּה — *ṣinnāh***: substantivo feminino singular, “escudo grande”.
+- **וְסֹחֵרָה — *wəsōḥērāh***: conjunção + substantivo raro, provavelmente associado à ideia de proteção que cerca/envolve. A tradução “muralha” é possível em algumas leituras; “broquel”/“escudo” em outras. A evidência não permite fixar uma equivalência única.
+- **אֲמִתּוֹ — *’ămittô***: אֱמֶת (*’ĕmeṯ*, “verdade/fidelidade”) + sufixo 3ª pessoa masculina singular, “sua fidelidade”. A sintaxe permite entender a fidelidade divina como escudo e proteção envolvente.
+
+### 27.5 Revisão das afirmações antigas
+1. A seção 5.1 agora especifica Hithpolel para יִתְלוֹנָן, apoiada pelo parsing OSHB/WLC e por gramática hebraica consultada; isso substitui a formulação vaga “reflexiva/intensiva”.
+2. A nota anterior que dizia que *yaṣṣîləḵā* omitia uma vogal, mas repetia a mesma forma como correção, foi retificada como erro editorial.
+3. A análise de יָסֶךְ continua sem binyan fechado. O significado contextual “cobrir/proteger” está suficientemente sustentado para exposição, mas a morfologia fina ainda exige fonte gramatical especializada.
+4. As relações sintáticas de לַיהוָה no v. 2 e הַוּוֹת דֶּבֶר no v. 3 permanecem abertas a discussão; não devem ser apresentadas como resolvidas.
+
+### 27.6 Fontes consultadas nesta etapa
+- Concordy, interlinear e parsing de Salmo 91:1: https://concordy.org/psa/91/1 — apresenta יֹשֵׁב como particípio Qal e יִתְלוֹנָן como Hithpael/Hithpolel no parsing do recurso.
+- Open English Bible / OSHB, palavra יִתְלוֹנָן: https://freely-given.org/OBD/ref/HebWrd/PSAc91v1w6.htm — identifica lema לין e morfologia Hithpolel imperfeito 3ms.
+- Ross, *Supplementary Exercises Key*, seção 34.6, Psalm 91:1–4: https://www.regent-college.edu/media/regent/content-assets/documents/pdfdocument/archive/Ross-SupplementaryExercises-Key.pdf — análise gramatical de יִתְלוֹנָן, יָקוּשׁ e צִנָּה וְסֹחֵרָה.
+- NTIB, Salmo 91:1–4: https://ntib.org/OT/Psalms_91.html — interlinear para conferência de formas e opções de tradução.
+
+**Resultado:** os vv. 1–4 receberam uma análise lexical/morfossintática ampliada, palavra por palavra nas unidades relevantes. A auditoria dos vv. 5–16 ainda deverá ser feita com o mesmo nível de detalhe. O TE permanece EM_REVISAO.
