@@ -69,15 +69,15 @@ Texto principal: Texto Massorético hebraico. As entradas distinguem forma efeti
 - **אֶלֶף — *’elep̄*:** mil; **רְבָבָה — *rəḇāḇāh*:** dez mil/miríade. Números de força poética, não estatística.
 - **מִצִּדְּךָ — *miṣṣiddəḵā*:** de teu lado/ao teu lado; **מִימִינֶךָ — *mîmînəḵā*:** à tua direita. Não inserir “mão” como substantivo hebraico ausente.
 - **אֵלֶיךָ — *’ēleḵā*:** a/para ti; **לֹא־יִגָּשׁ — *lō’-yiggāš***, Qal yiqtol 3ms de נגשׁ (*nāgaš*), não se aproximará.
-- **רַק — *raq*:** somente/apenas; **בְּעֵינֶיךָ — *bə‘ênêḵā***, com teus olhos; **תַבִּיט — *taḇḇîṭ***, Hifil yiqtol 2ms de נבט (*nāḇaṭ*), olhar/observar.
+- **רַק — *raq*:** somente/apenas; **בְּעֵינֶיךָ — *bə‘ênêḵā***, com teus olhos; **תַבִּיט — *tabbîṭ***, Hifil yiqtol 2ms de נבט (*nāḇaṭ*), olhar/observar.
 - **וְשִׁלֻּמַת — *wəšillumaṯ*:** retribuição/pagamento; **רְשָׁעִים — *rəšā‘îm***, ímpios; **תִּרְאֶה — *tir’eh***, Qal yiqtol 2ms de ראה (*rā’āh*), ver. Não converter a cena em incentivo à vingança.
 
 ### 5.3 Versículos 9–13: morada, anjos e animais
 - **מַחְסִי — *maḥsî*:** meu refúgio. A expressão HNK-MAV “você declara” é explicitação de uma leitura sintática possível, não palavra independente no hebraico.
-- **עֶלְיוֹן — *‘elyôn*:** Altíssimo; **שַׂמְתָּ — *śamətā***, Qal qatal 2ms de שׂים (*śîm*), pôr/colocar.
+- **עֶלְיוֹן — *‘elyōn*:** Altíssimo; **שַׂמְתָּ — *śamtā***, Qal qatal 2ms de שׂים (*śîm*), pôr/colocar.
 - **מְעוֹנֶךָ — *mə‘ōneḵā*:** tua morada, de מָעוֹן (*mā‘ōn*). A sintaxe do v. 9 é debatida.
 - **לֹא־תְאֻנֶּה — *lō-tə’unnēh*:** forma de análise morfológica/etimológica discutida; sentido contextual “não sobrevirá/não atingirá”, sem impor derivação conclusiva.
-- **רָעָה — *rā‘āh*:** mal/calamidade/dano; **וְנֶגַע — *wənega‘***, golpe/aflição/praga; **לֹא־יִקְרַב — *lō-yəqraḇ***, não se aproximará; **בְּאָהֳלֶךָ — *bə’ohŏleḵā***, em tua tenda/habitação. A imagem não exige identificação automática com o tabernáculo.
+- **רָעָה — *rā‘āh*:** mal/calamidade/dano; **וְנֶגַע — *wənega‘***, golpe/aflição/praga; **לֹא־יִקְרַב — *lō-yiqraḇ***, não se aproximará; **בְּאָהֳלֶךָ — *bə’ohŏleḵā***, em tua tenda/habitação. A imagem não exige identificação automática com o tabernáculo.
 - **מַלְאָכָיו — *mal’āḵāw*:** seus mensageiros; “anjos” é a tradução contextual. **יְצַוֶּה — *yəṣawwēh***, Piel yiqtol 3ms de צוה (*ṣāwāh*), ordenar; **לָּךְ — *lāḵ***, para ti; **לִשְׁמָרְךָ — *lišmārəḵā***, para te guardar.
 - **בְּכָל־דְּרָכֶיךָ — *bəḵol-dərāḵeḵā*:** em todos os teus caminhos; דֶּרֶךְ (*dereḵ*) = caminho/percurso/modo de vida. Não legitima imprudência nem testar Deus (Mt 4:6–7; Lc 4:10–12).
 - **עַל־כַּפַּיִם — *‘al-kappayim*:** sobre as palmas das mãos; **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā***, Qal yiqtol 3cp de נשׂא (*nāśā’*), carregar/levantar, com sufixo objeto 2ms.
