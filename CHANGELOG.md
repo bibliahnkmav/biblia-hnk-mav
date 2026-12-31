@@ -1,3 +1,8 @@
+# [1.7.7] — 2026-12-31
+- Integrada a política aprovada de base textual, numeração e cotejo ao Guia Mestre, aos Princípios Editoriais Consolidados e ao Protocolo de Produção dos Estudos.
+- Protocolo atualizado para versão 1.1.0, com requisitos de proveniência textual e salvaguarda de revisão de TE diante de nova evidência.
+- Preservados os status e decisões anteriores; esta atualização não inicia estudos nem altera textos canônicos.
+
 # [1.7.6] — 2026-12-31
 - Aprovada a política HNK-MAV de base textual, numeração e cotejo: MT com BHS/BHQ conforme disponibilidade para AT; NA28 com UBS5 como apoio para NT; numeração hebraica/masorética como padrão do AT; Peshitta como testemunho prioritário de consulta quando pertinente; AMP, ACF e KJV-PT como traduções de comparação.
 - Criado o registro formal `00_GOVERNANCA/DECISAO_EDITORIAL_BASE_TEXTUAL_NUMERACAO_E_COTEJO_2026-12-31.md`; documento de política atualizado para versão interna 1.0.0 e status APROVADO.
