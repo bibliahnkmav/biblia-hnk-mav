@@ -593,3 +593,18 @@ A convergência semântica das versões antigas é um dado relevante, mas não p
 54. **Revised Version / Encyclopaedia Biblica.** Provérbios 29:25, apresentação comparativa de fontes. URL: https://revisedversion.encyclopaediabiblica.com/verse/Prov.29.25. Consultado em 2026-12-31. Contribuição: confirmação adicional do texto siríaco da Peshitta; a análise automatizada de alinhamento é auxiliar e não substitui colação textual.
 
 **Status mantido:** EM_ELABORACAO. A seção corrige e aprofunda a comparação; não conclui nem submete o TE à aprovação.
+
+
+## 25. Sétima etapa — conferência lexical siríaca adicional
+
+A consulta ao verbete de Jennings para o siríaco confirma a faixa semântica de **ܬܽܘܩܠܬܳܐ** (*tuqaltā*): “ofensa”, “obstáculo” ou “pedra de tropeço”, derivada da raiz ܬܩܠ (*t-q-l*). Isso sustenta a tradução de trabalho “tropeço/obstáculo” em Provérbios 29:25, embora a fonte consultada seja um léxico do siríaco do Novo Testamento e deva ser usada como apoio, não como substituto de léxico histórico do siríaco clássico do Antigo Testamento.
+
+A leitura siríaca disponível em duas apresentações digitais — peshitta.eu e a página bíblica da Igreja Ortodoxa Siríaca — confirma a sequência consonantal e vocalizada publicada como **ܥܰܘܠܶܗ ܕܓܰܒܪܳܐ ܥܳܒܶܕ ܠܶܗ ܬܽܘܩܰܠܬܳܐ**. A transliteração de trabalho permanece *ʿawleh d-gabrā ʿāḇeḏ leh tuqaltā*. A análise sintática detalhada do estado nominal, sufixo pronominal e construção relativa/genitiva ainda precisa ser validada em gramática de siríaco clássico; não será apresentada como definitivamente estabelecida nesta fase.
+
+**Nota de método:** Jennings (1926) é útil para o campo lexical, mas seu dicionário é voltado ao Novo Testamento. A consulta a verbetes de siríaco moderno e a ferramentas digitais auxilia a triangulação, porém não equivale a uma análise histórica do texto da Peshitta veterotestamentária. A conclusão segura, neste momento, é semântica e comparativa: o lexema siríaco pertence ao campo de injustiça/iniquidade, e o substantivo ܬܽܘܩܠܬܳܐ ao campo de tropeço/obstáculo.
+
+### Fonte acrescentada
+
+55. **Jennings, William.** *Lexicon to the Syriac New Testament* (1926), verbete ܬܽܘܩܠܳܐ / ܬܽܘܩܳܠܬܳܐ. Apresentação digital: https://apostoliccodex.com/library/dictionary/syriac-lexicon/t/t. Consultado em 2026-12-31. Contribuição: registra o sentido “ofensa / pedra de tropeço” e a derivação da raiz ܬܩܠ; fonte lexical de apoio, não gramática nem léxico especializado da Peshitta do Antigo Testamento.
+
+**Status mantido:** EM_ELABORACAO. A conferência lexical melhora a segurança da tradução de trabalho, mas não resolve a origem textual da divergência entre MT e versões antigas.
