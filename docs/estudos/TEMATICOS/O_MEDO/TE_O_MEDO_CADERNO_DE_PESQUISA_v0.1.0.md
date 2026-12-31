@@ -72,7 +72,7 @@ O corpus abaixo é provisório e será confirmado ou ajustado durante a exegese.
 
 ### 5.1. Gênesis 3:8–13
 
-Em Gênesis 3:10, a forma verbal associada a יָרֵא é יָרֵאתִי (*yārēʾtî*, “tive medo/fiquei com medo”). A narrativa liga a fala de Adão à nudez percebida e à ação de esconder-se. O contexto anterior e posterior inclui desobediência, cobertura, pergunta divina, exposição e transferência de responsabilidade.
+Em Gênesis 3:10, a forma verbal efetivamente presente é וָאִירָא (*wāʾîrāʾ*, “e tive medo/fiquei com medo”), Qal wayyiqtol, primeira pessoa comum singular, da raiz ירא (*yrʾ*). A narrativa liga a fala de Adão à nudez percebida e à ação de esconder-se. O contexto anterior e posterior inclui desobediência, cobertura, pergunta divina, exposição e transferência de responsabilidade.
 
 **Conclusão provisória permitida:** a narrativa apresenta medo e ocultação no cenário posterior à transgressão.
 
