@@ -608,3 +608,109 @@ A leitura siríaca disponível em duas apresentações digitais — peshitta.eu 
 55. **Jennings, William.** *Lexicon to the Syriac New Testament* (1926), verbete ܬܽܘܩܠܳܐ / ܬܽܘܩܳܠܬܳܐ. Apresentação digital: https://apostoliccodex.com/library/dictionary/syriac-lexicon/t/t. Consultado em 2026-12-31. Contribuição: registra o sentido “ofensa / pedra de tropeço” e a derivação da raiz ܬܩܠ; fonte lexical de apoio, não gramática nem léxico especializado da Peshitta do Antigo Testamento.
 
 **Status mantido:** EM_ELABORACAO. A conferência lexical melhora a segurança da tradução de trabalho, mas não resolve a origem textual da divergência entre MT e versões antigas.
+
+
+## 26. Oitava etapa — síntese teológica global provisória
+
+### 26.1. Tese central
+
+A Bíblia não trata o medo como experiência única, uniforme ou automaticamente pecaminosa. Os textos examinados apresentam diferentes formas de temor, em circunstâncias distintas, e as avaliam segundo seus contextos narrativos, poéticos, sapienciais, proféticos e apostólicos. A exegese deve identificar primeiro a situação descrita, o vocabulário empregado, o destinatário e a função da exortação; somente depois formular princípios teológicos e aplicações.
+
+O campo lexical do hebraico ירא (*yrʾ*) pode expressar medo diante de ameaça e temor/reverência diante de Deus. Isso não significa que os sentidos sejam idênticos em toda ocorrência. A raiz פחד (*pḥd*) também integra o campo do medo/terror, enquanto דאג (*dʾg*) pode expressar preocupação ou ansiedade. Em grego, φόβος (*phóbos*) possui amplitude semântica contextual; δειλία (*deilía*) tende a designar covardia/timidez medrosa; μέριμνα (*mérimna*) e formas de μεριμνάω (*merimnáō*) tratam de preocupação/inquietação. Não se deve construir uma doutrina a partir de equivalências rígidas de dicionário.
+
+### 26.2. Medo diante de perigo concreto
+
+**Textos principais:** Êxodo 14:10–14; Marcos 4:35–41.
+
+Em Êxodo, Israel percebe uma ameaça concreta e reage com medo e clamor. A ordem para não temer está ligada à intervenção específica de Deus na libertação do povo. Em Marcos, os discípulos enfrentam uma tempestade e temem; Jesus questiona sua reação e demonstra autoridade sobre o vento e o mar.
+
+**Síntese:** a presença de perigo real é reconhecida pelos relatos. O medo diante de uma ameaça não deve ser automaticamente classificado como pecado ou ausência de fé. Os textos, contudo, interrogam a confiança dos discípulos e mostram a autoridade e a ação de Deus/Cristo na situação narrada. Não se deve converter esses episódios em promessa de que todo perigo será removido imediatamente da vida de cada fiel.
+
+### 26.3. Medo relacionado à culpa, vergonha e ocultação
+
+**Texto principal:** Gênesis 3:8–13.
+
+Na narrativa, o medo de Adão aparece após a desobediência e está ligado à percepção da nudez, à ocultação e à transferência de responsabilidade. A passagem integra o medo à ruptura relacional produzida pelo pecado.
+
+**Síntese:** a culpa e a vergonha podem estar associadas ao medo e à ocultação. O texto, porém, não ensina que toda pessoa amedrontada está culpada de pecado pessoal, nem permite diagnosticar a causa de um medo individual sem evidência.
+
+### 26.4. Medo diante de pessoas e pressões sociais
+
+**Texto principal:** Provérbios 29:25, com ressalva textual.
+
+Na forma massorética, o medo/terror humano é comparado a uma armadilha, enquanto a confiança no Senhor é apresentada como segurança. A divergência com a LXX e a Peshitta permanece registrada no caderno e impede tratar a formulação como textualmente simples. A aplicação sapiencial não deve ser usada para condenar vítimas de ameaça, intimidação ou abuso.
+
+**Síntese:** o medo da reação humana pode aprisionar escolhas e comprometer a fidelidade. Isso não equivale a dizer que toda prudência ou avaliação de risco social seja covardia.
+
+### 26.5. Preocupação com necessidades e futuro
+
+**Texto principal:** Mateus 6:25–34.
+
+O vocabulário central do trecho é a família de μεριμνάω (*merimnáō*), preocupação/inquietação, e não uma ocorrência direta de φόβος (*phóbos*) como termo dominante. Jesus trata das necessidades materiais, da confiança no cuidado do Pai e da prioridade do Reino.
+
+**Síntese:** a passagem confronta a preocupação que domina a vida e desloca a confiança de Deus. Não autoriza culpabilizar toda preocupação involuntária, nem prometer ausência de privação, sofrimento ou planejamento responsável.
+
+### 26.6. Temor do Senhor e reverência
+
+**Textos de apoio:** Provérbios 1:7; 9:10; Salmo 111:10; além do estudo lexical de ירא (*yrʾ*) e יִרְאָה (*yirʾāh*).
+
+O temor do Senhor deve ser compreendido no contexto da sabedoria, do reconhecimento da autoridade divina, da reverência e da obediência. Não se deve reduzi-lo a pânico nem presumir que toda ocorrência de ירא tenha o mesmo sentido teológico.
+
+**Síntese:** temor humano diante do perigo e temor reverente diante de Deus pertencem a um campo lexical que pode se sobrepor, mas não são conceitos intercambiáveis sem exame contextual.
+
+### 26.7. Jesus e a angústia humana
+
+**Texto principal:** Mateus 26:36–46; paralelo em Marcos 14:32–42.
+
+Mateus descreve Jesus como entristecido e profundamente angustiado, empregando λυπεῖσθαι (*lypeîsthai*) e ἀδημονεῖν (*adēmoneîn*). O evangelista não nomeia diretamente a experiência com φόβος (*phóbos*) nessa passagem. Marcos utiliza também ἐκθαμβεῖσθαι (*ekthambeîsthai*), além de ἀδημονεῖν (*adēmoneîn*), e apresenta nuances narrativas próprias.
+
+**Síntese:** a angústia de Jesus no Getsêmani impede uma espiritualidade simplista que equipare sofrimento emocional a fracasso espiritual. Jesus expressa sua aflição, ora e se submete à vontade do Pai. Não se deve apagar a intensidade da cena nem atribuir ao texto uma palavra que o evangelista não empregou.
+
+### 26.8. Coragem, confiança e presença divina
+
+**Textos principais:** Gênesis 15:1; Deuteronômio 31:6–8; Salmo 56:3–4; Isaías 41:8–13; 2 Timóteo 1:6–8; 1 João 4:17–19.
+
+Esses textos não oferecem uma fórmula única. Em Gênesis 15, a palavra “não temas” está fundamentada na promessa de Deus a Abrão. Em Deuteronômio 31, a exortação está vinculada à transição de liderança e à missão de Israel. No Salmo 56, o salmista reconhece o medo e declara confiança. Em Isaías 41, o destinatário é Israel/Jacó no contexto da eleição e do auxílio divino. Em 2 Timóteo 1:7, δειλία (*deilía*) está relacionada à covardia diante do testemunho e do sofrimento pelo evangelho. Em 1 João 4:17–19, o medo em vista é o relacionado ao castigo no contexto do amor aperfeiçoado e do dia do juízo.
+
+**Síntese:** a Escritura fundamenta coragem e confiança na presença, no caráter, nas promessas e na ação de Deus. Cada promessa deve permanecer vinculada a seu destinatário e contexto; não se pode transformar toda exortação em garantia de ausência de dano, sofrimento ou perda.
+
+### 26.9. Limites doutrinários e pastorais
+
+O conjunto das passagens não permite afirmar que:
+- todo medo é pecado;
+- quem sente medo necessariamente não tem fé;
+- toda experiência de medo é causada diretamente pelo diabo;
+- toda preocupação equivale a medo ou incredulidade;
+- prudência diante de riscos é covardia;
+- a fé elimina automaticamente emoções difíceis;
+- a presença de Deus garante que todo perigo será removido no tempo ou na forma desejados;
+- uma pessoa que sente medo está necessariamente escondendo pecado;
+- a angústia de Jesus pode ser reduzida a uma demonstração de fraqueza moral.
+
+O conjunto permite afirmar, com as devidas qualificações, que:
+- o medo é uma experiência humana reconhecida nas Escrituras;
+- suas causas e manifestações variam conforme as situações;
+- pode estar ligado a perigo, vulnerabilidade, culpa, vergonha, pressão social e incerteza;
+- a confiança em Deus pode coexistir com o reconhecimento honesto do medo, como no Salmo 56;
+- algumas formas de medo e preocupação são confrontadas quando dominam decisões e deslocam a confiança;
+- a coragem bíblica não é necessariamente ausência de emoção, mas resposta de confiança e fidelidade fundamentada em Deus;
+- o temor reverente do Senhor precisa ser distinguido do pavor diante de ameaças humanas.
+
+### 26.10. Conclusão teológica provisória
+
+O medo, nas Escrituras, precisa ser compreendido com discernimento. Há medo diante de ameaças concretas, medo associado à culpa e à ocultação, medo da reação humana, preocupação com necessidades e futuro, e temor reverente diante de Deus. Esses fenômenos não podem ser fundidos numa única categoria moral ou psicológica.
+
+A resposta bíblica não consiste em negar a experiência humana, mas em discernir sua natureza, reconhecer seus efeitos, avaliar suas consequências e responder segundo a verdade revelada sobre Deus. A confiança bíblica não exige fingir que o perigo não existe nem esconder a angústia; ela chama o ser humano a não fazer do medo seu senhor e a permanecer fiel a Deus.
+
+Esta síntese é provisória. Ainda precisa passar por auditoria de referências, terminologia, contexto e equilíbrio teológico antes de integrar a versão final do TE.
+
+### 26.11. Fontes complementares consultadas
+
+56. **Oxford Hebrew Lexicon — excerto acadêmico disponibilizado pela University of Edinburgh.** URL: https://era.ed.ac.uk/server/api/core/bitstreams/ddb54ae4-4691-451b-9c4a-25ad49cad046/content. Contribuição: panorama de raízes hebraicas do campo do medo, incluindo ירא, פחד e דאג; fonte acadêmica secundária, útil para mapear o campo lexical, sem substituir a análise de cada ocorrência.
+57. **ZERETH Biblical Lexicon.** Verbete יָרֵא (H3372). URL: https://bible.zereth.org/lexicon/entry/H3372/. Contribuição: distinção contextual entre sentir medo e reverenciar; ferramenta lexical contemporânea, usada como apoio.
+58. **Ad Fontes Library.** Verbete יִרְאָה. URL: https://adfonteslibrary.org/lexicon?w=%D7%99%D7%A8%D7%90%D7%94. Contribuição: sentidos de medo, terror e temor de Deus; apoio lexical com exemplos de uso.
+59. **Cambridge Greek Testament Commentary.** Matthew 26:37. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/matthew/26/37. Contribuição: análise de ἀδημονεῖν e da intensidade de angústia no texto de Mateus.
+60. **Studia Biblica Slovaca.** Estudo acadêmico sobre as emoções de Jesus em Mateus 26:37 e Marcos 14:33. URL: https://biblica.sk/wp-content/uploads/StBiSl-17-01-2025-komplet.pdf. Contribuição: análise comparativa do vocabulário de aflição e angústia nos relatos do Getsêmani.
+61. **Brill.** *Jesus and Suffering*, capítulo sobre Mateus 26:36–46. URL: https://brill.com/downloadpdf/display/book/9789004361096/BP000013.pdf. Contribuição: comparação narrativa entre Mateus e Marcos, com observação de que Mateus apresenta a aflição de Jesus com escolhas vocabulares distintas das de Marcos.
+
+**Status mantido:** EM_ELABORACAO. A síntese teológica foi redigida como proposta de trabalho, ainda sujeita à auditoria final. Não constitui TE aprovado.
