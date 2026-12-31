@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.36  
+**Versão:** 0.1.37  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -78,12 +78,12 @@ Texto principal: Texto Massorético hebraico. As entradas distinguem forma efeti
 - **מְעוֹנֶךָ — *mə‘ōneḵā*:** tua morada, de מָעוֹן (*mā‘ōn*). A sintaxe do v. 9 é debatida.
 - **לֹא־תְאֻנֶּה — *lō-tə’unnēh*:** forma de análise morfológica/etimológica discutida; sentido contextual “não sobrevirá/não atingirá”, sem impor derivação conclusiva.
 - **רָעָה — *rā‘āh*:** mal/calamidade/dano; **וְנֶגַע — *wənega‘***, golpe/aflição/praga; **לֹא־יִקְרַב — *lō-yəqraḇ***, não se aproximará; **בְּאָהֳלֶךָ — *bə’ohŏleḵā***, em tua tenda/habitação. A imagem não exige identificação automática com o tabernáculo.
-- **מַלְאָכָיו — *mal’āḵāw*:** seus mensageiros; “anjos” é a tradução contextual. **יְצַוֶּה — *yəṣawweh***, Piel yiqtol 3ms de צוה (*ṣāwāh*), ordenar; **לָּךְ — *lāḵ***, para ti; **לִשְׁמָרְךָ — *lišmārəḵā***, para te guardar.
-- **בְּכָל־דְּרָכֶיךָ — *bəḵol-də-rāḵeḵā*:** em todos os teus caminhos; דֶּרֶךְ (*dereḵ*) = caminho/percurso/modo de vida. Não legitima imprudência nem testar Deus (Mt 4:6–7; Lc 4:10–12).
+- **מַלְאָכָיו — *mal’āḵāw*:** seus mensageiros; “anjos” é a tradução contextual. **יְצַוֶּה — *yəṣawwēh***, Piel yiqtol 3ms de צוה (*ṣāwāh*), ordenar; **לָּךְ — *lāḵ***, para ti; **לִשְׁמָרְךָ — *lišmārəḵā***, para te guardar.
+- **בְּכָל־דְּרָכֶיךָ — *bəḵol-dərāḵeḵā*:** em todos os teus caminhos; דֶּרֶךְ (*dereḵ*) = caminho/percurso/modo de vida. Não legitima imprudência nem testar Deus (Mt 4:6–7; Lc 4:10–12).
 - **עַל־כַּפַּיִם — *‘al-kappayim*:** sobre as palmas das mãos; **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā***, Qal yiqtol 3cp de נשׂא (*nāśā’*), carregar/levantar, com sufixo objeto 2ms.
 - **פֶּן־תִּגֹּף — *pen-tiggōp̄*:** para que não batas/tropeças, de נגף (*nāgap̄*); **בָּאֶבֶן — *bā’eḇen***, contra uma pedra; **רַגְלֶךָ — *ragleḵā***, teu pé.
-- **שַׁחַל — *šaḥal*:** leão/animal feroz, espécie incerta; **וָפֶתֶן — *wāpeṯen***, serpente tradicionalmente identificada como venenosa, espécie moderna incerta.
-- **תִּדְרֹךְ — *tidrōḵ*:** pisar; **תִּרְמֹס — *tirmōs***, pisar/esmagar; **כְּפִיר — *kəp̄îr***, leão jovem; **וְתַנִּין — *wətannîn***, criatura serpentina/monstruosa em linguagem poética, sem espécie zoológica definida.
+- **שַׁחַל — *šaḥal*:** leão/animal feroz, espécie incerta; **פֶּתֶן — *peṯen***, serpente tradicionalmente identificada como venenosa, espécie moderna incerta.
+- **תִּדְרֹךְ — *tidrōḵ*:** pisar; **תִּרְמֹס — *tirmōs***, pisar/esmagar; **כְּפִיר — *kəp̄îr***, leão jovem; **תַּנִּין — *tannîn***, criatura serpentina/monstruosa em linguagem poética, sem espécie zoológica definida.
 - O hebraico apresenta quatro imagens animais. A redação HNK-MAV aprovada condensa-as em “leão e cobra” e acrescenta interpretação sobre intimidação e engano; não é equivalência lexical integral dos quatro termos.
 
 ### 5.4 Versículos 14–16: resposta divina
@@ -205,7 +205,7 @@ O Texto Massorético lê **כִּי־אַתָּה יְהוָה מַחְסִי ע
 A expressão “você declara” na redação HNK-MAV deve continuar classificada como explicitação editorial interpretativa, não como tradução de um verbo hebraico existente no versículo. O estudo não deve afirmar que há consenso sobre a solução sintática.
 
 ### 14.3 Versículo 13 — quatro imagens animais
-O Texto Massorético apresenta quatro termos: **שַׁחַל — *šaḥal***, **פֶּתֶן — *p̄eṯen***, **כְּפִיר — *kəp̄îr*** e **תַּנִּין — *tannîn***. As traduções tradicionais os vertem com combinações como leão, serpente/áspide, leão jovem e serpente/dragão. A identificação zoológica exata de alguns termos é incerta. A Septuaginta também apresenta quatro imagens, com escolhas gregas próprias. A explicação HNK-MAV sobre intimidação e engano é aplicação interpretativa; não é o significado lexical direto dos quatro substantivos.
+O Texto Massorético apresenta quatro termos: **שַׁחַל — *šaḥal***, **פֶּתֶן — *peṯen***, **כְּפִיר — *kəp̄îr*** e **תַּנִּין — *tannîn***. As traduções tradicionais os vertem com combinações como leão, serpente/áspide, leão jovem e serpente/dragão. A identificação zoológica exata de alguns termos é incerta. A Septuaginta também apresenta quatro imagens, com escolhas gregas próprias. A explicação HNK-MAV sobre intimidação e engano é aplicação interpretativa; não é o significado lexical direto dos quatro substantivos.
 
 ### 14.4 Versículo 16 — “satisfazer” e “vida longa”
 O hebraico **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*** deriva de **שָׂבַע — *śāḇa‘*** e comunica “saciá-lo”, “satisfazê-lo” ou “dar-lhe plenitude”. A expressão **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*** é “longura de dias/vida longa”. Portanto, a linha do versículo expressa “com vida longa o satisfarei”. Se o texto canônico HNK-MAV apresenta “darei uma vida longa”, o TE deve explicar a nuance de satisfação/plenitude sem modificar o texto aprovado.
@@ -1151,7 +1151,7 @@ Os vv. 5–6 organizam ameaças em pares temporais e imagéticos: noite/dia, ter
 
 - **כִּי — *kî***: conjunção causal/explicativa, “pois/porque”.
 - **מַלְאָכָיו — *mal’āḵāw***: plural de מַלְאָךְ (*mal’āḵ*, “mensageiro/anjo”) com sufixo 3ª pessoa masculina singular: “seus anjos/mensageiros”. O substantivo, por si só, designa mensageiro; neste contexto, a referência é aos agentes celestiais de Deus.
-- **יְצַוֶּה — *yəṣawweh***: Piel imperfeito yiqtol, 3ª pessoa masculina singular, da raiz צוה (*ṣāwāh*), “ordenar, encarregar, dar uma ordem”. O sujeito é Deus, implícito no contexto: Ele dará ordem aos seus anjos.
+- **יְצַוֶּה — *yəṣawwēh***: Piel imperfeito yiqtol, 3ª pessoa masculina singular, da raiz צוה (*ṣāwāh*), “ordenar, encarregar, dar uma ordem”. O sujeito é Deus, implícito no contexto: Ele dará ordem aos seus anjos.
 - **לָּךְ — *lāḵ***: preposição לְ (*lə*, “a/para”) com sufixo 2ª pessoa masculina singular: “a teu respeito/por ti”. A construção indica que a ordem é dada em favor do destinatário.
 - **לִשְׁמָרְךָ — *lišmārəḵā***: לְ (*lə*) + infinitivo construto Qal da raiz שמר (*šāmar*, “guardar, vigiar, proteger”) + sufixo objeto 2ª pessoa masculina singular: “para te guardar”.
 - **בְּכָל — *bəḵol***: preposição בְּ (*bə*, “em/por”) + כֹּל (*kōl*, “todo/cada”): “em todos”.
@@ -1778,10 +1778,10 @@ As análises dos vv. 5–8 foram reconciliadas com as tabelas morfológicas e co
 
 ### 43.3 v. 11 — כִּי מַלְאָכָיו יְצַוֶּה־לָּךְ...
 - **מַלְאָכָיו — *mal’āḵāw*:** plural de מַלְאָךְ (*mal’āḵ*, “mensageiro”) com sufixo 3ms, “seus mensageiros”. No contexto, agentes celestiais, traduzidos tradicionalmente “anjos”.
-- **יְצַוֶּה — *yəṣawweh*:** Piel yiqtol, 3ms, da raiz צוה (*ṣāwāh*), “ordenar/instruir”. Deus é o sujeito da ação.
+- **יְצַוֶּה — *yəṣawwēh*:** Piel yiqtol, 3ms, da raiz צוה (*ṣāwāh*), “ordenar/instruir”. Deus é o sujeito da ação.
 - **לָּךְ — *lāḵ*:** preposição לְ com sufixo 2ms, “a ti/para ti”.
 - **לִשְׁמָרְךָ — *lišmārəḵā*:** לְ + infinitivo construto Qal de שמר (*šāmar*, “guardar/proteger”) + sufixo objeto 2ms, “para te guardar”.
-- **בְּכָל־דְּרָכֶיךָ — *bəḵol-də-rāḵeḵā*:** בְּ (“em”) + כֹּל (“todo”) + דֶּרֶךְ (*dereḵ*, “caminho/percurso”) plural com sufixo 2ms, “em todos os teus caminhos”. A expressão não deve ser usada para legitimar imprudência ou exigir proteção divina em qualquer decisão.
+- **בְּכָל־דְּרָכֶיךָ — *bəḵol-dərāḵeḵā*:** בְּ (“em”) + כֹּל (“todo”) + דֶּרֶךְ (*dereḵ*, “caminho/percurso”) plural com sufixo 2ms, “em todos os teus caminhos”. A expressão não deve ser usada para legitimar imprudência ou exigir proteção divina em qualquer decisão.
 
 ### 43.4 v. 12 — עַל־כַּפַּיִם יִשָּׂאוּנְךָ...
 - **עַל־כַּפַּיִם — *‘al-kappayim*:** “sobre as palmas das mãos”; כַּפַּיִם (*kappayim*) é dual/plural dual de כַּף (*kap̄*, “palma da mão”), com preposição עַל.
@@ -1800,7 +1800,7 @@ As análises dos vv. 5–8 foram reconciliadas com as tabelas morfológicas e co
 - A redação HNK-MAV aprovada condensa quatro imagens animais em “leão e cobra” e acrescenta uma interpretação sobre intimidação e engano. Essa expansão deve ser identificada no TE como interpretação editorial, não como tradução literal de cada substantivo hebraico. Não alterar o texto canônico sem autorização.
 
 ### 43.6 Correções e ressalvas de consistência
-1. **יְצַוֶּה — *yəṣawweh*** deve permanecer identificado como Piel yiqtol, não como Qal.
+1. **יְצַוֶּה — *yəṣawwēh*** deve permanecer identificado como Piel yiqtol, não como Qal.
 2. **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** é a forma flexionada do v. 12; *nāśā’* é o lema. As duas formas não são intercambiáveis.
 3. **מַלְאָכָיו — *mal’āḵāw*** significa literalmente “seus mensageiros”; “anjos” é a tradução contextual adequada neste cenário, não o único significado lexical do substantivo em todos os textos.
 4. **תְּאֻנֶּה — *tə’unnēh*** continua com análise incerta. Preservar a tradução contextual sem apresentar etimologia fechada.
@@ -2044,3 +2044,16 @@ A revisão da seção 5 e dos registros de auditoria identificou as seguintes fo
 A revisão normaliza as formas presentes no inventário e nas auditorias documentadas. Antes da aprovação final, ainda é necessário cotejar linha a linha toda ocorrência de hebraico e transliteração no documento, inclusive tabelas, títulos, notas e histórico, pois a ferramenta de busca textual não substitui a leitura editorial completa. Também não se declara uma transliteração científica estrita de todas as realizações fonéticas tiberienses.
 
 **Status:** TE Salmo 91 v0.1.36 — EM_REVISAO. Convenção e formas-padrão registradas; pendente varredura tipográfica final de todas as ocorrências do documento e conferência bibliográfica. Texto canônico HNK-MAV inalterado.
+
+
+## 50. Varredura de consistência das transliterações — v0.1.37
+
+A varredura automatizada das ocorrências hebraicas e transliterações no arquivo (2.047 linhas na versão consultada) identificou variantes editoriais que precisavam ser harmonizadas. Foram corrigidas as ocorrências inequívocas:
+- *bəḵol-də-rāḵeḵā* → *bəḵol-dərāḵeḵā*;
+- *yəṣawweh* → *yəṣawwēh*;
+- *p̄eṯen* → *peṯen*, coerente com a consoante פּ com dagesh;
+- formas com conjunção וְ/וָ que não estavam presentes na forma hebraica citada foram normalizadas para os lemas/itens efetivamente analisados: פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*).
+
+**Limite da varredura:** o documento contém centenas de ocorrências hebraicas, incluindo citações, transliterações, variantes históricas e registros de correção. Uma busca automatizada localiza padrões e inconsistências formais, mas não comprova sozinha a exatidão de cada transliteração ou análise morfológica. Por isso, esta versão registra correções objetivas e mantém pendente a leitura humana comparativa de todas as ocorrências com o texto hebraico-base. Registros históricos de formas anteriores não devem ser interpretados como formas vigentes.
+
+**Status:** TE Salmo 91 v0.1.37 — EM_REVISAO. Inconsistências objetivas corrigidas; leitura filológica linha a linha e revisão bibliográfica final ainda pendentes. Texto canônico HNK-MAV inalterado.
