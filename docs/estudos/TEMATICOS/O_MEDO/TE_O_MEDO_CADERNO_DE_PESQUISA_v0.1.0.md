@@ -1,0 +1,466 @@
+---
+content_id: HNK-MAV-TE-TEMATICO-MEDO-001
+study_model: TE
+title: "O Medo — Compreendendo suas origens, manifestações e consequências à luz das Escrituras"
+version: 0.1.0
+date: 2026-12-31
+status: EM_ELABORACAO
+approval: PENDENTE
+scope: estudo temático independente
+branch: estudos/o-medo-te-pesquisa
+---
+
+# O MEDO — Caderno de pesquisa e plano exegético
+
+## 1. Identificação e escopo
+
+Este documento inaugura a elaboração do TE temático **O Medo**. O responsável aprovou a sequência de três estudos independentes e relacionados: (1) O Medo; (2) A Fé; (3) Medo e Fé. Este arquivo trata exclusivamente do primeiro tema.
+
+**Pergunta central:** O que é o medo segundo a perspectiva bíblica, como ele se manifesta na experiência humana e espiritual, e quais consequências os textos bíblicos efetivamente associam a ele?
+
+**Objetivo:** investigar o vocabulário, as situações narrativas, as funções literárias e as avaliações teológicas relacionadas ao medo, distinguindo medo diante de perigo, pavor, preocupação, prudência, temor reverente e covardia.
+
+**Limite:** não antecipar a conclusão do estudo posterior sobre fé. A fé poderá aparecer quando necessária para compreender uma passagem, mas não será o eixo deste primeiro TE.
+
+## 2. Corpus bíblico de trabalho
+
+O corpus abaixo é provisório e será confirmado ou ajustado durante a exegese. A seleção não pressupõe que todas as passagens usem o mesmo conceito.
+
+| Passagem | Questão exegética inicial |
+|---|---|
+| Gênesis 3:8–13 | Relação narrativa entre desobediência, nudez, vergonha, medo, ocultação e responsabilização. |
+| Gênesis 15:1 | Sentido de “não temas” no contexto da promessa a Abrão e de sua vulnerabilidade. |
+| Êxodo 14:10–14 | Medo coletivo diante de ameaça concreta e resposta de Moisés. |
+| Deuteronômio 31:6–8 | Coragem, presença divina e contexto de transição de liderança. |
+| Salmo 56:3–4, 10–11 | O salmista reconhece o medo em contexto de perseguição e expressa confiança. |
+| Provérbios 29:25 | O laço do medo do ser humano e o contraste com confiar no Senhor. |
+| Isaías 41:8–13 | Fórmula de encorajamento no contexto da eleição e auxílio divino a Israel. |
+| Mateus 6:25–34 | μεριμνάω (merimnáō): preocupação/ansiedade no ensino sobre sustento e Reino. |
+| Marcos 4:35–41 | Perigo real, reação dos discípulos, repreensão de Jesus e temor após a calmaria. |
+| Mateus 26:36–46 | Angústia de Jesus no Getsêmani; não reduzir o texto a uma categoria psicológica moderna. |
+| 2 Timóteo 1:6–8 | δειλία (deilía) no contexto de testemunho, sofrimento e serviço. |
+| 1 João 4:17–19 | Medo relacionado ao castigo e ao dia do juízo no argumento sobre amor aperfeiçoado. |
+
+## 3. Plano de pesquisa
+
+1. Delimitar cada unidade no contexto literário e histórico.
+2. Identificar a forma hebraica ou grega efetivamente presente em cada passagem, sem projetar uma lista de vocábulos sobre textos nos quais eles não aparecem.
+3. Consultar léxicos e gramáticas para estabelecer faixa semântica; o contexto, não a etimologia isolada, determinará a tradução.
+4. Comparar traduções relevantes e registrar divergências significativas, sem tratar tradução interpretativa como autoridade textual.
+5. Distinguir o que a narrativa descreve, o que o autor avalia e o que pode ser aplicado contemporaneamente.
+6. Investigar relações entre medo, vergonha, culpa, ameaça, vulnerabilidade, preocupação, reverência e coragem, sem fundi-las em um conceito único.
+7. Auditar todas as afirmações linguísticas, históricas e teológicas antes de submeter o TE.
+
+## 4. Notas linguísticas preliminares — não exaustivas
+
+### 4.1. Hebraico
+
+- **יָרֵא — yārēʾ:** verbo relacionado a temer/ter medo; em determinados contextos, pode expressar reverência ou temor diante de autoridade. O sentido precisa ser estabelecido em cada ocorrência.
+- **פַּחַד — paḥad:** substantivo associado a medo, pavor ou terror, conforme o contexto.
+- **דָּאַג — dāʾag:** verbo associado a preocupar-se ou inquietar-se; sua ocorrência e forma precisam ser conferidas em cada passagem selecionada.
+- **יִרְאָה — yirʾāh:** substantivo de temor, que pode denotar medo ou reverência, conforme o referente e o contexto.
+
+### 4.2. Grego
+
+- **φόβος — phóbos:** medo/temor; pode assumir conotações diferentes conforme o contexto.
+- **δειλία — deilía:** covardia ou timidez medrosa; em 2 Timóteo 1:7, aparece no contraste com poder, amor e domínio próprio/sobriedade.
+- **μέριμνα — mérimna** e **μεριμνάω — merimnáō:** substantivo e verbo relacionados a preocupação/cuidado/ansiedade; não devem ser automaticamente equiparados a φόβος.
+
+**Regra:** transliteração e significado contextual serão apresentados somente após conferência da forma gramatical específica no texto original. As notas acima são mapa de pesquisa, não análise lexical final.
+
+## 5. Primeiras observações exegéticas a verificar
+
+### 5.1. Gênesis 3:8–13
+
+Em Gênesis 3:10, a forma verbal associada a יָרֵא é יָרֵאתִי (*yārēʾtî*, “tive medo/fiquei com medo”). A narrativa liga a fala de Adão à nudez percebida e à ação de esconder-se. O contexto anterior e posterior inclui desobediência, cobertura, pergunta divina, exposição e transferência de responsabilidade.
+
+**Conclusão provisória permitida:** a narrativa apresenta medo e ocultação no cenário posterior à transgressão.
+
+**Conclusões que ainda não podem ser afirmadas como fatos do texto:** que o medo de Adão era exclusivamente medo de punição; que a nudez é apenas metáfora psicológica; ou que o episódio estabelece uma teoria universal e completa sobre a origem de toda manifestação de medo.
+
+### 5.2. Salmo 56:3–4
+
+O texto associa explicitamente o reconhecimento do medo à confiança em Deus. A formulação não exige negar que a emoção tenha surgido. O salmo deve ser lido no contexto de ameaça e perseguição, considerando a estrutura de lamento e confiança.
+
+**Questão:** como a progressão do salmo articula ameaça, oração, palavra divina e confiança?
+
+### 5.3. Mateus 6:25–34
+
+O verbo μεριμνάω (*merimnáō*) é central na unidade e é traduzido frequentemente como preocupar-se/estar ansioso. O contexto imediato inclui o ensino sobre servir a Deus e às riquezas (6:19–24), as necessidades materiais e a prioridade do Reino.
+
+**Cuidado:** não converter a passagem em condenação indiscriminada de toda preocupação humana nem em promessa de ausência de necessidades ou sofrimento.
+
+### 5.4. 2 Timóteo 1:6–8
+
+O termo δειλία (*deilía*) em 1:7 é mais específico que uma referência genérica a qualquer sensação de medo. O contexto trata do dom, do testemunho de Cristo, do sofrimento pelo evangelho e da participação no sofrimento segundo o poder de Deus.
+
+**Cuidado:** não usar o versículo isoladamente para declarar que todo cristão que sente medo está em desobediência ou sem o Espírito.
+
+### 5.5. 1 João 4:17–19
+
+O medo em 4:18 está ligado no argumento à punição e à confiança no dia do juízo. A passagem deve ser interpretada dentro da unidade sobre permanecer no amor, amar os irmãos e a manifestação do amor de Deus. Não é correto usar “o perfeito amor lança fora o medo” como afirmação genérica de que uma pessoa amadurecida nunca sentirá medo diante de perigo, dor ou ameaça.
+
+## 6. Salvaguardas hermenêuticas
+
+- Sentir medo não é, por si só, prova de pecado, incredulidade ou ausência de fé.
+- Prudência diante de perigo não deve ser confundida automaticamente com covardia.
+- Temor reverente ao Senhor não é sinônimo de pânico ou terror.
+- Medo, ansiedade, preocupação, vergonha, culpa e covardia são categorias relacionadas em alguns textos, mas não intercambiáveis.
+- Não atribuir toda manifestação de medo a ação demoníaca.
+- Não transformar textos de encorajamento em promessa de que nenhum mal, perda ou sofrimento ocorrerá.
+- Não diagnosticar condições clínicas a partir de personagens ou passagens bíblicas.
+- A aplicação pastoral será posterior à exegese e claramente identificada como aplicação.
+
+## 7. Fontes consultadas nesta fase
+
+1. **Lasater, Andrew J.** “Hebrew Bible and the ‘Fear of God’”. *Bible Interp*. Estudo sobre linguagem, taxonomia e usos relacionais do vocabulário de temor no hebraico bíblico. URL: https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/images/Lasater4.pdf. Consultado em 2026-12-31. Contribuição: alerta contra reduzir ירא a uma emoção isolada e destaca a necessidade de considerar relações e contexto.
+2. **NET Bible.** Nota textual e exegética de 1 João 4:18. URL: https://classic.net.bible.org/passage.php?passage=1Jo+4%3A18. Consultado em 2026-12-31. Contribuição: alternativas de compreensão da expressão sobre medo e punição e seu vínculo com o dia do juízo.
+3. **Cambridge Greek Testament Commentary.** Nota sobre 2 Timóteo 1:7. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/2-timothy/1/7. Consultado em 2026-12-31. Contribuição: leitura contextual de δειλία como covardia/timidez no contraste com poder, amor e disciplina.
+4. **Cambridge Greek Testament Commentary.** Nota sobre Mateus 6:25. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/matthew/6/25. Consultado em 2026-12-31. Contribuição: uso de μεριμνάω e relação com a unidade de ensino sobre sustento e confiança.
+5. **Broyles, Craig C.** *Psalms*, Understanding the Bible Commentary Series, comentário sobre Salmo 56. Cópia digital consultada: https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Psalms-Understanding-the-Bible-Commentary-Series-by-Craig-C.-Broyles-z-lib.org_.epub-Copy.pdf. Consultado em 2026-12-31. Contribuição: gênero de lamento individual e relação entre ameaça, confissão de confiança e liturgia.
+6. **Working Preacher / Luther Seminary.** Clifton Black, comentário sobre Marcos 4:35–41. URL: https://www.workingpreacher.org/commentaries/revised-common-lectionary/ordinary-12-2/commentary-on-mark-435-41-6. Consultado em 2026-12-31. Contribuição: contexto narrativo da travessia e perigo descrito por Marcos.
+7. **Cambridge Bible for Schools and Colleges.** Comentário sobre Gênesis 3:10. URL: https://www.bibliaplus.org/en/commentaries/254/cambridge-bible-for-schools-and-colleges/genesis/3/10. Consultado em 2026-12-31. Contribuição: leitura da relação entre medo, nudez e ocultação; será confrontado com outras leituras.
+8. **Schoolcraft, Justin.** Artigo acadêmico em *Harvard Divinity School Graduate Journal of Religion*, discussão sobre o vocabulário do medo no Antigo Testamento. URL: https://projects.iq.harvard.edu/files/hdsjournal/files/hds_graduate_journal_of_religion_-_online_0.pdf. Consultado em 2026-12-31. Contribuição: panorama da diversidade lexical do medo no hebraico bíblico.
+
+**Limitação da fase:** as fontes acima são um primeiro levantamento. Ainda não constituem bibliografia exaustiva nem substituem consulta direta a edições críticas, léxicos acadêmicos, gramáticas, comentários especializados e testemunhos textuais.
+
+## 8. Pendências de pesquisa
+
+- Conferir as formas originais e a análise morfológica em cada passagem do corpus.
+- Consultar léxicos acadêmicos de hebraico e grego, com dados bibliográficos completos.
+- Examinar Texto Massorético e Septuaginta nas passagens do Antigo Testamento quando houver questão textual ou tradutória relevante.
+- Examinar o texto grego crítico nas passagens do Novo Testamento e variantes relevantes.
+- Consultar a Peshitta nos textos pertinentes, identificando edição e forma textual efetivamente examinadas.
+- Comparar AMP e traduções em português, registrando edição e diferenças relevantes.
+- Ampliar a análise de Êxodo 14, Deuteronômio 31, Provérbios 29, Isaías 41 e Mateus 26.
+- Construir mapa de afirmações e fontes para a auditoria do TE.
+
+## 9. Status e controle editorial
+
+**Status:** EM_ELABORACAO — pesquisa inicial registrada; TE não concluído e não submetido à aprovação.
+
+Este documento não autoriza produção de TD, FE oficial ou FE-NA. Esses modelos permanecem pendentes até a conclusão, revisão e aprovação explícita do TE.
+
+Nenhum texto bíblico canônico foi alterado.
+
+
+## 10. Segunda etapa — análise exegética ampliada (em elaboração)
+
+### 10.1. Gênesis 3:8–13 — medo, ocultação e responsabilização
+
+**Texto hebraico de Gn 3:10 (trecho):** וָאִירָא כִּי־עֵירֹם אָנֹכִי וָאֵחָבֵא  
+**Transliteração aproximada:** *wāʾîrāʾ kî-ʿêrōm ʾānōkî wāʾēḥāḇēʾ*  
+**Sentido:** “e tive medo, porque estava nu, e me escondi”.
+
+A forma וָאִירָא (*wāʾîrāʾ*) é verbo Qal, primeira pessoa comum singular, forma narrativa sequencial (wayyiqtol), da raiz ירא (*yrʾ*). A tradução “tive medo” é lexical e sintaticamente adequada. A forma não é o substantivo “temor”; é uma declaração verbal do personagem sobre sua reação.
+
+**Observações da sequência narrativa:**
+1. Em 3:7, os olhos de ambos são descritos como abertos e eles percebem a nudez; fazem coberturas.
+2. Em 3:8, ouvem o som/presença do Senhor Deus no jardim e se escondem.
+3. Em 3:9, Deus chama o homem e pergunta “Onde estás?”.
+4. Em 3:10, Adão declara que ouviu, teve medo por estar nu e se escondeu.
+5. Em 3:11–13, as perguntas divinas conduzem à questão da transgressão; o homem transfere a responsabilidade à mulher e, indiretamente, a Deus; a mulher aponta para a serpente.
+
+**O que o texto afirma:** o medo é verbalmente associado por Adão à sua nudez; o esconder-se é a resposta narrativa apresentada; o diálogo subsequente expõe a transgressão e as tentativas de deslocar responsabilidade.
+
+**O que requer cautela:** a conjunção כִּי (*kî*) pode ser traduzida aqui como “porque”, como fazem traduções correntes, mas a explicação de Adão não esgota necessariamente todas as motivações da cena. O narrador não oferece uma análise psicológica completa. O leitor pode observar a relação entre transgressão, percepção de nudez, medo e ocultação, mas não deve transformar uma inferência em fala explícita do texto.
+
+**Questão teológica:** a pergunta divina “Onde estás?” funciona na narrativa como convocação ao diálogo e à exposição da condição humana; não há indicação de que Deus desconheça a localização física do homem. A nota da NET entende a pergunta como retórica, equivalente em força a “por que estás te escondendo?”. Isso é uma leitura interpretativa plausível, não uma tradução literal obrigatória.
+
+**Limite da aplicação:** Gênesis 3 não ensina que todo medo decorre de pecado pessoal. O episódio trata de uma situação singular, no enredo da desobediência primordial.
+
+### 10.2. Salmo 56:3–4, 10–11 — medo reconhecido e confiança confessada
+
+O texto hebraico de 56:3 (numeração hebraica/versões que contam o título como versículo 1; em algumas Bíblias, 56:4) contém a sequência: יוֹם אִירָא אֲנִי אֵלֶיךָ אֶבְטָח — *yôm ʾîrāʾ ʾănî ʾēlêḵā ʾeḇṭāḥ* — “No dia em que eu temer, eu confiarei em ti”.
+
+A forma אִירָא (*ʾîrāʾ*) é Qal imperfeito, primeira pessoa comum singular, da raiz ירא. O verbo בָּטַח (*bāṭaḥ*), aqui אֶבְטָח (*ʾeḇṭāḥ*), expressa confiar/depender/ter confiança. A construção não descreve necessariamente uma sequência emocional na qual o medo desaparece antes que a confiança comece. A formulação apresenta a confiança como resposta no próprio contexto em que o medo é reconhecido.
+
+**Contexto literário:** o salmo é uma oração individual de lamento em meio à hostilidade. A descrição dos adversários (vv. 1–2, 5–7) enquadra a declaração de confiança. A repetição da confiança nos vv. 3–4 e 10–11 estrutura o poema.
+
+**Ponto importante:** não é correto parafrasear o salmo como “o fiel nunca sente medo”. A própria frase condicional/temporal “quando eu temer” reconhece a possibilidade do medo. A confiança não exige negar a realidade da ameaça.
+
+**Cuidado com a numeração:** algumas edições contam o título como versículo 1; por isso, a frase aparece como Salmo 56:3 ou 56:4. A referência usada deve acompanhar a edição bíblica identificada.
+
+### 10.3. Mateus 6:25–34 — preocupação e confiança no contexto do Reino
+
+O texto grego usa formas do verbo μεριμνάω (*merimnáō*), especialmente μὴ μεριμνᾶτε (*mē merimnâte*, “não fiquem ansiosos/preocupados”, conforme a nuance contextual). O verbo não é φόβος (*phóbos*). Logo, o texto trata diretamente da preocupação com sustento, alimento, bebida e vestuário; não deve ser apresentado como se Jesus estivesse usando a palavra grega genérica para medo.
+
+A unidade está ligada ao ensino anterior sobre tesouros, coração e impossibilidade de servir a Deus e às riquezas (Mt 6:19–24). O argumento de Jesus considera necessidades concretas e aponta para a providência do Pai e a prioridade do Reino. O imperativo não deve ser isolado do contexto nem transformado em repreensão a toda pessoa que experimenta preocupação involuntária.
+
+**Conclusão provisória:** Mateus 6 oferece ensino contra a preocupação que domina a vida e desloca a confiança/prioridade do Reino; não oferece base para equiparar toda preocupação a pecado deliberado nem para prometer que os discípulos nunca enfrentarão privação.
+
+### 10.4. 2 Timóteo 1:6–8 — δειλία e o contexto do testemunho
+
+Em 2Tm 1:7 aparece δειλίας (*deilías*), genitivo singular de δειλία (*deilía*), no sintagma πνεῦμα δειλίας (*pneûma deilías*). Léxicos tradicionais registram o sentido “covardia” ou “timidez medrosa”, distinguindo-o do campo mais amplo de φόβος (*phóbos*), que pode ser positivo ou negativo.
+
+O contexto imediato (1:6–8) menciona reavivar o dom, não se envergonhar do testemunho do Senhor nem de Paulo prisioneiro, e participar dos sofrimentos pelo evangelho segundo o poder de Deus. Portanto, a antítese “covardia” versus “poder, amor e disciplina/domínio próprio” deve ser lida no horizonte do testemunho e da disposição para suportar sofrimento, não como negação de toda reação emocional de medo.
+
+**Nota textual:** a Cambridge Greek Testament Commentary informa que δειλίας é a leitura dos principais manuscritos e registra que alguns manuscritos cursivos apresentam δουλείας, provavelmente por influência de Romanos 8:15. Essa variante deve ser anotada, mas não altera a leitura δειλίας adotada nas edições críticas correntes.
+
+### 10.5. 1 João 4:17–19 — medo relacionado ao juízo e à punição
+
+A expressão de 1Jo 4:18 inclui κόλασιν (*kólasin*), acusativo de κόλασις (*kólasis*), “castigo/punição”. A nota da NET Bible considera que o contexto de “confiança no dia do juízo” (4:17) aponta para o medo da punição escatológica. A frase “o medo tem punição” admite discussão de tradução, mas o contexto imediato restringe o referente: não se trata simplesmente de qualquer medo cotidiano.
+
+O parágrafo seguinte (4:19–21) conecta o amor a Deus ao amor concreto ao irmão. Assim, o argumento não deve ser isolado como fórmula universal segundo a qual toda forma de medo desaparece completamente em qualquer pessoa que ama a Deus.
+
+**Conclusão provisória:** o texto trata do medo associado ao castigo e à falta de confiança diante do juízo; a aplicação não deve apagar essa especificidade contextual.
+
+## 11. Fontes acrescentadas na segunda etapa
+
+9. **Westminster Leningrad Codex / Biblical Hebrew for Linguists.** Gênesis 3:10, texto hebraico e segmentação morfológica. URL: https://gloss.ibc.oarc.science/en/66. Consultado em 2026-12-31. Contribuição: leitura do texto hebraico e análise da forma verbal וָאִירָא.
+10. **Open Scriptures Hebrew Bible / OET wordlink.** Gênesis 3:10, וָאִירָא. URL: https://freely-given.org/OBD/ref/HebWrd/GENc3v10w6.htm. Consultado em 2026-12-31. Contribuição: identificação da raiz ירא e análise morfológica (Qal, primeira pessoa singular, forma narrativa). Ferramenta de alinhamento; deve ser confrontada com edições acadêmicas.
+11. **Mechon-Mamre.** Gênesis 3, texto hebraico e tradução inglesa. URL: https://www.mechon-mamre.org/p/pt/pt0103.htm. Consultado em 2026-12-31. Contribuição: conferência do texto hebraico da unidade.
+12. **NET Bible.** Gênesis 3:8–13, notas de tradução e contexto. URL: https://classic.net.bible.org/passage.php?passage=gen+3%3A8-13. Consultado em 2026-12-31. Contribuição: notas sobre a construção narrativa, a pergunta de Deus e a ocultação.
+13. **Sefaria.** Gênesis 3:8–11, texto hebraico e tradução JPS. URL: https://www.sefaria.org/Genesis.3.8?with=Commentary. Consultado em 2026-12-31. Contribuição: conferência do texto hebraico e contexto imediato.
+14. **Broyles, Craig C.** *Psalms*, Understanding the Bible Commentary Series, seção sobre Salmo 56. URL: https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Psalms-Understanding-the-Bible-Commentary-Series-by-Craig-C.-Broyles-z-lib.org_.epub-Copy.pdf. Consultado em 2026-12-31. Contribuição: gênero de lamento individual, contexto de hostilidade e função litúrgica da confissão de confiança.
+15. **Hebrew for Christians.** Salmo 56:3, texto e análise morfológica introdutória. URL: https://hebrew4christians.com/Blessings/Blessing_Cards/psalm56-3-lesson.pdf. Consultado em 2026-12-31. Contribuição: identificação das formas אִירָא e אֶבְטַח; fonte didática secundária.
+16. **Cambridge Greek Testament Commentary.** Mateus 6:25. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/matthew/6/25. Consultado em 2026-12-31. Contribuição: valor contextual de μεριμνάω e continuidade do argumento.
+17. **Cambridge Greek Testament Commentary.** 2 Timóteo 1:7. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/2-timothy/1/7. Consultado em 2026-12-31. Contribuição: variante textual δειλίας/δουλείας e interpretação de δειλία no contexto.
+18. **Abbott-Smith, G.** *A Manual Greek Lexicon of the New Testament* (1922), verbete δειλία. Reprodução digital consultada em StudyLight: https://www.studylight.org/lexicons/rus/greek/1167.html. Consultado em 2026-12-31. Contribuição: distinção lexical entre δειλία e φόβος; fonte histórica que deve ser confrontada com léxicos atuais.
+19. **NET Bible.** 1 João 4:18, nota sobre κόλασις e o contexto do dia do juízo. URL: https://classic.net.bible.org/passage.php?passage=1Jo+4%3A18. Consultado em 2026-12-31. Contribuição: delimitação contextual do medo associado à punição.
+20. **Cambridge Greek Testament Commentary.** 1 João 4:18. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/1-john/4/18. Consultado em 2026-12-31. Contribuição: leitura do contraste entre amor e medo; sua generalização é mais ampla que a leitura contextual da NET e requer avaliação crítica.
+
+## 12. Pendências atualizadas
+
+- Prosseguir com Gênesis 15:1; Êxodo 14:10–14; Deuteronômio 31:6–8; Provérbios 29:25; Isaías 41:8–13; Marcos 4:35–41; Mateus 26:36–46.
+- Para cada unidade, registrar texto original, morfologia, contexto literário, estrutura, variantes relevantes e limites de inferência.
+- Conferir as leituras de 1 João 4:18 em comentários acadêmicos adicionais; não adotar automaticamente uma única interpretação.
+- A análise de Gênesis 3 e Salmo 56 é preliminar e ainda requer comparação de comentários especializados e testemunhos antigos.
+
+**Status mantido:** EM_ELABORACAO. O TE não está concluído nem aprovado; TD e FE continuam não iniciados.
+
+
+## 13. Terceira etapa — medo diante de ameaça, vulnerabilidade e pressão humana
+
+### 13.1. Gênesis 15:1 — “Não temas, Abrão”
+
+**Texto hebraico:** אַל־תִּירָא אַבְרָם אָנֹכִי מָגֵן לָךְ  
+**Transliteração:** *ʾal-tîrāʾ ʾAḇrām, ʾānōḵî māgēn lāḵ*  
+**Sentido:** “Não temas, Abrão; Eu sou escudo para ti”.
+
+A expressão אַל־תִּירָא (*ʾal-tîrāʾ*) combina a partícula negativa אַל (*ʾal*) com a forma verbal de ירא (*yrʾ*), em uma proibição/ordem negativa dirigida a Abrão. O enunciado não termina na ordem: a razão oferecida é a identidade e a ação protetora de Deus — “Eu sou escudo para ti” — seguida da declaração sobre a recompensa.
+
+**Contexto literário:** Gênesis 15 começa com “depois destas coisas”, ligando a cena ao capítulo 14, no qual Abrão resgata Ló e enfrenta reis. Em seguida, o diálogo revela a preocupação de Abrão com a ausência de descendência e com o herdeiro de sua casa (15:2–3). O texto não declara explicitamente, em 15:1, qual pensamento específico provocou o temor. A ameaça de represália é uma interpretação possível presente em algumas tradições exegéticas judaicas, mas não deve ser afirmada como a única explicação do narrador.
+
+**Teologia do texto:** a palavra de encorajamento está fundamentada na promessa de proteção e na relação de aliança que será desenvolvida na unidade. “Não temas” não é uma fórmula autônoma de positividade; está ancorada no que Deus declara ser e fazer em favor de Abrão.
+
+**Limite:** não transformar a promessa específica a Abrão em garantia indiscriminada de que todo fiel estará protegido de qualquer dano físico.
+
+### 13.2. Êxodo 14:10–14 — medo diante de perigo concreto
+
+**Texto hebraico de 14:10 (trecho):** וַיִּירְאוּ מְאֹד וַיִּצְעֲקוּ בְנֵי־יִשְׂרָאֵל אֶל־יְהוָה  
+**Transliteração:** *wayyîreʾû meʾōḏ wayyiṣʿaqû ḇənê yiśrāʾēl ʾel-YHWH*  
+**Sentido:** “E tiveram muito medo; então os filhos de Israel clamaram ao Senhor”.
+
+A forma וַיִּירְאוּ (*wayyîreʾû*) é Qal wayyiqtol, terceira pessoa masculina plural, da raiz ירא. O intensificador מְאֹד (*meʾōḏ*, “muito”) ressalta a intensidade da reação. O versículo apresenta, lado a lado, medo intenso e clamor ao Senhor. A narrativa não descreve o medo como inexistente ou imaginário: o exército egípcio os perseguia e o mar estava diante deles.
+
+**Movimento narrativo:**
+1. Israel vê os egípcios aproximando-se e sente grande medo (v. 10).
+2. O povo clama ao Senhor (v. 10).
+3. Em seguida, dirige a Moisés uma reclamação marcada por ironia e percepção de morte iminente (vv. 11–12).
+4. Moisés responde com uma convocação a não temer, permanecer firme e observar a salvação do Senhor (v. 13).
+5. O texto anuncia a ação divina e ordena ao povo que avance (vv. 13–15).
+
+**Distinção importante:** o clamor a Deus e a reclamação contra Moisés aparecem na mesma cena. O texto permite observar respostas diferentes que emergem da mesma situação de medo. Não se deve, porém, concluir que o simples fato de clamar prova maturidade espiritual, nem que toda reclamação posterior seja explicada apenas pela emoção.
+
+**Contexto teológico:** a narrativa destaca a iniciativa e o poder de YHWH na libertação de Israel, em continuidade com o conflito entre YHWH e Faraó. A ordem “não temais” está ligada à intervenção salvadora específica narrada nesse evento.
+
+**Limite:** o episódio não autoriza prometer que todo perigo contemporâneo será removido de modo miraculoso ou imediato.
+
+### 13.3. Deuteronômio 31:6–8 — coragem fundada na presença e fidelidade de Deus
+
+**Expressões hebraicas centrais:**
+- חִזְקוּ וְאִמְצוּ (*ḥizqû weʾimṣû*): “sede fortes e corajosos”.
+- לֹא תִירְאוּ (*lōʾ tîreʾû*): “não temais”.
+- לֹא יַרְפְּךָ וְלֹא יַעַזְבֶךָ (*lōʾ yarpeḵā welōʾ yaʿazḇeḵā*): “não te deixará nem te abandonará”, conforme o sentido da construção.
+
+O discurso está situado na transição de liderança de Moisés para Josué e na entrada de Israel na terra prometida. Em 31:6, a exortação é dirigida ao povo; em 31:7–8, Moisés dirige palavras a Josué diante de Israel. A promessa da presença de Deus acompanha a comissão e a responsabilidade de conduzir o povo.
+
+O verbo ירא aparece em uma construção negativa dirigida à comunidade. O texto também utiliza outro verbo, ערץ (*ʿāraṣ*), no sentido de ficar aterrorizado/amedrontado, mostrando que a exortação reúne termos próximos, mas não idênticos.
+
+**Fundamento da coragem:** o povo não é chamado a confiar em sua autossuficiência. A razão explícita é que YHWH vai com eles e não os abandonará; Josué recebe a mesma garantia no contexto de sua missão.
+
+**Limite hermenêutico:** a promessa está inserida na aliança e na missão histórica de Israel. A aplicação cristã pode extrair o princípio teológico da fidelidade e presença de Deus, mas deve evitar apagar o contexto original ou transformar o texto em garantia de sucesso em qualquer empreendimento individual.
+
+### 13.4. Provérbios 29:25 — o laço do medo humano
+
+**Texto hebraico:** חֶרְדַּת אָדָם יִתֵּן מוֹקֵשׁ וּבוֹטֵחַ בַּיהוָה יְשֻׂגָּב  
+**Transliteração:** *ḥerdaṯ ʾāḏām yittēn môqēš, ûḇôṭēaḥ baYHWH yeśuggāḇ*.
+
+A expressão חֶרְדַּת אָדָם (*ḥerdaṯ ʾāḏām*) pode ser traduzida como “o medo do homem”, “o terror que uma pessoa sente” ou “os temores de alguém”, conforme a interpretação da relação construtiva. A tradução não deve ser fixada sem reconhecer a discussão. O substantivo חֶרְדָּה (*ḥerdāh*) pertence ao campo de tremor, terror ou medo intenso; não é o substantivo יִרְאָה (*yirʾāh*).
+
+A segunda linha contrasta a situação com וּבוֹטֵחַ בַּיהוָה (*ûḇôṭēaḥ baYHWH*), “mas aquele que confia no Senhor”, seguido de יְשֻׂגָּב (*yeśuggāḇ*), forma verbal passiva/reflexiva com sentido de ser posto em lugar seguro, elevado ou protegido.
+
+**Questão de tradução e interpretação:** a versão tradicional “o temor dos homens arma laços” interpreta אָדָם como referência ao medo de outras pessoas ou à pressão humana. A tradução da JPS em Sefaria oferece “os medos de uma pessoa tornam-se uma armadilha” e registra em nota a alternativa “medo de outras pessoas”. Rashi propõe ainda uma leitura interpretativa ligada ao medo de praticar caridade e acabar necessitado. Essas opções mostram que o provérbio é mais complexo do que uma única paráfrase.
+
+**Síntese prudente:** o provérbio adverte que o medo humano pode tornar-se armadilha, em contraste com a segurança daquele que confia em YHWH. A aplicação ao medo da opinião, ameaça ou aprovação de outras pessoas é tradicional e plausível, mas a amplitude de אָדָם deve ser explicitada.
+
+**Limite:** não transformar o provérbio em censura a toda cautela social, nem supor que a pessoa que sofre intimidação seja culpada por sua situação.
+
+### 13.5. Isaías 41:8–13 — “Não temas, porque Eu sou contigo”
+
+**Texto hebraico de 41:10 (trecho):** אַל־תִּירָא כִּי עִמְּךָ־אָנִי  
+**Transliteração:** *ʾal-tîrāʾ kî ʿimməḵā-ʾānî*  
+**Sentido:** “Não temas, porque Eu estou contigo”.
+
+A passagem identifica o destinatário como Israel/Jacó, servo escolhido, descendência de Abraão (vv. 8–9). O imperativo “não temas” é seguido de razões explícitas: Deus está com o povo, é seu Deus, o fortalece, ajuda e sustenta. O v. 13 retoma a exortação e a promessa de auxílio.
+
+**Contexto literário:** Isaías 41 integra uma seção em que YHWH desafia as nações e os ídolos, reafirma sua soberania e encoraja Israel. O “tu” do texto é, no primeiro plano, o Israel coletivo personificado como Jacó, não uma promessa originalmente dirigida de modo isolado a qualquer indivíduo moderno.
+
+**Teologia:** a coragem é fundamentada na eleição, na relação pactual e na ação sustentadora de Deus. A imagem de segurar a mão direita expressa cuidado e apoio, não uma garantia de que o povo nunca atravessará adversidade.
+
+**Limite de aplicação:** a leitura cristã pode relacionar o caráter fiel de Deus a outras promessas bíblicas, mas não deve transferir automaticamente cada detalhe histórico de Israel para qualquer situação pessoal sem considerar o desenvolvimento canônico e o contexto.
+
+### 13.6. Marcos 4:35–41 — medo durante a tempestade e temor após a calmaria
+
+A narrativa apresenta duas ocorrências distintas do campo lexical do medo:
+- Em 4:40, Jesus pergunta: Τί δειλοί ἐστε; (*Tí deiloí este?*), “Por que sois medrosos/temerosos?” A forma δειλοί (*deiloí*) é adjetivo nominativo masculino plural, relacionado a δειλός (*deilós*).
+- Em 4:41, os discípulos ἐφοβήθησαν φόβον μέγαν (*ephobḗthēsan phóbon mégan*), literalmente “temeram grande temor”, expressão intensiva que descreve a reação deles depois que o vento cessa e o mar se acalma.
+
+**Estrutura narrativa:**
+1. Jesus propõe atravessar para a outra margem (v. 35).
+2. Surge grande tempestade e as ondas ameaçam encher o barco (v. 37).
+3. Jesus dorme; os discípulos o despertam com uma pergunta que expressa aflição e aparente acusação de indiferença (v. 38).
+4. Jesus repreende o vento e ordena ao mar que se cale; sobrevém grande calmaria (v. 39).
+5. Jesus pergunta por que estão amedrontados e se ainda não têm fé (v. 40).
+6. Os discípulos sentem grande temor e perguntam quem é aquele a quem até o vento e o mar obedecem (v. 41).
+
+**Observação teológica:** o relato não reduz o medo a uma emoção sem objeto: a tempestade é descrita como perigosa. A pergunta de Jesus, porém, avalia a resposta dos discípulos diante de sua presença e autoridade. O contraste narrativo entre “grande tempestade”, “grande calmaria” e “grande temor” também desloca a atenção do perigo natural para a identidade e autoridade de Jesus.
+
+**Distinção lexical:** δειλοί em 4:40 e ἐφοβήθησαν φόβον em 4:41 não são a mesma forma gramatical nem exercem a mesma função narrativa. O primeiro termo aparece na pergunta corretiva de Jesus; o segundo descreve a reação de assombro reverente/temor dos discípulos diante do acontecimento. O contexto deve decidir a nuance, sem presumir que toda ocorrência de φόβος seja negativa.
+
+**Limite:** não usar a pergunta de Jesus para condenar indistintamente quem sente medo diante de perigo real. A repreensão se dirige aos discípulos naquela situação e deve ser interpretada no contexto da revelação da autoridade de Jesus.
+
+### 13.7. Mateus 26:36–46 — angústia de Jesus no Getsêmani
+
+Mateus não emprega nesta unidade φόβος (*phóbos*) nem δειλία (*deilía*) para descrever Jesus. O evangelista utiliza vocabulário de tristeza e profunda angústia:
+- λυπεῖσθαι (*lypeîsthai*): entristecer-se, experimentar tristeza.
+- ἀδημονεῖν (*adēmoneîn*): estar profundamente angustiado, aflito ou perturbado.
+- περίλυπός (*perílypos*): profundamente triste; em 26:38, “minha alma está profundamente triste até a morte”.
+
+Jesus pede que os discípulos permaneçam e vigiem com Ele, ora ao Pai e expressa o desejo de que o cálice passe, subordinando sua vontade à vontade do Pai (vv. 39, 42, 44). O texto apresenta sofrimento e angústia diante da paixão iminente, mas não usa o vocábulo específico “medo”.
+
+**Importância para o estudo:** esta passagem deve ser incluída como testemunho da realidade da angústia humana de Jesus diante do sofrimento, mas não deve ser classificada lexicalmente como “medo” sem qualificação. É correto dizer que o texto descreve tristeza profunda e angústia; dizer que Mateus afirma explicitamente “Jesus sentiu medo” ultrapassaria o vocabulário do texto.
+
+**Contexto cristológico e teológico:** a oração de Jesus expressa relação filial, submissão e obediência em meio à angústia. Sua humanidade não é apresentada como insensibilidade emocional. A passagem não autoriza equiparar angústia a pecado ou fraqueza moral.
+
+**Comparação sinótica necessária:** Marcos 14:33–34 usa ἐκθαμβεῖσθαι (*ekthambeîsthai*, estar profundamente tomado de assombro/angústia) e ἀδημονεῖν (*adēmoneîn*); Lucas 22:44 descreve agonia e oração intensa, com questões textuais próprias. As diferenças devem ser estudadas sem harmonização artificial.
+
+## 14. Fontes acrescentadas na terceira etapa
+
+21. **Sefaria / JPS 2023.** Gênesis 15:1 e texto hebraico. URL: https://www.sefaria.org/Genesis.15.1?lang2=en&with=Commentary. Consultado em 2026-12-31. Contribuição: texto hebraico, tradução e contexto imediato de 15:1–3.
+22. **Ad Fontes Library.** Gênesis 15:1, comparação do Texto Massorético, Septuaginta e Targum. URL: https://adfonteslibrary.org/genesis-15. Consultado em 2026-12-31. Contribuição: comparação textual inicial; a forma grega da LXX μὴ φοβοῦ (*mē phoboû*) confirma que a tradução grega emprega o campo de φοβέομαι.
+23. **Mechon-Mamre.** Êxodo 14, texto hebraico e tradução. URL: https://www.mechon-mamre.org/p/pt/pt0214.htm. Consultado em 2026-12-31. Contribuição: conferência do texto de 14:9–14, especialmente a forma וַיִּירְאוּ מְאֹד e a sequência do clamor.
+24. **TheTorah.com.** “YHWH Battles the Egyptians with a Fiery Cloud”. URL: https://www.thetorah.com/article/yhwh-battles-the-egyptians-with-a-fiery-cloud. Consultado em 2026-12-31. Contribuição: leitura literária da localização de Israel, do perigo e da forma da reclamação; interpretação acadêmica secundária que será confrontada com comentários adicionais.
+25. **Chabad / Tanakh Online.** Deuteronômio 31, texto hebraico e comentários. URL: https://www.chabad.org/library/bible_cdo/aid/9995/jewish/Chapter-31.htm. Consultado em 2026-12-31. Contribuição: conferência do texto de 31:6–8 e contexto da transição de Moisés para Josué.
+26. **Estudo acadêmico em PDF, preview de obra publicada pela De Gruyter.** Discussão das fórmulas de coragem em Deuteronômio 31 e Josué 1. URL: https://api.pageplace.de/preview/DT0400.9783110343366_A25632328/preview-9783110343366_A25632328.pdf. Consultado em 2026-12-31. Contribuição: comparação literária das fórmulas חזק ואמץ e das proibições de temer/desanimar; identificação bibliográfica completa ainda precisa ser recuperada.
+27. **Sefaria / JPS 2023.** Provérbios 29:25, texto hebraico e nota de tradução. URL: https://www.sefaria.org/Proverbs.29.25?lang2=en&with=all. Consultado em 2026-12-31. Contribuição: registra a tradução “os medos de uma pessoa” e a alternativa “medo de outras pessoas”.
+28. **Mechon-Mamre.** Provérbios 29, texto hebraico e tradução. URL: https://www.mechon-mamre.org/p/pt/pt2829.htm. Consultado em 2026-12-31. Contribuição: conferência do texto massorético de 29:25 e tradução tradicional “fear of man”.
+29. **Chabad / Rashi.** Provérbios 29:25, comentário tradicional. URL: https://www.chabad.org/library/bible_cdo/aid/16400/jewish/Chapter-29.htm. Consultado em 2026-12-31. Contribuição: registro de leituras interpretativas judaicas distintas para חרדת אדם; não é evidência de que uma delas seja o único sentido lexical.
+30. **Sefaria / JPS 2023.** Isaías 41:8–13, texto hebraico e tradução. URL: https://www.sefaria.org/Isaiah.41.8-9. Consultado em 2026-12-31. Contribuição: identificação do destinatário como Israel/Jacó, servo escolhido, e leitura contextual da promessa de presença e auxílio.
+31. **SBL Greek New Testament.** Mateus 26:36–46, texto grego. Bible Gateway. URL: https://www.biblegateway.com/passage/?search=Matthew+26%3A36-46&version=SBLGNT. Consultado em 2026-12-31. Contribuição: conferência das formas λυπεῖσθαι, ἀδημονεῖν e περίλυπος.
+32. **Greek New Testament analytical text.** Mateus 26, análise morfológica e comparação sinótica. URL: https://greekdoc.github.io/nt-poly/mt26.html. Consultado em 2026-12-31. Contribuição: apoio morfológico e identificação do vocabulário de Getsêmani; fonte digital secundária.
+33. **Ezra P. Gould.** *A Critical and Exegetical Commentary on the Gospel According to St. Mark* (ICC), seção Marcos 4:35–41. Cópia digital consultada: https://www.gospelstudies.org.uk/biblicalstudies/pdf/e-books/gould_ezra-p/mark-icc_gould.pdf. Consultado em 2026-12-31. Contribuição: comentário sobre δειλοί em 4:40, a pergunta de Jesus e o grande temor dos discípulos em 4:41. Fonte histórica de comentário crítico, a ser cotejada com estudos atuais.
+
+**Limitação bibliográfica:** algumas fontes digitais são repositórios, previews ou comentários antigos. Foram identificadas como fontes secundárias e não substituem edições críticas, léxicos acadêmicos atuais ou monografias especializadas. A referência De Gruyter ainda precisa de identificação bibliográfica completa antes da versão final.
+
+## 15. Síntese provisória dos padrões observados
+
+O corpus analisado até aqui mostra pelo menos seis situações que não devem ser confundidas:
+
+1. **Medo associado à exposição e à transgressão:** Gênesis 3.
+2. **Temor em contexto de promessa e vulnerabilidade:** Gênesis 15.
+3. **Medo diante de ameaça física concreta:** Êxodo 14.
+4. **Medo que pode tornar-se armadilha sob pressão humana:** Provérbios 29:25, com discussão lexical.
+5. **Angústia profunda diante do sofrimento iminente:** Mateus 26; o texto de Mateus não a nomeia lexicalmente como φόβος.
+6. **Temor/assombro diante da autoridade revelada de Jesus:** Marcos 4:41, diferente da reação amedrontada censurada em 4:40.
+
+Esses padrões impedem uma definição simplista. O medo pode ser reação diante de perigo, experiência ligada à vulnerabilidade, resposta à exposição, ou elemento de uma situação em que o texto avalia a confiança e a conduta. O significado e a avaliação moral precisam ser estabelecidos em cada unidade.
+
+## 16. Pendências atualizadas
+
+- Fazer análise detalhada de formas verbais e sintaxe em Gênesis 15:1; Êxodo 14:10; Deuteronômio 31:6–8; Provérbios 29:25 e Isaías 41:10–13 com léxicos acadêmicos.
+- Identificar integralmente a obra De Gruyter consultada no preview.
+- Consultar comentários críticos contemporâneos sobre Êxodo 14, Deuteronômio 31, Isaías 40–48 e Marcos 4.
+- Fazer comparação sinótica de Mateus 26, Marcos 14 e Lucas 22, incluindo variantes textuais de Lucas 22:43–44.
+- Consultar Peshitta e Septuaginta de forma controlada, registrando edição e texto efetivamente conferidos.
+- Comparar traduções HNK-MAV, AMP, ACF e KJV-PT após fixar as unidades e as questões textuais.
+- Realizar auditoria de todas as referências, transliterações, morfologia e conclusões antes de consolidar o TE.
+
+**Status mantido:** EM_ELABORACAO. O TE não está concluído nem aprovado; TD e FE continuam não iniciados.
+
+
+## 17. Quarta etapa — conferência textual e comparação da Peshitta
+
+### 17.1. Êxodo 14:10–14 — confirmação do encadeamento na Peshitta
+
+Foi consultado o texto siríaco da Peshitta em Êxodo 14, na apresentação digital de peshitta.eu, com opção de leitura em escrita Serto Antioch e East Adiabene. Em 14:10, a versão siríaca descreve os israelitas vendo os egípcios aproximarem-se, ficando intensamente amedrontados e clamando ao Senhor. Em 14:13, Moisés ordena que não temam e que permaneçam/observem a libertação do Senhor.
+
+**Resultado comparativo:** a sequência narrativa central coincide com o quadro já observado no hebraico: ameaça percebida, medo, clamor, reclamação e palavra de Moisés. A Peshitta oferece testemunho antigo da recepção siríaca do texto, mas a página digital consultada não fornece, nos dados acessíveis, aparato crítico ou identificação completa da edição manuscrita-base. Portanto, não se deve atribuir a essa consulta o peso de uma colação crítica de manuscritos.
+
+### 17.2. Deuteronômio 31:6–8 — reforço verbal na versão siríaca
+
+A Peshitta de Deuteronômio 31:6 reúne, além da exortação a fortalecer-se, mais de uma expressão negativa de medo/terror e perturbação, antes de fundamentar a coragem na presença de Deus, que vai adiante do povo e não o abandona. Em 31:7, a comissão a Josué mantém a exortação à força e coragem.
+
+**Resultado comparativo:** a versão siríaca torna explícito um conjunto de expressões de encorajamento, mas não altera o eixo contextual já identificado: a transição de liderança e a missão de Israel. Para análise lexical fina, será necessário identificar cada lexema siríaco e sua relação com as formas hebraicas, não simplesmente retroverter o siríaco para o hebraico.
+
+### 17.3. Isaías 41:8–13 — destinatário e promessa na Peshitta
+
+A Peshitta consultada mantém em 41:8–9 a identificação de Israel/Jacó como servo escolhido e descendência de Abraão. Em 41:10, o texto siríaco traz a exortação negativa contra o medo e a fundamenta na presença de Deus, no fortalecimento, no auxílio e no sustento. Em 41:13, retoma a ordem de não temer e a declaração de que o Senhor é o auxiliador.
+
+**Resultado comparativo:** a estrutura teológica da passagem é preservada na versão siríaca. A aplicação deve continuar respeitando o destinatário coletivo e pactual em primeiro plano.
+
+### 17.4. Provérbios 29:25 — divergência interpretativa importante
+
+**Texto massorético:** חֶרְדַּת אָדָם יִתֵּן מוֹקֵשׁ וּבוֹטֵחַ בַּיהוָה יְשֻׂגָּב.
+
+A tradução JPS 2023 apresentada pela Sefaria oferece “os medos de uma pessoa tornam-se uma armadilha” e registra como alternativa “o medo de outras pessoas torna-se uma armadilha”. A tradução tradicional “o temor dos homens arma laços” escolhe a segunda linha interpretativa.
+
+**Peshitta consultada:** ܥܰܘܠܶܗ ܕܓܰܒܪܳܐ ܥܳܒܶܕ ܠܶܗ ܬܽܘܩܰܠܬܳܐ. ܘܕܰܬܟܺܝܠ ܥܰܠ ܡܳܪܝܳܐ ܢܶܥܫܰܢ.
+
+**Transliteração aproximada:** *ʿawleh d-gabrā ʿāḇeḏ leh tuqaltā; w-daṯkīl ʿal Māryā neʿšan.*
+
+**Tradução de trabalho, ainda sujeita à revisão por especialista em siríaco:** “A iniquidade do homem faz-lhe um tropeço; e aquele que se apoia no Senhor será fortalecido”.
+
+A forma siríaca ܥܰܘܠܶܗ (*ʿawleh*, “sua iniquidade/culpa”) não corresponde lexicalmente ao hebraico חֶרְדַּת (*ḥerdaṯ*, “medo/terror”). A Peshitta, portanto, apresenta uma interpretação ou tradição textual diferente nesta linha, e não uma equivalência lexical direta do termo hebraico. O segundo membro também expressa apoio/confiança no Senhor e fortalecimento, em formulação que não é idêntica à forma hebraica “será posto em lugar elevado/seguro”.
+
+**Implicação metodológica:** a divergência precisa ser registrada, não apagada. Antes de classificar o fenômeno como variante de Vorlage, interpretação do tradutor ou outra tradição textual, será necessário consultar estudos especializados sobre a Peshitta de Provérbios e sua relação com o texto hebraico. A página eletrônica, isoladamente, não resolve a origem da diferença.
+
+### 17.5. Marcos 4:40–41 — distinção semântica confirmada e cautela na tradução
+
+A comparação do texto grego SBLGNT e Tyndale House Greek New Testament confirma:
+- 4:40: τί δειλοί ἐστε; (*tí deiloí este?*) — “por que sois medrosos/temerosos?”;
+- 4:41: ἐφοβήθησαν φόβον μέγαν (*ephobḗthēsan phóbon mégan*) — construção de cognato acusativo, literalmente “temeram um grande temor”.
+
+O comentário de Cambridge observa que o temor do v. 41 é diferente do terror durante a tempestade e não recebe a mesma repreensão. A reação está ligada ao reconhecimento súbito da autoridade extraordinária de Jesus. Isso sustenta a distinção narrativa, mas a tradução não deve fixar automaticamente “reverência” como se fosse o único sentido lexical. “Assombro temeroso” ou “grande temor diante do que presenciaram” pode preservar melhor a tensão entre medo e reconhecimento.
+
+**Nota textual adicional:** há variantes na forma da pergunta de 4:40 (οὔπω, “ainda não”, em testemunhos importantes, versus formas alternativas em parte da tradição) e na concordância verbal de 4:41 (ὑπακούει, singular, versus ὑπακούουσιν, plural, em testemunhos indicados pelo comentário). Essas variantes não alteram o contraste lexical principal entre δειλοί e ἐφοβήθησαν φόβον, mas devem constar da auditoria textual final.
+
+### 17.6. Mateus 26:37 — alcance de ἀδημονεῖν
+
+A consulta ao Cambridge Greek Testament Commentary e ao verbete de ἀδημονέω confirma que o verbo descreve aflição, perturbação ou angústia mental. A origem etimológica do termo é discutida pelos lexicógrafos; por isso, não se deve construir a interpretação de Mateus 26:37 a partir de uma etimologia incerta. O sentido contextual de sofrimento/angústia é mais seguro do que uma tentativa de derivar uma psicologia completa da palavra.
+
+**Conclusão mantida:** Mateus descreve tristeza e profunda angústia no Getsêmani; não emprega ali φόβος para nomear a experiência de Jesus. A passagem continua relevante para o estudo da angústia humana, mas deve ser classificada com precisão lexical.
+
+## 18. Fontes acrescentadas na quarta etapa
+
+34. **Peshitta.eu.** Peshitta siríaca do Antigo Testamento, Êxodo 14. URL: https://www.peshitta.eu/ot/exodus/14.html. Consultado em 2026-12-31. Contribuição: conferência direta da sequência siríaca de Êxodo 14:10–14; página sem aparato crítico e sem identificação completa da edição-base.
+35. **Peshitta.eu.** Peshitta siríaca do Antigo Testamento, Deuteronômio 31. URL: https://www.peshitta.eu/ot/deuteronomy/31.html. Consultado em 2026-12-31. Contribuição: conferência de 31:6–8 e das expressões siríacas de encorajamento.
+36. **Peshitta.eu.** Peshitta siríaca do Antigo Testamento, Provérbios 29. URL: https://www.peshitta.eu/ot/proverbs/29.html. Consultado em 2026-12-31. Contribuição: registra em 29:25 uma formulação siríaca correspondente a “iniquidade do homem” e “tropeço”, divergente do léxico hebraico massorético “medo/terror”.
+37. **Peshitta.eu.** Peshitta siríaca do Antigo Testamento, Isaías 41. URL: https://www.peshitta.eu/ot/isaiah/41.html. Consultado em 2026-12-31. Contribuição: conferência do destinatário Israel/Jacó e das expressões de presença, fortalecimento e auxílio em 41:8–13.
+38. **Cambridge Greek Testament Commentary.** Marcos 4:41. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/mark/4/41. Consultado em 2026-12-31. Contribuição: distingue o temor posterior à calmaria do terror durante a tempestade e registra variantes de ὑπακούει/ὑπακούουσιν.
+39. **Bible Gateway — SBLGNT e THGNT.** Marcos 4:40–41, texto grego e notas de variantes. URL: https://www.biblegateway.com/passage/?search=%CE%9A%CE%91%CE%A4%CE%91+%CE%9C%CE%91%CE%A1%CE%9A%CE%9F%CE%9D+4%3A40-41&version=TR1550%3BWHNU%3BTR1894%3BTHGNT%3BSBLGNT. Consultado em 2026-12-31. Contribuição: comparação das leituras οὔπω/οὕτως/πῶς οὐκ e ὑπακούει/ὑπακούουσιν.
+40. **Cambridge Greek Testament Commentary.** Mateus 26:37. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/matthew/26/37. Consultado em 2026-12-31. Contribuição: discussão lexical de ἀδημονεῖν e alerta contra certeza indevida sobre sua etimologia.
+41. **Blue Letter Bible — Thayer's Greek Lexicon.** ἀδημονέω, G85. URL: https://www.blueletterbible.org/lexicon/g85/mgnt/mgnt/0-1. Consultado em 2026-12-31. Contribuição: atesta o sentido de estar aflito/perturbado e registra a discussão etimológica.
+
+## 19. Ajustes de precisão e pendências
+
+- Onde a seção 13.6 descreve φόβος em Marcos 4:41 como “assombro reverente/temor”, a formulação deve ser entendida como interpretação contextual, não como equivalência lexical obrigatória. A redação final deverá preferir “grande temor diante da autoridade de Jesus”, explicando a dimensão de assombro.
+- A Peshitta de Provérbios 29:25 apresenta divergência semântica substancial em relação ao Texto Massorético. Não harmonizar as duas versões nem usar a Peshitta como confirmação direta da tradução “medo”.
+- A consulta à Peshitta foi feita em uma apresentação digital sem aparato crítico; a identificação da edição siríaca e o estudo da tradição textual permanecem pendentes.
+- Prosseguir com a conferência da Septuaginta em Êxodo 14, Deuteronômio 31, Provérbios 29 e Isaías 41, separando tradução grega de evidência sobre o Vorlage hebraico.
+- Fazer colação controlada de testemunhos textuais relevantes e comparar as versões antigas sem presumir que toda diferença seja variante manuscrita.
+- Identificar e consultar bibliografia especializada sobre a Peshitta de Provérbios, especialmente a divergência em 29:25.
+- A auditoria lexical deve incluir a revisão da transliteração siríaca e a confirmação por gramática/dicionário siríaco antes da versão final.
+
+**Status mantido:** EM_ELABORACAO. A etapa amplia a base comparativa, mas não conclui nem submete o TE à aprovação. TD e FE permanecem não iniciados.
