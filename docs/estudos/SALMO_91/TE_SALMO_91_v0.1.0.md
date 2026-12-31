@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
 **Versão:** 0.1.44  
-**Status:** CONCLUÍDA PARA APROVAÇÃO EDITORIAL — elaboração e auditoria exegética encerradas; limitações documentais explicitadas  
+**Status:** APROVADO EDITORIALMENTE — TE v0.1.44 aprovado pelo responsável editorial em 31/12/2026  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -2386,3 +2386,14 @@ O texto canônico HNK-MAV do Salmo 91 permanece inalterado. Esta conclusão não
 Após a aprovação explícita do TE, o próximo produto será o TD — Terapêutico-Devocional, derivado desta matriz aprovada. O FE oficial será desenvolvido a partir do TD aprovado; o FE-NA terá produção e aprovação próprias, conforme o protocolo do projeto.
 
 **Encerramento:** não há outra auditoria genérica obrigatória para esta versão. As limitações acima são transparentes e ficam registradas para eventual pesquisa complementar. O TE Salmo 91 v0.1.44 está pronto para avaliação e decisão editorial.
+
+
+## 58.7 Registro de aprovação editorial
+
+**Decisão:** APROVADO (AS).  
+**Data:** 31/12/2026.  
+**Objeto:** TE — Salmo 91:1–16, versão 0.1.44.  
+**Autoridade:** responsável editorial do projeto Bíblia HNK-MAV.  
+**Escopo da aprovação:** aprovação do conteúdo do estudo matriz Teológico-Espiritual e autorização para iniciar o desenvolvimento do TD correspondente, derivado desta versão aprovada.  
+**Limites:** esta aprovação não altera o texto canônico HNK-MAV, não aprova automaticamente o TD, o FE oficial ou o FE-NA e não equivale ao merge técnico da PR #172. Cada estudo derivado deverá passar por sua própria revisão e aprovação.  
+**Registro:** aprovação expressa recebida na conversa do projeto em 31/12/2026 (“AS”).  
