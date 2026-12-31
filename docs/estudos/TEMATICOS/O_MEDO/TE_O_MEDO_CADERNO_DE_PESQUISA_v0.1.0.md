@@ -482,7 +482,7 @@ Em 14:13, porém, a LXX apresenta **θαρσεῖτε** (*tharseîte*), “tende
 
 ### 20.3. Deuteronômio 31:6–8
 
-A LXX de 31:6 apresenta a sequência **ἀνδρίζου καὶ ἴσχυε, μὴ φοβοῦ μηδὲ δειλιάσης μηδὲ πτοηθῇς** (*and rízou kaì íschye, mē phoboû mēdé deiliásēs mēdé ptoēthês*): “sê corajoso e forte; não temas, não sejas covarde, nem te apavores”. A forma grega emprega três expressões negativas relacionadas, em vez de uma correspondência palavra por palavra com as duas expressões hebraicas de 31:6.
+A LXX de 31:6 apresenta a sequência **ἀνδρίζου καὶ ἴσχυε, μὴ φοβοῦ μηδὲ δειλιάσης μηδὲ πτοηθῇς** (*andrízou kaì íschye, mē phoboû mēdé deiliásēs mēdé ptoēthês*): “sê corajoso e forte; não temas, não sejas covarde, nem te apavores”. A forma grega emprega três expressões negativas relacionadas, em vez de uma correspondência palavra por palavra com as duas expressões hebraicas de 31:6.
 
 - **φοβοῦ** (*phoboû*): imperativo presente médio de φοβέομαι, “temer”.
 - **δειλιάσης** (*deiliásēs*): forma de δειλιάω, “agir com covardia / acovardar-se”.
@@ -490,7 +490,7 @@ A LXX de 31:6 apresenta a sequência **ἀνδρίζου καὶ ἴσχυε, μ
 - **ἀνδρίζου** (*and rízou*): “sê corajoso / comporta-te com coragem”.
 - **ἴσχυε** (*íschye*): “sê forte / mantém-te forte”.
 
-A LXX também repete em 31:8 a exortação **μὴ φοβοῦ μηδὲ δειλία** (“não temas nem te acovardes”, em formulação nominal/verb al conforme a leitura da edição consultada). A forma grega reforça retoricamente a coragem, sem alterar o fundamento declarado: o Senhor acompanha e não abandona.
+A LXX também repete em 31:8 a exortação **μὴ φοβοῦ μηδὲ δειλία** (“não temas nem te acovardes”, com o substantivo δειλία (*deilía*, “covardia”)). A forma grega reforça retoricamente a coragem, sem alterar o fundamento declarado: o Senhor acompanha e não abandona.
 
 **Avaliação:** a pluralidade de expressões gregas é uma explicitação tradutória/interpretativa. Não deve ser retrovertida como se fossem três lexemas comprovadamente presentes no hebraico. O contexto continua sendo a transição de Moisés para Josué e a missão coletiva de Israel, não uma promessa irrestrita de êxito individual.
 
