@@ -2383,7 +2383,7 @@ A aprovação editorial expressa do responsável foi recebida em 31/12/2026 (AS)
 
 O texto canônico HNK-MAV do Salmo 91 permanece inalterado. Esta conclusão não autoriza mudanças no texto bíblico nem no conteúdo aprovado das decisões editoriais.
 
-Após a aprovação explícita do TE, o próximo produto será o TD — Terapêutico-Devocional, derivado desta matriz aprovada. O FE oficial será desenvolvido a partir do TD aprovado; o FE-NA terá produção e aprovação próprias, conforme o protocolo do projeto.
+Com a aprovação editorial do TE registrada, o TD — Terapêutico-Devocional está autorizado a ser desenvolvido como derivado desta matriz aprovada. O FE oficial será desenvolvido a partir do TD aprovado; o FE-NA terá produção e aprovação próprias, conforme o protocolo do projeto.
 
 **Encerramento:** não há outra auditoria genérica obrigatória para esta versão. As limitações acima são transparentes e ficam registradas para eventual pesquisa complementar. O TE Salmo 91 v0.1.44 está aprovado como matriz exegética para o desenvolvimento dos estudos derivados.
 
