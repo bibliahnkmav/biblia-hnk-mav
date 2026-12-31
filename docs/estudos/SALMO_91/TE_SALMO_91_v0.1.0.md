@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.27  
+**Versão:** 0.1.28  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1638,3 +1638,73 @@ A próxima revisão será feita em blocos verificáveis, começando pelos vv. 1�
 6. Corrigir o corpo principal apenas depois da reconciliação, mantendo o histórico de auditoria sem duplicações enganosas.
 
 **Status:** TE Salmo 91 v0.1.27 — EM_REVISAO. Primeira passagem de auditoria cruzada integral registrada. Foram identificados pontos concretos para reconciliação; nenhuma conclusão controversa foi artificialmente encerrada e o texto canônico HNK-MAV permanece inalterado.
+
+
+## 41. Auditoria cruzada dos vv. 1–4 — reconciliação de inconsistências — v0.1.28
+
+### 41.1 Resultado da inspeção do corpo do TE
+A inspeção das seções 5.1, 5.2, 27.1–27.3, das tabelas lexicais e do histórico de auditoria identificou repetição de análises e divergências internas. A presente etapa registra o que pode ser concluído a partir do próprio documento e separa o que ainda exige consulta direta a edições e gramáticas.
+
+### 41.2 יִתְלוֹנָן — Salmo 91:1
+- Forma vocalizada: **יִתְלוֹנָן**.
+- Transliteração de trabalho adotada no documento: *yitlōnān*. O ponto médio de *yit·lōnān* é apenas separador silábico e deve ser retirado para manter uma única convenção editorial.
+- Lema/raiz indicada pelas fontes morfológicas já registradas: לון/לין, com sentido de pernoitar, passar a noite ou hospedar-se.
+- Morfologia: yiqtol, 3ª pessoa masculina singular. A classificação Hithpolel/Hithpael é apoiada pelos recursos OSHB/WLC e pela análise gramatical já citados no próprio documento; manter essa identificação como análise adotada, registrando que os rótulos podem variar entre sistemas de gramática.
+- Significado contextual: permanecer/pernoitar sob a sombra do Todo-Poderoso. “Habitar” é tradução contextual possível, mas pode atenuar a imagem noturna do verbo.
+- Correção editorial necessária: substituir as variantes internas *yit·lōnān* e *yitlōnān* por uma única forma, *yitlōnān*, nas próximas revisões do corpo principal e das tabelas. Não alterar a forma hebraica.
+
+### 41.3 יֹשֵׁב — Salmo 91:1
+- Forma vocalizada: **יֹשֵׁב**.
+- Transliteração: *yōšēḇ*.
+- Lema: ישׁב (*yāšaḇ*).
+- Morfologia registrada: particípio ativo Qal, masculino singular, funcionando substantivamente (“aquele que habita/permanece”).
+- Significado contextual: caracteriza a pessoa que permanece no esconderijo do Altíssimo. A ideia de permanência decorre do particípio e do contexto, não de uma promessa autônoma de invulnerabilidade.
+
+### 41.4 אֶבְטַח־בּוֹ — Salmo 91:2
+- Forma vocalizada: **אֶבְטַח־בּוֹ**.
+- Transliteração: *’eḇṭaḥ-bô*.
+- Lema verbal: בטח (*bāṭaḥ*).
+- Morfologia: Qal yiqtol, 1ª pessoa comum singular, seguido de בְּ com sufixo de 3ª pessoa masculina singular.
+- Significado contextual: “confiarei nele”. A construção expressa confiança no Senhor, não técnica para obrigar Deus a agir.
+
+### 41.5 יַצִּילְךָ — Salmo 91:3
+- Forma vocalizada: **יַצִּילְךָ**.
+- Transliteração: *yaṣṣîləḵā*.
+- Lema: נצל (*nāṣal*).
+- Morfologia registrada: Hifil yiqtol, 3ª pessoa masculina singular, com sufixo objeto de 2ª pessoa masculina singular.
+- Significado contextual: “ele te livrará”. A forma é verbal flexionada; não deve ser apresentada como se fosse o lema.
+- Ajuste editorial: eliminar a grafia divergente *yaṣṣîlḵā* do histórico de formas correntes; mantê-la apenas no registro histórico como variante descartada, se necessário.
+
+### 41.6 אֲמִתּוֹ — Salmo 91:4
+- Forma vocalizada: **אֲמִתּוֹ**.
+- Transliteração: *’ămittô*.
+- Lema: אֱמֶת (*’ĕmeṯ*), “verdade, firmeza, fidelidade”.
+- Morfologia: substantivo com sufixo de 3ª pessoa masculina singular (“sua fidelidade”).
+- Significado contextual: a fidelidade/confiabilidade de Deus é figurada como escudo e proteção. Não reduzir o termo à ideia abstrata de veracidade.
+
+### 41.7 Outras formas dos vv. 1–4 que requerem uniformização
+- **אֹמַר** — *’ōmar*: forma de 1ª pessoa singular de אמר (*’āmar*), “direi/digo”, conforme valor temporal-discursivo.
+- **מַחְסִי** — *maḥsî*: forma com sufixo “meu”, do substantivo מַחְסֶה (*maḥseh*); não confundir com o lema.
+- **וּמְצוּדָתִי** — *ûməṣûḏāṯî*: “e minha fortaleza”; forma sufixada de מְצוּדָה (*məṣûḏāh*).
+- **מִפַּח** — *mippaḥ*: preposição מִן assimilada + פַּח; conferir a representação da geminação e a segmentação na norma final.
+- **יָקוּשׁ** — *yāqûš*: “passarinheiro/caçador que arma laços”; não confundir com forma verbal sem indicar a função nominal no contexto.
+- **דֶּבֶר** — *deḇer*: peste/praga; em מִדֶּבֶר, a preposição deve aparecer na forma efetiva e a transliteração não deve usar acento agudo português (*middéḇer*).
+- **הַוּוֹת** — *hawwōṯ*: calamidades/ruínas; manter a ressalva de que a expressão completa é poeticamente rara.
+- **בְּאֶבְרָתוֹ** — *bə’eḇrāṯô*: “com sua asa/pena”; identificar a forma e o sufixo, sem converter a imagem em anatomia literal.
+- **יָסֶךְ** — *yāsēḵ*: “cobrirá/protegerá”; a raiz סכך (*sāḵaḵ*) e a classificação morfológica permanecem provisórias até cotejo especializado. Não apresentar como conclusão encerrada.
+- **וְתַחַת־כְּנָפָיו** — *wətaḥaṯ-kənāp̄āw*: “e debaixo de suas asas”; segmentar conjunção, preposição e substantivo com sufixo.
+- **צִנָּה** — *ṣinnāh*: escudo grande.
+- **וְסֹחֵרָה** — *wəsōḥērāh*: termo raro; preservar alternativas e incerteza lexical.
+- **לֹא־תִירָא** — *lō-tîrā’*: “não temerás”; identificar a forma verbal flexionada, não apenas a raiz ירא (*yārē’*).
+
+### 41.8 Contradições documentais a corrigir nas próximas passagens
+1. A seção 5.1 anuncia transliteração “simplificada”, embora a seção 34 adote padrão acadêmico. Atualizar a descrição para refletir a norma vigente.
+2. A tabela da seção 34 apresenta *yitlōnān*, enquanto notas antigas usam *yit·lōnān*. Uniformizar.
+3. A nota de יַצִּילְךָ contém a variante histórica *yaṣṣîlḵā* e a forma adotada *yaṣṣîləḵā*. Não manter ambas como equivalentes atuais.
+4. A grafia *middéḇer* mistura acentuação portuguesa com transliteração acadêmica. Adotar a forma coerente com a segmentação e a convenção da edição, sem acento agudo português.
+5. As notas iniciais e as auditorias posteriores repetem a mesma análise de יִתְלוֹנָן, יַצִּילְךָ e אֲמִתּוֹ. Na consolidação editorial, manter uma nota principal por forma e mover divergências para o histórico de decisões.
+
+### 41.9 Limite da conclusão
+Esta auditoria reconcilia as afirmações internas e identifica correções editoriais necessárias para os vv. 1–4. A conferência lexical e morfológica foi confrontada com as fontes digitais OSHB/WLC e referências gramaticais já registradas no documento, mas ainda não houve colação integral, palavra por palavra, com uma edição crítica impressa do Texto Massorético nem consulta direta a BDB/HALOT. Por isso, as análises dependentes de יָסֶךְ e de termos raros permanecem provisórias.
+
+**Status:** TE Salmo 91 v0.1.28 — EM_REVISAO. Auditoria cruzada dos vv. 1–4 registrada; correções estruturais e uniformização do corpo principal ainda serão aplicadas em etapa editorial controlada. Texto canônico HNK-MAV inalterado.
