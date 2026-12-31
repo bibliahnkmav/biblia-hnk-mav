@@ -2,7 +2,7 @@
 content_id: HNK-MAV-TE-TEMATICO-FE-LOTE-A-001
 study_model: TE
 title: "A Fé — Lote A: inventário de fontes e conferência dos textos-base"
-version: 0.6.0
+version: 0.7.0
 date: 2026-12-31
 status: EM_ELABORACAO
 approval: NAO_APROVADO
@@ -14,10 +14,10 @@ scope: "Inventário verificável de edições e recursos textuais; distinção e
 # A FÉ
 ## Lote A — inventário de fontes e conferência dos textos-base
 
-**Atualização 0.6.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
+**Atualização 0.7.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
 
 **Status:** caderno de pesquisa; não é o TE final e não possui aprovação editorial.  
-**Versão interna:** 0.6.0.  
+**Versão interna:** 0.7.0.  
 **Data da atualização:** 31/12/2026.  
 **Branch:** `estudos/a-fe-te`.
 
@@ -693,3 +693,70 @@ Entretanto, nesta sessão o visualizador não expôs o texto crítico de Êxodo 
 5. consolidar a bibliografia com dados completos e proveniência uniforme.
 
 **Controle editorial:** atualização 0.6.0; pesquisa em andamento; EM_ELABORACAO; NAO_APROVADO. O Lote A permanece aberto. Este documento não é TE final e não autoriza TD, FE ou FE-NA.
+
+
+## 15. Atualização da conferência — 0.7.0
+
+**Data:** 31/12/2026.  
+**Status:** pesquisa em andamento; não aprovado editorialmente.  
+**Novo caderno:** `TE_A_FE_LOTE_A_CONFERENCIA_BHS_PROVERBIOS_LXX_HABACUQUE_v0.1.0.md`.
+
+### 15.1. BHS — Provérbios 3:5–8
+
+Foi conferido o texto de leitura da BHS em Provérbios 3 na página da Deutsche Bibelgesellschaft:
+https://www.die-bibel.de/en/bible/BHS/PRO.3
+
+Em Pv 3:5, a forma בְּטַח (*bəṭaḥ*) é imperativo Qal masculino singular da raiz בטח (*b-ṭ-ḥ*), “confiar/estar seguro”. A exortação dirige a confiança a YHWH “com todo o coração” e proíbe que o discípulo faça de seu próprio entendimento o apoio último. Em 3:6, a ordem de reconhecer/conhecer YHWH em todos os caminhos e a promessa de que Ele endireitará as veredas desenvolvem a exortação. Em 3:7, a humildade diante de Deus é ligada ao afastamento do mal.
+
+A passagem não ordena abandonar inteligência, discernimento ou conselho. O contraste é com a autossuficiência, não com o uso responsável do entendimento. As expressões sapienciais de bem-estar nos vv. 7–8 não devem ser transformadas em garantia mecânica de saúde perfeita ou ausência de sofrimento.
+
+**Limite:** texto de leitura BHS conferido; aparato crítico não consultado.
+
+### 15.2. LXX — Habacuque 3:1–19
+
+Foi conferido o texto de leitura da Septuaginta, Alfred Rahlfs, segunda edição revista por Robert Hanhart (2006), na página da Deutsche Bibelgesellschaft:
+https://www.die-bibel.de/en/bible/LXX,KJV/HAB.3
+
+Pontos registrados:
+- Hc 3:2: o profeta declara ter ouvido o relato de Deus e ter temido (ἐφοβήθην, *ephobḗthēn*), seguindo-se pedido para que Deus se lembre da misericórdia.
+- Hc 3:16: a LXX descreve abalo corporal, com ἐπτοήθη (*eptoḗthē*) e τρόμος (*trómos*), e depois a espera pelo dia da tribulação. A formulação grega difere em pontos do MT.
+- Hc 3:17: a ausência de produção agrícola e de rebanhos é explicitada.
+- Hc 3:18: o profeta declara que exultará no Senhor e se alegrará em Deus, seu Salvador.
+- Hc 3:19: Deus é declarado sua força.
+
+A LXX confirma a sequência poética de temor, tremor, espera e alegria em Deus diante da ameaça e da privação. Não se deve afirmar que o texto elimina o sofrimento, garante reversão imediata das perdas ou contém nos vv. 16–19 uma ocorrência lexical de πίστις ou πιστεύω.
+
+**Limite:** texto de leitura Rahlfs–Hanhart consultado; aparato crítico não consultado.
+
+### 15.3. Peshitta eletrônica — Habacuque 3
+
+Foi consultada a transcrição siríaca de Habacuque 3 em:
+https://www.peshitta.eu/ot/habakkuk/3.html
+
+A transcrição apresenta a sequência de temor (3:1), abalo corporal (3:16), privação (3:17) e alegria em Deus (3:18–19). A raiz siríaca ܕܚܠ (*d-ḥ-l*) aparece no campo do temor em 3:1. A página não identifica suficientemente edição-base, manuscritos ou aparato; por isso, permanece testemunho eletrônico preliminar, não cotejo da edição crítica Leiden/Brill.
+
+### 15.4. Matriz atualizada
+
+| Passagem | Texto de leitura | Situação |
+|---|---|---|
+| BHS Pv 3:5–8 | Conferido na página identificada como BHS | Aparato não consultado |
+| LXX Hc 3:1–19 | Conferido em Rahlfs–Hanhart (2006) | Aparato não consultado |
+| Peshitta Hc 3 | Transcrição eletrônica consultada | Edição-base/manuscritos não identificados suficientemente; não é texto crítico conferido |
+
+### 15.5. Situação consolidada e pendências
+
+- **BHS:** texto de leitura das passagens-chave do corpus foi conferido, incluindo agora Pv 3:5–8; nenhum aparato BHS foi consultado.
+- **LXX:** texto de leitura das passagens principais foi conferido, incluindo agora Hc 3; nenhum aparato crítico foi consultado.
+- **NA28:** textos de leitura consultados nos loci já registrados; aparatos não consultados.
+- **UBS5:** edição identificada, mas aparatos não consultados.
+- **Peshitta AT:** transcrições eletrônicas preliminares consultadas em Êx 14, Hc 2:4 e Hc 3; texto crítico Leiden/Brill ainda não acessado diretamente nas passagens.
+- **Peshitta NT:** Rm 3:3 em transcrição eletrônica preliminar; edição crítica e aparato ainda não conferidos.
+
+Próximas pendências:
+1. verificar se há acesso efetivo ao texto crítico da Peshitta Leiden/Brill nas passagens pertinentes; caso não haja, registrar formalmente a indisponibilidade sem alegar cotejo crítico;
+2. identificar com precisão uma edição crítica do NT siríaco e sua pertinência para as passagens do corpus;
+3. decidir, com documentação, quais aparatos são indispensáveis para as questões textuais abertas e quais podem ser reportados como não acessíveis;
+4. fechar inventário bibliográfico com edição, data, editora, escopo consultado e limitações de cada fonte;
+5. auditar a cobertura do corpus e evitar declarar encerrada qualquer frente apenas pela consulta de texto de leitura.
+
+**Controle editorial:** atualização 0.7.0; EM_ELABORACAO; NAO_APROVADO. O Lote A permanece aberto. Não é TE final e não autoriza TD, FE ou FE-NA.
