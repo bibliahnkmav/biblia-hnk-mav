@@ -2259,7 +2259,7 @@ As seções 53–55 foram integradas à branch de revisão sem apagar o históri
 3. A Peshitta foi cotejada em transcrição digital identificada, não por colação integral da edição crítica impressa.
 4. A nomenclatura morfológica de יִתְלוֹנָן permanece dependente da gramática de referência que o projeto vier a adotar; a forma verbal não está em disputa textual.
 5. יָסֶךְ é analisado como Hifil 3ms na conjugação prefixal (*yiqtol*); ferramentas que explicitam modalidade classificam a forma contextual como jussiva. A etiqueta genérica “imperfect/yiqtol” em outros parsers não exclui essa leitura modal.
-6. A auditoria de todas as 2.225 linhas com hebraico e transliteração ainda exige revisão tipográfica humana final; a varredura automatizada não equivale a certificação filológica completa.
+6. A revisão tipográfica humana das 849 linhas que contêm caracteres hebraicos nesta versão ainda está pendente; a contagem foi obtida por varredura automatizada e não equivale à certificação filológica de cada forma, sinal vocálico e transliteração.
 
 **Resultado:** v0.1.43 corrige a leitura da vogal de יָסֶךְ, ajusta a formulação morfológica de יִתְלוֹנָן, documenta a singularidade de בְּאֶבְרָתוֹ e a proposta textual de plural, e reforça a distinção entre texto massorético, conjectura, tradução HNK-MAV e aplicação. Nenhuma alteração foi feita no texto canônico.
 
