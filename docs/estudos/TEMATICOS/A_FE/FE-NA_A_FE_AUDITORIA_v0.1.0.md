@@ -5,8 +5,9 @@ title: "Auditoria da minuta FE-NA — A Fé"
 version: 0.1.0
 date: 2026-12-31
 status: AUDITORIA_CONCLUIDA_COM_VALIDACAO_ORAL_PENDENTE
-approval: NAO_APROVADO
-target_document: docs/estudos/TEMATICOS/A_FE/FE-NA_A_FE_v0.1.0.md
+approval: APROVACAO_EDITORIAL_REGISTRADA_PELO_RESPONSAVEL_EM_2026-12-31
+target_document: docs/estudos/TEMATICOS/A_FE/FE-NA_A_FE_v1.0.0.md
+initial_draft: docs/estudos/TEMATICOS/A_FE/FE-NA_A_FE_v0.1.0.md
 te_foundation: docs/estudos/TEMATICOS/A_FE/TE_A_FE_v1.0.0.md
 td_foundation: docs/estudos/TEMATICOS/A_FE/TD_A_FE_v1.0.0.md
 na_primary_source: https://na.org/e-lit/guia-introdutorio-para-na/
@@ -34,7 +35,7 @@ O diálogo com NA foi construído de modo contextual:
 - Relato sobre aceitação, fé e compromisso: identificado como testemunho pessoal publicado, não como experiência universal.
 - “Só por hoje”: reconhecido como linguagem e prática próprias da literatura de NA, não como expressão bíblica atribuída a Jesus.
 
-**Veredito:** minuta apta para avaliação editorial, sem contradição teológica central identificada. A aprovação permanece pendente e o ensaio cronometrado não foi realizado/documentado.
+**Veredito:** minuta apta para avaliação editorial, sem contradição teológica central identificada. A aprovação editorial foi registrada em 31/12/2026 na versão FE-NA v1.0.0. O ensaio cronometrado não foi realizado/documentado e permanece como validação prática recomendada.
 
 ## 3. Auditoria bíblico-teológica
 
@@ -114,16 +115,17 @@ O tempo é planejado, mas não cronometrado em apresentação oral real. O prega
 
 1. Leitura integral em voz alta e ensaio cronometrado.
 2. Revisão final do responsável, com atenção à linguagem adequada ao público da instituição.
-3. Aprovação editorial própria do FE-NA, em versão aprovada separada, preservando a minuta v0.1.0.
+3. A aprovação editorial própria foi registrada em FE-NA — A Fé v1.0.0, preservando a minuta v0.1.0. O ensaio cronometrado continua pendente.
 
 Não há necessidade de reabrir a pesquisa bíblica da TE, salvo se a revisão identificar afirmação que exceda os estudos aprovados. A literatura de NA foi consultada diretamente e está identificada.
 
 ## 9. Controle de versão e conclusão
 
-- FE-NA — A Fé v0.1.0: primeira minuta integral, não aprovada.
-- Auditoria v0.1.0: concluída.
-- Próxima etapa: avaliação do responsável e aprovação explícita ou correções solicitadas.
+- FE-NA — A Fé v0.1.0: primeira minuta integral, preservada como histórico de elaboração.
+- FE-NA — A Fé v1.0.0: aprovado pelo responsável em 31/12/2026.
+- Auditoria v0.1.0: concluída; registro atualizado para refletir a aprovação editorial.
+- Próxima validação prática: ensaio cronometrado pelo pregador.
 - O FE oficial — A Fé v1.0.0 permanece aprovado e independente.
 - O FE-NA — O Medo permanece documento separado, sem alteração.
 
-**Status final:** APTO PARA AVALIAÇÃO DO RESPONSÁVEL; NÃO APROVADO. Validação oral pendente.
+**Status final:** APROVAÇÃO EDITORIAL REGISTRADA — FE-NA — A Fé v1.0.0. Validação oral prática pendente.
