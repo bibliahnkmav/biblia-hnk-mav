@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.20  
+**Versão:** 0.1.21  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1412,3 +1412,69 @@ A forma é rara e sua análise não é inteiramente uniforme nas ferramentas con
 **Limite:** as consultas acima são ferramentas e recursos digitais, não substituem consulta direta às edições críticas completas de BDB, HALOT e DCH. A classificação de תְּאֻנֶּה permanece explicitamente provisória.
 
 **Status:** TE Salmo 91 v0.1.20 — EM_REVISAO. Esta auditoria resolve a redação recomendada de quatro formas pendentes, sem alegar que todas as questões filológicas estejam definitivamente encerradas.
+
+
+## 34. Norma de transliteração e auditoria de consistência — v0.1.21
+
+### 34.1 Norma adotada
+Para o hebraico bíblico, esta edição adota como padrão editorial a transliteração acadêmica simplificada baseada no sistema da *Society of Biblical Literature* (SBL), com os seguintes princípios:
+- Consoantes distintas no hebraico devem permanecer distintas na transliteração: ח = ḥ; כ/ך = ḵ quando fricativa; ט = ṭ; צ = ṣ; ק = q; שׁ = š; שׂ = ś; ת = ṯ quando o sistema distinguir a realização histórica.
+- Vogais longas e breves serão representadas conforme a norma escolhida, sem misturar transliteração acadêmica com pronúncia aproximada em português.
+- O א será representado por ’ (alef) e ע por ‘ (ayin), quando efetivamente transliterados.
+- O shewa móvel não será representado mecanicamente em todas as ocorrências; a forma será transcrita segundo a convenção acadêmica, preservando legibilidade.
+- A transliteração representa a forma hebraica vocalizada do Texto Massorético; não é reconstrução da pronúncia histórica exata do hebraico antigo.
+- Para grego, será mantida transliteração acadêmica com distinção de letras e acentos quando relevante. Para siríaco, as formas serão identificadas como transcrição da fonte siríaca consultada, não como transliteração normalizada independente, até que se defina uma norma específica para o siríaco.
+
+### 34.2 Lema, forma flexionada e significado
+Em todas as notas, distinguir:
+1. **Forma no versículo:** a palavra exatamente como aparece no texto vocalizado.
+2. **Transliteração da forma:** representação consistente da forma flexionada.
+3. **Lema/raiz:** forma de dicionário, quando identificável.
+4. **Morfologia:** classe, padrão verbal, pessoa, número, gênero, estado e sufixos, conforme aplicável.
+5. **Significado contextual:** sentido que a palavra assume na frase, sem reduzir automaticamente o campo semântico do lema.
+
+A pronúncia aproximada em português, quando útil ao leitor, deve aparecer em campo separado e explicitamente identificado como “pronúncia aproximada”; nunca entre parênteses como se fosse parte da transliteração acadêmica.
+
+### 34.3 Correções de princípio aplicáveis ao documento
+- Retirar transliterações fonéticas híbridas como “yóshev”, “seter”, “machseh”, “metsudah”, “omar”, “machsi”, “umetsudati”, “evtach-bo”, “yatsilkha” quando apresentadas como equivalentes da transliteração acadêmica. Podem ser mantidas apenas se forem rotuladas separadamente como pronúncia aproximada e verificadas.
+- Não alternar sem explicação entre *ṣēl* e “tsel”, *maḥseh* e “machseh”, *’eḇṭaḥ* e “evtach”. A forma acadêmica deve ser a única forma principal.
+- Manter as consoantes enfáticas e guturais: *ḥ*, *ṭ*, *ṣ*, *ḵ*, *q*, *š*, *ś*, *‘*, *’*.
+- Padronizar o uso de itálico nas transliterações e reservar o negrito para a forma original ou o termo em análise.
+- Não apresentar a forma da raiz como se fosse a forma efetivamente flexionada no versículo.
+- Quando a identificação de binyan, padrão ou raiz for discutida, assinalar a divergência em vez de impor uma classificação única.
+
+### 34.4 Tabela de referência — formas recorrentes do Salmo 91
+| Hebraico | Transliteração acadêmica | Lema/raiz | Significado contextual |
+|---|---|---|---|
+| יֹשֵׁב | *yōšēḇ* | ישׁב (*yāšaḇ*) | aquele que habita/permanece |
+| סֵתֶר | *sēṯer* | סתר (*sāṯar*) | esconderijo, lugar oculto |
+| עֶלְיוֹן | *‘elyōn* | עלה (*‘ālāh*), formação adjetival | Altíssimo |
+| שַׁדַּי | *šadday* | nome divino; etimologia discutida | Shaddai, Todo-Poderoso na tradição de tradução |
+| צֵל | *ṣēl* | צלל, relação lexical discutida | sombra |
+| מַחְסֶה | *maḥseh* | חסה (*ḥāsāh*) | refúgio |
+| מְצוּדָה | *məṣûḏāh* | צוד (*ṣûḏ*) | fortaleza |
+| יִתְלוֹנָן | *yitlōnān* | לון/לין (*lûn/lîn*) | pernoitar, permanecer durante a noite |
+| אֶבְטַח | *’eḇṭaḥ* | בטח (*bāṭaḥ*) | confiarei |
+| יַצִּילְךָ | *yaṣṣîləḵā* | נצל (*nāṣal*) | ele te livrará |
+| כְּנָפָיו | *kənāp̄āw* | כנף (*kānāp̄*) | suas asas |
+| אֱמֶת | *’ĕmeṯ* | אמת (*’āmaṯ*) | fidelidade/verdade |
+| מָגֵן | *māgēn* | מגן (*māgēn*) | escudo |
+| צִנָּה | *ṣinnāh* | צנה (*ṣinnāh*) | escudo grande |
+| קֶטֶב | *qeṭeḇ* | קטב (*qāṭaḇ*, associação lexical) | devastação, ruína |
+| מַחְסִי | *maḥsî* | מחסה (*maḥseh*) | meu refúgio |
+| מַלְאָכָיו | *mal’āḵāw* | מלאך (*mal’āḵ*) | seus mensageiros/anjos |
+| שָׁמַר | *šāmar* | שמר (*šāmar*) | guardar, vigiar |
+| שַׁחַל | *šaḥal* | שחל (*šaḥal*) | leão |
+| פֶּתֶן | *peṯen* | פתן (*peṯen*) | serpente venenosa/áspide |
+| תַּנִּין | *tannîn* | תנין (*tannîn*) | grande serpente/criatura ameaçadora |
+| חָשַׁק | *ḥāšaḵ* | חשׁק (*ḥāšaḵ*) | apegar-se, afeiçoar-se |
+| יָדַע | *yāḏa‘* | ידע (*yāḏa‘*) | conhecer |
+| צָרָה | *ṣārāh* | צרר (*ṣārar*) | angústia, aflição |
+| יְשׁוּעָה | *yəšû‘āh* | ישׁע (*yāša‘*) | salvação, livramento |
+
+**Nota:** a tabela é uma referência de normalização, não substitui a revisão de cada ocorrência nem resolve por si só questões etimológicas controversas. Alguns lemas e raízes exigem conferência em léxicos especializados; onde a relação raiz/lema não é transparente, a forma deve ser descrita como associação lexical, não como derivação comprovada.
+
+### 34.5 Auditoria do estado atual
+A inspeção do documento identificou mistura de transliteração acadêmica com pronúncia aproximada em português em algumas notas iniciais, enquanto as seções posteriores usam mais consistentemente sinais acadêmicos. A norma acima estabelece o padrão para as próximas revisões, mas **não declara que as 1.000+ ocorrências de transliteração já foram todas corrigidas**. Para evitar correções automáticas que possam corromper formas flexionadas ou raízes, a normalização integral deverá ser feita por passagens controladas, conferindo cada forma com o hebraico vocalizado.
+
+**Status:** TE Salmo 91 v0.1.21 — EM_REVISAO. Norma editorial de transliteração estabelecida; normalização integral de todas as ocorrências ainda pendente. Nenhuma alteração foi feita no texto canônico HNK-MAV.
