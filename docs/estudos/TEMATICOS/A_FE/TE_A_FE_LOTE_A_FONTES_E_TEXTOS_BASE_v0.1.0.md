@@ -2,7 +2,7 @@
 content_id: HNK-MAV-TE-TEMATICO-FE-LOTE-A-001
 study_model: TE
 title: "A Fé — Lote A: inventário de fontes e conferência dos textos-base"
-version: 0.2.0
+version: 0.6.0
 date: 2026-12-31
 status: EM_ELABORACAO
 approval: NAO_APROVADO
@@ -14,11 +14,11 @@ scope: "Inventário verificável de edições e recursos textuais; distinção e
 # A FÉ
 ## Lote A — inventário de fontes e conferência dos textos-base
 
-**Atualização 0.2.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
+**Atualização 0.6.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
 
 **Status:** caderno de pesquisa; não é o TE final e não possui aprovação editorial.  
-**Versão:** 0.1.0.  
-**Data:** 31/12/2026.  
+**Versão interna:** 0.6.0.  
+**Data da atualização:** 31/12/2026.  
 **Branch:** `estudos/a-fe-te`.
 
 ## 1. Objetivo e critério de auditoria
@@ -270,3 +270,426 @@ Ainda **não** foram realizados:
 - identificação de edição crítica específica para o NT siríaco consultado.
 
 A próxima etapa do Lote A deve priorizar a obtenção de acesso verificável às edições críticas e seus aparatos. Não se deve declarar o Lote A concluído enquanto as pendências que afetam diretamente as variantes e os textos-chave permanecerem sem registro ou justificativa de indisponibilidade.
+
+## 12. Atualização da conferência — 0.3.0
+
+### 12.1. BHS — ampliação da conferência do texto hebraico
+
+Foi localizado um conjunto adicional de transcrições digitais identificadas como BHS, com indicação da edição-base Biblia Hebraica Stuttgartensia, quinta edição revista. A página institucional da Society of Biblical Literature (SBL) confirma que disponibiliza o texto integral da BHS e livros individuais para leitura online. Esclarece, porém, que os arquivos digitais para download não contêm o aparato crítico e que a Bíblia online é baseada na BHS, © Deutsche Bibelgesellschaft.
+
+Fonte institucional: SBL, “Biblia Hebraica Stuttgartensia”:
+https://www.sbl-site.org/resources/digital-texts/biblia-hebraica-stuttgartensia/
+
+Para as passagens abaixo, foram consultadas páginas de texto hebraico que se identificam como BHS e declaram a base editorial da quinta edição revista. Como não foi possível auditar o processo técnico de transcrição dessas páginas nem confrontar as páginas impressas, a classificação é **transcrição digital atribuída à BHS — conferência preliminar**, não consulta direta da edição impressa.
+
+Passagens conferidas no texto de leitura:
+
+- **Êxodo 14:** em 14:13, a exortação contém אַל־תִּירָאוּ (ʾal-tîrāʾû, “não temais”). O texto situa a fala no contexto de ameaça concreta, antes da ação libertadora narrada. A consulta não autoriza transformar a frase em regra universal de que o medo desaparece imediatamente.
+- **Números 14:** foi consultado o capítulo no texto hebraico identificado como BHS. O recorte acessível confirma a narrativa de temor, murmuração e recusa do povo; a análise das formas de אמן exige conferência versículo a versículo no texto integral antes de registrar cada ocorrência como morfologicamente auditada.
+- **Deuteronômio 1:** foi consultado o capítulo no texto hebraico identificado como BHS. O recorte acessível confirma o contexto retrospectivo do discurso de Moisés; a forma específica de incredulidade em 1:32 ainda precisa ser conferida diretamente na linha integral antes de ser transcrita como resultado desta atualização.
+- **Salmo 27:** 27:1 contém מִמִּי אִירָא (“de quem terei medo?”); 27:3 declara לֹא־יִירָא לִבִּי (“meu coração não temerá”) diante de um acampamento hostil; 27:13 contém לולא האמנתי (“se eu não tivesse crido/confiado”), ligando confiança e esperança na bondade de YHWH. O salmo também contém súplica e pedido de auxílio; não deve ser reduzido a uma declaração de invulnerabilidade emocional.
+- **Salmo 37:3–7:** 37:3 apresenta בְּטַח בַּיהוָה (bəṭaḥ baYHWH, “confia em YHWH”) e וּרְעֵה אֱמוּנָה (ûrəʿēh ʾĕmûnāh), cuja tradução contextual permanece debatida. O texto confirma as formas, mas não resolve sozinho as opções semânticas de וּרְעֵה.
+- **Salmo 62:** foi consultado o capítulo no texto hebraico identificado como BHS. A consulta preliminar confirma a composição do salmo em torno de Deus como rocha, salvação e refúgio; a ocorrência específica de בִּטְחוּ em 62:9 deve ser transcrita após conferência integral da linha do versículo, não inferida do título ou de traduções.
+- **Provérbios 3:5–8:** 3:5 contém בְּטַח אֶל־יְהוָה בְּכָל־לִבֶּךָ (“confia em YHWH de todo o teu coração”) e וְאֶל־בִּינָתְךָ אַל־תִּשָּׁעֵן (“não te apoies no teu próprio entendimento”). A formulação não exige abandono da razão; a oposição do provérbio é entre autossuficiência e confiança em YHWH.
+- **Isaías 7:1–9:** o texto hebraico consultado identifica a crise nos dias de Acaz, a ameaça de Rezim e Peca e a perturbação da casa de Davi. Em 7:4 aparece אַל־תִּירָא (“não temas”); a conferência do jogo verbal de אמן em 7:9 permanece nos cadernos exegéticos anteriores, mas ainda requer conferência integral e morfológica da linha na edição BHS para este inventário.
+
+**Habacuque 2:4 — conferência adicional:** a transcrição digital identificada como BHS apresenta וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה (weṣaddîq beʾĕmûnātô yiḥyeh), com sufixo de terceira pessoa masculina singular em אֱמוּנָתוֹ (“sua fé/fidelidade”). O dado confirma a diferença formal em relação à leitura LXX consultada em Rahlfs–Hanhart, ἐκ πίστεώς μου (“por minha fé/fidelidade”). A diferença não deve ser apagada; sua interpretação e recepção no NT pertencem ao Lote B.
+
+Páginas consultadas:
+- Habacuque 2: https://www.widercanon.com/bhs/hc/2/
+- Salmo 27: https://www.widercanon.com/bhs/sl/27/
+- Salmo 37: https://www.widercanon.com/bhs/sl/37/
+- Salmo 62: https://www.widercanon.com/bhs/sl/62/
+- Provérbios 3: https://www.widercanon.com/bhs/pv/3/
+- Isaías 7: https://www.widercanon.com/bhs/is/7/
+- Êxodo 14: https://www.widercanon.com/bhs/ex/14/
+- Números 14: https://www.widercanon.com/bhs/nm/14/
+- Deuteronômio 1: https://www.widercanon.com/bhs/dt/1/
+
+**Limite:** a SBL confirma a existência do texto BHS online, mas o aparato crítico não foi consultado. As páginas de transcrição são ferramentas de conferência do texto de leitura, não evidência de que o aparato ou os manuscritos foram examinados.
+
+### 12.2. Novo Testamento — comentários textuais consultados, sem acesso direto aos aparatos NA28/UBS5
+
+Foram consultadas notas textuais detalhadas da NET Bible para quatro variantes prioritárias e uma passagem de citação. Elas fornecem leituras, testemunhos manuscritos e avaliação editorial; são **comentário textual secundário**, não consulta direta aos aparatos impressos de NA28 ou UBS5.
+
+#### Marcos 1:14 — “evangelho de Deus” / “evangelho do Reino de Deus”
+
+A nota textual da NET registra que muitos testemunhos, sobretudo posteriores, acrescentam τῆς βασιλείας (“do Reino”) entre τὸ εὐαγγέλιον e τοῦ θεοῦ. A leitura mais curta (“o evangelho de Deus”) conta com apoio externo significativamente mais forte, incluindo א, B, L, Θ e outros testemunhos. A nota considera provável que a expressão mais longa tenha surgido por harmonização com a linguagem sinótica sobre o Reino, e não que a curta tenha sido abreviada. A leitura mais curta é favorecida pela avaliação da NET.
+
+**Limite:** não se declara a conferência da unidade no aparato NA28/UBS5. A presença de “Reino de Deus” em Mc 1:15 deve ser preservada no contexto; a variante de 1:14 não elimina o tema do Reino no início do ministério de Jesus.
+
+Fonte: NET Bible, nota textual de Mc 1:14:
+https://classic.net.bible.org/passage.php?passage=Mar+1%3A14
+
+#### Marcos 9:29 — “oração” / “oração e jejum”
+
+A nota textual da NET registra que muitos testemunhos, inclusive antigos e importantes, trazem καὶ νηστείᾳ (“e jejum”) após “oração”. Entretanto, א* e B, descritos na nota como testemunhos especialmente importantes, além de outros, omitem a expressão. A NET favorece a leitura mais curta, observando que a adição pode refletir a ênfase no jejum em setores da Igreja antiga.
+
+**Consequência editorial:** não usar Mc 9:29 como prova textual segura de que o jejum é condição necessária para a expulsão de determinado tipo de demônio. A questão deve ser tratada com a variante explicitada.
+
+Fonte: NET Bible, nota textual de Mc 9:29:
+https://classic.net.bible.org/passage.php?passage=Mar+9%3A28%2C29
+
+#### João 20:31 — πιστεύητε / πιστεύσητε
+
+A NET registra duas leituras:
+- πιστεύητε (pisteúēte), presente do subjuntivo, apoiado por P66vid, א*, B, Θ, 0250 e outros;
+- πιστεύσητε (pisteúsēte), aoristo do subjuntivo, apoiado por א², A, C, D, L, W, Ψ, famílias de manuscritos e outros.
+
+A nota considera os testemunhos da leitura presente um pouco superiores, mas reconhece apoio significativo para ambas. Ela registra que a oposição “presente = fortalecer cristãos já crentes” e “aoristo = levar não crentes à conversão” é frequentemente proposta, mas não deve ser convertida em regra mecânica de aspecto verbal nem em prova conclusiva sobre o público e a finalidade exclusiva do Evangelho.
+
+**Limite:** comentário textual NET consultado; aparato NA28/UBS5 não consultado diretamente.
+
+Fonte: NET Bible, nota textual de Jo 20:31:
+https://classic.net.bible.org/passage.php?mode=print&passage=Joh+20%3A31
+
+#### Romanos 10:17 — Χριστοῦ / θεοῦ
+
+A nota textual da NET registra:
+- Χριστοῦ (“de Cristo”), apoiado por P46vid, א*, B, C, D*, 6, 81, 629, 1506, 1739 e outros;
+- θεοῦ (“de Deus”), presente em muitos manuscritos, incluindo א¹, A, D¹, Ψ, 33, 1881, tradição majoritária e siríaca.
+
+A NET considera a evidência externa fortemente favorável a Χριστοῦ e também apresenta argumento interno: “palavra de Cristo” seria uma expressão menos previsível, enquanto “palavra de Deus” poderia representar normalização scribal. A nota considera mais provável o genitivo objetivo (“a mensagem acerca de Cristo”), embora reconheça a possibilidade subjetiva (“Cristo é quem fala”).
+
+**Limite:** trata-se da avaliação textual e tradutória da NET, não de consulta direta ao aparato NA28/UBS5.
+
+Fonte: NET Bible, nota textual de Rm 10:17:
+https://classic.net.bible.org/passage.php?passage=Rom+10%3A8-10%2C17
+
+#### Hebreus 10:37–38 — citação de Habacuque
+
+A nota da NET identifica Hb 10:37 como citação de Is 26:20 e Hc 2:3, e Hb 10:38 como citação de Hc 2:4. A forma traduzida “meu justo viverá pela fé” e a expressão seguinte “minha alma” mostram como o autor de Hebreus incorpora a linguagem da citação no argumento de perseverança. A consulta da NET não oferece, na nota acessada, aparato detalhado que resolva a posição de μου em todas as formas da tradição grega; portanto, a questão permanece aberta para cotejo direto de NA28/UBS5 e das formas da LXX.
+
+Fontes:
+- NET Bible, Hb 10:37–38: https://classic.net.bible.org/passage.php?passage=Heb+10%3A37%2C38
+- NET Bible, Hb 10:38: https://classic.net.bible.org/passage.php?passage=Heb+10%3A38
+
+### 12.3. Acesso a NA28 e UBS5 — resultado documental
+
+A página institucional da SBL informa que o texto de leitura da UBS Greek New Testament disponibilizado por sua parceria com a Deutsche Bibelgesellschaft é o texto superior sem aparato crítico e que o acesso aos recursos é restrito a membros da SBL. A mesma página explica que o SBLGNT registra diferenças entre edições publicadas, não variantes manuscritas completas; portanto, seu aparato não substitui NA28/UBS5.
+
+A Deutsche Bibelgesellschaft explica que NA28 e UBS5 apresentam texto e aparato crítico, mas com objetivos editoriais distintos: NA28 oferece aparato mais amplo para pesquisa textual; UBS5 seleciona variantes relevantes para tradutores e estudantes, com seleção diferente de testemunhos.
+
+**Conclusão de acesso:** nesta sessão foi possível localizar e consultar comentários textuais secundários da NET, mas não foi obtido acesso verificável aos aparatos críticos de NA28/UBS5 nas passagens do corpus. A limitação permanece explícita. Não registrar “NA28 conferida” ou “UBS5 conferida” com base nas notas da NET.
+
+Fontes:
+- SBL, recursos digitais e limites do SBLGNT/UBS: https://www.sbl-site.org/resources/digital-texts/
+- Deutsche Bibelgesellschaft, comparação NA28–UBS5: https://www.die-bibel.de/en/en/bible-society-and-biblical-studies/greek-new-testament/comparison-na28-ubs5/
+- NET Bible, notas textuais das passagens acima.
+
+### 12.4. Peshitta — identificação mais precisa da edição do Novo Testamento
+
+A investigação bibliográfica localizou uma distinção importante. A edição crítica de Leiden descrita pela Brill/Peshitta Institute é uma edição acadêmica do **Antigo Testamento siríaco**. Um guia acadêmico da biblioteca do Southern Baptist Theological Seminary distingue:
+- Leiden Peshitta: edição crítica do AT;
+- The Antioch Bible: inclui AT e NT, mas não é edição crítica; o NT toma como base a edição da British and Foreign Bible Society de 1920;
+- The New Testament in Syriac (1919): edição completa do NT siríaco; os Evangelhos baseiam-se na edição crítica de Gwilliam e Pusey (1901); Atos, Tiago, 1 Pedro, 1 João, epístolas paulinas e Hebreus seguem edição iniciada por Gwilliam e concluída por Pinkerton; 2 Pedro, 2–3 João, Judas e Apocalipse não pertenciam originalmente ao cânon da Peshitta, e Apocalipse segue a edição de Gwynn (1897); os demais livros seguem a revisão filoxeniana.
+
+Essa fonte secundária institucional fornece uma rota bibliográfica mais precisa, mas não equivale à consulta dos volumes impressos. Para o estudo da Fé, deve-se identificar qual edição siríaca será utilizada para cada livro do NT, sem tratar todo o NT siríaco como se fosse uma única edição crítica homogênea.
+
+Fonte: Southern Baptist Theological Seminary, “Syriac: Texts”:
+https://sbts.libguides.com/c.php?g=777169&p=5574479
+
+A Brill confirma que a edição crítica de Peshitta Online é a primeira edição acadêmica do texto do Antigo Testamento siríaco e apresenta evidência de manuscritos antigos conhecidos e introduções aos livros:
+https://scholarlyeditions.brill.com/peso/
+
+### 12.5. Matriz atualizada — estado real da conferência
+
+| Fonte | Passagens/itens conferidos nesta atualização | Classificação | O que permanece pendente |
+|---|---|---|---|
+| BHS, por transcrição digital identificada como BHS | Êx 14; Nm 14; Dt 1; Sl 27; Sl 37; Sl 62; Pv 3; Is 7; Hc 2 | Texto de leitura em transcrição digital; conferência preliminar | Conferência integral versículo a versículo; edição impressa; aparato crítico |
+| SBL, página institucional BHS | Descrição da BHS e do acesso online | Fonte institucional de identificação | Não substitui cotejo do texto de cada passagem |
+| NET Bible, comentário textual | Mc 1:14; Mc 9:29; Jo 20:31; Rm 10:17; Hb 10:37–38 | Comentário textual secundário com testemunhos e avaliação editorial | Aparatos NA28/UBS5 não consultados |
+| NA28 | Edição identificada | Não conferida diretamente | Texto/aparato das passagens prioritárias |
+| UBS5 | Edição identificada | Não conferida diretamente | Texto/aparato das passagens prioritárias |
+| LXX Rahlfs–Hanhart | Gn 15:6; Hc 2:4 | Texto de leitura eletrônico identificado | Êx 14 e demais passagens; aparato |
+| Peshitta AT | Hc 2:4 em portal eletrônico preliminar; edição Leiden identificada | Testemunho eletrônico preliminar / edição crítica localizada | Cotejo direto no texto crítico e aparato |
+| Peshitta NT | Rm 3:3 em portal eletrônico preliminar; bibliografia de edições identificada | Testemunho eletrônico preliminar / bibliografia mais precisa | Definir edição por livro e cotejar diretamente |
+
+### 12.6. Avaliação do avanço
+
+O Lote A avançou de forma concreta em duas frentes:
+
+1. **Texto hebraico:** a conferência passou de uma única passagem em transcrição hebraica preliminar para um conjunto adicional de capítulos em transcrições digitais identificadas como BHS. Isso permite validar algumas formas e contextos, mas ainda não autoriza declarar o aparato da BHS consultado nem todas as passagens integralmente auditadas.
+2. **Novo Testamento:** foram obtidas notas textuais detalhadas da NET para quatro variantes centrais e para a citação de Habacuque em Hebreus. Elas permitem mapear testemunhos e avaliações editoriais preliminares, mas não substituem NA28/UBS5.
+
+**O Lote A permanece aberto.** Pendências prioritárias:
+- conferir integralmente, versículo a versículo, as formas-chave na BHS;
+- localizar acesso real aos aparatos NA28/UBS5 ou registrar formalmente a indisponibilidade e usar comentários textuais críticos identificados como fontes secundárias;
+- conferir Êx 14 e demais passagens-chave na LXX Rahlfs–Hanhart;
+- acessar diretamente o texto da Peshitta Leiden nos livros pertinentes e identificar a edição siríaca do NT por livro;
+- revisar a proveniência de cada recurso eletrônico e evitar classificar transcrição derivada como edição crítica consultada.
+
+**Controle editorial:** versão 0.3.0, caderno de pesquisa, EM_ELABORACAO, NAO_APROVADO. Não é TE final e não autoriza a produção de TD, FE ou FE-NA.
+
+## 13. Atualização da conferência — 0.4.0
+
+### 13.1. Êxodo 14 na Septuaginta — cotejo de Rahlfs–Hanhart
+
+Foi obtida consulta direta ao texto de leitura da **Septuaginta, edição de Alfred Rahlfs, segunda edição revista por Robert Hanhart (2006), Deutsche Bibelgesellschaft**, na plataforma die-bibel.de. A identificação da edição aparece ao final do capítulo consultado. O texto foi conferido especialmente em Êx 14:10–14 e 14:30–31.
+
+Fonte primária de leitura:
+https://www.die-bibel.de/en/bible/LXX/EXO.14
+
+A página institucional apresenta a identificação editorial: *Septuaginta*, ed. Alfred Rahlfs, segunda edição revista, ed. Robert Hanhart, © 2006 Deutsche Bibelgesellschaft. O mesmo capítulo foi confrontado com a transcrição Rahlfs da Koine Bible, como controle secundário de leitura:
+https://thekoinebible.com/text/rahlfs/exodus/14.html
+
+**Êxodo 14:10 — medo diante da ameaça concreta**
+A LXX lê: ἐφοβήθησαν σφόδρα (*ephobḗthēsan sphódra*), “temeram muito/intensamente”, seguida de ἀνεβόησαν (*anebóēsan*), “clamaram”, em direção ao Senhor. O texto grego apresenta o medo como reação à aproximação do exército egípcio, não como uma abstração ou prova isolada de ausência de fé.
+
+**Êxodo 14:13–14 — coragem, posição e ação divina**
+A fala de Moisés começa com Θαρσεῖτε (*tharseîte*), imperativo plural de θαρσέω, “tende coragem / recobrai ânimo”; segue στῆτε (*stḗte*), “permanecei de pé / ficai firmes”, e o imperativo ὁρᾶτε (*horâte*), “vede”, a σωτηρία (*sōtēría*), “salvação/livramento”, que vem de Deus. No v. 14, κύριος πολεμήσει περὶ ὑμῶν (*kýrios polemḗsei perí hymôn*), “o Senhor combaterá por vós”, e o povo deverá aquietar-se/silenciar-se (σιγήσετε, *sigḗsete*).
+
+Observação: o imperativo de coragem não apaga o medo descrito no v. 10; ele é pronunciado dentro da crise. Também não deve ser convertido em fórmula geral que prometa a todo fiel um livramento físico idêntico.
+
+**Êxodo 14:31 — temor do Senhor e fé após o acontecimento**
+A LXX lê: ἐφοβήθη δὲ ὁ λαὸς τὸν κύριον (*ephobḗthē dè ho laòs tòn ký rion*, “e o povo temeu o Senhor”) e ἐπίστευσαν τῷ θεῷ καὶ Μωυσῇ τῷ θεράποντι αὐτοῦ (*epísteusan tō̂ theō̂ kaì Mōyseî tō̂ therapónti autoû*, “e creram/confiaram em Deus e em Moisés, seu servo”).
+
+Dois pontos exegéticos:
+1. O verbo da família φοβέομαι aparece no v. 10 para o medo intenso diante dos egípcios e no v. 31 para o temor do Senhor. O objeto e o contexto mudam a função semântica: o primeiro descreve terror diante de ameaça; o segundo integra a resposta reverente ao reconhecimento da ação divina.
+2. O verbo πιστεύω aparece no v. 31 para a confiança/crença do povo após ver a grande ação de YHWH. O texto não diz que a fé foi uma força mental que produziu a abertura do mar; na sequência narrativa, a confiança é relatada em resposta à ação salvadora já realizada.
+
+A redação grega do v. 31 inclui tanto Deus quanto Moisés, “seu servo”, como complementos de πιστεύω. Isso não equipara Moisés a Deus: a aposição “seu servo” explicita a posição subordinada de Moisés na narrativa.
+
+**Limite textual:** esta consulta verifica o texto de leitura de Rahlfs–Hanhart. Não foi consultado o aparato crítico de Göttingen para Êxodo; não se afirma que variantes manuscritas da LXX tenham sido exaustivamente examinadas.
+
+Fontes de conferência:
+- Deutsche Bibelgesellschaft, LXX Rahlfs–Hanhart, Êx 14:10–31: https://www.die-bibel.de/en/bible/LXX/EXO.14
+- The Koine Bible, Rahlfs Septuagint, Êx 14: https://thekoinebible.com/text/rahlfs/exodus/14.html
+- STEP Bible, índice da Septuaginta Rahlfs morfologicamente marcada: https://www.stepbible.org/version.jsp?version=LXX
+
+### 13.2. BHS — verificação específica de Deuteronômio 1:32 e Números 14:11
+
+Foi feita conferência adicional das formas hebraicas relevantes em transcrições digitais do texto massorético. A consulta confirma as formas, mas a proveniência de cada recurso precisa permanecer explícita.
+
+**Deuteronômio 1:32**
+Texto: וּבַדָּבָר הַזֶּה אֵינְכֶם מַאֲמִינִם בַּיהוָה אֱלֹהֵיכֶם׃
+Transliteração: *ûḇaddāḇār hazzeh ʾênḵem maʾămînîm baYHWH ʾĕlōhêḵem*.
+A forma מַאֲמִינִם (*maʾămînîm*) é particípio Hifil masculino plural de אמן, em construção negativa: “neste assunto, não estais crendo/confiando em YHWH, vosso Deus”. O contexto imediato é a memória da condução divina no deserto e da promessa de entrada na terra; não se trata de ausência de informação, mas da resposta do povo à palavra e aos atos já testemunhados.
+
+Fontes:
+- Texto hebraico de Deuteronômio 1:32, transcrição digital: https://www.widercanon.com/bhs/dt/1/
+- Texto hebraico com versículo e forma vocalizada: https://www.chabad.org/torah-texts/9965/Tanakh-The-Hebrew-Bible/Torah-The-Pentateuch/Devarim-Deuteronomy/Chapter-1
+- Registro bibliográfico de BHS em PDF, com Dt 1:32: https://www.famigliedellavisitazione.it/wp/wp-content/uploads/Lectio/Archivi/BIBBIA_EBRAICA_STUTTGARTENSIA_%28BHS%29.pdf
+
+**Números 14:11**
+A formulação do texto massorético é עַד־אָנָה לֹא יַאֲמִינוּ בִי (*ʿad-ʾānāh lōʾ yaʾămînû bî*), “até quando não crerão/confiarão em mim?”. A forma יַאֲמִינוּ (*yaʾămînû*) é Hifil imperfeito, terceira pessoa masculina plural, de אמן. O contexto associa a pergunta divina à recusa reiterada do povo em confiar, apesar dos sinais realizados. O versículo não deve ser deslocado para condenar toda experiência de medo ou dúvida em qualquer situação.
+
+Fonte de conferência textual: https://www.sefaria.org/Numbers.14.11
+
+**Classificação:** conferência de texto hebraico vocalizado em recursos digitais; não é declaração de consulta direta ao aparato BHS. O PDF que se identifica como BHS fornece uma confirmação adicional para Deuteronômio 1, mas não foi possível documentar, nesta sessão, cotejo completo de todas as páginas relevantes da edição impressa.
+
+### 13.3. Peshitta Leiden — identificação bibliográfica e limite de acesso
+
+A busca bibliográfica confirmou que o volume pertinente a Êxodo é:
+
+*The Old Testament in Syriac according to the Peshiṭta Version*, Part I, Fascicle 1: *Preface; Genesis; Exodus* (Leiden: E. J. Brill, 1977), preparado pelo Peshitta Institute; a seção de Êxodo foi preparada por M. D. Koster.
+
+Registros bibliográficos independentes:
+- Syriaca.org, registro da edição e da seção de Êxodo: https://syriaca.org/cbss/V22DFMLS
+- Syri.ac, bibliografia anotada, volume 1.1, Leiden 1977: https://syri.ac/bibliography/1290517557
+- Google Books, registro bibliográfico do volume: https://books.google.com/books/about/The_Old_Testament_in_Syriac_according_to.html?id=QrER0gEACAAJ
+
+A plataforma Brill confirma que Peshitta Online é a primeira edição acadêmica do texto siríaco do AT e que apresenta evidência dos manuscritos antigos conhecidos, além de introduções aos livros:
+https://scholarlyeditions.brill.com/peso/
+
+A plataforma Brill utiliza identificadores CTS e disponibiliza exportação do texto e XML TEI a partir do visualizador, conforme sua documentação:
+https://scholarlyeditions.brill.com/about/identifiers/
+https://scholarlyeditions.brill.com/faq/
+
+**Resultado de acesso:** a página de coleção e o catálogo do recurso foram localizados, e a existência de Êxodo na coleção foi confirmada; entretanto, o visualizador não expôs nesta sessão o texto siríaco de Êxodo 14 nem o aparato correspondente em formato legível. Portanto, não se registra consulta direta ao texto crítico de Peshitta Leiden nesta atualização.
+
+**Implicação para o Lote A:** a edição correta está identificada e o caminho de acesso está estabelecido, mas o cotejo textual efetivo permanece pendente. Não usar as formas do portal peshitta.eu como substitutas do texto crítico Leiden.
+
+### 13.4. NA28 — acesso e disponibilidade documental
+
+Foi localizada a edição digital comercial da NA28 com aparato crítico, publicada pela Deutsche Bibelgesellschaft e distribuída em plataforma Verbum/Logos. A descrição confirma que a edição contém texto grego morfologicamente marcado, marcadores de aparato e aparato crítico propriamente dito:
+https://verbum.com/product/29980/nestle-aland-greek-new-testament-28th-edition-with-critical-apparatus
+
+**Resultado de acesso:** a existência da edição digital com aparato está confirmada, mas o acesso ao conteúdo não foi obtido nesta sessão. A nota textual NET permanece fonte secundária para as variantes de Mc 1:14; Mc 9:29; Jo 20:31; Rm 10:17 e Hb 10:37–38. Não registrar consulta direta à NA28.
+
+A UBS5 também permanece sem consulta direta ao aparato. A identificação editorial e a distinção de finalidade em relação à NA28 já estão registradas na atualização 0.3.0.
+
+### 13.5. Matriz de situação — alterações desta atualização
+
+| Frente | Novo resultado | Classificação atual | Pendência |
+|---|---|---|---|
+| LXX Êx 14 | Rahlfs–Hanhart, vv. 10–14 e 30–31 conferidos; edição identificada | Texto de leitura da edição identificada | Aparato Göttingen e cotejo mais amplo de variantes |
+| BHS Dt 1:32 | Forma מַאֲמִינִם conferida em transcrições digitais e PDF identificado como BHS | Texto massorético digital; conferência preliminar | Conferência do aparato e controle de edição |
+| BHS Nm 14:11 | Forma יַאֲמִינוּ conferida em texto hebraico vocalizado | Texto massorético digital; conferência preliminar | Conferência em BHS identificada e aparato |
+| Peshitta Leiden Êxodo | Volume 1.1 (1977), com Êxodo preparado por M. D. Koster, identificado | Edição bibliograficamente confirmada; texto crítico não acessado | Ler Êx 14 no visualizador ou volume e registrar variantes |
+| NA28 | Edição digital com aparato identificada | Acesso comercial identificado; conteúdo não consultado | Obter acesso e conferir unidades prioritárias |
+| UBS5 | Edição identificada anteriormente | Aparato não consultado | Obter acesso e conferir unidades prioritárias |
+
+### 13.6. Avaliação e pendências
+
+O avanço desta atualização é substantivo: Êxodo 14 agora possui cotejo direto do texto de leitura de Rahlfs–Hanhart em pontos centrais para o tema da fé. O texto grego deixa visível a sequência narrativa: medo intenso e clamor (v. 10), exortação à coragem e à contemplação do livramento de Deus (vv. 13–14), e, após a ação divina, temor do Senhor e confiança em Deus e em Moisés, seu servo (v. 31). Essa sequência impede uma leitura simplista segundo a qual a presença inicial do medo seria incompatível com a fé.
+
+Permanecem pendentes:
+- acesso efetivo ao texto crítico Leiden da Peshitta para Êxodo 14 e às passagens pertinentes;
+- aparato NA28 e UBS5, ou documentação de indisponibilidade final e decisão metodológica sobre fontes secundárias;
+- aparato BHS e cotejo integral das formas-chave;
+- ampliação da LXX para as outras passagens do corpus, quando a variante ou a tradução grega puder alterar a análise;
+- conferência de proveniência, edição e limitações de cada testemunho eletrônico.
+
+**Controle editorial:** versão interna 0.4.0, caderno de pesquisa, EM_ELABORACAO, NAO_APROVADO. O Lote A permanece aberto. Não é TE final e não autoriza a produção de TD, FE ou FE-NA.
+
+
+## 13. Atualização da conferência textual — 0.5.0
+
+**Data:** 31/12/2026.  
+**Status:** pesquisa em andamento; não aprovado editorialmente.
+
+Esta atualização registra dois avanços e mantém explícitos os limites de acesso. Não altera o status geral do Lote A.
+
+### 13.1. Peshitta — Êxodo 14 em transcrição digital
+
+Foi consultado o texto siríaco de Êxodo 14 em Peshitta.eu:
+
+https://www.peshitta.eu/ot/exodus/14.html
+
+Foram observadas as seguintes expressões:
+- Êx 14:10: ܘܰܕܚܶܠܘ ܛܳܒ — *wa-ḏḥelū ṭāḇ*, “e temeram muito”.
+- Êx 14:13: ܠܳܐ ܬܶܕܚܠܽܘܢ — *lā teḏḥelūn*, “não temais”.
+- Êx 14:14: ܡܳܪܝܳܐ ܢܶܬܟܰܬܰܫ ܥܰܠ ܐܰܦܰܝ̈ܟܽܘܢ — formulação siríaca do Senhor combatendo em favor do povo.
+- Êx 14:31: ܘܰܕܚܶܠܘ ܥܰܡܳܐ ܡܶܢ ܡܳܪܝܳܐ (“o povo temeu/reverenciou o Senhor”) e ܘܗܰܝܡܶܢܘ ܒܡܳܪܝܳܐ (“creram/confiaram no Senhor”).
+
+A transcrição distingue lexicalmente a raiz siríaca ܕܚܠ (*d-ḥ-l*, temer) da raiz ܗܝܡܢ (*h-y-m-n*, crer/confiar). O contexto diferencia o medo dos egípcios e o temor/reverência ao Senhor. A confiança é relatada após a ação libertadora testemunhada.
+
+**Limite:** a página digital não identifica de forma suficiente edição-base, manuscritos ou aparato. Portanto, o texto foi conferido apenas em transcrição eletrônica pública, não diretamente na edição crítica Leiden/Brill. O caderno específico é:
+`TE_A_FE_LOTE_A_PESHITTA_EXODO_14_v0.1.0.md`.
+
+A página institucional da Brill confirma que Peshitta Online corresponde à edição acadêmica do Peshitta Institute, com evidência dos manuscritos antigos conhecidos, mas o texto crítico de Êxodo 14 não foi acessado nesta etapa:
+https://scholarlyeditions.brill.com/peso/
+
+### 13.2. Habacuque 2:4 e citações no NT — textos de leitura NA28
+
+Foram consultados os textos gregos de leitura disponibilizados pela Deutsche Bibelgesellschaft para NA28:
+- Romanos 1: https://www.die-bibel.de/en/bible/NA28/ROM.1
+- Gálatas 3: https://www.die-bibel.de/en/bible/NA28,NIV/GAL.3
+- Hebreus 10: https://www.die-bibel.de/en/bible/NA28/HEB.10
+
+O cotejo da forma citada mostra:
+- Rm 1:17: ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται — sem μου.
+- Gl 3:11: ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται — sem μου.
+- Hb 10:38: ὁ δὲ δίκαιός μου ἐκ πίστεως ζήσεται — com μου.
+
+Hebreus e a LXX de Hc 2:4 incluem μου, mas sua posição sintática difere: na LXX, πίστεώς μου (“minha fé/fidelidade”); em Hb 10:38, δίκαιός μου (“meu justo”) na sequência do texto grego. Romanos e Gálatas apresentam a citação sem o pronome. A presença do mesmo pronome não deve ser tratada como identidade sintática. As citações devem ser estudadas em seus argumentos próprios: evangelho e justiça em Romanos; Lei, fé e promessa em Gálatas; perseverança e não retroceder em Hebreus.
+
+**Limite:** foram consultados os textos gregos de leitura apresentados como NA28. Não foi consultado o aparato crítico de NA28 nem o aparato UBS5. A consulta ao texto principal não resolve, por si, a história textual nem a sintaxe disputada de Hb 10:38. O caderno específico é:
+`TE_A_FE_LOTE_A_HABACUQUE_2_4_CITACOES_NT_v0.1.0.md`.
+
+A página institucional da Deutsche Bibelgesellschaft descreve NA28 como edição crítica com aparato e explica a diferença funcional entre o aparato NA e a seleção de variantes da UBS:
+https://www.die-bibel.de/en/en/bible-society-and-biblical-studies/greek-new-testament/comparison-na28-ubs5/
+
+### 13.3. Matriz de situação atualizada
+
+| Fonte | Texto de leitura consultado | Aparato crítico consultado? | Observação |
+|---|---|---|---|
+| BHS | Passagens já discriminadas nas atualizações anteriores | Não | Texto de leitura não equivale ao aparato |
+| LXX Rahlfs–Hanhart | Gn 15:6; Êx 14:10–14,30–31; Sl 27, 37, 62; Is 7; Nm 14; Hc 2–3, conforme cadernos específicos | Não | Não declarar aparato Göttingen/Rahlfs consultado |
+| NA28 | Rm 1:17; Gl 3:11; Hb 10:37–39 | Não | Texto grego de leitura disponível online; variantes/aparato continuam pendentes |
+| UBS5 | Nenhum aparato específico examinado nesta atualização | Não | Edição identificada, não cotejada diretamente nos loci |
+| Peshitta em transcrição digital | Êx 14:10,13–14,31 | Não | Transcrição pública sem edição-base/manuscritos identificados suficientemente |
+| Peshitta Leiden/Brill | Edição identificada; texto crítico de Êxodo 14 não acessado | Não | Acesso ao texto e aparato continua pendente |
+
+### 13.4. Conclusões e limites
+
+1. Êxodo 14 na transcrição siríaca apresenta uma distinção lexical entre medo (*d-ḥ-l*) e crer/confiar (*h-y-m-n*), sem que isso dispense o cotejo na edição crítica.
+2. As formas de Hc 2:4 nas citações do NT não são uniformes: Rm 1:17 e Gl 3:11 não incluem μου; Hb 10:38 inclui.
+3. O texto principal de NA28 foi consultado online, mas os aparatos NA28/UBS5 permanecem não consultados. Não corrigir a matriz anterior para afirmar que variantes foram resolvidas.
+4. O Lote A continua aberto. As pendências de acesso e conferência crítica permanecem substantivas.
+
+**Controle editorial:** caderno de inventário em elaboração; atualização 0.5.0; NÃO APROVADO. Não é TE final e não autoriza TD, FE ou FE-NA.
+
+
+## 14. Atualização da conferência — 0.6.0
+
+**Data:** 31/12/2026.  
+**Status:** pesquisa em andamento; não aprovado editorialmente.  
+**Novo caderno:** `TE_A_FE_LOTE_A_CONFERENCIA_BHS_NUMEROS_HABACUQUE_v0.1.0.md`.
+
+### 14.1. BHS — Números 14
+
+Foi conferido o texto de leitura da BHS em Números 14, na página institucional da Deutsche Bibelgesellschaft:
+https://www.die-bibel.de/en/bible/BHS/NUM.14
+
+Em Nm 14:11, a leitura apresenta וְעַד־אָ֨נָה֙ לֹא־יַאֲמִ֣ינוּ בִ֔י (*weʿaḏ-ʾānāh lōʾ-yaʾămînû bî*), “até quando não confiarão/crerão em mim?”. יַאֲמִינוּ (*yaʾămînû*) é Hifil imperfeito, terceira pessoa masculina plural, da raiz אמן (*ʾ-m-n*). A pergunta divina está ligada ao conjunto de sinais já realizados e à recusa persistente do povo em confiar.
+
+O v. 9, no discurso de Josué e Calebe, contém a exortação a não se rebelar contra YHWH e a não temer o povo da terra. O contexto narrativo inclui medo, murmuração, proposta de retorno ao Egito, rejeição da palavra dos dois espias e ameaça contra eles. A censura de Nm 14:11 não permite concluir que todo medo ou toda experiência de dúvida seja incredulidade culpável; o foco é a recusa persistente da palavra divina neste episódio.
+
+**Limite:** texto de leitura BHS conferido; aparato crítico não consultado.
+
+### 14.2. BHS — Habacuque 2:4
+
+Foi confirmada diretamente na página BHS:
+https://www.die-bibel.de/en/bible/BHS/HAB.2
+
+A leitura de 2:4 é וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה (*weṣaddîq beʾĕmûnātô yiḥyeh*). A forma בֶּאֱמוּנָתוֹ contém אֱמוּנָה (*ʾĕmûnāh*) com sufixo de terceira pessoa masculina singular (“sua”). O campo semântico comporta firmeza, confiabilidade e fidelidade, além de “fé” conforme contexto. A frase deve ser lida no contraste entre o arrogante e o justo, no contexto da visão cujo cumprimento exige espera (2:1–5).
+
+O cotejo da LXX já documentado permanece: Rahlfs–Hanhart apresenta ἐκ πίστεώς μου em Hc 2:4, com μου (“minha”), em contraste com o sufixo “sua” do MT. Nenhum aparato crítico foi consultado para resolver a história textual dessa diferença.
+
+### 14.3. BHS — Habacuque 3:16–19
+
+Foi conferido o texto de leitura BHS:
+https://www.die-bibel.de/en/bible/BHS/HAB.3
+
+O texto registra em 3:16 a reação corporal do profeta: “meu ventre tremeu” e “tremo sob mim” (formas da raiz רגז, *r-g-z*). Em 3:17, a ausência de figos, uvas, azeitonas, alimento nos campos e rebanhos descreve privação material abrangente. Em 3:18, o profeta declara que se alegrará em YHWH e exultará no Deus de sua salvação; em 3:19, declara YHWH como sua força.
+
+**Observação lexical importante:** Hc 3:16–19 não contém o substantivo אֱמוּנָה (*ʾĕmûnāh*) nem o verbo אָמַן (*ʾāman*) como termos explícitos para fé. Sua contribuição para o estudo é contextual e teológica: o profeta reconhece tremor e perda, mas expressa esperança e alegria em Deus. Não se deve converter o texto em promessa de reversão imediata das perdas nem em negação do sofrimento.
+
+### 14.4. LXX — Números 14:11 e a expressão da incredulidade
+
+Foi conferido o texto de leitura da LXX Rahlfs–Hanhart em Números 14:
+https://www.die-bibel.de/bibel/LXX/NUM.14
+
+Em Nm 14:11, a LXX lê: ἕως τίνος οὐ πιστεύουσίν μοι (*héōs tínos ou pisteúousín moi*), “até quando não crerão/confiarão em mim?”, em correspondência com a pergunta hebraica que contém יַאֲמִינוּ בִי. O verbo πιστεύω (*pisteúō*) verte aqui a construção hebraica da raiz אמן, com Deus como objeto da confiança.
+
+O cotejo confirma que, nesta passagem, a LXX escolhe o verbo πιστεύω para expressar a recusa de confiar em Deus. O dado lexical não autoriza equiparar automaticamente todos os usos de אמן e πιστεύω, nem retirar a frase do contexto narrativo.
+
+**Limite:** texto de leitura Rahlfs–Hanhart consultado; aparato crítico da LXX não consultado.
+
+### 14.5. Matriz de conferência BHS atualizada
+
+| Passagem | Texto de leitura BHS conferido | Aparato BHS |
+|---|---|---|
+| Gn 15:1–6 | Sim | Não consultado |
+| Êx 14:10–14 | Sim | Não consultado |
+| Nm 14:1–45 | Sim, com foco em 14:9–11 | Não consultado |
+| Dt 1:19–33 | Sim | Não consultado |
+| Sl 27 | Sim | Não consultado |
+| Sl 37 | Sim | Não consultado |
+| Sl 62 | Sim | Não consultado |
+| Is 7:1–9 | Sim | Não consultado |
+| Hc 2:1–5 | Sim, com foco em 2:4 | Não consultado |
+| Hc 3:16–19 | Sim | Não consultado |
+| Pv 3:5–8 | Não acessado nesta etapa | Não consultado |
+
+**Nota:** “Sim” significa conferência do texto de leitura em página identificada como BHS; não significa consulta ao aparato ou cotejo exaustivo de todos os manuscritos.
+
+### 14.6. Peshitta Leiden — acesso ainda não confirmado para as passagens
+
+A página institucional da Brill confirma que Peshitta Online é a primeira edição acadêmica do texto siríaco do Antigo Testamento, publicada pelo Peshitta Institute em Amsterdam em nome da International Organization for the Study of the Old Testament, apresentando evidência dos manuscritos antigos conhecidos e introduções aos livros:
+https://scholarlyeditions.brill.com/peso/
+
+O índice eletrônico da coleção lista obras para Gênesis, Êxodo, Levítico, Números e Deuteronômio, entre outros livros:
+https://scholarlyeditions.brill.com/library/urn:cts:syrLit:SyrBible/
+
+Entretanto, nesta sessão o visualizador não expôs o texto crítico de Êxodo 14 em forma legível. Assim, não houve cotejo direto com o texto crítico nem com o aparato. A transcrição de Peshitta.eu continua classificada apenas como testemunho eletrônico preliminar, sem identificação suficiente da edição-base e dos manuscritos.
+
+### 14.7. Situação consolidada após 0.6.0
+
+- **BHS:** texto de leitura diretamente conferido em dez unidades relevantes (Gn 15; Êx 14; Nm 14; Dt 1; Sl 27; Sl 37; Sl 62; Is 7; Hc 2; Hc 3). Pv 3:5–8 permanece sem conferência BHS nesta etapa. Aparato BHS não consultado.
+- **LXX Rahlfs–Hanhart:** texto de leitura conferido em Gn 15:6; Êx 14; Nm 14; Sl 27, Sl 37, Sl 62; Is 7; Hc 2. Hc 3 foi identificado na busca, mas o cotejo completo ainda não foi registrado. Aparato crítico não consultado.
+- **NA28:** textos de leitura consultados nos loci já documentados; aparatos não consultados.
+- **UBS5:** edição identificada; aparatos não consultados.
+- **Peshitta AT:** transcrições digitais preliminares consultadas em Hc 2:4 e Êx 14; edição crítica Leiden/Brill identificada, mas texto crítico específico não acessado.
+- **Peshitta NT:** Rm 3:3 em transcrição digital preliminar; edição crítica e aparato não conferidos.
+
+**Próximas pendências do Lote A:**
+1. conferir BHS de Provérbios 3:5–8;
+2. conferir LXX em Habacuque 3 e, conforme relevância, outras unidades ainda não cotejadas;
+3. obter acesso efetivo aos aparatos NA28/UBS5 ou registrar formalmente a impossibilidade e manter a classificação das fontes secundárias;
+4. obter acesso efetivo ao texto crítico Peshitta Leiden nas passagens pertinentes e identificar com precisão a tradição/edição do NT siríaco;
+5. consolidar a bibliografia com dados completos e proveniência uniforme.
+
+**Controle editorial:** atualização 0.6.0; pesquisa em andamento; EM_ELABORACAO; NAO_APROVADO. O Lote A permanece aberto. Este documento não é TE final e não autoriza TD, FE ou FE-NA.
