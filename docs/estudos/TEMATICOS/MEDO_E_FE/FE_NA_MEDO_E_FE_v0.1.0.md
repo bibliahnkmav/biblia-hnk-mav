@@ -4,8 +4,8 @@ study_model: FE-NA
 title: "Medo e Fé — Enfrentar o medo e permanecer no caminho da recuperação"
 version: 0.1.0
 date: 2026-12-31
-status: MINUTA_PARA_REVISAO
-approval: PENDENTE_DE_APROVACAO
+status: APROVADO
+approval: APROVADO
 foundation_te: docs/estudos/TEMATICOS/MEDO_E_FE/TE_MEDO_E_FE_v0.2.0.md
 foundation_td: docs/estudos/TEMATICOS/MEDO_E_FE/TD_MEDO_E_FE_v0.1.0.md
 foundation_fe: docs/estudos/TEMATICOS/MEDO_E_FE/FE_MEDO_E_FE_v0.1.0.md
@@ -19,7 +19,7 @@ duration_minutes: 15
 
 **Modelo:** FE-NA — Focado para Espiritualidade, modalidade contextual para clínicas e ambientes de recuperação  
 **Versão:** 0.1.0  
-**Status:** MINUTA PARA REVISÃO — NÃO APROVADA  
+**Status:** APROVADO  
 **Duração prevista:** 15 minutos  
 **Público:** pessoas em contextos de recuperação; não pressupõe que todos participem de Narcóticos Anônimos (NA).  
 **Fundamento bíblico:** TE — Medo e Fé v0.2.0 e TD — Medo e Fé v0.1.0, ambos aprovados.  
@@ -237,10 +237,10 @@ Use frases simples, acolhedoras e diretas. Evite termos técnicos sem explicaç�
 - **TE de fundamento:** Medo e Fé v0.2.0 — aprovado.
 - **TD de fundamento:** Medo e Fé v0.1.0 — aprovado.
 - **FE oficial de referência:** Medo e Fé v0.1.0 — aprovado.
-- **Status deste FE-NA:** minuta para revisão; não aprovado.
+- **Status deste FE-NA:** APROVADO — v0.1.0.
 - **Duração planejada:** 15 minutos.
 - **Público:** clínicas e ambientes de recuperação; não pressupõe participação em NA.
 - **Modalidade:** contextual, distinta do FE oficial.
 - **Integridade bíblica:** preserva “Deus” no conteúdo bíblico e não altera o texto canônico.
 - **Separação de fontes:** diferencia Bíblia, literatura de NA, aplicação pastoral e cuidados do ambiente de recuperação.
-- **Próxima etapa:** revisão e aprovação específica do FE-NA.
+- **Aprovação:** registrada em `REGISTRO_APROVACAO_FE_NA_MEDO_E_FE_v0.1.0.md`.
