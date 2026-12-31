@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.8  
-**Status:** EM_REVISAO — revisão de coerência literária, teológica e canônica  
+**Versão:** 0.1.9  
+**Status:** EM_REVISAO — auditoria morfológica e padronização de transliteração  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -630,3 +630,69 @@ O Salmo 91 proclama que o Altíssimo é refúgio confiável, que o fiel pode hab
 7. Fazer leitura integral do TE para eliminar duplicações, inconsistências e afirmações mais fortes do que suas fontes.
 
 **Registro da revisão:** v0.1.8 conclui a revisão de coerência literária, teológica e canônica em nível interpretativo. Não representa auditoria final de todas as formas hebraicas nem aprovação editorial. O texto HNK-MAV permanece inalterado; o TE continua EM_REVISAO.
+
+
+## 22. Auditoria morfológica e padronização de transliteração — v0.1.9
+
+### 22.1 Convenção adotada
+Para esta revisão, adota-se transliteração acadêmica simplificada, mantendo sinais distintivos quando relevantes: ḥ (ח), ṭ (ט), ṣ (צ), š (שׁ), ś (שׂ), ḵ (ך/כ), ḇ (ב), ḏ (ד), ṯ (ת), q (ק), ‘ (ע) e ’ (א). A pronúncia aproximada em português, quando incluída, é apenas auxílio didático e não substitui a transliteração.
+
+As formas verbais devem ser apresentadas como aparecem no versículo, seguidas do lema/raiz e da análise morfológica. Não confundir forma flexionada com raiz lexical.
+
+### 22.2 Correções morfológicas confirmadas
+1. **יִתְלוֹנָן — *yit·lōnān*** (v. 1): forma Hitpolel, imperfeito yiqtol, 3ª pessoa masculina singular, da raiz לון (*lûn*), “pernoitar, hospedar-se, passar a noite”. A descrição anterior “reflexiva/intensiva” era ampla demais; a identificação do padrão verbal deve ser específica. No contexto, “permanecerá/pernoitará” sob a sombra do Todo-Poderoso.
+2. **יַצִּילְךָ — *yaṣṣîləḵā*** (v. 3): Hifil imperfeito, 3ª pessoa masculina singular, com sufixo de objeto 2ª pessoa masculina singular: “ele te livrará”. A transliteração anterior *yaṣṣîlḵā* omitia a vogal reduzida representada pelo shewa na sílaba antes do sufixo; adota-se *yaṣṣîləḵā*.
+3. **יָסֶךְ — *yāsēḵ*** (v. 4): forma Hifil imperfeito/jussivo, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), “dar cobertura, cobrir, proteger”. Corrige-se a transliteração anterior *yāsōḵ*, que indicava vogal incorreta. A tradução deve conservar a imagem de cobertura.
+4. **תֶּחְסֶה — *teḥseh*** (v. 4): Qal imperfeito, 2ª pessoa masculina singular, da raiz חסה (*ḥāsāh*), “buscar refúgio, abrigar-se”. O sujeito é o interlocutor: “você encontrará abrigo/refúgio”.
+5. **יַע֥וּף — *yā‘ûp̄*** (v. 5): Qal imperfeito, 3ª pessoa masculina singular, da raiz עוף (*‘ûp̄*), “voar”. Refere-se à flecha que voa durante o dia.
+6. **יַהֲלֹךְ — *yahălōḵ*** (v. 6): Qal imperfeito, 3ª pessoa masculina singular, da raiz הלך (*hālaḵ*), “andar/caminhar”. A peste é poeticamente descrita como algo que caminha na escuridão.
+7. **יָשׁוּד — *yāšûḏ*** (v. 6): Qal imperfeito, 3ª pessoa masculina singular, da raiz שדד (*šāḏaḏ*), “devastar/destruir”. O sujeito é a ameaça descrita como devastação que assola ao meio-dia.
+8. **יִגָּשׁ — *yiggāš*** (v. 7): Qal imperfeito, 3ª pessoa masculina singular, da raiz נגשׁ (*nāgaš*), “aproximar-se/chegar perto”. A oração completa é “a ti não se aproximará”.
+9. **תַּבִּיט — *tabbîṭ*** (v. 8): Hifil imperfeito, 2ª pessoa masculina singular, da raiz נבט (*nāḇaṭ*), “olhar/observar”. A forma não deve ser confundida com o verbo ראה do mesmo versículo.
+10. **תִּרְאֶה — *tir’eh*** (v. 8): Qal imperfeito, 2ª pessoa masculina singular, da raiz ראה (*rā’āh*), “ver”. O paralelismo reúne olhar e ver o resultado/retribuição dos ímpios.
+11. **שַׂמְתָּ — *śamtā*** (v. 9): Qal perfeito, 2ª pessoa masculina singular, da raiz שׂים (*śîm*), “pôr/estabelecer”. A forma é “puseste/estabeleceste”; sua relação sintática com as palavras anteriores permanece discutida.
+12. **יְצַוֶּה — *yəṣawwēh*** (v. 11): Piel imperfeito, 3ª pessoa masculina singular, da raiz צוה (*ṣāwāh*), “ordenar/dar ordem”. Deus é o sujeito da ação.
+13. **לִשְׁמָרְךָ — *lišmārəḵā*** (v. 11): preposição לְ (*lə*, “para”) + Qal infinitivo construto de שמר (*šāmar*, “guardar”) + sufixo de objeto 2ª pessoa masculina singular: “para guardar você”.
+14. **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** (v. 12): Qal imperfeito, 3ª pessoa comum plural, da raiz נשׂא (*nāśā’*), com sufixo objeto 2ª pessoa masculina singular: “eles o carregarão/sustentarão”. O sujeito contextual são os anjos do v. 11.
+15. **תִּגֹּף — *tiggōp̄*** (v. 12): Qal imperfeito, 2ª pessoa masculina singular, da raiz נגף (*nāgap̄*), “bater, ferir, tropeçar contra”. A construção com פֶּן (*pen*) expressa finalidade/precaução: “para que você não bata o pé numa pedra”.
+16. **תִּדְרֹךְ — *tidrōḵ*** e **תִּרְמֹס — *tirmōs*** (v. 13): formas de 2ª pessoa masculina singular, respectivamente Qal imperfeito de דרך (*dāraḵ*, “pisar”) e Qal imperfeito de רמס (*rāmas*, “calcar/esmagar”). O sujeito é o interlocutor.
+17. **חָשַׁק — *ḥāšaḵ*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se”. A transliteração deve terminar em *q*, pois a última consoante é ק; corrige-se qualquer ocorrência anterior de *ḥāšaḵ* para *ḥāšaq*.
+18. **אֲפַלְּטֵהוּ — *’ăpalləṭēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz פלט (*pālaṭ*): “eu o livrarei”.
+19. **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz שׂגב (*śāgaḇ*): “eu o colocarei em segurança/alto refúgio”.
+20. **יָדַע — *yāḏa‘*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz ידע (*yāḏa‘*), “conhecer”. O complemento “meu nome” é objeto do conhecimento.
+21. **יִקְרָאֵנִי — *yiqrā’ēnî*** (v. 15): Qal imperfeito, 3ª pessoa masculina singular, da raiz קרא (*qārā’*), com sufixo objeto 1ª pessoa singular: “ele me invocará”.
+22. **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû*** (v. 15): conjunção + Qal imperfeito, 1ª pessoa comum singular, da raiz ענה (*‘ānāh*), com sufixo objeto 3ª pessoa masculina singular: “e eu lhe responderei”.
+23. **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*** (v. 15): Piel imperfeito, 1ª pessoa comum singular, da raiz חלץ (*ḥālaṣ*), com sufixo objeto 3ª pessoa masculina singular: “eu o livrarei/resgatarei”.
+24. **וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû*** (v. 15): conjunção + Piel imperfeito, 1ª pessoa comum singular, da raiz כבד (*kāḇaḏ*), com sufixo objeto 3ª pessoa masculina singular: “e eu o honrarei”.
+25. **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*** (v. 16): Hifil imperfeito, 1ª pessoa comum singular, da raiz שבע (*śāḇa‘*), com sufixo objeto 3ª pessoa masculina singular: “eu o satisfarei/saciarei”. Não é apenas a forma simples do lema “estar satisfeito”; o causativo atribui a Deus a ação de saciar.
+26. **וְאַרְאֵהוּ — *wə’ar’ēhû*** (v. 16): conjunção + Hifil imperfeito, 1ª pessoa comum singular, da raiz ראה (*rā’āh*), com sufixo objeto 3ª pessoa masculina singular: “e eu lhe mostrarei/farei ver”.
+
+### 22.3 Itens que exigem conferência adicional
+- **וְסֹחֵרָה — *wəsōḥērāh*** (v. 4): substantivo raro; traduções como “escudo”, “broquel” ou “muralha protetora” devem ser avaliadas com léxicos e versões, sem apresentar uma equivalência única como certa.
+- **הַוּוֹת — *hawwōṯ*** (v. 3): substantivo plural de sentido destrutivo; a relação sintática com דֶּבֶר deve ser explicada sem reduzir a expressão a uma doença moderna.
+- **קֶטֶב — *qeṭeḇ*** (v. 6): termo raro de ameaça/aniquilação; “peste”, “devastação” ou “destruição” são escolhas contextuais, e a expressão grega “demônio do meio-dia” pertence à história de tradução/recepção.
+- **שִׁלֻּמַת — *šillumaṯ*** (v. 8): forma nominal ligada a pagamento/retribuição; a expressão deve ser lida como “retribuição dos ímpios”, não apenas “o que acontece”.
+- **תְּאֻנֶּה — *tə’unnēh*** (v. 10): forma rara em construção negativa; requer análise específica, sem traduzi-la como se fosse verbo comum.
+- **שַׁחַל — *šaḥal***, **פֶּתֶן — *peṯen***, **כְּפִיר — *kəp̄îr*** e **תַּנִּין — *tannîn*** (v. 13): os referentes zoológicos e poéticos não devem ser fixados além da evidência lexical.
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*** (v. 16): construção nominal “longura de dias”; não é forma verbal.
+
+### 22.4 Ajustes de consistência no documento
+As seguintes formas devem substituir as grafias anteriores em todas as ocorrências:
+- *yaṣṣîlḵā* → *yaṣṣîləḵā*.
+- *yāsōḵ* → *yāsēḵ*.
+- *ḥāšaḵ* → *ḥāšaq* quando representar חָשַׁק.
+- *’aśbî‘ēhû* deve ser explicado como Hifil causativo “eu o satisfarei”, e não apenas associado ao lema “estar satisfeito”.
+- *yit·lōnān* deve ser identificado especificamente como Hitpolel, não apenas “reflexivo/intensivo”.
+
+### 22.5 Fontes de conferência morfológica
+- Westminster Leningrad Codex (WLC), texto hebraico vocalizado, consultado em interlinear digital com morfologia: https://www.scripture4all.org/OnlineInterlinear/OTpdf/psa91.pdf
+- Interlinear Hebrew Bible, Psalm 91, com análise de formas e sufixos: https://biblehub.com/interlinear/psalms/91.htm
+- Tiqvah, *Psalms 91 Interlinear*, com parsing verbal e nominal por versículo: https://tiqvah.app/interlinear/psalms/91/
+- Open Scriptures Hebrew Bible / OSHB, morfologia e lemas de יִתְלוֹנָן: https://freely-given.org/OBD/ref/HebWrd/PSAc91v1w6.htm
+
+Esses recursos são ferramentas digitais de conferência e não substituem BDB, HALOT, DCH nem uma edição crítica impressa. A morfologia deve ser confirmada pela convergência entre o texto vocalizado e mais de uma análise interlinear; leituras raras continuam assinaladas como pendentes.
+
+### 22.6 Resultado e limites
+Esta auditoria corrige formas que estavam transliteradas ou descritas de modo impreciso e identifica a morfologia de verbos relevantes nos vv. 1–16. Não equivale ainda à análise exaustiva de cada palavra, partícula, acento massorético e variante textual. A próxima leitura deve verificar se as correções foram aplicadas uniformemente em todas as seções anteriores e se cada tradução HNK-MAV corresponde à análise registrada.
+
+**Registro da revisão:** v0.1.9 acrescenta auditoria morfológica, corrige transliterações específicas e distingue forma flexionada, lema e sentido contextual. O TE permanece EM_REVISAO e não está submetido à aprovação final.
