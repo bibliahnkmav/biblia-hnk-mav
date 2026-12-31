@@ -25,7 +25,7 @@ responsible: Ministério Amor e Verdade — responsável editorial
 
 ## 2. Texto bíblico HNK-MAV aprovado
 
-Texto integral: [Salmo 91 — Texto HNK-MAV aprovado](../../../../01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md).
+Texto integral: [Salmo 91 — Texto HNK-MAV aprovado](../../../01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md).
 
 A referência acima aponta para o texto canônico integral, vv. 1–16, incluindo a extensão explicativa aprovada do v. 10, que permanece separada do texto bíblico. O TD não reproduz uma versão alternativa nem altera a redação canônica.
 
