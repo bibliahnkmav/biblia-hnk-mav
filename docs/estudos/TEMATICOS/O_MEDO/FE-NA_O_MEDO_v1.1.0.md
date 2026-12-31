@@ -6,7 +6,7 @@ version: 1.1.0
 date: 2026-12-31
 status: EM_REVISAO
 approval: PENDENTE_DE_NOVA_APROVACAO
-scope: apoio ao pregador em clínicas e ambientes de recuperação; exposição bíblico-pastoral contextual
+scope: roteiro de apoio ao pregador em clínicas e ambientes de recuperação, com mensagem bíblica e orientação pastoral adaptadas a esse contexto
 duration_minutes: 15
 foundation_te: docs/estudos/TEMATICOS/O_MEDO/TE_O_MEDO_v1.0.0.md
 foundation_te_version: 1.0.0
@@ -20,13 +20,13 @@ branch: revisao/linguagem-simples-fe-medo
 # O MEDO NA RECUPERAÇÃO
 ## Enfrentar o hoje com verdade, apoio e confiança em Deus
 
-**Modelo:** FE-NA — Focado para Espiritualidade, modalidade contextual para clínicas e ambientes de recuperação  
+**Modelo:** FE-NA — Focado para Espiritualidade, versão preparada para clínicas e ambientes de recuperação  
 **Versão:** 1.1.0  
 **Status:** EM REVISÃO — proposta de atualização da linguagem  
 **Duração prevista:** aproximadamente 15 minutos  
 **Público:** pessoas em diferentes etapas de recuperação, sem presumir história, diagnóstico, substância ou vínculo com NA.
 
-> **Orientação ao pregador:** este material é uma exposição bíblico-pastoral para ambiente de recuperação. Não é literatura aprovada por NA, não representa a irmandade, não substitui grupos, apadrinhamento, equipe clínica ou tratamento. Leia as passagens na redação canônica HNK-MAV aprovada.
+> **Orientação ao pregador:** este material apresenta uma mensagem bíblica e pastoral para ambientes de recuperação. Não é literatura aprovada por NA, não fala em nome da comunidade de NA e não substitui grupos de apoio, padrinhos, equipe clínica ou tratamento. Leia as passagens na redação canônica HNK-MAV aprovada.
 
 ## 1. Propósito da mensagem
 
@@ -59,15 +59,15 @@ Cada pessoa tem uma história. Nem todos sentem as mesmas coisas, e ninguém dev
 
 A literatura de Narcóticos Anônimos reconhece que o início de uma nova maneira de viver pode ser acompanhado de medo, desconfiança e insegurança. Também descreve a importância do apoio e do companheirismo nesse processo. Essa é uma observação da literatura de NA, não uma afirmação bíblica nem uma descrição obrigatória da experiência de todas as pessoas.
 
-**Transição:** a Bíblia também apresenta pessoas que sentiram medo. Ela não nos chama a fingir que somos invulneráveis, mas a buscar uma resposta que não seja governada pelo medo.
+**Transição:** a Bíblia também apresenta pessoas que sentiram medo. Ela não nos chama a fingir que nada pode nos atingir, mas a buscar uma resposta que não seja controlada pelo medo.
 
 ## 4. Primeiro movimento — O medo de mudar não precisa decidir o futuro
 
 **Leitura bíblica: Deuteronômio 31:6–8.**
 
-Moisés encoraja o povo e Josué diante de uma transição importante. Havia um caminho à frente e responsabilidades que não poderiam ser enfrentadas sem coragem. A base do encorajamento era a presença de Deus com seu povo naquela missão.
+Moisés encoraja o povo e Josué diante de uma grande mudança. Havia um caminho pela frente e responsabilidades que exigiam coragem. A base do encorajamento era a presença de Deus com seu povo naquela missão.
 
-Não devemos retirar a passagem de seu contexto e transformar a promessa dirigida a Israel em garantia de que toda dificuldade pessoal desaparecerá. O princípio que podemos destacar é que o chamado à coragem está ligado à presença e à fidelidade de Deus, não à ilusão de que nunca haverá desafios.
+Não devemos tirar essa passagem de seu contexto e transformar a promessa feita a Israel em garantia de que todos os problemas de qualquer pessoa vão desaparecer. O ensinamento que podemos destacar é que a coragem está ligada à presença e à fidelidade de Deus, e não à ideia de que nunca teremos dificuldades.
 
 Na recuperação, mudar hábitos, rever escolhas e aprender novas respostas pode parecer assustador. O medo do desconhecido pode fazer o passado parecer mais seguro apenas porque é conhecido. Mas algo ser familiar não significa que seja bom ou que precise continuar.
 
@@ -85,7 +85,7 @@ Essa passagem nos ajuda a compreender que fé não é negar a própria realidade
 
 Na recuperação, esconder sentimentos pode dificultar a busca de apoio. Medo, vergonha, culpa, solidão e insegurança podem aparecer em diferentes momentos. Sentir essas coisas não significa que alguém fracassou ou que não esteja fazendo esforço. O importante é não transformar o silêncio, a negação ou o isolamento na única resposta.
 
-**Conexão com a literatura de NA:** o *Guia Introdutório para NA* descreve o inventário pessoal contínuo, associado ao Passo Dez, como uma oportunidade de examinar ações, atitudes e sentimentos. Entre as perguntas sugeridas pela literatura está a observação de antigos padrões de medo, raiva e ressentimento. Aqui, essa referência é apresentada como ferramenta própria da literatura de NA, não como mandamento bíblico nem como substituto de acompanhamento profissional.
+**Conexão com a literatura de NA:** o *Guia Introdutório para NA* descreve a revisão regular da própria conduta, ligada ao Passo Dez, como uma oportunidade de olhar para as próprias ações, atitudes e sentimentos. A literatura também sugere observar padrões antigos de medo, raiva e ressentimento. Essa é uma orientação da literatura de NA; não é um mandamento bíblico e não substitui o acompanhamento de profissionais.
 
 **Aplicação:** quando o medo aparecer, procure reconhecê-lo e comunicá-lo a alguém seguro e responsável. Não espere que a situação se torne uma crise para pedir apoio.
 
@@ -95,13 +95,13 @@ Na recuperação, esconder sentimentos pode dificultar a busca de apoio. Medo, v
 
 **Leitura bíblica: Marcos 4:35–41.**
 
-Os discípulos enfrentaram uma tempestade e tiveram medo. Eles acordaram Jesus e expressaram sua aflição. O texto mostra a autoridade de Jesus sobre a tempestade e também expõe a dificuldade dos discípulos diante do perigo.
+Os discípulos enfrentaram uma tempestade e tiveram medo. Eles acordaram Jesus e mostraram seu medo e sofrimento. O texto mostra a autoridade de Jesus sobre a tempestade e também expõe a dificuldade dos discípulos diante do perigo.
 
 Não devemos usar esse episódio para prometer que toda crise será resolvida imediatamente ou que a pessoa nunca mais enfrentará dificuldades. A passagem nos chama a considerar a quem recorremos quando nos sentimos ameaçados e como a confiança em Jesus pode orientar nossa resposta.
 
 Na vida cotidiana, buscar ajuda é uma atitude de responsabilidade. Isso pode incluir conversar com a equipe da instituição, procurar um profissional, pedir orientação a alguém confiável, participar de grupos de apoio e, quando a pessoa desejar, buscar a companhia de pessoas comprometidas com uma vida saudável.
 
-A linguagem de NA também valoriza o apoio entre companheiros e a procura de ajuda em momentos de dificuldade. Isso deve ser compreendido como uma referência ao modo de funcionamento daquela irmandade, sem confundir seus grupos com a equipe clínica ou com a comunidade cristã.
+A literatura de NA também valoriza o apoio entre pessoas que participam dos grupos e a procura de ajuda nos momentos difíceis. Essa é uma característica da comunidade de NA. Seus grupos não devem ser confundidos com a equipe clínica ou com a comunidade cristã.
 
 **Aplicação:** isolamento não precisa ser a resposta automática ao medo. Há pessoas e serviços adequados aos quais podemos recorrer.
 
@@ -132,7 +132,7 @@ Retome a mensagem:
 - Buscar ajuda é uma atitude de responsabilidade, não de fracasso.
 - O futuro não precisa ser resolvido inteiro hoje; podemos escolher o próximo passo correto.
 
-A fé cristã não promete que a recuperação será livre de dificuldades, que não haverá crises ou que a pessoa nunca sentirá medo. Ela anuncia que podemos buscar a Deus com sinceridade, caminhar em obediência e receber apoio sem fingir que somos autossuficientes.
+A fé cristã não promete que a recuperação será livre de dificuldades, que não haverá crises ou que a pessoa nunca sentirá medo. Ela anuncia que podemos buscar a Deus com sinceridade, caminhar em obediência e receber apoio sem fingir que conseguimos resolver tudo sozinhos.
 
 **Declaração final para reflexão:** “Hoje não preciso resolver tudo. Posso dizer a verdade, buscar ajuda, confiar em Deus e dar o próximo passo responsável.”
 
@@ -152,14 +152,14 @@ Em nome de Jesus. Amém.
 - Não use perguntas que exponham ou constranjam participantes. A participação oral deve ser voluntária.
 - Não diga que sentir medo demonstra falta de fé, falta de vontade ou fracasso na recuperação.
 - Não associe automaticamente medo, ansiedade ou sofrimento a uma ação demoníaca.
-- Não prometa cura, abstinência permanente, ausência de recaídas ou solução imediata de problemas.
+- Não prometa cura, que a pessoa nunca mais voltará a usar, que não haverá recaídas ou que todos os problemas serão resolvidos imediatamente.
 - Não recomende que a pessoa interrompa medicação, acompanhamento clínico ou orientações profissionais.
 - Não trate a oração como substituta de atendimento clínico ou de medidas de segurança.
-- Se alguém relatar risco imediato, ameaça, intenção de autoagressão ou situação de violência, interrompa a dinâmica de exposição e acione os protocolos da instituição e os profissionais responsáveis.
-- Não apresente este roteiro como reunião, literatura ou orientação oficial de NA.
-- Não fale em nome de NA. Quando mencionar a irmandade, identifique a fonte e diferencie sua literatura da exposição bíblica.
+- Se alguém relatar risco imediato, ameaça, intenção de machucar a si mesma ou situação de violência, interrompa a atividade e siga os procedimentos de segurança da instituição, chamando os profissionais responsáveis.
+- Não apresente este roteiro como reunião, livro ou orientação oficial de NA.
+- Não fale em nome de NA. Quando mencionar a comunidade de NA, informe de onde vem a informação e deixe claro o que pertence à literatura de NA e o que é ensinamento bíblico.
 - A expressão “Poder Superior” pode ser explicada ao dialogar com a linguagem de NA. Não deve substituir “Deus” nas leituras bíblicas nem ser imposta aos participantes.
-- Não presuma que todos os participantes sejam cristãos, tenham a mesma compreensão de Deus ou participem de NA. Apresente a mensagem cristã com clareza e respeito, sem constrangimento.
+- Não presuma que todos os participantes sejam cristãos, tenham a mesma compreensão de Deus ou participem de NA. Apresente a mensagem cristã com clareza e respeito, sem pressionar ou envergonhar ninguém.
 
 ## 11. Distinção das fontes e fundamentos
 
@@ -169,14 +169,14 @@ A mensagem bíblica está fundamentada em Deuteronômio 31:6–8; Salmo 56:3–4
 
 ### B. Literatura de Narcóticos Anônimos
 
-Foi consultado o *Guia Introdutório para NA*, literatura de recuperação disponibilizada por Narcóticos Anônimos World Services em português brasileiro. O material trata do medo em diferentes momentos da recuperação, do apoio entre companheiros e do exame contínuo de atitudes e sentimentos no Passo Dez. A referência ao Passo Dez neste FE-NA é contextual e não significa que o passo seja uma passagem bíblica ou uma exigência para todo participante da clínica.
+Foi consultado o *Guia Introdutório para NA*, literatura de recuperação disponibilizada por Narcóticos Anônimos World Services em português brasileiro. O material fala sobre o medo em diferentes momentos da recuperação, o apoio entre participantes e a revisão das próprias atitudes e sentimentos no Passo Dez. A referência ao Passo Dez neste FE-NA serve apenas para dialogar com a linguagem de NA. O passo não é uma passagem bíblica nem uma exigência para todas as pessoas da clínica.
 
 Fonte oficial consultada:
 https://na.org/e-lit/guia-introdutorio-para-na/
 
 ### C. Aplicação pastoral e institucional
 
-As perguntas, exemplos e orientações de acolhimento são aplicações deste roteiro para ambientes de recuperação. Não constituem diagnóstico, psicoterapia, protocolo clínico ou posição oficial de NA. Devem respeitar as normas e os profissionais responsáveis pela instituição.
+As perguntas, exemplos e orientações de acolhimento são aplicações deste roteiro para ambientes de recuperação. Não são diagnóstico, atendimento psicológico, orientação clínica nem posição oficial de NA. Devem respeitar as regras da instituição e as orientações dos profissionais responsáveis.
 
 ## 12. Controle editorial
 
