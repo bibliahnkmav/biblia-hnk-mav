@@ -111,11 +111,11 @@ O roteiro distribui 15 minutos:
 
 O tempo é planejado, mas não cronometrado em apresentação oral real. O pregador deverá ensaiar a leitura das passagens e a exposição completa. Perguntas opcionais substituem parte da exposição e não devem ser adicionadas ao tempo total.
 
-## 8. Pendências antes da aprovação
+## 8. Validação prática pendente após a aprovação
 
 1. Leitura integral em voz alta e ensaio cronometrado.
-2. Revisão final do responsável, com atenção à linguagem adequada ao público da instituição.
-3. A aprovação editorial própria foi registrada em FE-NA — A Fé v1.0.0, preservando a minuta v0.1.0. O ensaio cronometrado continua pendente.
+2. A aprovação editorial própria foi registrada em FE-NA — A Fé v1.0.0, preservando a minuta v0.1.0.
+3. O ensaio cronometrado continua pendente como validação prática recomendada; não é uma pendência de aprovação editorial.
 
 Não há necessidade de reabrir a pesquisa bíblica da TE, salvo se a revisão identificar afirmação que exceda os estudos aprovados. A literatura de NA foi consultada diretamente e está identificada.
 
