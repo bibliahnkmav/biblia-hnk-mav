@@ -1577,7 +1577,7 @@ As formas originais vocalizadas foram mantidas; as transliterações acadêmicas
 
 ## 39. Normalização controlada e revisão da unidade final — vv. 14–16 — v0.1.26
 
-A unidade lexical dos vv. 14–16 foi novamente percorrida. Foram removidas as pronúncias aproximadas em português que duplicavam as transliterações acadêmicas. A revisão manteve as formas hebraicas vocalizadas e seus significados contextuais.
+A unidade lexical dos vv. 14–16 foi novamente percorrida. Nesta segunda conferência, não foram encontradas duplicações remanescentes de pronúncias aproximadas em português junto às transliterações acadêmicas; portanto, nenhuma substituição adicional foi necessária. As formas hebraicas vocalizadas e seus significados contextuais foram mantidos.
 
 ### Formas em destaque
 - **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, afeiçoar-se intensamente.
@@ -1600,4 +1600,4 @@ A unidade lexical dos vv. 14–16 foi novamente percorrida. Foram removidas as p
 4. A análise de כָּבֵד (*kāḇēḏ*) deve distinguir a raiz e seu campo semântico da forma verbal efetiva no versículo.
 5. Esta passagem é uma normalização de apresentação, não uma nova colação independente de todas as formas com uma edição crítica do Texto Massorético.
 
-**Status:** TE Salmo 91 v0.1.26 — EM_REVISAO. Bloco final revisado quanto à apresentação da transliteração. A auditoria integral cruzada de morfologia, referências e fontes ainda precisa ser concluída; o texto canônico HNK-MAV permanece inalterado.
+**Status:** TE Salmo 91 v0.1.26 — EM_REVISAO. Bloco final conferido quanto à apresentação da transliteração, sem novas substituições nesta passagem. A auditoria integral cruzada de morfologia, referências e fontes ainda precisa ser concluída; o texto canônico HNK-MAV permanece inalterado.
