@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.23  
+**Versão:** 0.1.24  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -73,16 +73,16 @@ Texto principal de análise: Texto Massorético hebraico. A transliteração aba
 
 ### 5.3 Versículos 9–13: morada, anjos e animais
 - **מַחְסִי — *maḥsî*:** “meu refúgio”, com sufixo de primeira pessoa. No v. 9, a redação HNK-MAV explicita uma leitura sintática possível: “Pois você declara: ‘O Senhor é meu refúgio’...”. A construção e a mudança de pessoa são debatidas; a explicitação “declara” é editorial, não palavra expressa no hebraico.
-- **מָעוֹן — *mā‘ōn* (maon):** morada, habitação ou refúgio. Retoma o campo de habitar do v. 1.
-- **נֶגַע — *nega‘* (nega):** golpe, aflição, praga ou doença, conforme contexto; não se deve reduzir automaticamente a uma categoria clínica moderna.
-- **אֹהֶל — *’ōhel* (ohel):** tenda, habitação. A tradução “morada” comunica a função da imagem.
-- **מַלְאָךְ — *mal’āḵ* (malach):** mensageiro; no contexto, anjo. A iniciativa é de Deus, que dá ordens para proteção.
-- **דֶּרֶךְ — *dereḵ* (derech):** caminho, percurso ou modo de vida. “Todos os caminhos” não legitima imprudência; Mt 4:6–7 e Lc 4:10–12 mostram Jesus recusando o uso da promessa para testar Deus.
-- **נָשָׂא — *nāśā’* (nasa):** levantar, carregar, sustentar. No v. 12, as mãos dos anjos sustentam a pessoa para que o pé não tropece na pedra.
-- **שַׁחַל — *šaḥal* (shachal):** animal identificado frequentemente como leão, mas a identificação exata é discutida.
-- **פֶּתֶן — *peṯen* (peten):** serpente venenosa, possivelmente cobra. 
-- **כְּפִיר — *kəp̄îr* (kefir):** leão jovem.
-- **תַּנִּין — *tannîn* (tannin):** criatura serpentina/monstruosa, dragão ou serpente, conforme contexto. O v. 13 massorético contém pares de animais perigosos; a redação HNK-MAV aprovada mantém leão e cobra e acrescenta explicação interpretativa sobre intimidação e engano. Isso não é equivalência lexical completa dos quatro termos.
+- **מָעוֹן — *mā‘ōn*:** morada, habitação ou refúgio. Retoma o campo de habitar do v. 1.
+- **נֶגַע — *nega‘*:** golpe, aflição, praga ou doença, conforme contexto; não se deve reduzir automaticamente a uma categoria clínica moderna.
+- **אֹהֶל — *’ōhel*:** tenda, habitação. A tradução “morada” comunica a função da imagem.
+- **מַלְאָךְ — *mal’āḵ*:** mensageiro; no contexto, anjo. A iniciativa é de Deus, que dá ordens para proteção.
+- **דֶּרֶךְ — *dereḵ*:** caminho, percurso ou modo de vida. “Todos os caminhos” não legitima imprudência; Mt 4:6–7 e Lc 4:10–12 mostram Jesus recusando o uso da promessa para testar Deus.
+- **נָשָׂא — *nāśā’*:** levantar, carregar, sustentar. No v. 12, as mãos dos anjos sustentam a pessoa para que o pé não tropece na pedra.
+- **שַׁחַל — *šaḥal*:** animal identificado frequentemente como leão, mas a identificação exata é discutida.
+- **פֶּתֶן — *peṯen*:** serpente venenosa, possivelmente cobra. 
+- **כְּפִיר — *kəp̄îr*:** leão jovem.
+- **תַּנִּין — *tannîn*:** criatura serpentina/monstruosa, dragão ou serpente, conforme contexto. O v. 13 massorético contém pares de animais perigosos; a redação HNK-MAV aprovada mantém leão e cobra e acrescenta explicação interpretativa sobre intimidação e engano. Isso não é equivalência lexical completa dos quatro termos.
 
 ### 5.4 Versículos 14–16: resposta divina
 - **חָשַׁק — *ḥāšaq* (chashaq):** apegar-se, ligar-se, desejar intensamente. No v. 14, descreve vínculo ou afeição dedicada a Deus.
@@ -1515,3 +1515,31 @@ A intervenção foi de auditoria e controle editorial, não de alteração textu
 **Limite:** a seção lexical agrupa vv. 3–8; por isso, uma forma do v. 3 (*yaṣṣîləḵā*) foi incluída nesta passagem, embora a etapa editorial tenha sido denominada bloco vv. 5–8. A normalização não equivale a nova colação independente de cada forma com uma edição crítica do Texto Massorético.
 
 **Status:** TE Salmo 91 v0.1.23 — EM_REVISAO. Segunda passagem de auditoria registrada, sem alterações nas formas deste bloco; próximos blocos: vv. 9–13 e vv. 14–16. Texto canônico HNK-MAV inalterado.
+
+
+## 37. Normalização controlada da transliteração — vv. 9–13 — v0.1.24
+
+Foi revisado o bloco lexical correspondente aos vv. 9–13. Foram retiradas as pronúncias aproximadas em português que apareciam duplicando a transliteração acadêmica. As formas originais hebraicas e as transliterações acadêmicas foram preservadas.
+
+### Formas examinadas
+- **מַחְסִי — *maḥsî*:** meu refúgio.
+- **מָעוֹן — *mā‘ōn*:** morada, habitação ou refúgio.
+- **נֶגַע — *nega‘*:** golpe, aflição, praga ou doença, conforme o contexto.
+- **אֹהֶל — *’ōhel*:** tenda ou habitação.
+- **מַלְאָךְ — *mal’āḵ*:** mensageiro; no contexto, anjo.
+- **דֶּרֶךְ — *dereḵ*:** caminho, percurso ou modo de vida.
+- **נָשָׂא — *nāśā’*:** levantar, carregar ou sustentar.
+- **שַׁחַל — *šaḥal*:** animal frequentemente identificado como leão.
+- **פֶּתֶן — *peṯen*:** serpente venenosa, identificação zoológica não absolutamente segura.
+- **כְּפִיר — *kəp̄îr*:** leão jovem.
+- **תַּנִּין — *tannîn*:** criatura serpentina ou monstruosa, conforme o contexto.
+
+### Controle de qualidade
+1. As transliterações foram mantidas com os sinais diacríticos do padrão acadêmico estabelecido.
+2. As formas entre parênteses que apenas reproduziam uma pronúncia aproximada em português foram removidas.
+3. As traduções contextuais e as ressalvas lexicais foram preservadas.
+4. As entradas desta seção são lemas ou formas lexicais de referência; não devem ser confundidas automaticamente com a forma flexionada exata que aparece em cada versículo. A análise morfológica de cada ocorrência deve continuar vinculada ao texto hebraico vocalizado.
+
+**Resultado:** bloco vv. 9–13 normalizado quanto à apresentação da transliteração, sem alteração do texto bíblico canônico ou das conclusões exegéticas.
+
+**Status:** TE Salmo 91 v0.1.24 — EM_REVISAO. Próxima etapa: auditoria e normalização do bloco vv. 14–16, seguida de conferência cruzada de todo o documento.
