@@ -823,3 +823,66 @@ O comentário de Cambridge registra δειλίας como leitura dos principais m
 Gênesis 15:1 não deve receber uma causa psicológica não declarada para o medo de Abrão; Deuteronômio 31:6–8 deve preservar a transição de liderança e o destinatário comunitário; 2 Timóteo 1:7 deve ser aplicado ao contexto do testemunho e sofrimento cristãos, sem transformar δειλία em sinônimo de toda emoção de medo.
 
 **Status mantido:** EM_ELABORACAO. As três passagens receberam qualificação contextual adicional. A auditoria integral do corpus e das referências ainda precisa ser concluída antes da apresentação do TE para aprovação.
+
+
+## 30. Décima segunda etapa — auditoria de Gênesis 3:8–13 e Salmo 56
+
+### 30.1. Gênesis 3:8–13 — forma verbal, contexto e limites da leitura
+
+**Correção morfológica obrigatória:** em Gênesis 3:10, a forma hebraica do texto é **וָאִירָא** (*wāʾîrāʾ*), Qal wayyiqtol, primeira pessoa comum singular, da raiz ירא (*yrʾ*). Uma nota preliminar da seção 5.1 registrou **יָרֵאתִי** (*yārēʾtî*), forma que não corresponde à grafia efetiva do versículo. A seção exegética 10.1 já apresentava a forma correta; esta seção corrige explicitamente a ocorrência preliminar para que não permaneça contradição interna no documento. A tradução “e tive medo”/“fiquei com medo” é adequada ao contexto.
+
+A sequência narrativa é:
+1. O casal percebe a nudez e faz coberturas (3:7).
+2. Ao ouvir o som do Senhor Deus no jardim, esconde-se (3:8).
+3. O Senhor chama o homem (3:9).
+4. Adão declara que ouviu, teve medo porque estava nu e se escondeu (3:10).
+5. As perguntas divinas conduzem à transgressão; Adão aponta para a mulher e a mulher aponta para a serpente (3:11–13).
+
+A construção de 3:10 associa explicitamente o medo à nudez percebida por Adão. O esconder-se é narrado tanto em 3:8 quanto na explicação do homem em 3:10. A pergunta “Onde estás?” não precisa ser entendida como busca de informação geográfica: a nota da NET considera provável que seja uma pergunta retórica, com força pragmática próxima de “Por que estás te escondendo?”. Essa é uma leitura contextual plausível, não a única tradução literal possível.
+
+O comentário de Bill T. Arnold observa que a narrativa apresenta vergonha diante de Deus e perda da intimidade anteriormente desfrutada no jardim. Essa leitura é coerente com a progressão literária, mas a distinção deve permanecer clara: o texto declara diretamente nudez, medo e ocultação; “perda da intimidade” é síntese teológica do contraste entre Gênesis 2 e 3, não expressão lexical do versículo 10.
+
+**Conclusão exegética revisada:** Gênesis 3 apresenta o medo de Adão em conexão direta com sua percepção de nudez e com o ato de esconder-se, dentro da narrativa da desobediência e da exposição da transgressão. O texto permite relacionar medo, vergonha, ocultação e culpa nesse episódio. Não permite concluir que toda experiência de medo tenha origem em culpa pessoal, nem fornece uma teoria psicológica universal sobre o medo.
+
+### 30.2. Salmo 56 — gênero, estrutura e relação entre medo e confiança
+
+O Salmo 56 é classificado como lamento individual, embora contenha confissões de confiança e louvor. Craig C. Broyles observa que a composição alterna lamento e louvor/confiança, em vez de apresentar uma linha emocional simples e contínua. A declaração de confiança não deve ser tratada como transcrição de uma emoção de coragem permanente do salmista; funciona também como palavra litúrgica que orienta o adorador a confessar sua confiança em Deus no meio da aflição.
+
+Em Salmo 56:3 na numeração de muitas traduções portuguesas/inglesas (56:4 em edições que contam o título como primeiro versículo), lê-se:
+**יוֹם אִירָא אֲנִי אֵלֶיךָ אֶבְטָח**
+*Yôm ʾîrāʾ ʾănî ʾēleḵā ʾeḇṭāḥ.*
+“Quando eu temer, confiarei em ti” (tradução de sentido).
+
+- **אִירָא — ʾîrāʾ:** Qal imperfeito, primeira pessoa comum singular, da raiz ירא (*yrʾ*), “temer”.
+- **אֶבְטָח — ʾeḇṭāḥ:** Qal imperfeito, primeira pessoa comum singular, da raiz בטח (*bṭḥ*), “confiar/estar seguro”.
+- **יוֹם — yôm:** substantivo “dia”; na construção, pode ser entendido temporalmente como “quando/no dia em que”.
+
+A frase não afirma que o medo precisa desaparecer antes de a confiança começar. Ela coloca a confiança como resposta do salmista no contexto em que reconhece a possibilidade de temer. O versículo seguinte (56:4 em muitas traduções; 56:5 em numeração que conta o título) declara que, confiando em Deus, ele não temerá o que o ser humano possa fazer. A progressão é uma confissão de confiança diante de adversários, não negação de que a ameaça ou o medo existam.
+
+O cabeçalho do salmo associa a composição a Davi e à ocasião em que os filisteus o prenderam em Gate. O corpo poético descreve adversários e perseguição, mas não fornece todos os detalhes históricos necessários para reconstruir a situação. O cabeçalho deve ser registrado como parte do texto recebido, sem transformar a informação poética em biografia detalhada não documentada.
+
+**Conclusão exegética revisada:** o Salmo 56 reconhece o medo em meio à ameaça e articula a confiança em Deus como resposta de oração e confissão. A confiança não é apresentada como negação da realidade do perigo. O salmo não ensina que o fiel nunca sente medo, nem que a pessoa precisa primeiro controlar emocionalmente o medo para então confiar em Deus.
+
+### 30.3. Correções internas a aplicar na redação consolidada
+
+- Na seção 5.1, substituir **יָרֵאתִי (*yārēʾtî*)** por **וָאִירָא (*wāʾîrāʾ*)**, com a análise morfológica correta.
+- Manter a forma **וָאִירָא** já registrada na seção 10.1.
+- Na apresentação do Salmo 56, declarar claramente qual sistema de numeração está sendo usado e registrar a correspondência entre 56:3/4 e 56:4/5 conforme o tratamento do título.
+- Evitar dizer que a confiança do salmista comprova ausência emocional de medo; a forma poética/litúrgica da confissão precisa ser respeitada.
+- Preservar a distinção entre o que o texto declara (medo, nudez, ocultação, ameaça e confiança) e a síntese teológica (vergonha, culpa, perda da intimidade).
+
+### 30.4. Fontes acrescentadas
+
+73. **NET Bible.** Genesis 3:8–13, texto e notas exegéticas. URL: https://classic.net.bible.org/passage.php?passage=gen+3%3A8-13. Contribuição: forma narrativa da ocultação, função da pergunta “Onde estás?” e contexto da responsabilização.
+74. **Arnold, Bill T.** *Genesis: New Cambridge Bible Commentary*, comentário de Gênesis 3:8–13. URL: https://www.uecf.net/books/genesis-new-cambridge-bible-commentary-arnold-bill-t-z-lib-org/chapter1.html. Contribuição: leitura da vergonha diante de Deus, da perda da intimidade e do movimento narrativo da exposição da transgressão.
+75. **Broyles, Craig C.** *Psalms*, Understanding the Bible Commentary Series, comentário sobre Salmo 56. URL: https://www.thetbs.org/study-materials/wp-content/uploads/2023/03/Psalms-Understanding-the-Bible-Commentary-Series-by-Craig-C.-Broyles-z-lib.org_.epub-Copy.pdf. Contribuição: classificação como lamento individual e análise da alternância entre lamento, confiança e louvor.
+76. **Sefaria.** Salmo 56, texto hebraico e tradução JPS 2023. URL: https://www.sefaria.org/Psalms.56?lang2=en&with=Commentary+ConnectionsList. Contribuição: conferência do texto hebraico e da numeração que apresenta a frase “When I am afraid” em 56:4.
+77. **Mechon-Mamre.** Salmo 56, texto hebraico e tradução inglesa. URL: https://www.mechon-mamre.org/p/pt/pt2656.htm. Contribuição: conferência paralela do texto hebraico e da numeração do título.
+78. **Society of Biblical Literature.** *A House of Weeping: The Motif of Tears in Hebrew, Ugaritic, Akkadian, and Greek Prayers*, seção sobre Salmo 56. URL: https://www.sbl-site.org/wp-content/uploads/2024/12/9780884143512.pdf. Contribuição: análise da estrutura do salmo como lamento individual, com alternância de lamento e louvor/confiança.
+79. **Concordy.** Salmo 56:3, texto hebraico e análise morfológica. URL: https://concordy.org/psa/56/3. Contribuição: apoio à identificação de אִירָא e אֶבְטָח como formas verbais de primeira pessoa; ferramenta digital secundária, não substitui gramática hebraica.
+
+### 30.5. Resultado da auditoria desta etapa
+
+Gênesis 3:10 teve uma inconsistência de forma hebraica identificada e corrigida no registro de pesquisa; o sentido exegético geral permanece, mas a precisão morfológica foi reforçada. Salmo 56 foi qualificado quanto à forma litúrgica do lamento e à numeração dos versículos. As duas passagens sustentam a conclusão de que o medo pode ser reconhecido sem que isso, por si só, invalide a confiança em Deus.
+
+**Status mantido:** EM_ELABORACAO. Esta etapa não conclui o TE. A auditoria integral, a correção consolidada de todas as notas e a verificação das fontes permanecem necessárias antes de submeter o estudo à aprovação.
