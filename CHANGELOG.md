@@ -1,3 +1,8 @@
+# [1.7.8] — 2026-12-31
+- Criado o modelo oficial `00_GOVERNANCA/TEMPLATES/FICHA_PROVENIENCIA_TEXTUAL_LIVRO_PASSAGEM.md` (v1.0.0), com campos para edição-base, testemunhos antigos, variantes, numeração, traduções comparadas, avaliação, impacto tradutório, status e aprovações.
+- Protocolo de Produção dos Estudos atualizado para exigir o uso da ficha nas passagens com questão textual relevante.
+- A ficha não altera nem aprova texto canônico e não inicia automaticamente TE, TD, FE ou FE-NA.
+
 # [1.7.7] — 2026-12-31
 - Integrada a política aprovada de base textual, numeração e cotejo ao Guia Mestre, aos Princípios Editoriais Consolidados e ao Protocolo de Produção dos Estudos.
 - Protocolo atualizado para versão 1.1.0, com requisitos de proveniência textual e salvaguarda de revisão de TE diante de nova evidência.
