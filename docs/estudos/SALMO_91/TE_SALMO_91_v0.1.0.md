@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.18  
+**Versão:** 0.1.19  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1302,3 +1302,80 @@ A revisão global confirma como eixo interpretativo do salmo:
 A revisão global corrigiu classificações verbais excessivamente específicas e reafirmou a distinção entre texto canônico, explicitação editorial e aplicação. Ela não equivale ainda à auditoria acadêmica final de cada forma nem à colação crítica dos testemunhos. A próxima etapa deve concentrar-se na comparação documentada MT–LXX–Peshitta–11Q11, nos termos lexicais ainda abertos e na padronização integral da transliteração.
 
 **Status:** TE Salmo 91 v0.1.18 — EM_REVISAO. A análise lexical de todos os versículos foi ampliada e a revisão global inicial foi registrada, mas o estudo ainda não está submetido à aprovação final.
+
+
+## 32. Comparação textual documentada: Texto Massorético, Septuaginta, Peshitta e Qumran — v0.1.19
+
+### 32.1 Princípio metodológico
+Esta seção compara testemunhos e tradições textuais sem pressupor que toda diferença seja variante de um mesmo manuscrito hebraico. É necessário distinguir:
+- **Texto Massorético (MT):** texto hebraico de referência para a análise principal do TE.
+- **Septuaginta (LXX):** tradução grega antiga, que por vezes reflete interpretação, Vorlage hebraica distinta ou liberdade tradutória. Uma diferença grega, isoladamente, não prova uma Vorlage diferente.
+- **Peshitta:** tradução siríaca antiga, importante testemunho da recepção textual; suas diferenças podem resultar de tradução e interpretação, não necessariamente de outro texto hebraico.
+- **11Q11 (11QPsApᵃ):** manuscrito hebraico de Qumran que preserva uma forma de Salmo 91 em contexto de coleção de salmos apócrifos/apotropaicos. É um testemunho hebraico antigo, mas não deve ser tratado automaticamente como texto original ou superior ao MT.
+- **4Q84 (4QPsb):** outro manuscrito de Qumran com partes do Salmo 91; onde preservado, segue o MT, segundo a bibliografia especializada consultada.
+
+### 32.2 Numeração
+O Salmo 91 do MT corresponde ao Salmo 90 na numeração da Septuaginta. Assim, todas as referências à LXX nesta seção indicam Salmo 90, correspondendo aos versículos 1–16 do Salmo 91 no MT.
+
+### 32.3 Septuaginta — diferenças de maior relevância
+A consulta do texto grego de Salmo 90 (91) permite registrar as seguintes diferenças:
+
+| MT — Salmo 91 | LXX — Salmo 90 | Observação |
+|---|---|---|
+| v. 1: “sombra de Shaddai” | “abrigo do Deus do céu” | A LXX interpreta/explicita a imagem e o título divino de modo diferente. |
+| v. 2: “fortaleza” (*məṣûḏāh*) | “apoio/protetor” (*antílēmptōr*) | Não é correspondência lexical direta; destaca auxílio e sustentação. |
+| v. 3: “pestilência destruidora” | “palavra perturbadora” (*lógos tarakhṓdēs*) | Pode refletir diferença de leitura/vocalização ou interpretação; não se deve reduzir a uma certeza sobre Vorlage. |
+| v. 4: imagem das “penas/asas” e escudo | “com suas costas te cobrirá”; sob suas asas encontrarás esperança | A LXX apresenta uma imagem corporal diferente na primeira linha e mantém a imagem das asas na segunda. |
+| v. 6: “devastação que assola ao meio-dia” | “infortúnio e demônio do meio-dia” (*symptṓmatos kaì daimონიou mesēmbrinoû*) | A versão grega personifica ou interpreta a ameaça; isso não prova que o MT contenha a palavra “demônio”. |
+| v. 9: “Pois tu, YHWH, [és] meu refúgio; fizeste do Altíssimo tua morada” — construção difícil | “Pois tu, Senhor, és minha esperança; fizeste do Altíssimo teu refúgio” | A LXX oferece leitura sintaticamente mais explícita, mas não resolve por si só a forma original do hebraico. |
+| v. 13: leão/serpente e *tannîn* | áspide/basilisco, leão/dragão | A nomenclatura grega não permite identificar com segurança espécies zoológicas nem converter o versículo em catálogo de seres espirituais. |
+| v. 14: “apegou-se a mim” | “esperou/confiou em mim” (*ēlpisen*) | A LXX interpreta a relação com Deus como confiança/esperança; o MT conserva o verbo hebraico de apego. |
+| v. 15: “clamar” | “invocar” (*epikalésetai*) | Correspondência contextual próxima; a LXX acrescenta a nuance de invocação. |
+| v. 16: “minha salvação/livramento” | “minha salvação” (*sōtḗrion*) | Correspondência semântica ampla; a leitura cristológica posterior é desenvolvimento canônico, não significado lexical exclusivo do substantivo grego neste salmo. |
+
+**Limite da comparação:** a tabela registra diferenças de tradução e interpretação observáveis no texto grego consultado. Para decidir se alguma delas reflete uma Vorlage hebraica distinta, seria necessário aparato crítico e discussão específica; não se declara essa conclusão apenas pela diferença.
+
+### 32.4 Peshitta — tendências e diferenças observáveis
+A consulta digital do texto siríaco de Salmo 91 mostra correspondência ampla com a sequência e o conteúdo do MT, mas com escolhas próprias de tradução:
+- **v. 1:** mantém a imagem de habitar no abrigo/secreto do Altíssimo e na sombra de Deus.
+- **v. 2:** expressa “meu apoio/confiança” e “casa de refúgio”, aproximando o campo semântico de confiança e abrigo.
+- **v. 3:** traz “armadilha” e “palavra de vaidade/vazio”, em vez de reproduzir de modo simples a leitura “pestilência” do MT; a escolha mostra afinidade interpretativa com a leitura grega de “palavra”, mas não prova dependência direta da LXX.
+- **v. 4:** preserva a imagem das asas e acrescenta/explicita a ideia de abrigo; a verdade/fidelidade divina aparece como armamento que cerca.
+- **v. 6:** apresenta “palavra que anda na escuridão” e “espírito que assola ao meio-dia” (*rūḥā d-šāyḏā* na transcrição consultada). Essa formulação é uma interpretação siríaca da ameaça; não deve ser retrovertida automaticamente para o hebraico como se fosse a leitura original do MT.
+- **v. 9:** a formulação siríaca se aproxima da estrutura “tu, Senhor, és minha confiança; nas alturas estabeleceste tua morada”, testemunhando uma leitura interpretativa da sintaxe.
+- **vv. 11–12:** preserva a ordem divina aos anjos para guardar e carregar o destinatário.
+- **v. 13:** apresenta nomes siríacos para animais perigosos, sem resolver a identificação zoológica exata dos termos hebraicos.
+- **vv. 14–16:** mantém apego/busca, conhecimento do nome, clamor, resposta, presença na aflição, fortalecimento/honra e livramento.
+
+**Controle de fonte:** a transcrição digital consultada é identificada como Peshitta e vinculada ao projeto textual do Peshitta Institute/ETCBC em um dos portais de consulta. Ela não substitui colação direta da edição crítica impressa *The Old Testament in Syriac according to the Peshitta Version* (Peshitta Institute Leiden, E. J. Brill, 1987). A análise siríaca nesta etapa é comparativa e preliminar; não é uma nova edição crítica.
+
+### 32.5 Qumran — 11Q11 e 4Q84
+**11Q11 (11QPsApᵃ):**
+- O manuscrito preserva, em suas colunas finais (comumente identificadas como col. VI, linhas 3–34), uma forma de Salmo 91 com pequenas diferenças em relação ao MT.
+- O texto aparece em uma coleção de composições apócrifas; o salmo é apresentado com atribuição davídica (“Cântico de Davi”), título que não está no texto massorético do salmo.
+- O estudo de Mika S. Pajunen observa que muitas diferenças entre a forma de Qumran e o MT são pequenas: transposição de cola/linhas poéticas, alteração de ordem de palavras e uso de vocábulos diferentes para transmitir pensamento semelhante. Pajunen argumenta que várias dessas diferenças se explicam pela estrutura editorial da versão de Qumran, organizada em três partes/estrofes, e não necessariamente por uma forma mais antiga do texto.
+- O artigo de Karol Miroslav Švarc (publicado em *Studia Theologica* 27/4, 2026) examina especialmente a sintaxe dos vv. 1–2 e 9, mostrando que a alternância de vozes e a estrutura dialogal do poema ajudam a explicar ambiguidades e modificações na transmissão. O autor propõe uma emenda para leitura mais fluente com base no testemunho de 11Q11; essa proposta deve ser tratada como hipótese acadêmica, não como leitura estabelecida.
+- O contexto da coleção de 11Q11 indica uso apotropaico/exorcístico de composições contra forças nocivas. Isso é dado de história da recepção e do uso antigo do texto; não determina sozinho o sentido original do Salmo 91 nem autoriza importar práticas rituais para a aplicação HNK-MAV.
+
+**4Q84 (4QPsb):**
+A bibliografia de Pajunen registra outro testemunho de Salmo 91 em Qumran, 4Q84, que acompanha o MT nas partes preservadas. Por isso, não se deve dizer que “Qumran” como um todo diverge do MT: há testemunhos diferentes, e o 4Q84 é importante para o quadro de comparação.
+
+**Limite documental:** nesta etapa foi consultada bibliografia acadêmica que descreve e analisa 11Q11, mas não foi realizada colação paleográfica direta do manuscrito nem leitura integral do aparato DJD XXIII, pp. 181–205. Portanto, não apresentamos uma lista exaustiva, versículo por versículo, de todas as variantes de 11Q11. As diferenças específicas devem ser conferidas no volume crítico antes de qualquer decisão editorial baseada nelas.
+
+### 32.6 Avaliação textual e decisão para a HNK-MAV
+1. O MT permanece a base textual principal do texto canônico HNK-MAV nesta etapa.
+2. A LXX é especialmente útil para identificar antigas interpretações de expressões difíceis, como vv. 3, 6 e 9, mas suas leituras não devem ser inseridas automaticamente no texto HNK-MAV.
+3. A Peshitta confirma a antiga recepção siríaca do salmo e oferece nuances relevantes, sobretudo nos vv. 3, 6 e 9; suas escolhas são testemunho interpretativo, não substituto automático do hebraico.
+4. 11Q11 demonstra que circulou uma forma antiga do Salmo 91 com pequenas diferenças e enquadramento apotropaico. Isso amplia o conhecimento da transmissão e recepção, mas não estabelece superioridade textual.
+5. 4Q84, onde preservado, acompanha o MT e impede generalizações simplistas sobre “a leitura de Qumran”.
+6. Nenhuma das diferenças comparadas nesta seção justifica, por si só, alteração do texto canônico HNK-MAV já aprovado.
+7. A leitura teológica deve manter o equilíbrio do próprio salmo: confiança vigorosa na proteção divina, sem negar a angústia (v. 15), sem transformar promessa em fórmula de invulnerabilidade e sem legitimar teste de Deus (Mt 4:5–7; Lc 4:9–12).
+
+### 32.7 Fontes desta comparação
+- Pajunen, Mika S. “Qumranic Psalm 91: A Structural Analysis.” In *Scripture in Transition: Essays on the Septuagint, Hebrew Bible, and Dead Sea Scrolls in Honour of Raija Sollamo*, 2008, pp. 591–605.
+- Švarc, Karol Miroslav. “Translation and Interpretation of Selected Verses of Psalm 91 with Regard to Its Qumran Variant in Scroll 11Q11.” *Studia Theologica* 27, n. 4 (2026): 1–21. DOI: 10.5507/sth.2025.015.
+- *The Old Testament in Syriac according to the Peshitta Version*. Peshitta Institute Leiden, E. J. Brill, 1987 — edição identificada como referência da tradição consultada; a edição impressa não foi colacionada diretamente nesta etapa.
+- Peshitta digital, Salmo 91, transcrição siríaca consultada para comparação exploratória.
+- Septuaginta, Salmo 90 (correspondente ao MT Salmo 91), texto grego consultado digitalmente; a conferência de aparato crítico de Rahlfs-Hanhart permanece pendente.
+
+**Status:** TE Salmo 91 v0.1.19 — EM_REVISAO. A comparação textual preliminar foi documentada, mas ainda requer conferência do aparato crítico, colação integral da Peshitta e verificação direta das variantes de 11Q11/4Q84 antes da aprovação final.
