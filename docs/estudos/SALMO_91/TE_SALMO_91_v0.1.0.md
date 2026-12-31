@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.25  
+**Versão:** 0.1.26  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1573,3 +1573,31 @@ Foi concluída a passagem de normalização editorial das formas hebraicas desta
 As formas originais vocalizadas foram mantidas; as transliterações acadêmicas foram preservadas sem duplicações fonéticas informais. Lemas e formas flexionadas continuam sendo identificados separadamente. Esta normalização é editorial e não representa nova colação independente de cada forma com uma edição crítica.
 
 **Status:** TE Salmo 91 v0.1.25 — EM_REVISAO. A normalização controlada dos blocos vv. 1–4, 5–8, 9–13 e 14–16 está documentada; segue necessária a auditoria cruzada integral de transliterações, morfologia, referências e fontes antes da submissão para aprovação. Texto canônico HNK-MAV inalterado.
+
+
+## 39. Normalização controlada e revisão da unidade final — vv. 14–16 — v0.1.26
+
+A unidade lexical dos vv. 14–16 foi novamente percorrida. Foram removidas as pronúncias aproximadas em português que duplicavam as transliterações acadêmicas. A revisão manteve as formas hebraicas vocalizadas e seus significados contextuais.
+
+### Formas em destaque
+- **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, afeiçoar-se intensamente.
+- **פָּלַט — *pālaṭ*:** livrar, escapar, resgatar.
+- **שָׂגַב — *śāḡaḇ*:** colocar em lugar elevado/seguro; proteger.
+- **יָדַע — *yāḏa‘*:** conhecer; a dimensão relacional decorre do contexto.
+- **קָרָא — *qārā’*:** chamar, clamar, invocar.
+- **עָנָה — *‘ānāh*:** responder.
+- **צָרָה — *ṣārāh*:** angústia, aflição, aperto.
+- **חָלַץ — *ḥālaṣ*:** livrar, retirar de perigo.
+- **כָּבֵד — *kāḇēḏ*:** ser pesado; em uso verbal/contextual, honrar.
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*:** extensão de dias, vida longa.
+- **שָׂבַע — *śāḇa‘*:** estar satisfeito, saciar.
+- **יְשׁוּעָה — *yəšû‘āh*:** salvação, livramento.
+
+### Observações de auditoria
+1. As formas acima são entradas lexicais de referência; não se deve presumir que todas estejam reproduzidas exatamente como formas flexionadas no versículo.
+2. “Conhecer relacionalmente” é uma leitura contextual de יָדַע (*yāḏa‘*), não uma definição invariável do verbo.
+3. A forma verbal do v. 16 relacionada a שָׂבַע (*śāḇa‘*) expressa satisfação/plenitude. A redação aprovada HNK-MAV sobre vida longa não foi alterada.
+4. A análise de כָּבֵד (*kāḇēḏ*) deve distinguir a raiz e seu campo semântico da forma verbal efetiva no versículo.
+5. Esta passagem é uma normalização de apresentação, não uma nova colação independente de todas as formas com uma edição crítica do Texto Massorético.
+
+**Status:** TE Salmo 91 v0.1.26 — EM_REVISAO. Bloco final revisado quanto à apresentação da transliteração. A auditoria integral cruzada de morfologia, referências e fontes ainda precisa ser concluída; o texto canônico HNK-MAV permanece inalterado.
