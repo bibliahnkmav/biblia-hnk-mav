@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.17  
+**Versão:** 0.1.18  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1248,3 +1248,57 @@ O v. 13 encerra as imagens de perigo extremo com linguagem de domínio e proteç
 7. Não se propõe qualquer alteração ao texto canônico HNK-MAV.
 
 **Resultado:** os vv. 13–16 receberam análise lexical e morfossintática ampliada. Com isso, todos os versículos do salmo possuem agora seções de auditoria lexical detalhada; permanecem pendentes a revisão global, a conferência de formas verbais e transliterações, a documentação mais completa da comparação com testemunhos antigos e a auditoria final de fontes. O TE continua EM_REVISAO.
+
+
+## 31. Revisão global de consistência e correções morfológicas — v0.1.18
+
+### 31.1 Texto canônico e limites editoriais
+Foi conferido novamente o arquivo canônico do Salmo 91 na branch `main`. A revisão do TE não altera o texto aprovado. Permanecem identificadas como expansões interpretativas:
+- v. 9: “Pois você declara” é explicitação editorial de uma leitura sintática possível; não há verbo hebraico explícito equivalente a “declarar”.
+- v. 13: “vencerá a força que tenta intimidar você e o engano que procura destruir sua vida” é interpretação/aplicação explicativa; não corresponde lexicalmente aos quatro substantivos hebraicos de animais.
+- v. 14: a introdução “Pois assim diz o Senhor sobre você” é marca editorial da mudança de voz, e a redação subsequente desenvolve interpretativamente as imagens de apego, livramento e segurança.
+- v. 10: a extensão explicativa aprovada permanece material complementar, não parte da tradução do versículo.
+
+### 31.2 Correção de classificação verbal nos vv. 14–16
+A revisão identificou que algumas formas da primeira pessoa divina haviam sido descritas como “coortativo/forma volitiva” sem que a classificação estivesse suficientemente demonstrada. As formas com sufixo objeto foram padronizadas, nesta versão, como yiqtol de primeira pessoa singular:
+- **וַאֲפַלְּטֵהוּ — *wa’ăp̄alləṭēhû***: Piel yiqtol 1cs + sufixo objeto 3ms, “eu o livrarei”.
+- **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû***: Piel yiqtol 1cs + sufixo objeto 3ms, “eu o colocarei em segurança”.
+- **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû***: Qal yiqtol 1cs + sufixo objeto 3ms, “eu lhe responderei”.
+- **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû***: Piel yiqtol 1cs + sufixo objeto 3ms, “eu o livrarei”.
+- **וַאֲכַבְּדֵהוּ — *wa’ăḵabbəḏēhû***: Piel yiqtol 1cs + sufixo objeto 3ms, “eu o honrarei”.
+- **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû***: Hifil yiqtol 1cs + sufixo objeto 3ms, “eu o satisfarei”.
+- **וְאַרְאֵהוּ — *wə’ar’ēhû***: Hifil yiqtol 1cs + sufixo objeto 3ms, “eu lhe mostrarei”.
+
+A revisão evita atribuir valor volitivo específico sem evidência morfológica suficiente. A nuance discursiva e aspectual deve ser explicada pelo encadeamento das formas e pelo contexto, não por rótulo morfológico impreciso.
+
+### 31.3 Consistência lexical e transliteracional
+1. As formas flexionadas hebraicas devem ser distinguidas dos lemas apresentados para consulta lexical.
+2. A transliteração acadêmica e a pronúncia aproximada em português não são a mesma coisa. Formas como *yōšēḇ*, *yit·lōnān*, *yaṣṣîləḵā*, *ḥāšaḵ*, *rādap̄* e *’aśbî‘ēhû* devem manter um único padrão tipográfico.
+3. A forma **רָדַף — *rādap̄*** (raiz “perseguir”) permanece a transliteração adotada na análise do v. 6; não substituir por formas anteriores incorretas.
+4. O padrão de transliteração ainda precisa ser declarado formalmente (por exemplo, SBL ou sistema acadêmico equivalente), e todas as ocorrências devem ser normalizadas numa passagem editorial própria. Não declarar uniformização completa nesta versão.
+5. A grafia dos nomes divinos deve distinguir o texto hebraico יהוה (*YHWH*) da forma tradicional de leitura “Adonai”; não reconstruir pronúncia antiga como certeza.
+
+### 31.4 Conferência da coerência exegética e teológica
+A revisão global confirma como eixo interpretativo do salmo:
+- Deus é apresentado como morada, refúgio, fortaleza, protetor e salvador.
+- A confiança é relacional: habitar, confiar, apegar-se, conhecer o nome e invocar.
+- As imagens de ameaça abrangem perigo oculto, doença/peste, violência, calamidade e animais perigosos, sem formar catálogo técnico de entidades.
+- A proteção é proclamada com vigor; não deve ser enfraquecida nem convertida em contrato mecânico de imunidade.
+- O v. 15 — “estarei com ele na angústia” — impede que o sofrimento seja tratado como prova automática de falta de fé.
+- A citação de Sl 91:11–12 na tentação de Jesus estabelece que a promessa não autoriza imprudência nem teste de Deus.
+- A fala divina nos vv. 14–16 apresenta o próprio Deus como sujeito do livramento, da presença, da honra e da salvação.
+
+### 31.5 Pontos que continuam sem resolução definitiva
+- A sintaxe do v. 9 e a relação entre o Texto Massorético e a leitura da Septuaginta.
+- A forma rara תְּאֻנֶּה (*tə’unnēh*) no v. 10.
+- A classificação morfológica fina de יָסֶךְ (*yāsēḵ*) no v. 4.
+- A nuance exata de וְסֹחֵרָה (*wəsōḥērāh*) no v. 4.
+- A interpretação de קֶטֶב (*qeṭeḇ*) no v. 6 e os efeitos da leitura da LXX “demônio do meio-dia”.
+- A identidade zoológica exata de שַׁחַל (*šaḥal*), פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*) no v. 13.
+- A comparação crítica de 11Q11 e demais testemunhos antigos não foi concluída.
+- BDB, HALOT e DCH não foram consultados diretamente em suas edições de referência; a Peshitta não foi colacionada integralmente nesta etapa.
+
+### 31.6 Resultado e próxima auditoria
+A revisão global corrigiu classificações verbais excessivamente específicas e reafirmou a distinção entre texto canônico, explicitação editorial e aplicação. Ela não equivale ainda à auditoria acadêmica final de cada forma nem à colação crítica dos testemunhos. A próxima etapa deve concentrar-se na comparação documentada MT–LXX–Peshitta–11Q11, nos termos lexicais ainda abertos e na padronização integral da transliteração.
+
+**Status:** TE Salmo 91 v0.1.18 — EM_REVISAO. A análise lexical de todos os versículos foi ampliada e a revisão global inicial foi registrada, mas o estudo ainda não está submetido à aprovação final.
