@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.10  
-**Status:** EM_REVISAO — revisão global de consistência das transliterações  
+**Versão:** 0.1.11  
+**Status:** EM_REVISAO — auditoria lexical e morfossintática por versículo  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -709,3 +709,179 @@ A busca integral no documento identificou ocorrências antigas que não haviam s
 A seção 22.4 passa a funcionar como registro histórico das correções; a grafia corrigida é usada no restante do documento. A revisão foi feita por busca textual integral, não por reanálise independente de todas as formas hebraicas. Permanecem pendentes a conferência palavra por palavra, partículas, acentos massoréticos, sintaxe completa e validação por léxicos/gramáticas especializados.
 
 **Controle automatizado de ocorrências após substituição:** as grafias antigas acima foram eliminadas do corpo atual do documento. O TE permanece EM_REVISAO.
+
+
+## 24. Auditoria lexical e morfossintática por versículo — v0.1.11
+
+### 24.1 Base textual e método
+A conferência desta etapa foi feita sobre o texto vocalizado do Westminster Leningrad Codex (WLC), comparando a apresentação integral dos 16 versículos com ferramentas interlineares que identificam lemas e morfologia. O texto WLC e os dados morfológicos do Open Scriptures Hebrew Bible são apresentados pela Blue Letter Bible; foi também consultado o interlinear do Scripture4All. Esses recursos são testemunhos digitais de consulta, não substitutos de uma edição crítica impressa ou de gramáticas e léxicos especializados.
+
+Fontes desta etapa:
+- Blue Letter Bible, WLC Salmo 91, texto e dados OSHB: https://www.blueletterbible.org/wlc/psa/91/
+- Scripture4All, *Psalms 91 Interlinear*: https://www.scripture4all.org/OnlineInterlinear/OTpdf/psa91.pdf
+- HonestApologist, *Psalm 91 Hebrew–English Interlinear*, com parsing e indicação das fontes de texto/morfologia: https://honestapologist.com/bible/interlinear/psalms/91
+- Texto WLC em Bible Gateway: https://www.biblegateway.com/passage/?search=Psalm+91&version=WLC
+
+### 24.2 Critério de apresentação
+A análise final de cada versículo deverá separar:
+1. **Forma hebraica:** grafia vocalizada conforme WLC.
+2. **Transliteração:** representação consistente da forma efetivamente escrita.
+3. **Lema/raiz:** forma lexical de referência, sem confundi-la com a forma flexionada.
+4. **Morfologia:** classe, conjugação/padrão, pessoa, gênero, número, estado e sufixos quando aplicáveis.
+5. **Função na frase:** relação sintática com os demais elementos.
+6. **Sentido contextual:** significado provável naquela construção.
+7. **Decisão HNK-MAV:** correspondência, explicitação idiomática ou expansão interpretativa.
+
+Partículas e afixos devem ser analisados mesmo quando não recebem nota individual de significado no estudo pastoral. Prefixos como וְ (*wə*, “e”), בְּ (*bə*, “em/com”), לְ (*lə*, “para/a”), מִן (*min*, “de”) e כְּ (*kə*, “como”) podem estar ligados graficamente à palavra seguinte e não devem desaparecer da análise.
+
+### 24.3 Conferências críticas por versículo
+
+**v. 1**
+- יֹשֵׁב — *yōšēḇ*: particípio ativo Qal, masculino singular, “aquele que habita/permanece”. Não é forma verbal finita.
+- בְּסֵתֶר — *bə-sēṯer*: preposição בְּ (“em”) + substantivo סֵתֶר (*sēṯer*, “esconderijo/abrigo”), em estado construto.
+- עֶלְיוֹן — *‘elyōn*: adjetivo substantivado/título, “Altíssimo”.
+- בְּצֵל — *bə-ṣēl*: “à sombra de”, preposição + substantivo em construção.
+- שַׁדַּי — *Šadday*: designação divina; não derivar etimologia conclusiva apenas da tradução tradicional “Todo-Poderoso”.
+- יִתְלוֹנָן — *yit·lōnān*: forma verbal de לון (*lûn*), “pernoitar/hospedar-se”. A classificação específica do padrão verbal deve ser mantida conforme a análise morfológica adotada e não descrita genericamente como simples reflexivo/intensivo sem nota.
+
+**v. 2**
+- אֹמַר — *’ōmar*: Qal imperfeito, 1ª pessoa comum singular, “direi”.
+- לַיהוָה — *la-YHWH*: לְ (*lə*, “a/para”) + o nome divino com a vocalização de leitura tradicional; não transliterar o Tetragrama como se a vocalização massorética fosse sua pronúncia original.
+- מַחְסִי — *maḥsî*: substantivo “refúgio” + sufixo 1ª pessoa comum singular, “meu refúgio”.
+- וּמְצוּדָתִי — *û-məṣûḏāṯî*: conjunção וְ + substantivo “fortaleza” + sufixo “minha”.
+- אֱלֹהַי — *’ĕlōhay*: “meu Deus”, forma nominal com sufixo 1ª pessoa.
+- אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô*: Qal imperfeito, 1ª pessoa singular, de בטח (*bāṭaḥ*), seguido de בְּ + sufixo 3ª pessoa masculina singular: “confiarei nele”.
+
+**v. 3**
+- כִּי — *kî*: conjunção causal/explicativa, “pois/porque”.
+- הוּא — *hû’*: pronome independente, “ele”.
+- יַצִּילְךָ — *yaṣṣîləḵā*: Hifil imperfeito, 3ª pessoa masculina singular, com sufixo objeto 2ª pessoa masculina singular: “ele te livrará”.
+- מִפַּח — *mippaḥ*: מִן assimilado + פַּח (*paḥ*), “da armadilha”.
+- יָקוּשׁ — *yāqûš*: substantivo/particípio nominal relacionado ao caçador ou passarinheiro; não confundir com a forma verbal יָקוּשׁ como se fosse necessariamente verbo finito.
+- מִדֶּבֶר — *mid-deḇer*: מִן + דֶּבֶר (*deḇer*), “da peste”.
+- הַוּוֹת — *hawwōṯ*: forma plural/abstrata associada a ruína, calamidade ou destruição; a expressão é rara e não deve ser traduzida como diagnóstico médico específico.
+
+**v. 4**
+- בְּאֶבְרָתוֹ — *bə’eḇrāṯô*: בְּ (“com/por meio de”) + אֵבֶר/אֶבְרָה (*’ēḇer/’eḇrāh*, asa/pena ou pinhão da asa, conforme léxico) + sufixo 3ª pessoa masculina singular (“sua”).
+- יָסֶךְ — *yāsēḵ*: forma verbal de סכך (*sāḵaḵ*), “cobrir/proteger”. A análise exata do padrão e da vocalização deve ser conferida no parsing do WLC; não manter uma classificação verbal sem sustentação morfológica.
+- לָךְ — *lāḵ*: preposição לְ + sufixo 2ª pessoa masculina singular, “a você/para você”.
+- וְתַחַת־כְּנָפָיו — *wə-taḥaṯ-kənāp̄āw*: conjunção + preposição/substantivo “debaixo” + כָּנָף (*kānāp̄*, “asa”) + sufixo 3ª pessoa masculina plural (“suas”).
+- תֶּחְסֶה — *teḥseh*: Qal imperfeito, 2ª pessoa masculina singular, de חסה (*ḥāsāh*), “buscar refúgio”.
+- צִנָּה — *ṣinnāh*: substantivo feminino singular, “escudo grande”.
+- וְסֹחֵרָה — *wə-sōḥērāh*: conjunção + termo raro de interpretação discutida; não fixar “muralha” ou “broquel” como certeza.
+- אֲמִתּוֹ — *’ămittô*: “sua fidelidade/verdade”, substantivo אֱמֶת (*’ĕmeṯ*) com sufixo 3ª pessoa masculina singular.
+
+**v. 5**
+- לֹא — *lō’*: partícula negativa.
+- תִירָא — *tîrā’*: Qal imperfeito, 2ª pessoa masculina singular, de ירא (*yārē’*), “temerás”.
+- מִפַּחַד — *mippaḥaḏ*: מִן + פַּחַד (*paḥaḏ*, “terror/pavor”).
+- לָיְלָה — *lāylāh*: substantivo “noite”.
+- מֵחֵץ — *mēḥēṣ*: מִן + חֵץ (*ḥēṣ*, “flecha”).
+- יָעוּף — *yā‘ûp̄*: Qal imperfeito, 3ª pessoa masculina singular, de עוף (*‘ûp̄*), “voar”.
+- יוֹמָם — *yômām*: advérbio “de dia/durante o dia”.
+
+**v. 6**
+- מִדֶּבֶר — *mid-deḇer*: “da peste”.
+- בָּאֹפֶל — *bā-’ōp̄el*: בְּ + artigo + אֹפֶל (*’ōp̄el*), “na escuridão”.
+- יַהֲלֹךְ — *yahălōḵ*: Qal imperfeito, 3ª pessoa masculina singular, de הלך (*hālaḵ*), “andar/caminhar”.
+- מִקֶּטֶב — *mi-qeṭeḇ*: מִן + קֶטֶב (*qeṭeḇ*), termo raro de devastação/aniquilação.
+- יָשׁוּד — *yāšûḏ*: Qal imperfeito, 3ª pessoa masculina singular, de שדד (*šāḏaḏ*), “devastar”.
+- צָהֳרָיִם — *ṣohŏrāyim*: substantivo dual/plural lexicalizado, “meio-dia”.
+
+**v. 7**
+- יִפֹּל — *yippōl*: Qal imperfeito, 3ª pessoa masculina singular, de נפל (*nāpal*), “cair”.
+- מִצִּדְּךָ — *miṣṣiddəḵā*: מִן + צַד (*ṣaḏ*, “lado”) + sufixo 2ª pessoa masculina singular.
+- אֶלֶף — *’elep̄*: numeral “mil”.
+- וּרְבָבָה — *û-rəḇāḇāh*: conjunção + numeral “dez mil/miríade”.
+- מִימִינֶךָ — *mîmînəḵā*: מִן + יָמִין (*yāmîn*, “direita”) + sufixo 2ª pessoa masculina singular.
+- אֵלֶיךָ — *’ēleḵā*: preposição אֶל (*’el*, “para/perto de”) + sufixo 2ª pessoa masculina singular.
+- לֹא יִגָּשׁ — *lō’ yiggāš*: negação + Qal imperfeito 3ª pessoa masculina singular de נגשׁ (*nāgaš*), “aproximar-se”.
+
+**v. 8**
+- רַק — *raq*: advérbio restritivo, “somente/apenas”.
+- בְּעֵינֶיךָ — *bə-‘ênêḵā*: בְּ + עַיִן (*‘ayin*, “olho”) em forma dual/plural construta + sufixo 2ª pessoa masculina singular, “com os teus olhos”.
+- תַבִּיט — *tabbîṭ*: Hifil imperfeito, 2ª pessoa masculina singular, de נבט (*nāḇaṭ*), “olhar/observar”.
+- וְשִׁלֻּמַת — *wə-šillumaṯ*: conjunção + substantivo ligado a retribuição/pagamento.
+- רְשָׁעִים — *rəšā‘îm*: plural de רָשָׁע (*rāšā‘*), “ímpios/malfeitores”.
+- תִּרְאֶה — *tir’eh*: Qal imperfeito, 2ª pessoa masculina singular, de ראה (*rā’āh*), “ver”.
+
+**v. 9**
+- כִּי־אַתָּה — *kî-’attāh*: conjunção + pronome independente 2ª pessoa masculina singular, “pois tu”.
+- יְהוָה — *YHWH*: nome divino; manter convenção editorial de representação sem alegar vocalização original.
+- מַחְסִי — *maḥsî*: “meu refúgio”.
+- עֶלְיוֹן — *‘elyōn*: “Altíssimo”.
+- שַׂמְתָּ — *śamtā*: Qal perfeito, 2ª pessoa masculina singular, de שׂים (*śîm*), “puseste/estabeleceste”.
+- מְעוֹנֶךָ — *mə‘ōneḵā*: substantivo מָעוֹן (*mā‘ōn*, “morada/habitação”) + sufixo 2ª pessoa masculina singular, “tua morada”. A sintaxe da linha inteira continua discutida; a palavra “declara” da HNK-MAV não é lexema presente no hebraico.
+
+**v. 10**
+- לֹא — *lō’*: negação.
+- תְאֻנֶּה — *tə’unnēh*: forma verbal rara, tradicionalmente analisada como forma de פגע (*pāga‘*) em construção impessoal/passiva ou como forma lexical discutida; não simplificar como “acontecerá” sem registrar a dificuldade.
+- אֵלֶיךָ — *’ēleḵā*: “a você/perto de você”.
+- רָעָה — *rā‘āh*: substantivo “mal/desgraça”.
+- וְנֶגַע — *wə-nega‘*: conjunção + substantivo “golpe/aflição/praga”.
+- לֹא־יִקְרַב — *lō’-yiqraḇ*: negação + Qal imperfeito 3ª pessoa masculina singular de קרב (*qāraḇ*), “aproximar-se”.
+- בְּאָהֳלֶךָ — *bə-’ohŏleḵā*: בְּ + אֹהֶל (*’ōhel*, “tenda”) + sufixo 2ª pessoa masculina singular, “em tua tenda/morada”.
+
+**v. 11**
+- כִּי — *kî*: “pois/porque”.
+- מַלְאָכָיו — *mal’āḵāw*: מַלְאָךְ (*mal’āḵ*, “mensageiro/anjo”) + sufixo 3ª pessoa masculina singular, “seus anjos”.
+- יְצַוֶּה — *yəṣawwēh*: Piel imperfeito, 3ª pessoa masculina singular, de צוה (*ṣāwāh*), “ordenará”.
+- לָךְ — *lāḵ*: “a você”.
+- לִשְׁמָרְךָ — *lišmārəḵā*: לְ + infinitivo construto Qal de שמר (*šāmar*, “guardar”) + sufixo objeto 2ª pessoa masculina singular.
+- בְּכָל־דְּרָכֶיךָ — *bə-ḵol-də-rāḵeḵā*: בְּ (“em”) + כֹּל (*kol*, “todo”) + דֶּרֶךְ (*dereḵ*, “caminho”) plural construto + sufixo 2ª pessoa masculina singular.
+
+**v. 12**
+- עַל־כַּפַּיִם — *‘al-kappayim*: עַל (“sobre”) + כַּף (*kap̄*, “palma da mão”) em dual, “sobre as palmas/mãos”.
+- יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*: Qal imperfeito, 3ª pessoa comum plural, de נשׂא (*nāśā’*), com sufixo objeto 2ª pessoa masculina singular, “eles o carregarão”.
+- פֶּן — *pen*: conjunção de prevenção/finalidade negativa, “para que não”.
+- תִּגֹּף — *tiggōp̄*: Qal imperfeito, 2ª pessoa masculina singular, de נגף (*nāgap̄*), “bater/ferir”.
+- בָּאֶבֶן — *bā-’eḇen*: בְּ + artigo + אֶבֶן (*’eḇen*, “pedra”).
+- רַגְלֶךָ — *ragləḵā*: רֶגֶל (*regel*, “pé”) + sufixo 2ª pessoa masculina singular, “teu pé”.
+
+**v. 13**
+- עַל — *‘al*: preposição “sobre”.
+- שַׁחַל — *šaḥal*: substantivo de animal feroz, usualmente “leão”; identificação exata debatida.
+- וָפֶתֶן — *wā-p̄eṯen*: conjunção וְ em forma fonológica + פֶּתֶן (*peṯen*), serpente/áspide.
+- תִּדְרֹךְ — *tidrōḵ*: Qal imperfeito 2ª pessoa masculina singular de דרך (*dāraḵ*), “pisar”.
+- תִּרְמֹס — *tirmōs*: Qal imperfeito 2ª pessoa masculina singular de רמס (*rāmas*), “calcar/esmagar”.
+- כְּפִיר — *kəp̄îr*: substantivo “leão jovem”.
+- וְתַנִּין — *wə-tannîn*: conjunção + תַּנִּין (*tannîn*), criatura serpentina/monstruosa; tradução depende do contexto.
+- O paralelismo apresenta dois pares nominais; a HNK-MAV condensa quatro imagens em duas e acrescenta aplicação explicativa, que deve continuar identificada como expansão.
+
+**v. 14**
+- כִּי בִי — *kî-ḇî*: “porque/em mim”; בְּ + sufixo 1ª pessoa singular.
+- חָשַׁק — *ḥāšaḵ*: Qal perfeito, 3ª pessoa masculina singular, de חשׁק (*ḥāšaq*), “apegar-se/ligar-se”. A transliteração correta da consoante final ק é *q*: *ḥāšaq*.
+- וַאֲפַלְּטֵהוּ — *wa’ăpalləṭēhû*: conjunção + Piel imperfeito 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, de פלט (*pālaṭ*), “eu o livrarei”.
+- אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*: Piel imperfeito 1ª pessoa singular, com sufixo objeto 3ª pessoa masculina singular, de שׂגב (*śāgaḇ*), “eu o colocarei em segurança/alto refúgio”.
+- כִּי־יָדַע — *kî-yāḏa‘*: “porque conheceu”; יָדַע é Qal perfeito 3ª pessoa masculina singular.
+- שְׁמִי — *šəmî*: שֵׁם (*šēm*, “nome”) + sufixo 1ª pessoa singular, “meu nome”.
+
+**v. 15**
+- יִקְרָאֵנִי — *yiqrā’ēnî*: Qal imperfeito 3ª pessoa masculina singular de קרא (*qārā’*), com sufixo objeto 1ª pessoa singular, “ele me invocará”.
+- וְאֶעֱנֵהוּ — *wə-’e‘ĕnēhû*: conjunção + Qal imperfeito 1ª pessoa comum singular de ענה (*‘ānāh*), com sufixo objeto 3ª pessoa masculina singular, “eu lhe responderei”.
+- עִמּוֹ־אָנֹכִי — *‘immô-’ānōḵî*: עִם (*‘im*, “com”) + sufixo 3ª pessoa masculina singular (“com ele”) + pronome independente enfático אָנֹכִי (*’ānōḵî*, “eu”).
+- בְּצָרָה — *bə-ṣārāh*: בְּ + צָרָה (*ṣārāh*, “angústia/aflição”), “na angústia”.
+- אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*: Piel imperfeito 1ª pessoa singular de חלץ (*ḥālaṣ*), com sufixo objeto 3ª pessoa masculina singular, “eu o livrarei”.
+- וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû*: conjunção + Piel imperfeito 1ª pessoa singular de כבד (*kāḇaḏ*), com sufixo objeto 3ª pessoa masculina singular, “eu o honrarei”.
+
+**v. 16**
+- אֹרֶךְ — *’ōreḵ*: substantivo masculino singular em estado construto, “longura/extensão de”.
+- יָמִים — *yāmîm*: plural de יוֹם (*yôm*), “dias”.
+- אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*: Hifil imperfeito 1ª pessoa comum singular de שבע (*śāḇa‘*), com sufixo objeto 3ª pessoa masculina singular, “eu o satisfarei/saciarei”.
+- וְאַרְאֵהוּ — *wə’ar’ēhû*: conjunção + Hifil imperfeito 1ª pessoa singular de ראה (*rā’āh*), com sufixo objeto 3ª pessoa masculina singular, “eu lhe mostrarei/farei ver”.
+- בִּישׁוּעָתִי — *bî-šû‘āṯî*: בְּ + יְשׁוּעָה (*yəšû‘āh*, “salvação/livramento”) + sufixo 1ª pessoa singular, “minha salvação”.
+
+### 24.4 Correções e cautelas que passam a reger a revisão
+1. A seção 22 é uma lista de formas verbais relevantes, não uma auditoria exaustiva de todas as palavras. A seção 24 amplia o escopo e registra também partículas, sufixos e sintaxe.
+2. A classificação de יִתְלוֹנָן (*yit·lōnān*) não será declarada definitivamente como Hitpolel sem confirmar a análise no aparato morfológico adotado; há ferramentas que divergem ou simplificam a categoria. O significado contextual “pernoitar/habitar” permanece.
+3. יָסֶךְ (*yāsēḵ*) será descrito provisoriamente como forma de סכך, “cobrir/proteger”; não fixar binyan até concluir a conferência morfológica.
+4. יָקוּשׁ (*yāqûš*) deve ser tratado como designação nominal do caçador/passarinheiro no contexto, não como verbo finito.
+5. A análise de תְאֻנֶּה (*tə’unnēh*) é controversa e requer consulta lexical específica; a tradução HNK-MAV não será reaberta por causa dessa dificuldade.
+6. A transliteração de חָשַׁק é *ḥāšaḵ* apenas se se representar incorretamente כ final; a forma correta é *ḥāšaq*, pois a última consoante é ק.
+7. O Tetragrama יהוה será representado por YHWH em análise, sem reconstruir sua pronúncia a partir dos sinais de leitura massoréticos.
+8. A forma hebraica e sua morfologia não determinam sozinhas a decisão teológica: contexto poético, sintaxe, versões antigas e uso canônico também serão avaliados.
+
+### 24.5 Resultado desta etapa
+Foi construída uma matriz de análise lexical e morfossintática para os vv. 1–16, incluindo partículas, sufixos e construções relevantes. A matriz identifica pontos firmes e pontos ainda controversos. Não se declara encerrada a auditoria de cada lexema: os itens raros, a análise de algumas formas verbais e a comparação com léxicos acadêmicos continuam pendentes.
+
+**Registro:** v0.1.11 acrescenta a primeira matriz versículo a versículo de formas lexicais e morfossintáticas, com critérios de distinção entre forma, lema, função e sentido contextual. O TE permanece EM_REVISAO.
