@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.30  
+**Versão:** 0.1.31  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1808,3 +1808,49 @@ As análises dos vv. 5–8 foram reconciliadas com as tabelas morfológicas e co
 A revisão reconcilia as análises internas e registra as formas flexionadas e os lemas separadamente. Não constitui colação independente com BHS/BHQ nem substitui consulta direta a gramáticas e léxicos críticos. As questões marcadas como incertas permanecem abertas.
 
 **Status:** TE Salmo 91 v0.1.30 — EM_REVISAO. Auditoria cruzada dos vv. 9–13 registrada; resta aplicar as correções consolidadas ao corpo principal, revisar vv. 14–16 e executar a auditoria final integral. Texto canônico HNK-MAV inalterado.
+
+
+## 44. Auditoria cruzada dos vv. 14–16 — reconciliação de formas verbais — v0.1.31
+
+### 44.1 v. 14 — כִּי בִי חָשַׁק וַאֲפַלְּטֵהוּ אֲשַׂגְּבֵהוּ כִּי־יָדַע שְׁמִי
+- **כִּי — *kî*:** conjunção causal, “porque”.
+- **בִּי — *bî*:** preposição בְּ (*bə*, “em”) com sufixo 1cs, “em mim”. A preposição é essencial à construção “apegou-se a mim”.
+- **חָשַׁק — *ḥāšaq*:** Qal qatal/perfeito, 3ms, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se intensamente”. Não significa, isoladamente, “amar” em toda ocorrência; “pôs em mim seu amor” é tradução interpretativa possível no contexto.
+- **וַאֲפַלְּטֵהוּ — *wa’ăpalləṭēhû*:** conjunção וְ + forma verbal Piel, 1cs, com sufixo objeto 3ms, da raiz פלט (*pālaṭ*), “livrar, fazer escapar”. Tradução contextual: “e eu o livrarei”. A forma exata e seu valor temporal/modal devem ser lidos no encadeamento das promessas divinas.
+- **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*:** Piel, 1cs, com sufixo objeto 3ms, da raiz שׂגב (*śāgaḇ*), “pôr em lugar alto/seguro, tornar inacessível”. “Eu o colocarei em segurança” preserva a imagem sem sugerir invulnerabilidade absoluta.
+- **כִּי־יָדַע — *kî-yāḏa‘*:** “porque conheceu”; יָדַע (*yāḏa‘*) é Qal qatal, 3ms, da raiz ידע. O conhecimento do nome é relacional no contexto, mas não se deve converter essa nuance contextual em definição única do verbo.
+- **שְׁמִי — *šəmî*:** שֵׁם (*šēm*, “nome”) com sufixo 1cs, “meu nome”.
+
+### 44.2 v. 15 — יִקְרָאֵנִי וְאֶעֱנֵהוּ עִמּוֹ־אָנֹכִי בְצָרָה אֲחַלְּצֵהוּ וַאֲכַבְּדֵהוּ
+- **יִקְרָאֵנִי — *yiqrā’ēnî*:** Qal yiqtol, 3ms, da raiz קרא (*qārā’*, “chamar, clamar, invocar”), com sufixo objeto 1cs, “ele me invocará”.
+- **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû*:** conjunção + Qal yiqtol, 1cs, da raiz ענה (*‘ānāh*, “responder”), com sufixo objeto 3ms, “e eu lhe responderei”.
+- **עִמּוֹ — *‘immô*:** עִם (*‘im*, “com”) com sufixo 3ms, “com ele”.
+- **אָנֹכִי — *’ānōḵî*:** pronome independente de 1cs, “eu”. Sua presença dá ênfase à declaração “Eu estarei com ele”.
+- **בְצָרָה — *ḇəṣārāh*:** בְּ (“em”) + צָרָה (*ṣārāh*, “angústia, aflição, aperto”), “na angústia”.
+- **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*:** Piel yiqtol, 1cs, da raiz חלץ (*ḥālaṣ*, “retirar, resgatar, livrar”), com sufixo objeto 3ms, “eu o livrarei”.
+- **וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû*:** conjunção + Piel yiqtol, 1cs, da raiz כבד (*kāḇaḏ*, “ser pesado; honrar”), com sufixo objeto 3ms, “e eu o honrarei”. A tradução “honrar” representa o uso contextual, não o sentido único da raiz.
+
+### 44.3 v. 16 — אֹרֶךְ יָמִים אַשְׂבִּיעֵהוּ וְאַרְאֵהוּ בִּישׁוּעָתִי
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*:** literalmente “longura de dias”; expressão idiomática para vida longa.
+- **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*:** Hifil yiqtol, 1cs, da raiz שבע (*śāḇa‘*, “estar satisfeito, saciar-se”), com sufixo objeto 3ms. O causativo expressa “eu o satisfarei/saciarei”. Não é apenas a forma simples do lema.
+- **וְאַרְאֵהוּ — *wə’ar’ēhû*:** conjunção + Hifil yiqtol, 1cs, da raiz ראה (*rā’āh*, “ver”), com sufixo objeto 3ms: “e eu lhe mostrarei/farei ver”.
+- **בִּישׁוּעָתִי — *bîšû‘āṯî*:** בְּ (“em/com”) + יְשׁוּעָה (*yəšû‘āh*, “salvação, livramento”) com sufixo 1cs, “minha salvação/meu livramento”. O contexto imediato permite “livramento”; a palavra também possui uso mais amplo de salvação no cânon.
+
+### 44.4 Inconsistências internas identificadas
+1. Registros antigos ainda apresentam **חָשַׁק — *ḥāšaḵ***. Essa transliteração é incorreta para a consoante final ק e deve ser tratada como erro histórico; a forma correta é *ḥāšaq*.
+2. A forma וַאֲפַלְּטֵהוּ aparece em alguns registros como *wa’ăp̄alləṭēhû* e em outros como *wa’ăpalləṭēhû*. A convenção da seção 34 e a forma consonantal devem ser aplicadas uniformemente; não alternar símbolos para פ sem regra explícita.
+3. As análises antigas alternam os rótulos “imperfeito”, “coortativo” e “forma volitiva” para verbos da fala divina. A descrição final deve distinguir morfologia formal (yiqtol) e valor discursivo/modal, sem chamar toda forma automaticamente de coortativo.
+4. A forma וַאֲכַבְּדֵהוּ aparece com variações de vogal/transliteração, inclusive *wa’ăḵabbəḏēhû* e *wa’ăḵabbədēhû*. Uniformizar pela vocalização efetiva adotada no texto hebraico.
+5. A expressão אֹרֶךְ יָמִים não deve ser apresentada como promessa de longevidade biológica ilimitada; é expressão de vida longa no horizonte poético do salmo.
+6. “Salvação” em בִּישׁוּעָתִי não deve ser reduzida a uma única leitura sistemática: no contexto do salmo, “livramento” é possível; a amplitude teológica deve ser demonstrada pelo contexto canônico, não presumida pela palavra isolada.
+
+### 44.5 Decisões preservadas
+- חָשַׁק (*ḥāšaq*) significa apegar-se/ligar-se/afeiçoar-se; “com amor” pode explicitar a relação, mas não é lexema separado.
+- יָדַע (*yāḏa‘*) recebe nuance relacional pelo contexto.
+- אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) é causativo: Deus satisfaz/sacia; não se deve omitir essa nuance na exposição.
+- A redação canônica HNK-MAV permanece inalterada. A explicação do TE pode esclarecer a nuance de satisfação sem introduzir alteração no texto aprovado.
+
+### 44.6 Limite da auditoria
+Esta etapa confronta as análises existentes e organiza forma, lema, morfologia e significado contextual. A classificação fina dos valores verbais e a padronização final de transliteração ainda precisam ser verificadas com gramática hebraica de referência e com a edição do MT adotada. Não se declara colação integral independente com BHS/BHQ nem consulta direta a BDB/HALOT.
+
+**Status:** TE Salmo 91 v0.1.31 — EM_REVISAO. Auditoria dos vv. 14–16 registrada. A etapa seguinte será consolidar as correções dos quatro blocos no corpo principal e realizar uma verificação final de coerência. Texto canônico HNK-MAV inalterado.
