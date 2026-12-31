@@ -1387,7 +1387,7 @@ A bibliografia de Pajunen registra outro testemunho de Salmo 91 em Qumran, 4Q84,
 ## 33. Auditoria focal das formas lexicais pendentes — v0.1.20
 
 ### 33.1 v. 4 — יָסֶךְ (*yāseḵ*)
-A forma יָסֶךְ (*yāseḵ*) é analisada como Hifil yiqtol, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), “cobrir, proteger, abrigar/sombrear”. O sujeito é o Senhor; o destinatário aparece em לָךְ (*lāḵ*, “para ti”). A tradução contextual “Ele te cobrirá/protegerá” comunica a imagem. A análise não deve ser confundida com o verbo סכך em outra vocalização ou com uma forma de raiz diferente. Rashi explica a forma como “te cobrirá”, e léxicos/interlineares consultados também a relacionam ao campo de cobrir/proteger.
+A forma יָסֶךְ (*yāseḵ*) é analisada como Hifil, 3ª pessoa masculina singular, na conjugação prefixal (*yiqtol*), com valor jussivo no contexto segundo parsings que explicitam a modalidade. O sujeito é o Senhor; o destinatário aparece em לָךְ (*lāḵ*, “para ti”). A tradução contextual “Ele te cobrirá/protegerá” comunica a imagem. A análise não deve ser confundida com outra raiz ou vocalização. Rashi explica a forma como “te cobrirá”, e léxicos/interlineares consultados também a relacionam ao campo de cobrir/proteger.
 
 ### 33.2 v. 4 — וְסֹחֵרָה (*wəsōḥērāh*)
 O substantivo סֹחֵרָה (*sōḥērāh*) ocorre apenas aqui no Texto Massorético. A interpretação tradicional o entende como escudo/broquel, algo que envolve ou circunda. A nota da NET Bible registra que HALOT, considerando cognatos, propõe “muro/parede” em vez de um segundo tipo de escudo. A associação com צִנָּה (*ṣinnāh*, escudo grande) e o contexto de proteção favorecem a ideia geral de defesa envolvente; não permitem afirmar com certeza se a imagem específica é um broquel, uma proteção circular ou um muro defensivo. A redação do TE deve conservar a incerteza lexical e explicar o efeito poético: a fidelidade de Deus é apresentada como proteção que envolve.
@@ -1508,7 +1508,7 @@ Foi realizada a segunda passagem de auditoria nas notas lexicais, concentrada na
 - v. 3, forma verbal de livramento **יַצִּילְךָ — *yaṣṣîləḵā***, cuja nota abre a unidade lexical dos vv. 3–8.
 - v. 3, armadilha, laço e passarinheiro: *mippaḥ*, *paḥ* e *yāqûš*.
 - v. 3, peste e calamidade: *deḇer* e *hawwōṯ*.
-- v. 4, asa, cobertura e escudo: *bə’eḇrāṯô*, *yāsēḵ*, *wətaḥaṯ-kənāp̄āw*, *ṣinnāh*, *wəsōḥērāh* e *’ămittô*.
+- v. 4, asa, cobertura e escudo: *bə’eḇrāṯô*, *yāseḵ*, *wətaḥaṯ-kənāp̄āw*, *ṣinnāh*, *wəsōḥērāh* e *’ămittô*.
 - vv. 5–6, temor, noite, flecha, escuridão e devastação: *lō-tîrā’*, *mippaḥaḏ lāylāh*, *mēḥēṣ yā‘ûp̄ yômām*, *bā’ōp̄el yahălōḵ* e *miqqeṭeḇ yāšûḏ ṣohŏrāyim*.
 - v. 7, localização “ao teu lado” e “à tua direita”: *miṣṣiddəḵā* e *mîmînəḵā*.
 
