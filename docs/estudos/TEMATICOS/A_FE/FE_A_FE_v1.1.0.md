@@ -256,4 +256,4 @@ A participação é voluntária. Não solicite relatos íntimos nem exponha pess
 A versão 1.1.0 foi aprovada editorialmente pelo responsável em 31/12/2026. A revisão simplifica a linguagem sem alterar a fundamentação na TE — A Fé v1.0.0 e no TD — A Fé v1.0.0, ambos aprovados. A versão 1.0.0 permanece preservada como edição anterior. O tempo planejado continua sendo de até 20 minutos; o ensaio oral cronometrado ainda é uma verificação prática recomendada. O FE-NA é uma modalidade diferente e não faz parte desta revisão.
 
 
-**Nota de revisão:** esta versão simplifica a linguagem para o público geral. A fundamentação na TE e no TD aprovados, as referências bíblicas, as aplicações e as salvaguardas teológicas foram preservadas. A versão 1.0.0 permanece preservada como aprovada; a versão 1.1.0 aguarda aprovação editorial própria.
+**Nota editorial:** a versão 1.1.0 foi aprovada pelo responsável em 31/12/2026. Esta edição simplifica a linguagem para o público geral, preservando a fundamentação na TE e no TD aprovados, as referências bíblicas, as aplicações e as salvaguardas teológicas. A versão 1.0.0 permanece preservada no histórico editorial.
