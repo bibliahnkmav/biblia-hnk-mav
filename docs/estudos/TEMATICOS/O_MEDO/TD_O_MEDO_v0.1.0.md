@@ -4,8 +4,8 @@ study_model: TD
 title: "O Medo — Reconhecer, compreender e responder à luz de Deus"
 version: 0.1.0
 date: 2026-12-31
-status: EM_ELABORACAO
-approval: PENDENTE
+status: HISTORICO_SUPERADO
+approval: CONSOLIDADO_EM_V1.0.0
 scope: estudo temático para leitura individual, reflexão, oração e aplicação espiritual
 foundation_te: docs/estudos/TEMATICOS/O_MEDO/TE_O_MEDO_v1.0.0.md
 foundation_te_version: 1.0.0
@@ -17,7 +17,7 @@ branch: estudos/o-medo-te-pesquisa
 
 **Modelo:** TD — Terapêutico-Devocional  
 **Versão:** 0.1.0  
-**Status:** EM ELABORAÇÃO — minuta para revisão  
+**Status:** HISTÓRICO — minuta aprovada e consolidada na versão 1.0.0  
 **Fundamento:** TE — O Medo, versão 1.0.0, aprovado em 31/12/2026  
 **Público:** geral
 
@@ -208,8 +208,8 @@ Este material não diagnostica transtornos, não oferece tratamento, não promet
 
 **Status:** EM_ELABORACAO — primeira minuta para revisão.
 
-**Aprovação do TD:** PENDENTE.
+**Aprovação do TD:** registrada na versão 1.0.0.
 
-A aprovação do TE não aprova automaticamente este TD. O estudo deverá passar por revisão devocional, bíblica, pastoral e editorial própria antes de ser considerado oficial. O FE oficial só poderá ser produzido após a aprovação deste TD, conforme o protocolo HNK-MAV.
+Esta minuta foi aprovada pelo responsável em 31/12/2026 (comando: AS) e consolidada como TD_O_MEDO_v1.0.0.md. A versão 1.0.0 é a referência oficial vigente.
 
 Nenhum texto bíblico canônico foi alterado.
