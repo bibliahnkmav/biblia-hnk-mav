@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.26  
+**Versão:** 0.1.27  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1601,3 +1601,40 @@ A unidade lexical dos vv. 14–16 foi novamente percorrida. Nesta segunda confer
 5. Esta passagem é uma normalização de apresentação, não uma nova colação independente de todas as formas com uma edição crítica do Texto Massorético.
 
 **Status:** TE Salmo 91 v0.1.26 — EM_REVISAO. Bloco final conferido quanto à apresentação da transliteração, sem novas substituições nesta passagem. A auditoria integral cruzada de morfologia, referências e fontes ainda precisa ser concluída; o texto canônico HNK-MAV permanece inalterado.
+
+
+## 40. Auditoria cruzada integral — primeira passagem de consistência — v0.1.27
+
+### 40.1 Escopo efetivamente executado
+Foi realizada leitura estrutural do documento completo (1.600+ linhas), com conferência da organização das seções, das notas lexicais iniciais, das auditorias morfológicas por versículo, das comparações textuais e das normalizações recentes. Esta é uma primeira passagem de reconciliação documental; não equivale a uma nova colação independente de todas as formas com BHS/BHQ, nem a uma auditoria completa de cada referência bibliográfica.
+
+### 40.2 Inconsistências e pontos que exigem reconciliação
+1. **Norma de transliteração ainda não aplicada uniformemente:** a seção 5.1 conserva *yit·lōnān* com ponto interno, enquanto a norma editorial adotada não prevê esse separador. A forma deve ser uniformizada após conferir a segmentação morfológica e a convenção escolhida.
+2. **Mistura de padrões de transliteração:** há alternância entre formas com diacríticos acadêmicos e grafias simplificadas em seções históricas, por exemplo *yitlonan*, *’omar*, *yāda‘* e formas com sinais longos. A seção 34 estabelece o padrão, mas os registros anteriores não foram integralmente harmonizados.
+3. **Forma flexionada versus lema:** algumas tabelas posteriores usam o lema como entrada, enquanto outras apresentam a forma do versículo; a distinção nem sempre está explicitada. A revisão deve rotular cada item como “forma no versículo”, “lema/raiz” ou “expressão”.
+4. **Duplicação de auditorias:** as seções 38 e 39 registram duas passagens sobre os vv. 14–16. A seção 39 é uma segunda conferência sem substituições, não uma nova normalização. A estrutura final deve preservar o histórico sem sugerir que houve duas rodadas de correções efetivas.
+5. **Transliteração e morfologia de יִתְלוֹנָן:** a nota principal descreve Hithpolel yiqtol, mas a transliteração com separador interno e as grafias simplificadas posteriores precisam ser reconciliadas com a forma vocalizada e com a análise morfológica da fonte OSHB/WLC citada.
+6. **Forma verbal do v. 14 פָּלַט:** a seção 5.4 lista o lema *pālaṭ*, enquanto as seções morfológicas identificam a forma efetiva אֲפַלְּטֵהוּ (*’ăpalləṭēhû*) como Piel. A redação final deve manter a distinção explícita entre lema e forma flexionada, sem fazer parecer que *pālaṭ* é a forma que aparece no versículo.
+7. **Raiz de יָסֶךְ:** as análises anteriores reconhecem a forma como relacionada a סכך (*sāḵaḵ*), mas a classificação morfológica da forma curta ainda foi considerada provisória. A seção 33 não deve ser lida como resolução dessa questão; é necessário conservar a ressalva.
+8. **תְּאֻנֶּה no v. 10:** a análise morfológica/etimológica permanece discutida. A tradução contextual “não sobrevirá” pode ser mantida, mas não se deve declarar uma raiz e um padrão verbal como definitivamente estabelecidos.
+9. **Termos raros וְסֹחֵרָה e קֶטֶב:** as conclusões permanecem corretamente qualificadas como incertas ou contextuais; não devem ser simplificadas em revisões posteriores.
+10. **Seção 5.4 — כָּבֵד:** a forma do lema é apresentada como *kāḇēḏ*, mas a forma flexionada do v. 15 é וַאֲכַבְּדֵהוּ (*wa’ăḵabbədēhû*). A distinção deve ficar explícita, inclusive quanto ao padrão verbal Piel registrado na auditoria morfológica.
+
+### 40.3 Pontos já coerentes e a preservar
+- O v. 7 deve manter מִצִּדְּךָ (*miṣṣiddəḵā*) e מִימִינֶךָ (*mîmînəḵā*), sem reintroduzir a forma errada *ṣiddāh* ou um substantivo יָד (*yāḏ*) ausente.
+- No v. 14, חָשַׁק (*ḥāšaq*) significa apegar-se/ligar-se; “com amor” é explicitação contextual/editorial, não morfema independente.
+- No v. 16, אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) é forma causativa “eu o satisfarei/saciarei”; não reduzir a explicação ao lema *śāḇa‘*.
+- No v. 6, קֶטֶב (*qeṭeḇ*) não deve ser traduzido lexicalmente como “demônio”; a personificação pertence à recepção da LXX.
+- No v. 4, וְסֹחֵרָה (*wəsōḥērāh*) permanece termo raro, com alternativas interpretativas; “escudo” ou “muro” não devem ser apresentados como certeza exclusiva.
+- A interpretação do v. 9 e a expansão HNK-MAV “você declara” devem continuar identificadas como opção sintática/editorial.
+
+### 40.4 Plano da próxima passagem
+A próxima revisão será feita em blocos verificáveis, começando pelos vv. 1–4:
+1. Conferir a forma hebraica vocalizada em cada ocorrência.
+2. Registrar transliteração acadêmica uniforme.
+3. Separar forma flexionada, lema/raiz e morfologia.
+4. Confirmar significado contextual e sujeito da ação.
+5. Anotar divergências de fontes e grau de certeza.
+6. Corrigir o corpo principal apenas depois da reconciliação, mantendo o histórico de auditoria sem duplicações enganosas.
+
+**Status:** TE Salmo 91 v0.1.27 — EM_REVISAO. Primeira passagem de auditoria cruzada integral registrada. Foram identificados pontos concretos para reconciliação; nenhuma conclusão controversa foi artificialmente encerrada e o texto canônico HNK-MAV permanece inalterado.
