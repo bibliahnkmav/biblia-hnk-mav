@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.35  
+**Versão:** 0.1.36  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1992,3 +1992,55 @@ A literatura acadêmica consultada confirma que as dificuldades não são apenas
 **Limite bibliográfico:** McKelvey cita HALOT, BDB e Macintosh, mas isso não significa que as edições originais desses léxicos ou o artigo de Macintosh tenham sido consultados diretamente nesta etapa. O uso é indireto, por meio da discussão acadêmica de McKelvey. BDB/HALOT continuam pendentes de consulta direta.
 
 **Status:** TE Salmo 91 v0.1.35 — EM_REVISAO. Auditoria especializada dos principais termos raros e da sintaxe de v. 9 registrada; pendente revisão integral das transliterações e conferência direta das referências lexicográficas disponíveis. Texto canônico HNK-MAV inalterado.
+
+
+## 49. Revisão integral de transliteração — v0.1.36
+
+### 49.1 Convenção editorial
+Para esta revisão, adota-se transliteração acadêmica simplificada, mantendo sinais diacríticos quando distinguem sons ou vogais relevantes: ḥ (ח), ṭ (ט), ṣ (צ), š (שׁ), ś (שׂ), ḵ (ך/כּ conforme convenção adotada), ḇ (ב רפה), p̄ (פ רפה), q (ק), ’ (א) e ‘ (ע). A transliteração é ferramenta de estudo, não substitui a forma hebraica. Em palavras com sufixos e partículas, a segmentação deve permanecer estável e explicada.
+
+### 49.2 Formas verificadas e normalizações
+A revisão da seção 5 e dos registros de auditoria identificou as seguintes formas como padrão editorial vigente:
+- יֹשֵׁב — *yōšēḇ*;
+- יִתְלוֹנָן — *yitlōnān*;
+- מַחְסִי — *maḥsî*;
+- מְצוּדָתִי — *məṣûḏāṯî*;
+- אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô*;
+- יַצִּילְךָ — *yaṣṣîləḵā*;
+- מִדֶּבֶר — *middeḇer*;
+- בְּאֶבְרָתוֹ — *bə’eḇrāṯô*;
+- וְסֹחֵרָה — *wəsōḥērāh*;
+- אֲמִתּוֹ — *’ămittô*;
+- לֹא־תִירָא — *lō-tîrā’*;
+- מִקֶּטֶב — *miqqeṭeḇ*;
+- מִימִינֶךָ — *mîmînəḵā*;
+- תַבִּיט — *taḇḇîṭ*;
+- מְעוֹנֶךָ — *mə‘ōneḵā*;
+- לֹא־תְאֻנֶּה — *lō-tə’unnēh*;
+- מַלְאָכָיו — *mal’āḵāw*;
+- לִשְׁמָרְךָ — *lišmārəḵā*;
+- בְּכָל־דְּרָכֶיךָ — *bəḵol-dərāḵeḵā*;
+- יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*;
+- פֶּן־תִּגֹּף — *pen-tiggōp̄*;
+- וַאֲפַלְּטֵהוּ — *wa’ăpalləṭēhû*;
+- אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*;
+- יִקְרָאֵנִי — *yiqrā’ēnî*;
+- וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû*;
+- אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*;
+- וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû*;
+- אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*;
+- וְאַרְאֵהוּ — *wə’ar’ēhû*;
+- בִּישׁוּעָתִי — *bîšû‘āṯî*.
+
+### 49.3 Correções de consistência
+1. *yāšaḇ* é mantido como lema de יֹשֵׁב, sem confundir lema com particípio flexionado.
+2. *rādap̄* não pertence ao Salmo 91; sua ocorrência em notas comparativas deve ser removida ou identificada como referência externa, para não contaminar o inventário do salmo.
+3. *middeḇer* é a forma vigente; *middéḇer* permanece apenas em registro histórico de erro corrigido.
+4. *bəḵol-dərāḵeḵā* é a segmentação editorial vigente.
+5. As formas verbais com sufixo objeto devem ser transliteradas integralmente, sem omitir a terminação do sufixo.
+6. As vogais longas e acentos transliterados devem ser uniformes; quando a fonte digital não permite estabelecer uma forma com segurança, a nota deve registrar a incerteza em vez de reconstruir silenciosamente.
+
+### 49.4 Limite desta revisão
+A revisão normaliza as formas presentes no inventário e nas auditorias documentadas. Antes da aprovação final, ainda é necessário cotejar linha a linha toda ocorrência de hebraico e transliteração no documento, inclusive tabelas, títulos, notas e histórico, pois a ferramenta de busca textual não substitui a leitura editorial completa. Também não se declara uma transliteração científica estrita de todas as realizações fonéticas tiberienses.
+
+**Status:** TE Salmo 91 v0.1.36 — EM_REVISAO. Convenção e formas-padrão registradas; pendente varredura tipográfica final de todas as ocorrências do documento e conferência bibliográfica. Texto canônico HNK-MAV inalterado.
