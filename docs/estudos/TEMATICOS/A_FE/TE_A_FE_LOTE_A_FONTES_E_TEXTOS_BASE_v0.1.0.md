@@ -532,3 +532,71 @@ Permanecem pendentes:
 - conferência de proveniência, edição e limitações de cada testemunho eletrônico.
 
 **Controle editorial:** versão interna 0.4.0, caderno de pesquisa, EM_ELABORACAO, NAO_APROVADO. O Lote A permanece aberto. Não é TE final e não autoriza a produção de TD, FE ou FE-NA.
+
+
+## 13. Atualização da conferência textual — 0.5.0
+
+**Data:** 31/12/2026.  
+**Status:** pesquisa em andamento; não aprovado editorialmente.
+
+Esta atualização registra dois avanços e mantém explícitos os limites de acesso. Não altera o status geral do Lote A.
+
+### 13.1. Peshitta — Êxodo 14 em transcrição digital
+
+Foi consultado o texto siríaco de Êxodo 14 em Peshitta.eu:
+
+https://www.peshitta.eu/ot/exodus/14.html
+
+Foram observadas as seguintes expressões:
+- Êx 14:10: ܘܰܕܚܶܠܘ ܛܳܒ — *wa-ḏḥelū ṭāḇ*, “e temeram muito”.
+- Êx 14:13: ܠܳܐ ܬܶܕܚܠܽܘܢ — *lā teḏḥelūn*, “não temais”.
+- Êx 14:14: ܡܳܪܝܳܐ ܢܶܬܟܰܬܰܫ ܥܰܠ ܐܰܦܰܝ̈ܟܽܘܢ — formulação siríaca do Senhor combatendo em favor do povo.
+- Êx 14:31: ܘܰܕܚܶܠܘ ܥܰܡܳܐ ܡܶܢ ܡܳܪܝܳܐ (“o povo temeu/reverenciou o Senhor”) e ܘܗܰܝܡܶܢܘ ܒܡܳܪܝܳܐ (“creram/confiaram no Senhor”).
+
+A transcrição distingue lexicalmente a raiz siríaca ܕܚܠ (*d-ḥ-l*, temer) da raiz ܗܝܡܢ (*h-y-m-n*, crer/confiar). O contexto diferencia o medo dos egípcios e o temor/reverência ao Senhor. A confiança é relatada após a ação libertadora testemunhada.
+
+**Limite:** a página digital não identifica de forma suficiente edição-base, manuscritos ou aparato. Portanto, o texto foi conferido apenas em transcrição eletrônica pública, não diretamente na edição crítica Leiden/Brill. O caderno específico é:
+`TE_A_FE_LOTE_A_PESHITTA_EXODO_14_v0.1.0.md`.
+
+A página institucional da Brill confirma que Peshitta Online corresponde à edição acadêmica do Peshitta Institute, com evidência dos manuscritos antigos conhecidos, mas o texto crítico de Êxodo 14 não foi acessado nesta etapa:
+https://scholarlyeditions.brill.com/peso/
+
+### 13.2. Habacuque 2:4 e citações no NT — textos de leitura NA28
+
+Foram consultados os textos gregos de leitura disponibilizados pela Deutsche Bibelgesellschaft para NA28:
+- Romanos 1: https://www.die-bibel.de/en/bible/NA28/ROM.1
+- Gálatas 3: https://www.die-bibel.de/en/bible/NA28,NIV/GAL.3
+- Hebreus 10: https://www.die-bibel.de/en/bible/NA28/HEB.10
+
+O cotejo da forma citada mostra:
+- Rm 1:17: ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται — sem μου.
+- Gl 3:11: ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται — sem μου.
+- Hb 10:38: ὁ δὲ δίκαιός μου ἐκ πίστεως ζήσεται — com μου.
+
+A forma de Hebreus se aproxima da LXX Rahlfs–Hanhart de Hc 2:4, que apresenta ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται; Romanos e Gálatas apresentam a citação sem o pronome. As citações devem ser estudadas em seus argumentos próprios: evangelho e justiça em Romanos; Lei, fé e promessa em Gálatas; perseverança e não retroceder em Hebreus.
+
+**Limite:** foram consultados os textos gregos de leitura apresentados como NA28. Não foi consultado o aparato crítico de NA28 nem o aparato UBS5. A consulta ao texto principal não resolve, por si, a história textual nem a sintaxe disputada de Hb 10:38. O caderno específico é:
+`TE_A_FE_LOTE_A_HABACUQUE_2_4_CITACOES_NT_v0.1.0.md`.
+
+A página institucional da Deutsche Bibelgesellschaft descreve NA28 como edição crítica com aparato e explica a diferença funcional entre o aparato NA e a seleção de variantes da UBS:
+https://www.die-bibel.de/en/en/bible-society-and-biblical-studies/greek-new-testament/comparison-na28-ubs5/
+
+### 13.3. Matriz de situação atualizada
+
+| Fonte | Texto de leitura consultado | Aparato crítico consultado? | Observação |
+|---|---|---|---|
+| BHS | Passagens já discriminadas nas atualizações anteriores | Não | Texto de leitura não equivale ao aparato |
+| LXX Rahlfs–Hanhart | Gn 15:6; Êx 14:10–14,30–31; Sl 27, 37, 62; Is 7; Nm 14; Hc 2–3, conforme cadernos específicos | Não | Não declarar aparato Göttingen/Rahlfs consultado |
+| NA28 | Rm 1:17; Gl 3:11; Hb 10:37–39 | Não | Texto grego de leitura disponível online; variantes/aparato continuam pendentes |
+| UBS5 | Nenhum aparato específico examinado nesta atualização | Não | Edição identificada, não cotejada diretamente nos loci |
+| Peshitta em transcrição digital | Êx 14:10,13–14,31 | Não | Transcrição pública sem edição-base/manuscritos identificados suficientemente |
+| Peshitta Leiden/Brill | Edição identificada; texto crítico de Êxodo 14 não acessado | Não | Acesso ao texto e aparato continua pendente |
+
+### 13.4. Conclusões e limites
+
+1. Êxodo 14 na transcrição siríaca apresenta uma distinção lexical entre medo (*d-ḥ-l*) e crer/confiar (*h-y-m-n*), sem que isso dispense o cotejo na edição crítica.
+2. As formas de Hc 2:4 nas citações do NT não são uniformes: Rm 1:17 e Gl 3:11 não incluem μου; Hb 10:38 inclui.
+3. O texto principal de NA28 foi consultado online, mas os aparatos NA28/UBS5 permanecem não consultados. Não corrigir a matriz anterior para afirmar que variantes foram resolvidas.
+4. O Lote A continua aberto. As pendências de acesso e conferência crítica permanecem substantivas.
+
+**Controle editorial:** caderno de inventário em elaboração; atualização 0.5.0; NÃO APROVADO. Não é TE final e não autoriza TD, FE ou FE-NA.
