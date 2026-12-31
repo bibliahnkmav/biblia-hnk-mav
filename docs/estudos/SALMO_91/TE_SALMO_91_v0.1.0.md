@@ -56,7 +56,7 @@ Texto principal: Texto Massorético hebraico. As entradas distinguem forma efeti
 - **דֶּבֶר — *deḇer*:** peste/praga; **מִדֶּבֶר — *middeḇer*** inclui a preposição מִן assimilada.
 - **הַוּוֹת — *hawwōṯ*:** ruínas/calamidades; expressão poética de nuance lexical difícil.
 - **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** literalmente “com sua pena/asa”, forma singular no Texto Massorético. A NET propõe que se leia o plural, entendendo que o י final do sufixo que indicaria essa leitura plural caiu por haplografia diante do י inicial da palavra seguinte. É uma conjectura textual, não a forma efetivamente exibida pela BHS. A tradução HNK-MAV “Suas penas” permanece compatível com a leitura plural proposta pela NET, mas não reproduz a forma singular do MT tal como transmitida.
-- **יָסֶךְ — *yāseḵ*:** forma verbal cujo sentido contextual é “cobrir/proteger”. A forma é analisada como Hifil yiqtol 3ms de סכך (*sāḵaḵ*), com sentido contextual “cobrir/proteger”. Recursos de parsing também a classificam como jussivo 3ms; a distinção modal entre yiqtol e jussivo deve ser tratada conforme a gramática adotada e o contexto sintático. A BHS digital consultada exibe segol sob ס; por isso, a transliteração é *yāseḵ*, não *yāsēḵ*.
+- **יָסֶךְ — *yāseḵ*:** forma de סכך (*sāḵaḵ*), “cobrir/proteger”, analisada como Hifil, 3ª pessoa masculina singular, na conjugação prefixal (*yiqtol*). Análises morfossintáticas específicas classificam seu valor no contexto como jussivo; outras ferramentas registram apenas “imperfect/yiqtol”, sem explicitar a modalidade. Essas etiquetas não são necessariamente contraditórias: o jussivo é uma expressão modal associada à conjugação prefixal. A tradução contextual “Ele te cobrirá” permanece adequada à redação HNK-MAV. A BHS digital consultada exibe segol sob ס; a transliteração é *yāseḵ*.
 - **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw*:** debaixo de suas asas; כָּנָף (*kānāp̄*) pode significar asa, extremidade ou aba.
 - **צִנָּה — *ṣinnāh*:** escudo grande; **וְסֹחֵרָה — *wəsōḥērāh*** é termo raro, associado a proteção envolvente, de interpretação discutida.
 - **אֲמִתּוֹ — *’ămittô*:** אֱמֶת (*’ĕmeṯ*, verdade/firmeza/fidelidade) com sufixo 3ms: sua fidelidade/firmeza.
@@ -246,7 +246,7 @@ A leitura do verso é promessa poética de livramento, não identificação de u
 
 ### 15.2 Versículo 4 — imagem da ave, escudo e fidelidade
 - **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** “com sua asa/pena” ou “com suas penas”, imagem de cobertura protetora.
-- **יָסֶךְ — *yāsēḵ*:** forma verbal de סכך (*sāḵaḵ*), “cobrir”, “proteger”, “resguardar”. A imagem é de abrigo sob a proteção divina.
+- **יָסֶךְ — *yāseḵ*:** forma de סכך (*sāḵaḵ*), “cobrir/proteger”; no contexto, apresenta a imagem de abrigo sob a proteção divina.
 - **כְּנָפָיו — *kənāp̄āw*:** “suas asas”. A metáfora de abrigo sob as asas aparece também em outros salmos e textos bíblicos; não implica que Deus seja literalmente uma ave.
 - **צִנָּה — *ṣinnāh*:** escudo grande, associado à proteção do corpo.
 - **וְסֹחֵרָה — *wəsōḥērāh*:** termo raro, tradicionalmente entendido como escudo/arma defensiva ou proteção envolvente; sua forma e relação lexical são debatidas. Não afirmar etimologia segura.
@@ -328,7 +328,7 @@ Foi feita nova conferência das formas do Texto Massorético com o Westminster L
 Referência de conferência: Berean Hebrew Bible, baseada no Westminster Leningrad Codex, Salmo 91. https://biblehub.com/bhb/psalms/91.htm
 
 ### 16.2 Cobertura lexical complementada
-A seção 5 foi ampliada para não deixar de fora verbos e expressões centrais dos vv. 1–8: permanecer/pernoitar (*yitlonan*), dizer (*’omar*), refúgio e fortaleza pessoais (*maḥsî*, *ûməṣûḏāṯî*), confiar (*’eḇṭaḥ-bô*), livrar (*yaṣṣîləḵā*), cobrir (*yāsēḵ*), asas, escudo, fidelidade, terror noturno, flecha diurna, escuridão e devastação ao meio-dia.
+A seção 5 foi ampliada para não deixar de fora verbos e expressões centrais dos vv. 1–8: permanecer/pernoitar (*yitlonan*), dizer (*’omar*), refúgio e fortaleza pessoais (*maḥsî*, *ûməṣûḏāṯî*), confiar (*’eḇṭaḥ-bô*), livrar (*yaṣṣîləḵā*), cobrir (*yāseḵ*), asas, escudo, fidelidade, terror noturno, flecha diurna, escuridão e devastação ao meio-dia.
 
 A seção 5.6 foi complementada com a expressão integral **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** (“porque se apegou a mim/pôs em mim seu amor”), para preservar a preposição “em mim” que estrutura a fala divina.
 
@@ -360,7 +360,7 @@ A análise lexical deve evitar listar apenas raízes quando a forma concreta no 
 - v. 1 **יִתְלוֹנָן — *yit·lōnān***: forma verbal que descreve pernoitar/permanecer; a análise deve considerar sua construção e não reduzi-la a “morar” sem explicar a imagem noturna.
 - v. 2 **אֹמַר — *’ōmar*** e **אֶבְטַח — *’eḇṭaḥ***: primeira pessoa, “direi” e “confiarei”.
 - v. 3 **יַצִּילְךָ — *yaṣṣîləḵā***: forma causativa, “ele te livrará”; **מִדֶּבֶר — *middéḇer*** e a expressão **מִקֶּטֶב הַוּוֹת — *miqqeṭeḇ hawwōṯ*** requerem atenção à construção completa, não apenas ao significado isolado dos substantivos.
-- v. 4 **יָסֶךְ — *yāsēḵ***: forma verbal da imagem de cobrir/proteger; **תַּחַת — *taḥaṯ*** introduz “debaixo de”.
+- v. 4 **יָסֶךְ — *yāseḵ***: forma verbal da imagem de cobrir/proteger; **תַּחַת — *taḥaṯ*** introduz “debaixo de”.
 - vv. 5–6 **תִירָא — *tîrā’***, **יָעוּף — *yā‘ûp̄***, **יַהֲלֹךְ — *yahălōḵ*** e **יָשׁוּד — *yāšûḏ*** devem ser analisados em suas orações poéticas, inclusive com a repetição de “não temerás”.
 - v. 7 **יִפֹּל — *yippōl***: “cairá”; **יִגָּשׁ — *yiggāš***: “chegará/aproximar-se-á”. A imagem numérica não descreve uma estatística.
 - v. 8 **תַּבִּיט — *tabbîṭ*** e **תִּרְאֶה — *tir’eh***: formas de olhar/ver, dirigidas ao interlocutor; a frase expressa contemplação do destino dos ímpios, não convocação à vingança.
@@ -645,7 +645,7 @@ As formas verbais devem ser apresentadas como aparecem no versículo, seguidas d
 ### 22.2 Correções morfológicas confirmadas
 1. **יִתְלוֹנָן — *yit·lōnān*** (v. 1): imperfeito yiqtol, 3ª pessoa masculina singular, padrão Hithpolel, da raiz לון/לין (*lûn/lîn*), “pernoitar, hospedar-se, passar a noite”. A classificação é corroborada pelo parsing OSHB/WLC e por material gramatical especializado consultado. O sentido contextual é “permanecerá/pernoitará” sob a sombra do Todo-Poderoso.
 2. **יַצִּילְךָ — *yaṣṣîləḵā*** (v. 3): Hifil imperfeito, 3ª pessoa masculina singular, com sufixo de objeto 2ª pessoa masculina singular: “ele te livrará”. A transliteração *yaṣṣîləḵā* é mantida. A nota anterior sobre uma suposta omissão da vogal reduzida era contraditória, pois repetia a mesma forma antes e depois; ela fica formalmente retificada.
-3. **יָסֶךְ — *yāsēḵ*** (v. 4): forma verbal da raiz סכך (*sāḵaḵ*), no campo semântico de cobrir/proteger. O padrão verbal e a análise da forma curta permanecem provisórios até confirmação em gramática e aparato morfológico especializado.
+3. **יָסֶךְ — *yāseḵ*** (v. 4): forma de סכך (*sāḵaḵ*), Hifil 3ms na conjugação prefixal (*yiqtol*), com valor jussivo indicado por análises morfossintáticas específicas. Ferramentas que registram apenas “imperfect/yiqtol” não estão necessariamente negando esse valor modal.
 4. **תֶּחְסֶה — *teḥseh*** (v. 4): Qal imperfeito, 2ª pessoa masculina singular, da raiz חסה (*ḥāsāh*), “buscar refúgio, abrigar-se”. O sujeito é o interlocutor: “você encontrará abrigo/refúgio”.
 5. **יַע֥וּף — *yā‘ûp̄*** (v. 5): Qal imperfeito, 3ª pessoa masculina singular, da raiz עוף (*‘ûp̄*), “voar”. Refere-se à flecha que voa durante o dia.
 6. **יַהֲלֹךְ — *yahălōḵ*** (v. 6): Qal imperfeito, 3ª pessoa masculina singular, da raiz הלך (*hālaḵ*), “andar/caminhar”. A peste é poeticamente descrita como algo que caminha na escuridão.
@@ -2135,7 +2135,7 @@ Esta passada localizou conflitos e duplicações, mas não realizou ainda uma re
 Após a leitura comparativa das ocorrências, ficam estabelecidas como formas de referência:
 - יִתְלוֹנָן — *yitlōnān* (v. 1). O ponto médio de *yit·lōnān* é apenas silábico e não integra a convenção adotada. A análise Hithpolel é a análise morfológica atualmente adotada no inventário, mas o histórico registra que houve cautela anterior; não apresentar a divergência como se fossem duas formas hebraicas diferentes.
 - מִדֶּבֶר — *middeḇer* (v. 3). A transliteração corrida representa a assimilação da consoante final de מִן (*min*) diante de ד; a análise morfológica pode explicar a composição מִן + דֶּבֶר sem inserir hífen na forma corrida.
-- יָסֶךְ — *yāseḵ* (v. 4), conforme a vocalização exibida na apresentação digital da BHS consultada: segol sob ס. A associação semântica com סכך (*sāḵaḵ*) é apoiada por recursos lexicais, mas o binyan e a análise morfológica fina permanecem em aberto. As grafias anteriores com *ē* decorrem de leitura incorreta do sinal vocálico nesta revisão e não devem ser tratadas como variante textual.
+- יָסֶךְ — *yāseḵ* (v. 4), conforme a vocalização exibida na apresentação digital da BHS consultada: segol sob ס. A forma é associada à raiz סכך (*sāḵaḵ*) e analisada como Hifil 3ms; seu valor modal é identificado como jussivo por ferramentas que explicitam essa categoria. As grafias anteriores com *ē* decorrem de leitura incorreta do sinal vocálico nesta revisão e não devem ser tratadas como variante textual.
 - שַׂמְתָּ — *śamtā* (v. 9), Qal qatal 2ms de שׂים (*śîm*). A morfologia da forma está suficientemente identificada; a sintaxe do versículo permanece discutida.
 - יְצַוֶּה — *yəṣawwēh* (v. 11), Piel yiqtol 3ms de צוה (*ṣāwāh*). *yəṣawweh* é variante tipográfica antiga sem marcação da vogal longa, não outra forma hebraica.
 - חָשַׁק — *ḥāšaq* (v. 14), Qal qatal 3ms. A consoante final é ק (*q*), não כ (*ḵ*). A sequência *ḥāšaq → ḥāšaq* é erro tautológico de redação, não histórico de correção válido.
@@ -2149,7 +2149,7 @@ As notas antigas não foram apagadas. Para impedir que sejam confundidas com a a
 - *mid-deḇer* e *middéḇer* são grafias antigas/inconsistentes; a forma corrente é *middeḇer*;
 - *yəṣawweh* é grafia simplificada antiga; a forma corrente é *yəṣawwēh*;
 - *ḥāšaḵ* é erro de transliteração de ק; a forma corrente é *ḥāšaq*;
-- afirmações antigas que tratam a raiz de יָסֶךְ como definitivamente estabelecida devem ser lidas à luz da ressalva atual: a associação proposta com סכך permanece provisória.
+- as afirmações antigas sobre יָסֶךְ que mantinham o binyan ou a raiz em aberto são registros históricos de etapas anteriores e ficam superadas pela auditoria morfológica das seções 56–57.
 
 ### 53.4 Limite de conclusão
 Esta reconciliação resolve a prevalência editorial e corrige a descrição de conflitos identificados. Não equivale a uma colação crítica independente de todas as 792 linhas com manuscritos e edições acadêmicas. Permanecem pendentes: confirmar a vocalização da forma do v. 4 diretamente na edição-base que será declarada oficial; conferir todas as formas com conjunções no v. 13; e concluir a revisão bibliográfica das análises raras.
@@ -2229,9 +2229,9 @@ Nesta etapa foram consultadas apresentações digitais do texto hebraico, ferram
 A forma permanece identificada como yiqtol 3ms, com sentido contextual de pernoitar, passar a noite ou alojar-se. As fontes consultadas não empregam uma nomenclatura uniforme para o padrão verbal: o material de Clemens/Ross utiliza Hithpolel, enquanto o interlinear de Concordy apresenta Hitpael. A divergência é de classificação/terminologia gramatical, não de texto hebraico. Até a definição de uma gramática normativa para o projeto, a exposição principal usará “forma reflexiva/iterativa”, registrando as classificações específicas em nota e sem declarar consenso.
 
 ### 56.2 Salmo 91:4 — יָסֶךְ (*yāseḵ*)
-A apresentação digital da BHS em die-bibel.de exibe יָ֣סֶךְ, com segol sob ס. A transliteração adotada nesta versão é *yāseḵ*. A grafia יָסֵךְ e a transliteração *yāsēḵ*, adotadas na redação anterior da seção 54.1 na v0.1.42 e repetidas em registros derivados, resultaram de leitura incorreta do sinal vocálico e ficam corrigidas nesta versão. Não são variantes textuais demonstradas.
+A apresentação digital da BHS em die-bibel.de exibe יָ֣סֶךְ, com segol sob ס. A transliteração adotada nesta versão é *yāseḵ*. A grafia יָסֵךְ e a transliteração *yāsēḵ*, adotadas em redações anteriores, resultaram de leitura incorreta do sinal vocálico e ficam corrigidas nesta versão. Não são variantes textuais demonstradas.
 
-O sentido “cobrir/proteger” é sustentado pela imagem das asas e pela associação lexical com סכך (*sāḵaḵ*; Strong H5526). A análise morfológica Hifil, 3ª pessoa masculina singular, é corroborada pelo parsing do ETCBC/STEPBible e pela entrada lexical H5526 reproduzida no Blue Letter Bible. A classificação modal aparece como imperfect/yiqtol em alguns recursos e jussive em outros; portanto, a identificação do binyan e da pessoa/número está bem sustentada, enquanto a nuance modal permanece sujeita à análise sintática.
+O sentido “cobrir/proteger” é sustentado pela imagem das asas e pela associação lexical com סכך (*sāḵaḵ*; Strong H5526). A análise como Hifil, 3ª pessoa masculina singular, é corroborada por recursos lexicais e de parsing. Concordy e BibleHub identificam explicitamente valor jussivo; o recurso baseado no Open Scriptures Hebrew Bible/OSHB registra a conjugação como imperfect (*yiqtol*), sem explicitar a modalidade. Como o jussivo pertence à conjugação prefixal, as etiquetas descrevem níveis diferentes da análise e não configuram, por si sós, contradição. A tradução deve continuar sendo determinada pelo contexto poético e sintático.
 
 ### 56.3 Salmo 91:4 — בְּאֶבְרָתוֹ (*bə’eḇrāṯô*) e a tradução “Suas penas”
 O texto massorético apresentado na BHS traz a forma singular בְּאֶבְרָתוֹ, “com sua pena/asa”. A NET propõe que se leia o plural e explica que o י final do sufixo que indicaria essa leitura plural teria caído por haplografia diante do י inicial da palavra seguinte. A nota deve ser descrita com essa cautela, sem reconstruir além do que a fonte afirma a morfologia exata da forma conjecturada. Trata-se de conjectura textual, não da forma efetivamente vocalizada no MT consultado. A redação HNK-MAV “Suas penas” permanece inalterada; o TE explicará que ela não reproduz formalmente o número gramatical do MT e pode ser lida como opção idiomática/poética ou como aproximação da proposta textual indicada.
@@ -2258,7 +2258,7 @@ As seções 53–55 foram integradas à branch de revisão sem apagar o históri
 2. Não houve colação paleográfica independente de 11Q11/4Q84 nem consulta integral do aparato crítico de DJD XXIII.
 3. A Peshitta foi cotejada em transcrição digital identificada, não por colação integral da edição crítica impressa.
 4. A nomenclatura morfológica de יִתְלוֹנָן permanece dependente da gramática de referência que o projeto vier a adotar; a forma verbal não está em disputa textual.
-5. A análise de יָסֶךְ como Hifil 3ms está corroborada por recursos lexicais e de parsing; a nuance modal (yiqtol/imperfecto ou jussivo) deve ser fixada com a gramática de referência do projeto.
+5. יָסֶךְ é analisado como Hifil 3ms na conjugação prefixal (*yiqtol*); ferramentas que explicitam modalidade classificam a forma contextual como jussiva. A etiqueta genérica “imperfect/yiqtol” em outros parsers não exclui essa leitura modal.
 6. A auditoria de todas as 2.225 linhas com hebraico e transliteração ainda exige revisão tipográfica humana final; a varredura automatizada não equivale a certificação filológica completa.
 
 **Resultado:** v0.1.43 corrige a leitura da vogal de יָסֶךְ, ajusta a formulação morfológica de יִתְלוֹנָן, documenta a singularidade de בְּאֶבְרָתוֹ e a proposta textual de plural, e reforça a distinção entre texto massorético, conjectura, tradução HNK-MAV e aplicação. Nenhuma alteração foi feita no texto canônico.
@@ -2269,12 +2269,16 @@ As seções 53–55 foram integradas à branch de revisão sem apagar o históri
 ## 57. Complemento da auditoria morfológica e correção da nota textual — v0.1.43
 
 ### 57.1 יָסֶךְ (*yāseḵ*) — análise verbal
-A revisão complementar encontrou convergência suficiente para identificar a forma como Hifil, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), com sentido “cobrir/proteger”. O léxico H5526 reproduzido pelo Blue Letter Bible classifica יָסֶךְ לָךְ em Salmo 91:4 como Hiphil imperfect 3ms; o recurso de parsing do ETCBC/STEPBible identifica a forma como Hifil 3ms, com classificação modal jussiva. Assim, a redação principal do inventário deixa de manter o binyan em aberto. A distinção entre yiqtol/imperfecto e jussivo será tratada como questão de modalidade e sintaxe, não como dúvida sobre o binyan, pessoa ou número.
+A revisão complementar confirma a análise de יָסֶךְ como forma Hifil, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), “cobrir/proteger”. Concordy e BibleHub classificam explicitamente a forma como Hifil imperfect/jussive 3ms. O recurso baseado no Open Scriptures Hebrew Bible (OSHB) registra Hifil imperfect (*yiqtol*) 3ms, sem codificar a modalidade jussiva no rótulo apresentado. Não há contradição necessária: *yiqtol* designa a conjugação prefixal, enquanto “jussivo” identifica o valor modal da forma no contexto. A análise final do TE adotará: **Hifil, conjugação prefixal (*yiqtol*), 3ms, com valor jussivo no contexto**. A tradução HNK-MAV “Ele te cobrirá” permanece inalterada; não se deve impor uma tradução mecânica como “que Ele te cubra” apenas pelo rótulo gramatical.
 
 Fontes consultadas:
 - Blue Letter Bible, Hebrew Lexicon H5526, com a entrada de BDB reproduzida: https://www.blueletterbible.org/lexicon/h5526/nasb95/wlc/0-2/.
-- See the Bible, Psalm 91:4, análise da forma e referência lexical: https://seethebible.org/bible/psalms/91/4.
-- NEPE/STEPBible, Salmo 91:4, código morfológico ETCBC HVhj3ms: https://search.nepebrasil.org/interlinear/?chapter=91&livro=19&verse=4.
+- Concordy, Psalm 91:4, análise explícita “Hifil imperfect jussive, 3ms”: https://concordy.org/psa/91/4.
+- BibleHub, Psalm 91:4 Hebrew Text Analysis, código “V-Hifil-Imperf.Jus-3ms”: https://biblehub.com/text/psalms/91-4.htm.
+- Open Scriptures Hebrew Bible (OSHB), Psalm 91:4, estrutura textual: https://hb.openscriptures.org/structure/OshbVerse/index.html?b=Ps&c=91&v=4.
+- Open English Translation (OET), Hebrew Wordlink para יָסֶךְ, com etiqueta “imperfect (yiqtol)” sem especificação modal: https://freely-given.org/OBD/ref/HebWrd/PSAc91v4w2.htm.
+- Barrick e Busenitz, *A Grammar for Biblical Hebrew*, pp. 109–111, sobre a relação entre jussivo e conjugação prefixal e a distinção formal no Hifil: https://drbarrick.org/wp-content/uploads/2017/01/B_B_Hebrew_Grammar_2005.pdf.
+- Norman E. Carlson, *An Exegetical Grammar of the Hebrew Scriptures*, 3ª ed., §§ 02.09.02–02.09.02.03, pp. 111–112, sobre jussivo como forma/modalidade ligada ao imperfecto e seu comportamento no Hifil: https://thecfbc.com/sites/thecfbc.com/files/2024-10/AN%20EXEGETICAL%20GRAMMAR%20OF%20THE%20HEBREW%20SCRIPTURES%20270%20pgs%20%20-%20Third%20Edition20a.pdf.
 
 ### 57.2 בְּאֶבְרָתוֹ (*bə’eḇrāṯô*) — precisão da conjectura textual
 A nota da NET propõe que se leia o plural, afirmando que o י final do sufixo que indicaria essa leitura plural teria caído por haplografia diante do י inicial da palavra seguinte. Como a nota não exige que o TE reconstrua por conta própria toda a morfologia da forma conjecturada, esta revisão mantém a descrição no nível da proposta textual registrada. A forma do MT permanece singular na apresentação da BHS. A redação canônica HNK-MAV “Suas penas” não foi alterada.
@@ -2282,7 +2286,20 @@ A nota da NET propõe que se leia o plural, afirmando que o י final do sufixo q
 Fonte:
 - NET Bible, Psalm 91:4, nota textual: https://www.biblegateway.com/passage/?search=Psalm+91%3A4&version=NET.
 
-### 57.3 Status da revisão
-A identificação do binyan de יָסֶךְ foi fortalecida por evidência lexical e morfológica convergente. A questão modal permanece aberta à análise sintática. A explicação da proposta textual sobre בְּאֶבְרָתוֹ foi ajustada para reproduzir com precisão a nota da NET, sem extrapolar a reconstrução morfológica. Nenhuma alteração foi feita no texto canônico.
+### 57.3 Harmonização terminológica: *yiqtol* e jussivo
 
-**Status:** TE Salmo 91 v0.1.43 — EM_REVISAO. Complemento de auditoria registrado; permanecem pendentes a harmonização modal com a gramática de referência, a conferência bibliográfica final e a revisão tipográfica humana integral. TD, FE e FE-NA continuam aguardando aprovação explícita do TE.
+A expressão “Hifil imperfect/yiqtol” descreve a conjugação prefixal e sua forma verbal; “jussivo” identifica um valor modal dessa conjugação. Por isso, um parser que apresenta apenas “imperfect/yiqtol” não está necessariamente negando o valor jussivo. Para esta passagem, Concordy e BibleHub explicitam “Hifil imperfect jussive, 3ms”, enquanto o recurso OSHB/OET registra Hifil imperfect (*yiqtol*) 3ms sem marcar a modalidade. A redação do inventário passa a distinguir os níveis: **Hifil, conjugação prefixal (*yiqtol*), 3ms, com valor jussivo no contexto**.
+
+Essa classificação não obriga a traduzir mecanicamente o verbo por “que Ele cubra”. A HNK-MAV mantém “Ele te cobrirá”, opção contextual que preserva a força da promessa no português e não altera o texto canônico. A decisão descreve a análise gramatical; não reescreve a tradução.
+
+### 57.3 Status da revisão
+A identificação de יָסֶךְ como Hifil 3ms na conjugação prefixal, com valor jussivo no contexto segundo análises que explicitam modalidade, foi harmonizada com os rótulos genéricos de yiqtol usados por outras ferramentas. A explicação da proposta textual sobre בְּאֶבְרָתוֹ foi ajustada para reproduzir com precisão a nota da NET, sem extrapolar a reconstrução morfológica. Nenhuma alteração foi feita no texto canônico.
+
+**Status:** TE Salmo 91 v0.1.43 — EM_REVISAO. A análise modal de יָסֶךְ foi harmonizada na terminologia do documento; permanecem pendentes a adoção formal de uma gramática de referência geral, a conferência bibliográfica integral e a revisão tipográfica humana completa. TD, FE e FE-NA continuam aguardando aprovação explícita do TE.
+
+
+### 57.4 Prevalência editorial e tratamento do histórico
+
+As formulações anteriores que mantinham a análise de יָסֶךְ, sua relação com סכך ou seu binyan em aberto pertencem ao histórico de auditorias e registram corretamente o estágio de conhecimento de cada versão. Elas não devem ser lidas como conclusões vigentes depois desta seção. Para a leitura atual do TE, prevalece a análise consolidada em 57.1–57.3 e no inventário da seção 5.2. As transliterações antigas com *ē* também permanecem apenas como histórico de correção, não como variantes do texto hebraico.
+
+A revisão de consistência não autoriza apagar registros históricos nem converter todas as formulações antigas em texto atual. O documento preserva a proveniência das decisões; a seção mais recente estabelece a conclusão vigente, dentro dos limites das fontes efetivamente consultadas.
