@@ -1,13 +1,13 @@
-# PROPOSTA DE BASE TEXTUAL, NUMERAÇÃO E POLÍTICA DE COTEJO — HNK-MAV
+# POLÍTICA DE BASE TEXTUAL, NUMERAÇÃO E COTEJO — HNK-MAV
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-GOV-PROP-BASE-TEXTUAL-001  
-**Versão:** 0.1.0  
-**Status:** PROPOSTA — AGUARDANDO DECISÃO EDITORIAL EXPLÍCITA  
+**Versão:** 1.0.0  
+**Status:** APROVADO — POLÍTICA EDITORIAL VIGENTE  
 **Data:** 31/12/2026  
 **Escopo:** estabelecer uma política verificável para escolha das edições-base de trabalho, tratamento de testemunhos antigos, numeração bíblica e registro de variantes na tradução/revisão HNK-MAV.
 
-> Este documento não declara uma decisão já aprovada. É uma proposta técnica para deliberação. Até aprovação explícita, as práticas aqui descritas não devem ser apresentadas como política oficial nem aplicadas retroativamente aos textos canônicos.
+> Esta política foi aprovada editorialmente em 31/12/2026. Sua vigência orienta pesquisas, cotejos, traduções e revisões futuras a partir da aprovação. Ela não altera retroativamente textos canônicos já aprovados: qualquer revisão desses textos exige proposta e aprovação específica.
 
 ---
 
@@ -30,7 +30,7 @@ Uma tradução antiga, mesmo importante, não deve ser confundida com o manuscri
 
 ### 2.1 Texto-base de trabalho
 
-**Proposta:** adotar o Texto Massorético como texto-base hebraico principal de trabalho para o Antigo Testamento, consultado em edição acadêmica identificada:
+**Política aprovada:** adotar o Texto Massorético como texto-base hebraico principal de trabalho para o Antigo Testamento, consultado em edição acadêmica identificada:
 
 - **BHS — Biblia Hebraica Stuttgartensia**, baseada no Códice de Leningrado, com aparato crítico;
 - **BHQ — Biblia Hebraica Quinta**, preferencialmente quando houver fascículo publicado para o livro em estudo, considerando seu aparato ampliado e comentários;
@@ -55,7 +55,7 @@ Nenhuma variante deve ser escolhida apenas por ser mais antiga em aparência, ma
 
 ### 3.1 Texto-base grego de trabalho
 
-**Proposta:** utilizar uma edição crítica grega identificada como referência primária de trabalho:
+**Política aprovada:** utilizar uma edição crítica grega identificada como referência primária de trabalho:
 
 - **Nestle-Aland, Novum Testamentum Graece, 28ª edição (NA28):** referência de trabalho para análise textual aprofundada, devido ao aparato crítico mais amplo.
 - **The Greek New Testament, 5ª edição revisada (UBS5):** recurso complementar particularmente útil para decisões que afetam a tradução, com aparato mais seletivo e orientado a variantes relevantes para tradutores.
@@ -68,7 +68,7 @@ A Peshitta do Novo Testamento, versões latinas antigas, traduções coptas, sir
 
 ## 4. Numeração e organização editorial
 
-**Proposta:** adotar como padrão de exibição a numeração hebraica/masorética para o Antigo Testamento, incluindo Salmos, mantendo tabela de correspondência com a numeração grega/latina quando houver divergência.
+**Política aprovada:** adotar como padrão de exibição a numeração hebraica/masorética para o Antigo Testamento, incluindo Salmos, mantendo tabela de correspondência com a numeração grega/latina quando houver divergência.
 
 Regras propostas:
 
@@ -138,17 +138,17 @@ Para os Salmos, esta proposta implica:
 
 A conferência de 363 segmentos do índice contra a tabela de versificação BSB permanece um controle técnico limitado, não uma certificação textual. Nenhum intervalo do índice deve ser alterado sem cotejo com a base que vier a ser aprovada.
 
-## 9. Decisões solicitadas
+## 9. Decisões editoriais aprovadas
 
-Esta proposta requer deliberação explícita sobre:
+Em 31/12/2026, o usuário aprovou os cinco princípios abaixo como política editorial da HNK-MAV:
 
-1. **Antigo Testamento:** aprovar o MT como texto-base hebraico principal de trabalho, com BHS e BHQ conforme disponibilidade, e avaliação crítica dos demais testemunhos?
-2. **Novo Testamento:** aprovar NA28 como edição grega principal de trabalho, com UBS5 como aparato complementar?
-3. **Numeração:** aprovar a numeração hebraica/masorética como padrão de exibição do Antigo Testamento, com tabela de correspondência para outras tradições?
-4. **Peshitta:** confirmar sua função como testemunho antigo prioritário de consulta, sem torná-la automaticamente texto-base do Antigo ou Novo Testamento?
-5. **Comparações:** confirmar AMP, ACF e KJV-PT como traduções de comparação, sem autoridade para substituir a análise dos textos originais?
+1. **APROVADO — Antigo Testamento:** MT como texto-base hebraico principal de trabalho; BHS como edição de referência quando a BHQ não estiver disponível; BHQ quando houver fascículo publicado para o livro estudado. Avaliar criticamente os demais testemunhos conforme relevância.
+2. **APROVADO — Novo Testamento:** NA28 como edição grega principal de trabalho, com UBS5 como recurso complementar para variantes relevantes à tradução.
+3. **APROVADO — Numeração:** numeração hebraica/masorética como padrão de exibição do Antigo Testamento, com correspondência documentada para outras tradições quando houver divergência.
+4. **APROVADO — Peshitta:** testemunho antigo prioritário de consulta quando pertinente, sem adoção automática como texto-base exclusivo do Antigo ou Novo Testamento.
+5. **APROVADO — Traduções de comparação:** AMP, ACF e KJV-PT como recursos comparativos; não substituem a análise dos idiomas originais nem constituem autoridade textual independente.
 
-É possível aprovar cada item separadamente, solicitar ajustes ou rejeitar a proposta. A aprovação de uma parte não aprova automaticamente as demais.
+A aprovação abrange os cinco itens acima, com as ressalvas de disponibilidade e pertinência registradas neste documento. A política não declara infalibilidade de uma edição nem elimina a avaliação individual de variantes.
 
 ## 10. Referências de pesquisa
 
@@ -160,9 +160,9 @@ Esta proposta requer deliberação explícita sobre:
 
 ## 11. Status e salvaguardas
 
-- Esta versão é uma proposta de política, não uma decisão aprovada.
+- Esta versão registra política editorial aprovada em 31/12/2026.
 - Nenhuma redação canônica foi alterada.
 - Nenhuma numeração do sumário/índice foi modificada por esta proposta.
 - Nenhum TE, TD, FE ou FE-NA foi iniciado ou aprovado por este documento.
-- A aprovação deverá ser registrada por decisão específica e refletida nos documentos normativos pertinentes.
-- Até aprovação, cada trabalho deve declarar as fontes efetivamente consultadas e suas limitações, sem presumir a política proposta como vigente.
+- A decisão foi registrada em `00_GOVERNANCA/DECISAO_EDITORIAL_BASE_TEXTUAL_NUMERACAO_E_COTEJO_2026-12-31.md`.
+- Cada trabalho deve declarar as fontes efetivamente consultadas e suas limitações. A política não autoriza afirmar consulta a fontes que não foram efetivamente acessadas.
