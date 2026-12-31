@@ -77,3 +77,22 @@ Este arquivo organiza princípios registrados na fonte. Em caso de divergência,
 Fonte-base: `01_BANCO_MESTRE/BANCO_MESTRE_COMPLETO_INICIAL.md`, arquivo consolidado de 300.526 bytes no backup V1.0, SHA-256 `9e66615e2b88d2488ae5bdda7d7f9660674245e528a24e4d8d2bdab52c4c423f`.
 
 Esta extração não é uma transcrição integral do Banco Mestre. Foi organizada por assunto para facilitar consulta e governança. Não altera status editorial nem substitui a auditoria dos documentos normativos.
+
+
+---
+
+## 8. Política aprovada de base textual, numeração e cotejo
+
+Em 31/12/2026, foi aprovada a decisão HNK-MAV-DEC-2026-12-31-BASE-TEXTUAL-001. Os princípios consolidados passam a ser aplicados em conjunto com a política normativa:
+
+- Antigo Testamento: MT como texto-base hebraico principal de trabalho; BHS quando não houver fascículo BHQ publicado para o livro; BHQ quando disponível.
+- Novo Testamento: NA28 como edição grega principal; UBS5 como apoio complementar para variantes relevantes à tradução.
+- Numeração do Antigo Testamento: hebraica/masorética, com correspondência documentada para sistemas grego/latino quando houver divergência.
+- Peshitta: testemunho antigo prioritário de consulta quando pertinente, não substituto automático do texto-base.
+- AMP, ACF e KJV-PT: traduções de comparação, subordinadas à análise dos idiomas originais.
+
+Variantes relevantes devem ser examinadas por evidência externa e interna, contexto, gramática, vocabulário, estilo e história de transmissão. Registrar apenas fontes efetivamente consultadas e declarar limitações de acesso.
+
+A política orienta trabalhos futuros e não altera retroativamente textos canônicos aprovados. Qualquer revisão exige proposta fundamentada e aprovação específica. Esta atualização não inicia nem aprova estudos TE, TD, FE ou FE-NA.
+
+Documento normativo: `00_GOVERNANCA/PROPOSTA_BASE_TEXTUAL_NUMERACAO_E_COTEJO_HNK_MAV_v0.1.0.md`, versão interna 1.0.0, APROVADO. Decisão formal: `00_GOVERNANCA/DECISAO_EDITORIAL_BASE_TEXTUAL_NUMERACAO_E_COTEJO_2026-12-31.md`.
