@@ -2,7 +2,7 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-AUD-SALMOS-001  
-**Versão:** 1.0.0  
+**Versão:** 1.1.0  
 **Status:** CONCLUÍDA TECNICAMENTE — AGUARDANDO APROVAÇÃO EDITORIAL  
 **Data:** 30/12/2026  
 **Escopo:** auditoria geral do sumário detalhado e do índice temático dos 150 Salmos.  
@@ -165,3 +165,37 @@ A auditoria não atesta a exatidão de cada intervalo de versículos, não subst
 - Changelog atualizado: versão 1.7.2.
 - Aguardando revisão e aprovação editorial antes de eventual merge em `main`.
 
+
+
+---
+
+## 11. Conferência dos limites de versículos
+
+**Escopo:** conferência dos intervalos de referência do índice temático contra a tabela de contagem de versículos da Berean Standard Bible (BSB), consultada na página Cento “The Book of Psalms: Chapters, Verses and Outline”.
+
+### 11.1. Método
+
+- Foram examinadas as 248 linhas de conteúdo do índice.
+- Foram extraídas e verificadas 335 unidades de referência a Salmos, abrangendo os 150 Salmos.
+- Referências a outros livros bíblicos, citadas em notas de recepção neotestamentária, foram identificadas como referências externas e não contadas como referências do Saltério.
+- Para cada referência de Salmo, foram conferidos o número do capítulo, o primeiro versículo, o último versículo e a ordem do intervalo.
+- O limite máximo de cada capítulo foi comparado à contagem publicada para a BSB.
+
+### 11.2. Resultado
+
+**CONFORME EM RELAÇÃO À TABELA BSB CONSULTADA.** Não foram encontrados intervalos de referências do Saltério que ultrapassem o último versículo indicado para o respectivo Salmo na tabela BSB. As referências abrangem todos os 150 Salmos.
+
+A contagem da BSB funciona aqui como instrumento de controle de versificação de uma tradução moderna identificada. Não é adotada como texto canônico ou edição-base da HNK-MAV.
+
+### 11.3. Ressalvas
+
+A numeração pode divergir entre o Texto Massorético, a Septuaginta, a Vulgata e traduções modernas, tanto na divisão/união de Salmos quanto na numeração de superscrições e versículos. O estudo “Numbering of Psalms and Psalm Verses” documenta essas diferenças. Assim, a conferência não certifica automaticamente equivalência de numeração com o hebraico massorético, a Peshitta ou a redação canônica HNK-MAV.
+
+Permanece necessária a definição formal de uma edição-base para a numeração editorial HNK-MAV e o cotejo individual dos textos canônicos aprovados. Os textos de Salmos 23 e 91 já localizados no repositório devem ser considerados em sua própria proveniência e status; não se presume aprovação de outras passagens.
+
+### 11.4. Fontes
+
+- Cento, “The Book of Psalms: Chapters, Verses and Outline”, tabela de versículos por Salmo baseada na BSB, revisada em 21/11/2026: https://cento.tundra.industries/books/psalms/
+- “Numbering of Psalms and Psalm Verses”, comparação entre numeração hebraica e grega/latina: https://npm.org/wp-content/uploads/2017/07/Numbering-of-Psalms-and-Psalm-Verses.pdf
+
+**Conclusão:** limites de referência conferidos em relação à BSB, sem ocorrências fora dos limites. Cotejo canônico HNK-MAV permanece pendente. Nenhum texto bíblico foi alterado e nenhum estudo oficial foi iniciado.
