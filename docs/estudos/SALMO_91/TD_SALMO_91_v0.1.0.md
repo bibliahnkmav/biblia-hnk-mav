@@ -43,7 +43,7 @@ O texto reúne imagens intensas: armadilha, peste, terror noturno, flecha diurna
 
 Os vv. 11–12 recebem um limite interpretativo explícito na tentação de Jesus (Mt 4:5–7; Lc 4:9–12): a promessa de cuidado angelical não autoriza presunção, imprudência nem colocar Deus à prova. Confiar não é procurar o perigo; é permanecer voltado para Deus enquanto se age com sabedoria e responsabilidade.
 
-A redação HNK-MAV do v. 13 contém uma ampliação interpretativa aprovada. O TE explica que o hebraico apresenta quatro imagens animais e que a redação HNK-MAV as condensa e acrescenta uma aplicação explicativa. O TD preserva essa distinção e não apresenta a expansão como equivalência lexical integral.
+No v. 9, a expressão “você declara” explicita uma leitura sintática possível; o TE registra que não há um verbo independente correspondente a essa expressão no hebraico. Essa nota preserva a distinção entre o texto original e a explicitação editorial HNK-MAV.\n\nA redação HNK-MAV do v. 13 contém uma ampliação interpretativa aprovada. O TE explica que o hebraico apresenta quatro imagens animais e que a redação HNK-MAV as condensa e acrescenta uma aplicação explicativa. O TD preserva essa distinção e não apresenta a expansão como equivalência lexical integral.
 
 ### Nota de Estudo — A promessa divina e a presença na angústia (vv. 14–16)
 
@@ -51,7 +51,7 @@ Nos versículos finais, a voz divina assume a primeira pessoa. Deus declara que 
 
 A angústia não é apresentada como prova automática de fracasso espiritual. A promessa inclui a presença de Deus justamente no sofrimento. O texto não autoriza culpar quem atravessa enfermidade, violência, luto ou crise, nem afirmar que a pessoa sofreu por não ter fé suficiente.
 
-O v. 16 fala de longura de dias e de ver a salvação de Deus. Essa conclusão não deve ser reduzida a uma garantia cronológica individual ou a uma promessa de prosperidade material. O TE destaca também a nuance de satisfação/saciedade no verbo hebraico do versículo. O alcance da salvação deve ser considerado em diálogo com o conjunto das Escrituras, sem impor ao salmo uma promessa que ele não formula.
+O v. 16 fala de vida longa e de ver a salvação de Deus. Essa conclusão não deve ser reduzida a uma garantia cronológica individual ou a uma promessa de prosperidade material. O TE destaca também a nuance de satisfação/saciedade no verbo hebraico do versículo. O alcance da salvação deve ser considerado em diálogo com o conjunto das Escrituras, sem impor ao salmo uma promessa que ele não formula.
 
 ### Nota Temática — Palavras que aprofundam a leitura
 
@@ -119,7 +119,7 @@ O exercício é opcional. Não é uma técnica para garantir livramento nem uma 
 
 ## 11. Oração
 
-Senhor, Tu és meu refúgio e minha fortaleza. Ensina-me a fazer de Ti minha morada nos dias comuns e nos dias difíceis. Ajuda-me a reconhecer meus medos sem ser governado por eles. Dá-me sabedoria para agir com prudência, humildade para pedir ajuda e discernimento para não confundir fé com imprudência.
+Senhor, o Senhor é meu refúgio e minha fortaleza. Ensina-me a fazer de Ti minha morada nos dias comuns e nos dias difíceis. Ajuda-me a reconhecer meus medos sem ser governado por eles. Dá-me sabedoria para agir com prudência, humildade para pedir ajuda e discernimento para não confundir fé com imprudência.
 
 Quando eu atravessar a angústia, lembra-me de que Tu estás comigo. Fortalece minha confiança em Teu caráter e sustenta minha esperança. Que eu não use Tuas promessas para julgar quem sofre, mas para encontrar em Ti abrigo e aprender a oferecer cuidado ao próximo. Conduz meus passos e mantém minha vida orientada por Tua presença e por Tua salvação. Amém.
 
