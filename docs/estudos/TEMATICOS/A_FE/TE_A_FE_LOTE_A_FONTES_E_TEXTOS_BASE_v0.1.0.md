@@ -2,7 +2,7 @@
 content_id: HNK-MAV-TE-TEMATICO-FE-LOTE-A-001
 study_model: TE
 title: "A Fé — Lote A: inventário de fontes e conferência dos textos-base"
-version: 0.7.0
+version: 0.8.0
 date: 2026-12-31
 status: EM_ELABORACAO
 approval: NAO_APROVADO
@@ -14,10 +14,10 @@ scope: "Inventário verificável de edições e recursos textuais; distinção e
 # A FÉ
 ## Lote A — inventário de fontes e conferência dos textos-base
 
-**Atualização 0.7.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
+**Atualização 0.8.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
 
 **Status:** caderno de pesquisa; não é o TE final e não possui aprovação editorial.  
-**Versão interna:** 0.7.0.  
+**Versão interna:** 0.8.0.  
 **Data da atualização:** 31/12/2026.  
 **Branch:** `estudos/a-fe-te`.
 
@@ -760,3 +760,80 @@ Próximas pendências:
 5. auditar a cobertura do corpus e evitar declarar encerrada qualquer frente apenas pela consulta de texto de leitura.
 
 **Controle editorial:** atualização 0.7.0; EM_ELABORACAO; NAO_APROVADO. O Lote A permanece aberto. Não é TE final e não autoriza TD, FE ou FE-NA.
+
+
+## 16. Atualização da proveniência crítica — 0.8.0
+
+**Data:** 31/12/2026.  
+**Status:** pesquisa em andamento; não aprovado editorialmente.  
+**Novo caderno:** `TE_A_FE_LOTE_A_PESHITTA_HABACUQUE_3_NA28_UBS5_v0.1.0.md`.
+
+### 16.1. Correção importante — Peshitta de Habacuque 3
+
+Foi localizado o texto siríaco de Habacuque 3 no *Comprehensive Aramaic Lexicon* (CAL), com texto siríaco e romanização:
+- https://cal.huc.edu/get_a_chapter.php?cset=U&file=62022&sub=03
+- https://cal.huc.edu/get_a_chapter.php?cset=R&file=62022&sub=03
+
+A informação textual do CAL para Peshitta Habacuque afirma que o texto principal segue a edição de Leiden, com algumas correções baseadas no manuscrito 7a1; as variantes marcadas #2# provêm do aparato intermediário e as #3# do aparato inferior da edição. A referência informativa disponível é Hc 2:2:
+https://cal.huc.edu/get_file_info.php?coord=6202202
+
+A edição impressa correspondente é Anthony Gelston, com material coletado e estudado por Th. Sprey, `Dodekapropheton—Daniel—Bel—Draco`, *The Old Testament in Syriac according to the Peshitta Version*, Part III, Fascicle 4 (Leiden: Brill, 1980). Habacuque ocupa as páginas 59–63.
+
+Isso corrige o estado anterior: não é mais correto dizer que não foi localizado texto siríaco de Habacuque 3 com proveniência ligada à edição de Leiden. O CAL permite consultá-lo. Entretanto, não foi feita análise integral de todas as notas do aparato nem cotejo físico do volume impresso. A edição de Leiden deve ser descrita como edição acadêmica baseada no Codex Ambrosianus e acompanhada de aparato de variantes, não como reconstrução eclética do “original” siríaco.
+
+### 16.2. Observações textuais Peshitta — Habacuque 3
+
+O CAL registra:
+- Hc 3:2: ܘܕܚܠܬ, romanização do CAL `wdxlt`, forma ligada à raiz ܕܚܠ (*d-ḥ-l*), “temer”.
+- Hc 3:16: sequência de ouvir e tremer, com referência ao ventre e aos joelhos.
+- Hc 3:17: privação agrícola e pastoril.
+- Hc 3:18: alegria em Mār(y)ā e em Deus, Salvador.
+- Hc 3:19: Deus como força do profeta.
+
+A sequência confirma a contribuição contextual do capítulo: ouvir, temer, tremer, reconhecer a privação e alegrar-se em Deus. Hc 3:16–19 não deve ser apresentado como ocorrência lexical de “fé” apenas por ilustrar confiança/esperança. Variantes indicadas no texto precisam ser conferidas uma a uma antes de qualquer juízo textual.
+
+### 16.3. Peshitta NT — Romanos
+
+Foi identificada a edição:
+Barbara Aland e Andreas Juckel, *Das Neue Testament in syrischer Überlieferung*, Bd. II, *Die Paulinischen Briefe*, Teil 1: *Römer- und 1. Korintherbrief*, ANTF 14 (Berlin/New York: de Gruyter, 1991).
+
+A edição apresenta Peshitta, Harkleana e citações patrísticas em paralelo. É a fonte acadêmica pertinente para Romanos. O texto e aparato ainda não foram consultados diretamente nesta etapa; não confundir com o texto BFBS 1920, que não possui aparato crítico próprio.
+Fontes: https://www.uni-muenster.de/INTF/publikationen/antf.html ; https://syriaca.org/work/77
+
+### 16.4. NA28 — aparatos digitais localizados
+
+A Deutsche Bibelgesellschaft disponibiliza versões digitais comerciais da NA28:
+- PDF, ISBN 978-3-438-07239-9: https://shop.die-bibel.de/Nestle-Aland.-Novum-Testamentum-Graece.-PDF-Ausgabe/7239
+- ePUB, ISBN 978-3-438-07236-8: https://shop.die-bibel.de/Nestle-Aland.-Novum-Testamentum-Graece.-eBook-im-ePUB-Format/7236
+
+A editora informa que ambas incluem o texto completo e o aparato crítico. O acesso ao download requer conta na loja. A existência e a disponibilidade comercial estão confirmadas; o aparato não foi examinado nos loci do estudo.
+
+### 16.5. UBS5 — aparato digital localizado
+
+A Deutsche Bibelgesellschaft disponibiliza *The Greek New Testament*, 5th Revised Edition, PDF, ISBN 978-3-438-07240-5:
+https://shop.die-bibel.de/The-Greek-New-Testament.-5th-Ed.-eBook-im-PDF-Format/7240
+
+A editora informa que o PDF inclui texto completo, aparato crítico, introduções e apêndices. A existência e a disponibilidade comercial estão confirmadas; o aparato não foi examinado nos loci do estudo.
+
+A editora também anuncia a GNT6, com aparato atualizado e texto que difere da quinta edição em mais de cem lugares. GNT6 não substitui automaticamente UBS5 no plano aprovado. Qualquer ampliação do escopo deverá ser justificada e autorizada.
+
+### 16.6. Matriz atualizada
+
+| Fonte | Identificação | Texto consultado | Aparato |
+|---|---|---|---|
+| BHS | Edição identificada | Texto de leitura das passagens principais conferido | Não consultado |
+| LXX Rahlfs–Hanhart | Edição identificada | Texto de leitura das passagens principais conferido | Não consultado |
+| Peshitta AT — Hc 3 | Gelston, VTS III/4 (1980); CAL com proveniência Leiden | Texto siríaco e romanização consultados | Sinais e metadados de aparato identificados; análise integral das variantes pendente |
+| Peshitta NT — Rm | Aland/Juckel, ANTF 14 (1991) | Não consultado diretamente | Não consultado |
+| NA28 | PDF/ePUB oficiais localizados | Texto de leitura consultado em loci anteriores | Acesso confirmado; análise pendente |
+| UBS5 | PDF oficial localizado | Não consultado nesta etapa | Acesso confirmado; análise pendente |
+
+### 16.7. Próximas ações
+
+1. Examinar as variantes CAL específicas de Hc 3:2 e 3:16–19, registrando apenas as que afetam a interpretação ou a tradução.
+2. Consultar Gelston, *The Peshitta of the Twelve Prophets* (Oxford: Clarendon, 1987), como estudo de transmissão e comparação textual, quando necessário ao problema.
+3. Obter o volume Aland/Juckel ANTF 14 e conferir os loci de Romanos do corpus.
+4. Obter NA28 e UBS5 em formato digital ou impresso e examinar os aparatos dos loci relevantes, sem ampliar a pesquisa para variantes irrelevantes ao tema.
+5. Consolidar bibliografia e auditoria final de cobertura.
+
+**Controle editorial:** atualização 0.8.0; EM_ELABORACAO; NAO_APROVADO. Lote A permanece aberto. Não é TE final e não autoriza TD, FE ou FE-NA.
