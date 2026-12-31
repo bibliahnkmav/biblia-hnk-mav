@@ -1,3 +1,8 @@
+# [1.7.6] — 2026-12-31
+- Aprovada a política HNK-MAV de base textual, numeração e cotejo: MT com BHS/BHQ conforme disponibilidade para AT; NA28 com UBS5 como apoio para NT; numeração hebraica/masorética como padrão do AT; Peshitta como testemunho prioritário de consulta quando pertinente; AMP, ACF e KJV-PT como traduções de comparação.
+- Criado o registro formal `00_GOVERNANCA/DECISAO_EDITORIAL_BASE_TEXTUAL_NUMERACAO_E_COTEJO_2026-12-31.md`; documento de política atualizado para versão interna 1.0.0 e status APROVADO.
+- A política orienta trabalhos futuros e não altera retroativamente textos canônicos. Cotejo e qualquer revisão de texto aprovado continuam sujeitos ao fluxo e à aprovação editorial específicos.
+
 # [1.7.5] — 2026-12-31
 - Criada proposta de política para bases textuais do AT e NT, testemunhos antigos, numeração, traduções de comparação e ficha de proveniência. Status: proposta aguardando decisão editorial; não aplicada aos textos canônicos.
 - Recomendada para deliberação: MT/BHS com BHQ quando disponível para AT; NA28 com UBS5 como apoio para NT; numeração hebraica/masorética para exibição do AT com correspondência; Peshitta e LXX como testemunhos a avaliar, não como substitutos automáticos do texto-base.
