@@ -4,8 +4,8 @@ study_model: TD
 title: "Medo e Fé — Reconhecer o medo e aprender a confiar em Deus"
 version: 0.1.0
 date: 2026-12-31
-status: MINUTA_PARA_REVISAO
-approval: PENDENTE_DE_APROVACAO
+status: APROVADO
+approval: APROVADO
 foundation_te: docs/estudos/TEMATICOS/MEDO_E_FE/TE_MEDO_E_FE_v0.2.0.md
 foundation_te_version: 0.2.0
 branch: estudos/medo-e-fe-te
@@ -17,7 +17,7 @@ audience: publico_geral
 
 **Modelo:** TD — Terapêutico-Devocional  
 **Versão:** 0.1.0  
-**Status:** MINUTA PARA REVISÃO — NÃO APROVADA  
+**Status:** APROVADO  
 **Fundamento:** TE — Medo e Fé v0.2.0, aprovado em 31/12/2026.  
 **Público:** geral.
 
@@ -266,7 +266,7 @@ Quando o medo aparecer, você não precisa enfrentá-lo com fingimento ou culpa.
 
 - **TE de fundamento:** Medo e Fé v0.2.0.
 - **Status do TE:** aprovado pelo responsável em 31/12/2026.
-- **Status deste TD:** minuta para revisão; ainda não aprovado.
+- **Status deste TD:** aprovado pelo responsável em 31/12/2026.
 - **Fidelidade:** este TD deriva do TE aprovado e não altera o texto bíblico canônico.
 - **Linguagem:** português brasileiro, natural e acessível; termos originais incluídos seletivamente com transliteração e sentido contextual.
 - **Próxima etapa:** revisão e aprovação específica do TD. A aprovação do TE não aprova automaticamente este documento nem os modelos FE e FE-NA.
