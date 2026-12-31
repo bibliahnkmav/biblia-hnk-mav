@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.31  
+**Versão:** 0.1.32  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -33,70 +33,73 @@ Uma estrutura tripartida também é possível: vv. 1–2 como confissão; vv. 3�
 
 O movimento teológico não é simplesmente “perigo removido”; o poema culmina na declaração divina: “estarei com ele na angústia” (v. 15). A presença na angústia é parte explícita da promessa.
 
-## 5. Texto original e observações linguísticas iniciais
-Texto principal de análise: Texto Massorético hebraico. A transliteração abaixo segue a convenção acadêmica adotada na seção 34; variantes históricas ainda identificadas serão uniformizadas na revisão final. Os significados são contextuais, não substituem a análise lexical completa.
+## 5. Texto original e observações linguísticas — inventário consolidado
+
+Texto principal: Texto Massorético hebraico. As entradas distinguem forma efetiva no versículo, lema/raiz e significado contextual. A transliteração segue a convenção acadêmica adotada no documento. Morfologias discutidas e termos raros permanecem qualificados; não se força certeza onde a evidência é insuficiente.
 
 ### 5.1 Versículos 1–2: habitar e confiar
-- **יֹשֵׁב — *yōšēḇ*:** particípio de “sentar-se, permanecer, habitar”. No contexto, descreve permanência, não visita ocasional.
-- **סֵתֶר — *sēṯer*:** esconderijo, lugar oculto ou abrigo. A imagem não deve ser apagada por uma paráfrase genérica.
-- **עֶלְיוֹן — *‘elyōn*:** Altíssimo; título que enfatiza a supremacia de Deus.
-- **שַׁדַּי — *šadday*:** designação divina tradicionalmente traduzida Todo-Poderoso; a etimologia é discutida e não deve ser usada como prova isolada de um significado.
-- **צֵל — *ṣēl*:** sombra; imagem de abrigo e proteção.
-- **מַחְסֶה — *maḥseh*:** refúgio, abrigo.
-- **מְצוּדָה — *məṣûḏāh*:** fortaleza, lugar fortificado.
-- **יִתְלוֹנָן — *yitlōnān*:** imperfeito yiqtol, 3ª pessoa masculina singular, padrão Hithpolel, da raiz לון/לין (*lûn/lîn*), “passar a noite, pernoitar, hospedar-se”. A imagem é de permanecer sob a sombra do Todo-Poderoso. A identificação como Hithpolel é corroborada por análises morfológicas do WLC/OSHB e por gramática hebraica; não confundir com a forma mais genérica “reflexiva/intensiva”.
-- **אֹמַר — *’ōmar*:** “direi” ou “digo”, forma verbal de אמר (*’āmar*). Introduz a confissão pessoal do v. 2.
-- **מַחְסִי — *maḥsî*:** “meu refúgio”, substantivo מַחְסֶה (*maḥseh*) com sufixo de primeira pessoa.
-- **וּמְצוּדָתִי — *ûməṣûḏāṯî*:** “e minha fortaleza”, da palavra מְצוּדָה (*məṣûḏāh*), com sufixo “minha”.
-- **אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô*:** “confiarei nele”, da raiz בטח (*bāṭaḥ*). A confiança é relação de dependência, não mecanismo para controlar Deus.
+- **יֹשֵׁב — *yōšēḇ*:** particípio Qal de ישׁב (*yāšaḇ*), sentar-se, permanecer, habitar; caracteriza quem permanece no esconderijo.
+- **סֵתֶר — *sēṯer*:** esconderijo, lugar oculto ou abrigo.
+- **עֶלְיוֹן — *‘elyōn*:** Altíssimo, título que enfatiza a supremacia divina.
+- **שַׁדַּי — *šadday*:** designação divina tradicionalmente traduzida Todo-Poderoso; etimologia discutida.
+- **צֵל — *ṣēl*:** sombra, imagem de abrigo e proteção.
+- **יִתְלוֹנָן — *yitlōnān*:** yiqtol 3ms, analisado como Hithpolel da raiz לון/לין (*lûn/lîn*), passar a noite/pernoitar. “Habitar” é tradução contextual possível.
+- **מַחְסֶה — *maḥseh*:** refúgio/abrigo; **מַחְסִי — *maḥsî***, no v. 2, é “meu refúgio”, com sufixo 1cs.
+- **מְצוּדָה — *məṣûḏāh*:** fortaleza/lugar fortificado; **וּמְצוּדָתִי — *ûməṣûḏāṯî***, “e minha fortaleza”.
+- **אֹמַר — *’ōmar*:** forma de אמר (*’āmar*), dizer; “direi/digo”, conforme a tradução.
+- **אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô*:** Qal yiqtol 1cs de בטח (*bāṭaḥ*) + בְּ com sufixo 3ms: “confiarei nele”. Confiança não é mecanismo para controlar Deus.
 
 ### 5.2 Versículos 3–8: livramento e perigos
-- **יַצִּילְךָ — *yaṣṣîləḵā*:** “ele te livrará”, forma do hifil da raiz נצל (*nāṣal*), com sufixo de segunda pessoa masculina singular.
-- **מִפַּח — *mippaḥ*:** “da armadilha/laço”; a preposição מִן (*min*, “de”) aparece assimilada à consoante seguinte.
-- **פַּח — *paḥ*:** armadilha ou laço; imagem de perigo oculto.
-- **יָקוּשׁ — *yāqûš*:** caçador/passarinheiro, aquele que arma a cilada.
-- **דֶּבֶר — *deḇer*:** peste ou epidemia; no contexto, perigo devastador.
-- **הַוּוֹת — *hawwōṯ*:** ruína, destruição ou calamidade; a combinação do v. 3 é expressão poética cuja nuance exata requer cotejo lexical.
-- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** “com sua asa/pena”, imagem de cobertura protetora.
-- **יָסֶךְ — *yāsēḵ*:** “cobrirá/protegerá”, da raiz סכך (*sāḵaḵ*).
-- **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw*:** “e debaixo de suas asas”; כָּנָף (*kānāp̄*) significa asa, extremidade ou aba. É metáfora de abrigo.
-- **צִנָּה — *ṣinnāh*:** escudo grande, proteção defensiva.
-- **וְסֹחֵרָה — *wəsōḥērāh*:** termo raro associado a escudo ou proteção envolvente; a interpretação lexical é discutida.
-- **אֲמִתּוֹ — *’ămittô*:** “sua fidelidade/firmeza”, de אֱמֶת (*’ĕmeṯ*). No v. 4, a fidelidade de Deus é comparada a escudo e proteção.
-- **לֹא־תִירָא — *lō-tîrā’*:** “não temerás”, da raiz ירא (*yārē’*).
-- **מִפַּחַד לָיְלָה — *mippaḥaḏ lāylāh*:** “do terror da noite”; פַּחַד (*paḥaḏ*) é terror/pavor e לַיְלָה (*lāylāh*) é noite.
-- **מֵחֵץ יָעוּף יוֹמָם — *mēḥēṣ yā‘ûp̄ yômām*:** “da flecha que voa de dia”; חֵץ (*ḥēṣ*) é flecha, יָעוּף (*yā‘ûp̄*) “voa” e יוֹמָם (*yômām*) “de dia”.
-- **בָּאֹפֶל יַהֲלֹךְ — *bā’ōp̄el yahălōḵ*:** “que anda na escuridão”; אֹפֶל (*’ōp̄el*) é escuridão e הָלַךְ (*hālaḵ*) é andar/caminhar.
-- **מִקֶּטֶב יָשׁוּד צָהֳרָיִם — *miqqeṭeḇ yāšûḏ ṣohŏrāyim*:** “da devastação que assola ao meio-dia”. קֶטֶב (*qeṭeḇ*) é termo raro ligado a devastação/pestilência; יָשׁוּד (*yāšûḏ*) relaciona-se a שדד (*šāḏaḏ*), devastar; צָהֳרָיִם (*ṣohŏrāyim*) significa meio-dia.
-- **מִצִּדְּךָ — *miṣṣiddəḵā*:** “ao teu lado”; **מִימִינֶךָ — *mîmînəḵā*:** “à tua direita”. A forma do versículo não é *ṣiddāh* nem contém aqui o substantivo isolado *yāḏ*. Mil e dez mil funcionam como números poéticos de grande escala; não como cálculo estatístico.
-- O v. 8 apresenta a observação do destino dos ímpios. Não deve ser convertido em incentivo à vingança nem em autorização para celebrar o sofrimento alheio.
+- **יַצִּילְךָ — *yaṣṣîləḵā*:** Hifil yiqtol 3ms de נצל (*nāṣal*), com sufixo objeto 2ms: “ele te livrará”.
+- **מִפַּח — *mippaḥ*:** מִן assimilado + פַּח (*paḥ*), armadilha/laço: “da armadilha”.
+- **יָקוּשׁ — *yāqûš*:** passarinheiro/caçador que arma laços.
+- **דֶּבֶר — *deḇer*:** peste/praga; **מִדֶּבֶר — *middeḇer*** inclui a preposição מִן assimilada.
+- **הַוּוֹת — *hawwōṯ*:** ruínas/calamidades; expressão poética de nuance lexical difícil.
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** com sua asa/pena; imagem de cobertura protetora.
+- **יָסֶךְ — *yāsēḵ*:** “cobrirá/protegerá”, associado à raiz סכך (*sāḵaḵ*); análise morfológica ainda provisória.
+- **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw*:** debaixo de suas asas; כָּנָף (*kānāp̄*) pode significar asa, extremidade ou aba.
+- **צִנָּה — *ṣinnāh*:** escudo grande; **וְסֹחֵרָה — *wəsōḥērāh*** é termo raro, associado a proteção envolvente, de interpretação discutida.
+- **אֲמִתּוֹ — *’ămittô*:** אֱמֶת (*’ĕmeṯ*, verdade/firmeza/fidelidade) com sufixo 3ms: sua fidelidade/firmeza.
+- **לֹא־תִירָא — *lō-tîrā’*:** Qal yiqtol 2ms de ירא (*yārē’*), com negação: não temerás.
+- **מִפַּחַד לָיְלָה — *mippaḥaḏ lāylāh*:** do terror da noite; פַּחַד (*paḥaḏ*) = terror/pavor; לַיְלָה (*lāylāh*) = noite.
+- **מֵחֵץ יָעוּף יוֹמָם — *mēḥēṣ yā‘ûp̄ yômām*:** da flecha que voa de dia; יָעוּף é Qal yiqtol de עוף (*‘ûp̄*), voar.
+- **בָּאֹפֶל יַהֲלֹךְ — *bā’ōp̄el yahălōḵ*:** na escuridão caminha; אֹפֶל (*’ōp̄el*) = escuridão; forma verbal de הלך (*hālaḵ*), caminhar.
+- **מִקֶּטֶב יָשׁוּד צָהֳרָיִם — *miqqeṭeḇ yāšûḏ ṣohŏrāyim*:** devastação que assola ao meio-dia. קֶטֶב (*qeṭeḇ*) é termo raro ligado a devastação/pestilência; não o transformar automaticamente em nome de demônio.
+- **יִפֹּל — *yippōl*:** Qal yiqtol 3ms de נפל (*nāpal*), cair.
+- **אֶלֶף — *’elep̄*:** mil; **רְבָבָה — *rəḇāḇāh*:** dez mil/miríade. Números de força poética, não estatística.
+- **מִצִּדְּךָ — *miṣṣiddəḵā*:** de teu lado/ao teu lado; **מִימִינֶךָ — *mîmînəḵā*:** à tua direita. Não inserir “mão” como substantivo hebraico ausente.
+- **אֵלֶיךָ — *’ēleḵā*:** a/para ti; **לֹא־יִגָּשׁ — *lō’-yiggāš***, Qal yiqtol 3ms de נגשׁ (*nāgaš*), não se aproximará.
+- **רַק — *raq*:** somente/apenas; **בְּעֵינֶיךָ — *bə‘ênêḵā***, com teus olhos; **תַבִּיט — *taḇḇîṭ***, Hifil yiqtol 2ms de נבט (*nāḇaṭ*), olhar/observar.
+- **וְשִׁלֻּמַת — *wəšillumaṯ*:** retribuição/pagamento; **רְשָׁעִים — *rəšā‘îm***, ímpios; **תִּרְאֶה — *tir’eh***, Qal yiqtol 2ms de ראה (*rā’āh*), ver. Não converter a cena em incentivo à vingança.
 
 ### 5.3 Versículos 9–13: morada, anjos e animais
-- **מַחְסִי — *maḥsî*:** “meu refúgio”, com sufixo de primeira pessoa. No v. 9, a redação HNK-MAV explicita uma leitura sintática possível: “Pois você declara: ‘O Senhor é meu refúgio’...”. A construção e a mudança de pessoa são debatidas; a explicitação “declara” é editorial, não palavra expressa no hebraico.
-- **מָעוֹן — *mā‘ōn*:** morada, habitação ou refúgio. Retoma o campo de habitar do v. 1.
-- **נֶגַע — *nega‘*:** golpe, aflição, praga ou doença, conforme contexto; não se deve reduzir automaticamente a uma categoria clínica moderna.
-- **אֹהֶל — *’ōhel*:** tenda, habitação. A tradução “morada” comunica a função da imagem.
-- **מַלְאָךְ — *mal’āḵ*:** mensageiro; no contexto, anjo. A iniciativa é de Deus, que dá ordens para proteção.
-- **דֶּרֶךְ — *dereḵ*:** caminho, percurso ou modo de vida. “Todos os caminhos” não legitima imprudência; Mt 4:6–7 e Lc 4:10–12 mostram Jesus recusando o uso da promessa para testar Deus.
-- **נָשָׂא — *nāśā’*:** levantar, carregar, sustentar. No v. 12, as mãos dos anjos sustentam a pessoa para que o pé não tropece na pedra.
-- **שַׁחַל — *šaḥal*:** animal identificado frequentemente como leão, mas a identificação exata é discutida.
-- **פֶּתֶן — *peṯen*:** serpente venenosa, possivelmente cobra. 
-- **כְּפִיר — *kəp̄îr*:** leão jovem.
-- **תַּנִּין — *tannîn*:** criatura serpentina/monstruosa, dragão ou serpente, conforme contexto. O v. 13 massorético contém pares de animais perigosos; a redação HNK-MAV aprovada mantém leão e cobra e acrescenta explicação interpretativa sobre intimidação e engano. Isso não é equivalência lexical completa dos quatro termos.
+- **מַחְסִי — *maḥsî*:** meu refúgio. A expressão HNK-MAV “você declara” é explicitação de uma leitura sintática possível, não palavra independente no hebraico.
+- **עֶלְיוֹן — *‘elyôn*:** Altíssimo; **שַׂמְתָּ — *śamətā***, Qal qatal 2ms de שׂים (*śîm*), pôr/colocar.
+- **מְעוֹנֶךָ — *mə‘ōneḵā*:** tua morada, de מָעוֹן (*mā‘ōn*). A sintaxe do v. 9 é debatida.
+- **לֹא־תְאֻנֶּה — *lō-tə’unnēh*:** forma de análise morfológica/etimológica discutida; sentido contextual “não sobrevirá/não atingirá”, sem impor derivação conclusiva.
+- **רָעָה — *rā‘āh*:** mal/calamidade/dano; **וְנֶגַע — *wənega‘***, golpe/aflição/praga; **לֹא־יִקְרַב — *lō-yəqraḇ***, não se aproximará; **בְּאָהֳלֶךָ — *bə’ohŏleḵā***, em tua tenda/habitação. A imagem não exige identificação automática com o tabernáculo.
+- **מַלְאָכָיו — *mal’āḵāw*:** seus mensageiros; “anjos” é a tradução contextual. **יְצַוֶּה — *yəṣawweh***, Piel yiqtol 3ms de צוה (*ṣāwāh*), ordenar; **לָּךְ — *lāḵ***, para ti; **לִשְׁמָרְךָ — *lišmārəḵā***, para te guardar.
+- **בְּכָל־דְּרָכֶיךָ — *bəḵol-də-rāḵeḵā*:** em todos os teus caminhos; דֶּרֶךְ (*dereḵ*) = caminho/percurso/modo de vida. Não legitima imprudência nem testar Deus (Mt 4:6–7; Lc 4:10–12).
+- **עַל־כַּפַּיִם — *‘al-kappayim*:** sobre as palmas das mãos; **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā***, Qal yiqtol 3cp de נשׂא (*nāśā’*), carregar/levantar, com sufixo objeto 2ms.
+- **פֶּן־תִּגֹּף — *pen-tiggōp̄*:** para que não batas/tropeças, de נגף (*nāgap̄*); **בָּאֶבֶן — *bā’eḇen***, contra uma pedra; **רַגְלֶךָ — *ragleḵā***, teu pé.
+- **שַׁחַל — *šaḥal*:** leão/animal feroz, espécie incerta; **וָפֶתֶן — *wāpeṯen***, serpente tradicionalmente identificada como venenosa, espécie moderna incerta.
+- **תִּדְרֹךְ — *tidrōḵ*:** pisar; **תִּרְמֹס — *tirmōs***, pisar/esmagar; **כְּפִיר — *kəp̄îr***, leão jovem; **וְתַנִּין — *wətannîn***, criatura serpentina/monstruosa em linguagem poética, sem espécie zoológica definida.
+- O hebraico apresenta quatro imagens animais. A redação HNK-MAV aprovada condensa-as em “leão e cobra” e acrescenta interpretação sobre intimidação e engano; não é equivalência lexical integral dos quatro termos.
 
 ### 5.4 Versículos 14–16: resposta divina
-- **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, desejar intensamente. No v. 14, descreve vínculo ou afeição dedicada a Deus.
-- **פָּלַט — *pālaṭ*:** livrar, escapar, resgatar.
-- **שָׂגַב — *śāḡaḇ*:** colocar em lugar alto/seguro, tornar inacessível ou proteger. A expressão do v. 14 comunica segurança elevada, não imunidade absoluta a toda adversidade.
-- **יָדַע — *yāḏa‘*:** conhecer; no contexto bíblico pode envolver reconhecimento relacional, lealdade e experiência, não apenas informação sobre um nome.
-- **קָרָא — *qārā’*:** chamar, invocar.
-- **עָנָה — *‘ānāh*:** responder.
-- **צָרָה — *ṣārāh*:** angústia, aflição, aperto. A afirmação “estarei com ele na angústia” impede que a promessa seja reduzida a ausência de sofrimento.
-- **חָלַץ — *ḥālaṣ*:** livrar, retirar de perigo.
-- **כָּבֵד — *kāḇēḏ*:** honrar, conferir honra.
-- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*:** extensão/longura de dias, vida longa.
-- **שָׂבַע — *śāḇa‘*:** estar satisfeito, saciar, ter abundância. No v. 16, *’aśbî‘ēhû* significa “eu o satisfarei”; a nuance de satisfação/plenitude deve ser preservada na análise mesmo que o texto HNK-MAV aprovado use “darei uma vida longa”.
-- **יְשׁוּעָה — *yəšû‘āh*:** salvação, livramento, resgate. O termo pode expressar libertação de perigo e, conforme o contexto teológico, salvação em sentido mais amplo; não se deve importar automaticamente todo o desenvolvimento posterior para o sentido imediato.
+- **בִּי — *bî*:** em mim; **חָשַׁק — *ḥāšaq***, Qal qatal 3ms da raiz חשׁק, apegar-se/ligar-se/afeiçoar-se intensamente. “Pôs em mim seu amor” é explicitação contextual possível, não definição exclusiva.
+- **וַאֲפַלְּטֵהוּ — *wa’ăpalləṭēhû*:** forma Piel, 1cs, de פלט (*pālaṭ*, livrar/fazer escapar), com sufixo objeto 3ms: eu o livrarei. Distinguir forma flexionada e lema; o valor temporal/modal deve ser lido no encadeamento.
+- **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*:** Piel 1cs de שׂגב (*śāgaḇ*), com sufixo 3ms: colocá-lo em lugar alto/seguro, protegê-lo.
+- **יָדַע — *yāḏa‘*:** Qal qatal 3ms de ידע (*yāḏa‘*), conhecer; a nuance relacional decorre do contexto. **שְׁמִי — *šəmî***, meu nome.
+- **יִקְרָאֵנִי — *yiqrā’ēnî*:** Qal yiqtol 3ms de קרא (*qārā’*), chamar/invocar, com sufixo objeto 1cs: ele me invocará.
+- **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû*:** Qal yiqtol 1cs de ענה (*‘ānāh*), responder, com sufixo objeto 3ms: eu lhe responderei.
+- **עִמּוֹ — *‘immô*:** com ele; **אָנֹכִי — *’ānōḵî***, eu (pronome enfático); **בְצָרָה — *ḇəṣārāh***, na angústia/aflição.
+- **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*:** Piel yiqtol 1cs de חלץ (*ḥālaṣ*), retirar/resgatar/livrar, com sufixo 3ms.
+- **וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû*:** forma Piel 1cs de כבד (*kāḇaḏ*), com sufixo 3ms: eu o honrarei.
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*:** literalmente longura de dias; expressão idiomática de vida longa, não longevidade biológica ilimitada.
+- **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*:** Hifil yiqtol 1cs de שבע (*śāḇa‘*), saciar/estar satisfeito, com sufixo 3ms: eu o satisfarei/saciarei.
+- **וְאַרְאֵהוּ — *wə’ar’ēhû*:** Hifil yiqtol 1cs de ראה (*rā’āh*), ver, com sufixo 3ms: eu lhe mostrarei/farei ver.
+- **בִּישׁוּעָתִי — *bîšû‘āṯî*:** em/com + יְשׁוּעָה (*yəšû‘āh*, salvação/livramento) + sufixo 1cs: minha salvação/meu livramento. No contexto imediato, “livramento” é possível; a amplitude teológica depende do contexto canônico.
 
 ## 6. Exposição inicial por unidade
 ### 6.1 vv. 1–2 — A morada da confiança
@@ -1854,3 +1857,14 @@ A revisão reconcilia as análises internas e registra as formas flexionadas e o
 Esta etapa confronta as análises existentes e organiza forma, lema, morfologia e significado contextual. A classificação fina dos valores verbais e a padronização final de transliteração ainda precisam ser verificadas com gramática hebraica de referência e com a edição do MT adotada. Não se declara colação integral independente com BHS/BHQ nem consulta direta a BDB/HALOT.
 
 **Status:** TE Salmo 91 v0.1.31 — EM_REVISAO. Auditoria dos vv. 14–16 registrada. A etapa seguinte será consolidar as correções dos quatro blocos no corpo principal e realizar uma verificação final de coerência. Texto canônico HNK-MAV inalterado.
+
+
+## 45. Consolidação das auditorias lexicais e morfológicas — v0.1.32
+
+As auditorias dos vv. 1–4, 5–8, 9–13 e 14–16 foram incorporadas à seção 5, que passa a ser o inventário lexical principal. O histórico das auditorias anteriores foi preservado para rastreabilidade, mas não deve ser confundido com uma segunda exposição vigente.
+
+A consolidação distingue formas flexionadas de lemas/raízes, explicita morfologia quando há base suficiente, remove a grafia inconsistente *middéḇer* e adota *middeḇer*, mantém provisórias as análises de יָסֶךְ e תְּאֻנֶּה, corrige a transliteração de חָשַׁק para *ḥāšaq* e diferencia as quatro imagens animais do hebraico da condensação editorial HNK-MAV.
+
+**Limite:** esta etapa harmoniza o documento internamente. Não equivale a nova colação independente de cada forma com uma edição crítica impressa nem a consulta direta a BDB/HALOT. A auditoria final ainda deve verificar a exposição, as conclusões, as fontes e a correspondência integral com o texto hebraico adotado.
+
+**Status:** TE Salmo 91 v0.1.32 — EM_REVISAO. Seção lexical principal consolidada; próxima etapa: auditoria final de coerência do documento inteiro. Texto canônico HNK-MAV inalterado.
