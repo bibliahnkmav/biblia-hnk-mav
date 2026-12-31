@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.24  
+**Versão:** 0.1.25  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -85,18 +85,18 @@ Texto principal de análise: Texto Massorético hebraico. A transliteração aba
 - **תַּנִּין — *tannîn*:** criatura serpentina/monstruosa, dragão ou serpente, conforme contexto. O v. 13 massorético contém pares de animais perigosos; a redação HNK-MAV aprovada mantém leão e cobra e acrescenta explicação interpretativa sobre intimidação e engano. Isso não é equivalência lexical completa dos quatro termos.
 
 ### 5.4 Versículos 14–16: resposta divina
-- **חָשַׁק — *ḥāšaq* (chashaq):** apegar-se, ligar-se, desejar intensamente. No v. 14, descreve vínculo ou afeição dedicada a Deus.
-- **פָּלַט — *pālaṭ* (palat):** livrar, escapar, resgatar.
-- **שָׂגַב — *śāḡaḇ* (sagav):** colocar em lugar alto/seguro, tornar inacessível ou proteger. A expressão do v. 14 comunica segurança elevada, não imunidade absoluta a toda adversidade.
-- **יָדַע — *yāḏa‘* (yada):** conhecer; no contexto bíblico pode envolver reconhecimento relacional, lealdade e experiência, não apenas informação sobre um nome.
-- **קָרָא — *qārā’* (qara):** chamar, invocar.
-- **עָנָה — *‘ānāh* (anah):** responder.
-- **צָרָה — *ṣārāh* (tsarah):** angústia, aflição, aperto. A afirmação “estarei com ele na angústia” impede que a promessa seja reduzida a ausência de sofrimento.
-- **חָלַץ — *ḥālaṣ* (chalats):** livrar, retirar de perigo.
-- **כָּבֵד — *kāḇēḏ* (kaved):** honrar, conferir honra.
-- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm* (orech yamim):** extensão/longura de dias, vida longa.
-- **שָׂבַע — *śāḇa‘* (sava):** estar satisfeito, saciar, ter abundância. No v. 16, *’aśbî‘ēhû* significa “eu o satisfarei”; a nuance de satisfação/plenitude deve ser preservada na análise mesmo que o texto HNK-MAV aprovado use “darei uma vida longa”.
-- **יְשׁוּעָה — *yəšû‘āh* (yeshuah):** salvação, livramento, resgate. O termo pode expressar libertação de perigo e, conforme o contexto teológico, salvação em sentido mais amplo; não se deve importar automaticamente todo o desenvolvimento posterior para o sentido imediato.
+- **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, desejar intensamente. No v. 14, descreve vínculo ou afeição dedicada a Deus.
+- **פָּלַט — *pālaṭ*:** livrar, escapar, resgatar.
+- **שָׂגַב — *śāḡaḇ*:** colocar em lugar alto/seguro, tornar inacessível ou proteger. A expressão do v. 14 comunica segurança elevada, não imunidade absoluta a toda adversidade.
+- **יָדַע — *yāḏa‘*:** conhecer; no contexto bíblico pode envolver reconhecimento relacional, lealdade e experiência, não apenas informação sobre um nome.
+- **קָרָא — *qārā’*:** chamar, invocar.
+- **עָנָה — *‘ānāh*:** responder.
+- **צָרָה — *ṣārāh*:** angústia, aflição, aperto. A afirmação “estarei com ele na angústia” impede que a promessa seja reduzida a ausência de sofrimento.
+- **חָלַץ — *ḥālaṣ*:** livrar, retirar de perigo.
+- **כָּבֵד — *kāḇēḏ*:** honrar, conferir honra.
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*:** extensão/longura de dias, vida longa.
+- **שָׂבַע — *śāḇa‘*:** estar satisfeito, saciar, ter abundância. No v. 16, *’aśbî‘ēhû* significa “eu o satisfarei”; a nuance de satisfação/plenitude deve ser preservada na análise mesmo que o texto HNK-MAV aprovado use “darei uma vida longa”.
+- **יְשׁוּעָה — *yəšû‘āh*:** salvação, livramento, resgate. O termo pode expressar libertação de perigo e, conforme o contexto teológico, salvação em sentido mais amplo; não se deve importar automaticamente todo o desenvolvimento posterior para o sentido imediato.
 
 ## 6. Exposição inicial por unidade
 ### 6.1 vv. 1–2 — A morada da confiança
@@ -1543,3 +1543,33 @@ Foi revisado o bloco lexical correspondente aos vv. 9–13. Foram retiradas as p
 **Resultado:** bloco vv. 9–13 normalizado quanto à apresentação da transliteração, sem alteração do texto bíblico canônico ou das conclusões exegéticas.
 
 **Status:** TE Salmo 91 v0.1.24 — EM_REVISAO. Próxima etapa: auditoria e normalização do bloco vv. 14–16, seguida de conferência cruzada de todo o documento.
+
+
+## 38. Normalização controlada da transliteração — vv. 14–16 — v0.1.25
+
+Foi concluída a passagem de normalização editorial das formas hebraicas destacadas na unidade final do salmo. Foram removidas as pronúncias aproximadas em português que duplicavam a transliteração acadêmica.
+
+### Formas examinadas
+- **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, afeiçoar-se intensamente.
+- **פָּלַט — *pālaṭ*:** escapar, livrar, resgatar.
+- **שָׂגַב — *śāḡaḇ*:** colocar em lugar elevado ou seguro; proteger.
+- **יָדַע — *yāḏa‘*:** conhecer; no contexto, conhecimento relacional e reconhecimento.
+- **קָרָא — *qārā’*:** chamar, clamar, invocar.
+- **עָנָה — *‘ānāh*:** responder.
+- **צָרָה — *ṣārāh*:** angústia, aflição, aperto.
+- **חָלַץ — *ḥālaṣ*:** retirar, livrar, resgatar.
+- **כָּבֵד — *kāḇēḏ*:** ser pesado; no contexto verbal, honrar/conferir honra.
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*:** extensão de dias, vida longa.
+- **שָׂבַע — *śāḇa‘*:** estar satisfeito, saciar.
+- **יְשׁוּעָה — *yəšû‘āh*:** salvação, livramento, resgate.
+
+### Ressalvas lexicais preservadas
+1. *ḥāšaq* expressa apego ou vínculo intenso; “amar” pode ser uma tradução contextual, mas não deve apagar a nuance de ligação/afeição.
+2. *yāḏa‘* pode descrever conhecimento relacional, mas a dimensão relacional decorre do contexto e do uso bíblico, não de uma definição única aplicável a toda ocorrência.
+3. *śāḇa‘* e a forma verbal do v. 16 devem ser distinguidos: o verbo comunica satisfação/plenitude. A redação canônica HNK-MAV “darei uma vida longa” permanece intacta; a nota lexical não autoriza substituir o texto aprovado.
+4. *yəšû‘āh* pode significar livramento ou salvação; o sentido imediato deve ser determinado pelo contexto, sem importar automaticamente toda a doutrina posterior da salvação.
+
+### Controle de qualidade
+As formas originais vocalizadas foram mantidas; as transliterações acadêmicas foram preservadas sem duplicações fonéticas informais. Lemas e formas flexionadas continuam sendo identificados separadamente. Esta normalização é editorial e não representa nova colação independente de cada forma com uma edição crítica.
+
+**Status:** TE Salmo 91 v0.1.25 — EM_REVISAO. A normalização controlada dos blocos vv. 1–4, 5–8, 9–13 e 14–16 está documentada; segue necessária a auditoria cruzada integral de transliterações, morfologia, referências e fontes antes da submissão para aprovação. Texto canônico HNK-MAV inalterado.
