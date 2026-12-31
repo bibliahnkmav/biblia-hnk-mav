@@ -1,3 +1,8 @@
+# [1.7.5] — 2026-12-31
+- Criada proposta de política para bases textuais do AT e NT, testemunhos antigos, numeração, traduções de comparação e ficha de proveniência. Status: proposta aguardando decisão editorial; não aplicada aos textos canônicos.
+- Recomendada para deliberação: MT/BHS com BHQ quando disponível para AT; NA28 com UBS5 como apoio para NT; numeração hebraica/masorética para exibição do AT com correspondência; Peshitta e LXX como testemunhos a avaliar, não como substitutos automáticos do texto-base.
+- Nenhum texto canônico alterado, nenhuma numeração do índice alterada e nenhum estudo oficial iniciado.
+
 # [1.7.4] — 2026-12-31
 - Refinada a extração automatizada para separar intervalos e versículos múltiplos dentro de cada referência, respeitando referências cruzadas a outros livros. Foram conferidos 363 segmentos de referência nas 248 linhas do índice, abrangendo os 150 Salmos, contra a tabela de contagem BSB; nenhum segmento ultrapassa o limite BSB informado.
 - Corrigida a contagem preliminar de 335 para 363 segmentos; o resultado permanece sem intervalos fora dos limites BSB. A BSB é apenas controle de versificação, não texto-base canônico HNK-MAV.
