@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.38  
+**Versão:** 0.1.39  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -2097,3 +2097,33 @@ A estrutura geral das entradas distingue adequadamente forma textual, lema e sig
 Não foi identificada nesta leitura uma razão para alterar o texto canônico HNK-MAV. As entradas acima foram auditadas por coerência interna e adequação geral; as classificações que dependem de gramáticas e léxicos especializados continuam qualificadas. A revisão ainda não é certificação filológica independente completa.
 
 **Status:** TE Salmo 91 v0.1.38 — EM_REVISAO. Primeira passada comparativa do inventário registrada; pendente segunda leitura de todas as ocorrências hebraicas fora da seção 5, verificação das referências e revisão bibliográfica final. Texto canônico HNK-MAV inalterado.
+
+
+## 52. Segunda passada: hebraico fora do inventário principal — v0.1.39
+
+### 52.1 Escopo efetivamente verificado
+Foi feita busca e leitura das ocorrências hebraicas fora do inventário lexical principal, abrangendo exposição, comparação de versões, notas, sínteses e registros históricos. A busca identificou 792 linhas com caracteres hebraicos em um documento de aproximadamente 2.100 linhas. Esse número representa linhas com ocorrência, não 792 palavras distintas.
+
+### 52.2 Inconsistências e conflitos encontrados
+1. **v. 1 — יִתְלוֹנָן:** há variantes de transliteração com e sem ponto de separação (*yit·lōnān* / *yitlōnān*) e divergência na classificação do padrão verbal. A forma padrão deve ser uniformizada na seção vigente; as classificações históricas incompatíveis devem ser marcadas como superadas, não repetidas como conclusões paralelas.
+2. **v. 2 — וּמְצוּדָתִי:** algumas notas apresentam a forma com conjunção, outras citam apenas o substantivo-base. Isso é aceitável apenas se a distinção entre forma do versículo e lema estiver explícita.
+3. **v. 3 — מִדֶּבֶר:** aparecem *middeḇer* e *mid-deḇer*. Adotar *middeḇer* na transliteração corrida da forma com assimilação; quando a análise morfológica separar מִן + דֶּבֶר, explicar a segmentação sem criar uma segunda forma editorial concorrente.
+4. **v. 4 — יָסֶךְ:** o documento contém afirmações categóricas de que deriva de סכך, ao lado de ressalvas de que a análise é provisória. Prevalece a formulação cautelosa: a proposta de relação com סכך é hipótese lexical/morfológica, não conclusão encerrada.
+5. **v. 9 — שַׂמְתָּ:** a identificação como Qal qatal/perfeito 2ms pode ser mantida; a dificuldade está na sintaxe do versículo completo. Não confundir a segurança da análise morfológica desta forma com a incerteza da construção.
+6. **v. 11 — יְצַוֶּה:** *yəṣawwēh* é a forma padrão definida na revisão; variantes anteriores devem permanecer somente no histórico de correções.
+7. **v. 14 — חָשַׁק:** há uma nota histórica com correção tautológica (“*ḥāšaq* para *ḥāšaq*”), que não documenta uma mudança real. Deve ser tratada como erro de redação histórica, sem valor como registro de variante.
+8. **v. 13 — תַּנִּין / פֶּתֶן:** algumas listas citam os lemas isolados e outras citam formas com conjunção. O texto-base deve ser citado conforme a forma exata do versículo; o lema deve ser identificado separadamente.
+9. **v. 16 — אַשְׂבִּיעֵהוּ:** a exposição reconhece corretamente o valor causativo “eu o saciarei/satisfarei”. Essa nuance pertence à análise do verbo e deve ser explicada no TE, sem alteração automática do texto HNK-MAV.
+
+### 52.3 Regra de prevalência editorial
+Em caso de conflito entre inventário vigente e histórico de auditorias:
+- prevalece a forma hebraica conferida no texto-base;
+- prevalece a transliteração definida na seção 49, salvo correção demonstrada;
+- prevalece a análise mais recente quando acompanhada de justificativa linguística;
+- registros antigos permanecem como histórico, mas devem ser identificados como superados quando contradizem a forma vigente;
+- nenhuma hipótese lexical deve ser promovida a certeza apenas porque foi repetida em mais de uma seção.
+
+### 52.4 Limitação e próximo controle
+Esta passada localizou conflitos e duplicações, mas não realizou ainda uma reescrita integral de todas as 792 linhas com caracteres hebraicos. Uma parcela expressiva delas é citação de fonte, comparação textual ou histórico editorial, que exige tratamento distinto. A etapa seguinte deverá ser uma reconciliação editorial dirigida: corrigir apenas os conflitos que afetam o conteúdo vigente, preservando o histórico e verificando cada forma com o texto-base.
+
+**Status:** TE Salmo 91 v0.1.39 — EM_REVISAO. Segunda passada concluída como diagnóstico de consistência; reconciliação dirigida e revisão bibliográfica final pendentes. Texto canônico HNK-MAV inalterado.
