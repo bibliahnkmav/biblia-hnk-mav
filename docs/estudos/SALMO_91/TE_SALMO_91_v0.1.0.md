@@ -1326,7 +1326,7 @@ A consulta do texto grego de Salmo 90 (91) permite registrar as seguintes difere
 | v. 2: “fortaleza” (*məṣûḏāh*) | “apoio/protetor” (*antílēmptōr*) | Não é correspondência lexical direta; destaca auxílio e sustentação. |
 | v. 3: “pestilência destruidora” | “palavra perturbadora” (*lógos tarakhṓdēs*) | Pode refletir diferença de leitura/vocalização ou interpretação; não se deve reduzir a uma certeza sobre Vorlage. |
 | v. 4: imagem das “penas/asas” e escudo | “com suas costas te cobrirá”; sob suas asas encontrarás esperança | A LXX apresenta uma imagem corporal diferente na primeira linha e mantém a imagem das asas na segunda. |
-| v. 6: “devastação que assola ao meio-dia” | “infortúnio e demônio do meio-dia” (*symptṓmatos kaì daimონიou mesēmbrinoû*) | A versão grega personifica ou interpreta a ameaça; isso não prova que o MT contenha a palavra “demônio”. |
+| v. 6: “devastação que assola ao meio-dia” | “infortúnio e demônio do meio-dia” (*symptṓmatos kaì daimoníou mesēmbrinoû*) | A versão grega personifica ou interpreta a ameaça; isso não prova que o MT contenha a palavra “demônio”. |
 | v. 9: “Pois tu, YHWH, [és] meu refúgio; fizeste do Altíssimo tua morada” — construção difícil | “Pois tu, Senhor, és minha esperança; fizeste do Altíssimo teu refúgio” | A LXX oferece leitura sintaticamente mais explícita, mas não resolve por si só a forma original do hebraico. |
 | v. 13: leão/serpente e *tannîn* | áspide/basilisco, leão/dragão | A nomenclatura grega não permite identificar com segurança espécies zoológicas nem converter o versículo em catálogo de seres espirituais. |
 | v. 14: “apegou-se a mim” | “esperou/confiou em mim” (*ēlpisen*) | A LXX interpreta a relação com Deus como confiança/esperança; o MT conserva o verbo hebraico de apego. |
