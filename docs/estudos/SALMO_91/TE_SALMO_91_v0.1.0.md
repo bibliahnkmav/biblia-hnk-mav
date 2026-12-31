@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.37  
+**Versão:** 0.1.38  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -2057,3 +2057,43 @@ A varredura automatizada das ocorrências hebraicas e transliterações no arqui
 **Limite da varredura:** o documento contém centenas de ocorrências hebraicas, incluindo citações, transliterações, variantes históricas e registros de correção. Uma busca automatizada localiza padrões e inconsistências formais, mas não comprova sozinha a exatidão de cada transliteração ou análise morfológica. Por isso, esta versão registra correções objetivas e mantém pendente a leitura humana comparativa de todas as ocorrências com o texto hebraico-base. Registros históricos de formas anteriores não devem ser interpretados como formas vigentes.
 
 **Status:** TE Salmo 91 v0.1.37 — EM_REVISAO. Inconsistências objetivas corrigidas; leitura filológica linha a linha e revisão bibliográfica final ainda pendentes. Texto canônico HNK-MAV inalterado.
+
+
+## 51. Auditoria comparativa das entradas hebraicas — primeira passada — v0.1.38
+
+Esta passada compara a forma hebraica citada, sua transliteração, a identificação morfológica e a explicação contextual. Ela não substitui a revisão de um especialista em hebraico bíblico nem uma colação de aparato crítico.
+
+### 51.1 Pontos confirmados na leitura do inventário
+A estrutura geral das entradas distingue adequadamente forma textual, lema e significado contextual em boa parte dos itens. Permanecem especialmente úteis as ressalvas sobre:
+- *yitlōnān* (v. 1), cuja nuance de pernoitar não deve desaparecer sob a tradução “habitar”;
+- *wəsōḥērāh* (v. 4), termo raro cuja identificação exata continua discutida;
+- *qeṭeḇ* (v. 6), que não deve ser apresentado como nome próprio de demônio sem qualificação;
+- *tə’unnēh* (v. 10), cuja análise lexical e morfológica é incerta;
+- a sintaxe de v. 9 e a explicitação editorial “você declara”;
+- as quatro imagens animais de v. 13, que não podem ser reduzidas a equivalências lexicais individuais “leão e cobra”.
+
+### 51.2 Ajustes de precisão recomendados
+1. **v. 1 — יֹשֵׁב (*yōšēḇ*):** a identificação como particípio Qal masculino singular é coerente com a forma vocalizada. A entrada deve continuar distinguindo a forma do versículo do lema יָשַׁב (*yāšaḇ*).
+2. **v. 1 — יִתְלוֹנָן (*yitlōnān*):** a classificação tradicional como forma Hithpolel/iterativa da raiz לון/לין é possível e comum, mas a descrição deve permanecer vinculada à gramática consultada; não simplificar como se fosse forma Qal.
+3. **v. 2 — וּמְצוּדָתִי (*ûməṣûḏāṯî*):** conservar a conjunção וּ na forma efetiva citada. A forma lexical מְצוּדָה (*məṣûḏāh*) é o lema, não a forma flexionada do versículo.
+4. **v. 3 — יַצִּילְךָ (*yaṣṣîləḵā*):** a análise como Hifil yiqtol 3ms com sufixo objeto 2ms é adequada; a tradução “ele te livrará” deve permanecer contextual.
+5. **v. 4 — יָסֶךְ (*yāsēḵ*):** a raiz e a análise morfológica permanecem provisórias. Não apresentar a associação com סכך como certeza demonstrada apenas pela semelhança gráfica.
+6. **v. 5 — אֲמִתּוֹ (*’ămittô*):** a forma é substantivo com sufixo pronominal; “fidelidade/firmeza” é adequado ao contexto, sem limitar אֱמֶת a uma única nuance.
+7. **v. 7 — מִצִּדְּךָ (*miṣṣiddəḵā*) e מִימִינֶךָ (*mîmînəḵā*):** a explicação não deve inserir יָד (“mão”), ausente da expressão hebraica.
+8. **v. 9 — שַׂמְתָּ (*śamətā*):** manter Qal qatal 2ms de שׂים (*śîm*), “puseste/colocaste”. A dificuldade está na sintaxe da oração completa, não na identificação básica dessa forma.
+9. **v. 11 — יְצַוֶּה (*yəṣawwēh*):** manter a forma verbal e sua análise Piel yiqtol 3ms; a transliteração deve seguir a convenção definida e não ser alternada com *yəṣawweh* sem explicação.
+10. **v. 12 — יִשָּׂאוּנְךָ (*yiśśā’ûnəḵā*):** a forma deve conservar o sujeito plural e o sufixo objeto singular: “eles te carregarão”.
+11. **v. 13 — תִּדְרֹךְ (*tidrōḵ*) e תִּרְמֹס (*tirmōs*):** os verbos descrevem pisar/esmagar; a aplicação simbólica não deve substituir a imagem poética.
+12. **vv. 14–16:** as formas com sufixos objeto foram verificadas quanto à necessidade de manter a terminação pronominal na transliteração. A análise verbal deve continuar separando pessoa/número, binyan e sufixo.
+
+### 51.3 Questões ainda abertas — não declarar resolvidas
+- A análise precisa de יָסֶךְ no v. 4 e sua relação com סכך.
+- A classificação morfológica/etimológica de תְּאֻנֶּה no v. 10.
+- A segmentação sintática integral do v. 9 no Texto Massorético e a relação exata com a solução grega.
+- A identificação zoológica de פֶּתֶן e תַּנִּין, que não deve exceder o que o vocabulário antigo permite afirmar.
+- A padronização fonológica de vogais reduzidas e shewa na transliteração de todas as formas.
+
+### 51.4 Resultado desta passada
+Não foi identificada nesta leitura uma razão para alterar o texto canônico HNK-MAV. As entradas acima foram auditadas por coerência interna e adequação geral; as classificações que dependem de gramáticas e léxicos especializados continuam qualificadas. A revisão ainda não é certificação filológica independente completa.
+
+**Status:** TE Salmo 91 v0.1.38 — EM_REVISAO. Primeira passada comparativa do inventário registrada; pendente segunda leitura de todas as ocorrências hebraicas fora da seção 5, verificação das referências e revisão bibliográfica final. Texto canônico HNK-MAV inalterado.
