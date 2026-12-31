@@ -1,7 +1,7 @@
 # SALMOS — SUMÁRIO DETALHADO E ÍNDICE TEMÁTICO
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador:** HNK-MAV-IND-SALMOS  
-**Versão:** 2.5.0  
+**Versão:** 2.7.0  
 **Status:** Minuta editorial completa quanto à cobertura (Salmos 1–150); auditoria estrutural concluída; validação bíblico-editorial inicial concluída para os Salmos 1–150; exegese aprofundada e cotejo integral dos textos canônicos HNK-MAV permanecem pendentes.  
 **Escopo desta versão:** apresentação geral, sumário detalhado dos Salmos 1–150 e índice temático cumulativo. Não constitui estudo TE, TD, FE ou FE-NA e não altera o texto bíblico canônico.  
 **Critério:** títulos e sínteses são instrumentos editoriais de navegação; as referências de versículos-chave são indicações de leitura, não substitutos do texto integral.
@@ -2909,3 +2909,27 @@ A coerência temática foi examinada em nível editorial e de indexação, aprov
 ### 15.4. Status e preservação
 
 Esta auditoria é uma entrega técnica documental, não uma aprovação editorial do conteúdo bíblico ou dos estudos. Nenhum texto canônico foi alterado. Nenhum TE, TD, FE ou FE-NA foi iniciado ou aprovado. A revisão das duas etiquetas temáticas repetidas permanece como possibilidade de melhoria, não aplicada nesta versão.
+
+
+---
+
+## 16. Conferência de limites das referências — versão 2.6.0
+
+Foi realizada uma conferência automatizada das referências de Salmos constantes nas 248 linhas do índice temático, utilizando como controle de contagem a tabela de versículos por Salmo da Berean Standard Bible (BSB), publicada pela Cento e identificada como baseada no texto BSB. Foram examinadas 363 segmentos de referência a Salmos, distribuídas pelos 150 poemas.
+
+**Resultado do controle BSB:** não foram identificados intervalos de Salmos que ultrapassem o último versículo informado para o respectivo Salmo nessa tabela. Os limites inicial/final, a ordem dos intervalos e a numeração dos capítulos também foram verificados. Referências a outros livros bíblicos presentes em notas de recepção neotestamentária foram excluídas da contagem de referências do Saltério.
+
+### 16.1. Ressalva de versificação
+
+A BSB é uma tradução de comparação e foi utilizada somente como controle técnico de contagem. Ela não foi definida como texto-base canônico da HNK-MAV. A numeração de Salmos e versículos pode divergir entre o Texto Massorético, a Septuaginta, a Vulgata e traduções modernas, especialmente em razão da união/divisão de poemas e da numeração de superscrições. O documento técnico *Numbering of Psalms and Psalm Verses* descreve diferenças entre a numeração hebraica e a grega/latina, inclusive deslocamentos de versículos decorrentes de títulos.
+
+Portanto, a conferência permite afirmar que **as referências do índice são compatíveis com os limites de versificação da BSB consultada**. Não permite afirmar que cada referência foi cotejada com a redação canônica HNK-MAV, com a Peshitta ou com todas as tradições antigas. A definição de uma edição-base editorial para a HNK-MAV e o cotejo final com os textos canônicos aprovados continuam pendentes.
+
+### 16.2. Fontes consultadas
+
+- Cento, “The Book of Psalms: Chapters, Verses and Outline”, tabela completa de contagem de versículos por Salmo, baseada na Berean Standard Bible; página revisada em 21 de novembro de 2026: https://cento.tundra.industries/books/psalms/
+- “Numbering of Psalms and Psalm Verses”, quadro comparativo de numeração hebraica e grega/latina e diferenças de numeração de versículos: https://npm.org/wp-content/uploads/2017/07/Numbering-of-Psalms-and-Psalm-Verses.pdf
+
+### 16.3. Conclusão desta etapa
+
+**CONFERÊNCIA DOS LIMITES NA BSB: CONCLUÍDA, SEM INTERVALOS FORA DOS LIMITES IDENTIFICADOS.** A auditoria de versificação em relação à HNK-MAV permanece parcial até que o texto-base editorial e as redações canônicas aprovadas estejam disponíveis para cotejo. Nenhum intervalo foi alterado automaticamente, nenhum texto canônico foi modificado e nenhum estudo TE, TD, FE ou FE-NA foi iniciado.

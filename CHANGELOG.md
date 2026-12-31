@@ -1,3 +1,13 @@
+# [1.7.4] — 2026-12-31
+- Refinada a extração automatizada para separar intervalos e versículos múltiplos dentro de cada referência, respeitando referências cruzadas a outros livros. Foram conferidos 363 segmentos de referência nas 248 linhas do índice, abrangendo os 150 Salmos, contra a tabela de contagem BSB; nenhum segmento ultrapassa o limite BSB informado.
+- Corrigida a contagem preliminar de 335 para 363 segmentos; o resultado permanece sem intervalos fora dos limites BSB. A BSB é apenas controle de versificação, não texto-base canônico HNK-MAV.
+- Atualizado o sumário para versão interna 2.7.0 e o relatório de auditoria para 1.2.0. Nenhum texto canônico alterado e nenhum estudo oficial iniciado.
+
+# [1.7.3] — 2026-12-31
+- Conferidos 335 unidades de referências a Salmos nas 248 linhas do índice, abrangendo os 150 Salmos, contra a tabela de contagem de versículos da BSB; nenhum intervalo ultrapassa o limite BSB informado.
+- Registrada ressalva: controle BSB não equivale a cotejo com a numeração do Texto Massorético, Septuaginta, Peshitta ou texto canônico HNK-MAV; definição da edição-base editorial permanece pendente.
+- Atualizado o sumário para versão interna 2.6.0 e o relatório de auditoria para 1.1.0. Nenhum texto canônico alterado e nenhum estudo oficial iniciado.
+
 # [1.7.2] — 2026-12-30
 - Auditoria editorial geral do sumário e índice de Salmos: confirmadas 150 entradas sequenciais, sete campos descritivos por entrada, 248 linhas temáticas e cobertura de referências aos 150 Salmos.
 - Atualização das notas operacionais desatualizadas, preservando como histórico os marcos intermediários e quantitativos de versões anteriores.
