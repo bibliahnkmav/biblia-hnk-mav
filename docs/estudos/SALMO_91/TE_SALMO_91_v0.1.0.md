@@ -1499,7 +1499,7 @@ Foram normalizados os itens que continham mistura explícita de transliteração
 
 ## 36. Normalização controlada da transliteração — vv. 5–8 — v0.1.23
 
-Foi realizada a segunda passagem controlada nas notas lexicais, concentrada nas formas hebraicas dos vv. 5–8. A revisão removeu pronúncias aproximadas em português que apareciam junto à transliteração acadêmica e manteve as formas vocalizadas e seus significados contextuais.
+Foi realizada a segunda passagem de auditoria nas notas lexicais, concentrada nas formas hebraicas dos vv. 5–8. A inspeção não encontrou, nesse bloco, duplicações explícitas de transliteração acadêmica acompanhada por pronúncia aproximada em português que exigissem remoção. Assim, não houve substituição de formas nesta passagem; o resultado foi a confirmação de que as ocorrências examinadas já estavam no formato acadêmico adotado.
 
 ### Formas abrangidas
 - v. 3, forma verbal de livramento **יַצִּילְךָ — *yaṣṣîləḵā***, cuja nota abre a unidade lexical dos vv. 3–8.
@@ -1510,8 +1510,8 @@ Foi realizada a segunda passagem controlada nas notas lexicais, concentrada nas 
 - v. 7, localização “ao teu lado” e “à tua direita”: *miṣṣiddəḵā* e *mîmînəḵā*.
 
 ### Controle de qualidade
-A intervenção foi tipográfica/editorial: retirar pronúncias informais duplicadas, sem substituir as formas hebraicas ou reescrever a análise lexical. As formas *miṣṣiddəḵā* e *mîmînəḵā* foram preservadas exatamente como já corrigidas na auditoria do v. 7.
+A intervenção foi de auditoria e controle editorial, não de alteração textual: as formas examinadas foram mantidas porque já estavam apresentadas sem duplicação fonética informal. As formas *miṣṣiddəḵā* e *mîmînəḵā* foram preservadas exatamente como já corrigidas na auditoria do v. 7.
 
 **Limite:** a seção lexical agrupa vv. 3–8; por isso, uma forma do v. 3 (*yaṣṣîləḵā*) foi incluída nesta passagem, embora a etapa editorial tenha sido denominada bloco vv. 5–8. A normalização não equivale a nova colação independente de cada forma com uma edição crítica do Texto Massorético.
 
-**Status:** TE Salmo 91 v0.1.23 — EM_REVISAO. Segunda passagem controlada registrada; próximos blocos: vv. 9–13 e vv. 14–16. Texto canônico HNK-MAV inalterado.
+**Status:** TE Salmo 91 v0.1.23 — EM_REVISAO. Segunda passagem de auditoria registrada, sem alterações nas formas deste bloco; próximos blocos: vv. 9–13 e vv. 14–16. Texto canônico HNK-MAV inalterado.
