@@ -388,3 +388,79 @@ Esses padrões impedem uma definição simplista. O medo pode ser reação diant
 - Realizar auditoria de todas as referências, transliterações, morfologia e conclusões antes de consolidar o TE.
 
 **Status mantido:** EM_ELABORACAO. O TE não está concluído nem aprovado; TD e FE continuam não iniciados.
+
+
+## 17. Quarta etapa — conferência textual e comparação da Peshitta
+
+### 17.1. Êxodo 14:10–14 — confirmação do encadeamento na Peshitta
+
+Foi consultado o texto siríaco da Peshitta em Êxodo 14, na apresentação digital de peshitta.eu, com opção de leitura em escrita Serto Antioch e East Adiabene. Em 14:10, a versão siríaca descreve os israelitas vendo os egípcios aproximarem-se, ficando intensamente amedrontados e clamando ao Senhor. Em 14:13, Moisés ordena que não temam e que permaneçam/observem a libertação do Senhor.
+
+**Resultado comparativo:** a sequência narrativa central coincide com o quadro já observado no hebraico: ameaça percebida, medo, clamor, reclamação e palavra de Moisés. A Peshitta oferece testemunho antigo da recepção siríaca do texto, mas a página digital consultada não fornece, nos dados acessíveis, aparato crítico ou identificação completa da edição manuscrita-base. Portanto, não se deve atribuir a essa consulta o peso de uma colação crítica de manuscritos.
+
+### 17.2. Deuteronômio 31:6–8 — reforço verbal na versão siríaca
+
+A Peshitta de Deuteronômio 31:6 reúne, além da exortação a fortalecer-se, mais de uma expressão negativa de medo/terror e perturbação, antes de fundamentar a coragem na presença de Deus, que vai adiante do povo e não o abandona. Em 31:7, a comissão a Josué mantém a exortação à força e coragem.
+
+**Resultado comparativo:** a versão siríaca torna explícito um conjunto de expressões de encorajamento, mas não altera o eixo contextual já identificado: a transição de liderança e a missão de Israel. Para análise lexical fina, será necessário identificar cada lexema siríaco e sua relação com as formas hebraicas, não simplesmente retroverter o siríaco para o hebraico.
+
+### 17.3. Isaías 41:8–13 — destinatário e promessa na Peshitta
+
+A Peshitta consultada mantém em 41:8–9 a identificação de Israel/Jacó como servo escolhido e descendência de Abraão. Em 41:10, o texto siríaco traz a exortação negativa contra o medo e a fundamenta na presença de Deus, no fortalecimento, no auxílio e no sustento. Em 41:13, retoma a ordem de não temer e a declaração de que o Senhor é o auxiliador.
+
+**Resultado comparativo:** a estrutura teológica da passagem é preservada na versão siríaca. A aplicação deve continuar respeitando o destinatário coletivo e pactual em primeiro plano.
+
+### 17.4. Provérbios 29:25 — divergência interpretativa importante
+
+**Texto massorético:** חֶרְדַּת אָדָם יִתֵּן מוֹקֵשׁ וּבוֹטֵחַ בַּיהוָה יְשֻׂגָּב.
+
+A tradução JPS 2023 apresentada pela Sefaria oferece “os medos de uma pessoa tornam-se uma armadilha” e registra como alternativa “o medo de outras pessoas torna-se uma armadilha”. A tradução tradicional “o temor dos homens arma laços” escolhe a segunda linha interpretativa.
+
+**Peshitta consultada:** ܥܰܘܠܶܗ ܕܓܰܒܪܳܐ ܥܳܒܶܕ ܠܶܗ ܬܽܘܩܰܠܬܳܐ. ܘܕܰܬܟܺܝܠ ܥܰܠ ܡܳܪܝܳܐ ܢܶܥܫܰܢ.
+
+**Transliteração aproximada:** *ʿawleh d-gabrā ʿāḇeḏ leh tuqaltā; w-daṯkīl ʿal Māryā neʿšan.*
+
+**Tradução de trabalho, ainda sujeita à revisão por especialista em siríaco:** “A iniquidade do homem faz-lhe um tropeço; e aquele que se apoia no Senhor será fortalecido”.
+
+A forma siríaca ܥܰܘܠܶܗ (*ʿawleh*, “sua iniquidade/culpa”) não corresponde lexicalmente ao hebraico חֶרְדַּת (*ḥerdaṯ*, “medo/terror”). A Peshitta, portanto, apresenta uma interpretação ou tradição textual diferente nesta linha, e não uma equivalência lexical direta do termo hebraico. O segundo membro também expressa apoio/confiança no Senhor e fortalecimento, em formulação que não é idêntica à forma hebraica “será posto em lugar elevado/seguro”.
+
+**Implicação metodológica:** a divergência precisa ser registrada, não apagada. Antes de classificar o fenômeno como variante de Vorlage, interpretação do tradutor ou outra tradição textual, será necessário consultar estudos especializados sobre a Peshitta de Provérbios e sua relação com o texto hebraico. A página eletrônica, isoladamente, não resolve a origem da diferença.
+
+### 17.5. Marcos 4:40–41 — distinção semântica confirmada e cautela na tradução
+
+A comparação do texto grego SBLGNT e Tyndale House Greek New Testament confirma:
+- 4:40: τί δειλοί ἐστε; (*tí deiloí este?*) — “por que sois medrosos/temerosos?”;
+- 4:41: ἐφοβήθησαν φόβον μέγαν (*ephobḗthēsan phóbon mégan*) — construção de cognato acusativo, literalmente “temeram um grande temor”.
+
+O comentário de Cambridge observa que o temor do v. 41 é diferente do terror durante a tempestade e não recebe a mesma repreensão. A reação está ligada ao reconhecimento súbito da autoridade extraordinária de Jesus. Isso sustenta a distinção narrativa, mas a tradução não deve fixar automaticamente “reverência” como se fosse o único sentido lexical. “Assombro temeroso” ou “grande temor diante do que presenciaram” pode preservar melhor a tensão entre medo e reconhecimento.
+
+**Nota textual adicional:** há variantes na forma da pergunta de 4:40 (οὔπω, “ainda não”, em testemunhos importantes, versus formas alternativas em parte da tradição) e na concordância verbal de 4:41 (ὑπακούει, singular, versus ὑπακούουσιν, plural, em testemunhos indicados pelo comentário). Essas variantes não alteram o contraste lexical principal entre δειλοί e ἐφοβήθησαν φόβον, mas devem constar da auditoria textual final.
+
+### 17.6. Mateus 26:37 — alcance de ἀδημονεῖν
+
+A consulta ao Cambridge Greek Testament Commentary e ao verbete de ἀδημονέω confirma que o verbo descreve aflição, perturbação ou angústia mental. A origem etimológica do termo é discutida pelos lexicógrafos; por isso, não se deve construir a interpretação de Mateus 26:37 a partir de uma etimologia incerta. O sentido contextual de sofrimento/angústia é mais seguro do que uma tentativa de derivar uma psicologia completa da palavra.
+
+**Conclusão mantida:** Mateus descreve tristeza e profunda angústia no Getsêmani; não emprega ali φόβος para nomear a experiência de Jesus. A passagem continua relevante para o estudo da angústia humana, mas deve ser classificada com precisão lexical.
+
+## 18. Fontes acrescentadas na quarta etapa
+
+34. **Peshitta.eu.** Peshitta siríaca do Antigo Testamento, Êxodo 14. URL: https://www.peshitta.eu/ot/exodus/14.html. Consultado em 2026-12-31. Contribuição: conferência direta da sequência siríaca de Êxodo 14:10–14; página sem aparato crítico e sem identificação completa da edição-base.
+35. **Peshitta.eu.** Peshitta siríaca do Antigo Testamento, Deuteronômio 31. URL: https://www.peshitta.eu/ot/deuteronomy/31.html. Consultado em 2026-12-31. Contribuição: conferência de 31:6–8 e das expressões siríacas de encorajamento.
+36. **Peshitta.eu.** Peshitta siríaca do Antigo Testamento, Provérbios 29. URL: https://www.peshitta.eu/ot/proverbs/29.html. Consultado em 2026-12-31. Contribuição: registra em 29:25 uma formulação siríaca correspondente a “iniquidade do homem” e “tropeço”, divergente do léxico hebraico massorético “medo/terror”.
+37. **Peshitta.eu.** Peshitta siríaca do Antigo Testamento, Isaías 41. URL: https://www.peshitta.eu/ot/isaiah/41.html. Consultado em 2026-12-31. Contribuição: conferência do destinatário Israel/Jacó e das expressões de presença, fortalecimento e auxílio em 41:8–13.
+38. **Cambridge Greek Testament Commentary.** Marcos 4:41. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/mark/4/41. Consultado em 2026-12-31. Contribuição: distingue o temor posterior à calmaria do terror durante a tempestade e registra variantes de ὑπακούει/ὑπακούουσιν.
+39. **Bible Gateway — SBLGNT e THGNT.** Marcos 4:40–41, texto grego e notas de variantes. URL: https://www.biblegateway.com/passage/?search=%CE%9A%CE%91%CE%A4%CE%91+%CE%9C%CE%91%CE%A1%CE%9A%CE%9F%CE%9D+4%3A40-41&version=TR1550%3BWHNU%3BTR1894%3BTHGNT%3BSBLGNT. Consultado em 2026-12-31. Contribuição: comparação das leituras οὔπω/οὕτως/πῶς οὐκ e ὑπακούει/ὑπακούουσιν.
+40. **Cambridge Greek Testament Commentary.** Mateus 26:37. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/matthew/26/37. Consultado em 2026-12-31. Contribuição: discussão lexical de ἀδημονεῖν e alerta contra certeza indevida sobre sua etimologia.
+41. **Blue Letter Bible — Thayer's Greek Lexicon.** ἀδημονέω, G85. URL: https://www.blueletterbible.org/lexicon/g85/mgnt/mgnt/0-1. Consultado em 2026-12-31. Contribuição: atesta o sentido de estar aflito/perturbado e registra a discussão etimológica.
+
+## 19. Ajustes de precisão e pendências
+
+- Onde a seção 13.6 descreve φόβος em Marcos 4:41 como “assombro reverente/temor”, a formulação deve ser entendida como interpretação contextual, não como equivalência lexical obrigatória. A redação final deverá preferir “grande temor diante da autoridade de Jesus”, explicando a dimensão de assombro.
+- A Peshitta de Provérbios 29:25 apresenta divergência semântica substancial em relação ao Texto Massorético. Não harmonizar as duas versões nem usar a Peshitta como confirmação direta da tradução “medo”.
+- A consulta à Peshitta foi feita em uma apresentação digital sem aparato crítico; a identificação da edição siríaca e o estudo da tradição textual permanecem pendentes.
+- Prosseguir com a conferência da Septuaginta em Êxodo 14, Deuteronômio 31, Provérbios 29 e Isaías 41, separando tradução grega de evidência sobre o Vorlage hebraico.
+- Fazer colação controlada de testemunhos textuais relevantes e comparar as versões antigas sem presumir que toda diferença seja variante manuscrita.
+- Identificar e consultar bibliografia especializada sobre a Peshitta de Provérbios, especialmente a divergência em 29:25.
+- A auditoria lexical deve incluir a revisão da transliteração siríaca e a confirmação por gramática/dicionário siríaco antes da versão final.
+
+**Status mantido:** EM_ELABORACAO. A etapa amplia a base comparativa, mas não conclui nem submete o TE à aprovação. TD e FE permanecem não iniciados.
