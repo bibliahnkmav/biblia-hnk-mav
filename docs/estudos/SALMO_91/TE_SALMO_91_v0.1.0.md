@@ -2303,3 +2303,16 @@ A identificação de יָסֶךְ como Hifil 3ms na conjugação prefixal, com v
 As formulações anteriores que mantinham a análise de יָסֶךְ, sua relação com סכך ou seu binyan em aberto pertencem ao histórico de auditorias e registram corretamente o estágio de conhecimento de cada versão. Elas não devem ser lidas como conclusões vigentes depois desta seção. Para a leitura atual do TE, prevalece a análise consolidada em 57.1–57.4 e no inventário da seção 5.2. As transliterações antigas com *ē* também permanecem apenas como histórico de correção, não como variantes do texto hebraico.
 
 A revisão de consistência não autoriza apagar registros históricos nem converter todas as formulações antigas em texto atual. O documento preserva a proveniência das decisões; a seção mais recente estabelece a conclusão vigente, dentro dos limites das fontes efetivamente consultadas.
+
+
+### 57.6 Harmonização de transliterações na matriz vigente
+
+A conferência cruzada da matriz lexical da seção 5, da norma da seção 34, da lista de normalizações da seção 49 e das formas de referência da seção 53 identificou e corrigiu quatro inconsistências que afetavam a leitura vigente:
+- עֶלְיוֹן — *‘elyōn*: mantém-se a representação de ō conforme a convenção declarada na seção 34; a forma *‘elyôn* encontrada em registro anterior não prevalece.
+- שַׂמְתָּ — *śamtā*: a transliteração representa a forma vocalizada sem inserir uma vogal para o shewa; *śamətā* permanece apenas em registro anterior.
+- לֹא־יִקְרַב — *lō-yiqraḇ*: a transliteração acompanha a vogal hireq de יִ; *lō-yəqraḇ* é forma antiga incorreta.
+- תַבִּיט — *tabbîṭ*: o בּ com dagesh é representado por b; *taḇḇîṭ* não é mantido na matriz atual.
+
+A forma de יָסֶךְ foi harmonizada separadamente em 56.2 e 57.1–57.3. Os registros de versões anteriores não foram apagados; as formas antigas permanecem apenas como histórico, conforme a regra de prevalência da seção 57.5. A conferência automatizada das seções de referência atuais não encontrou divergência de transliteração para a mesma forma hebraica entre essas matrizes.
+
+**Limite:** esta harmonização dirigida não equivale à certificação tipográfica de todas as 849 linhas que contêm caracteres hebraicos nem substitui a leitura humana integral de cada ocorrência, lema, sufixo, sinal vocálico e transliteração. Essa revisão final permanece pendente.
