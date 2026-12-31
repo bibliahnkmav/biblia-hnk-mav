@@ -2292,14 +2292,14 @@ A expressão “Hifil imperfect/yiqtol” descreve a conjugação prefixal e sua
 
 Essa classificação não obriga a traduzir mecanicamente o verbo por “que Ele cubra”. A HNK-MAV mantém “Ele te cobrirá”, opção contextual que preserva a força da promessa no português e não altera o texto canônico. A decisão descreve a análise gramatical; não reescreve a tradução.
 
-### 57.3 Status da revisão
+### 57.4 Status da revisão
 A identificação de יָסֶךְ como Hifil 3ms na conjugação prefixal, com valor jussivo no contexto segundo análises que explicitam modalidade, foi harmonizada com os rótulos genéricos de yiqtol usados por outras ferramentas. A explicação da proposta textual sobre בְּאֶבְרָתוֹ foi ajustada para reproduzir com precisão a nota da NET, sem extrapolar a reconstrução morfológica. Nenhuma alteração foi feita no texto canônico.
 
 **Status:** TE Salmo 91 v0.1.43 — EM_REVISAO. A análise modal de יָסֶךְ foi harmonizada na terminologia do documento; permanecem pendentes a adoção formal de uma gramática de referência geral, a conferência bibliográfica integral e a revisão tipográfica humana completa. TD, FE e FE-NA continuam aguardando aprovação explícita do TE.
 
 
-### 57.4 Prevalência editorial e tratamento do histórico
+### 57.5 Prevalência editorial e tratamento do histórico
 
-As formulações anteriores que mantinham a análise de יָסֶךְ, sua relação com סכך ou seu binyan em aberto pertencem ao histórico de auditorias e registram corretamente o estágio de conhecimento de cada versão. Elas não devem ser lidas como conclusões vigentes depois desta seção. Para a leitura atual do TE, prevalece a análise consolidada em 57.1–57.3 e no inventário da seção 5.2. As transliterações antigas com *ē* também permanecem apenas como histórico de correção, não como variantes do texto hebraico.
+As formulações anteriores que mantinham a análise de יָסֶךְ, sua relação com סכך ou seu binyan em aberto pertencem ao histórico de auditorias e registram corretamente o estágio de conhecimento de cada versão. Elas não devem ser lidas como conclusões vigentes depois desta seção. Para a leitura atual do TE, prevalece a análise consolidada em 57.1–57.4 e no inventário da seção 5.2. As transliterações antigas com *ē* também permanecem apenas como histórico de correção, não como variantes do texto hebraico.
 
 A revisão de consistência não autoriza apagar registros históricos nem converter todas as formulações antigas em texto atual. O documento preserva a proveniência das decisões; a seção mais recente estabelece a conclusão vigente, dentro dos limites das fontes efetivamente consultadas.
