@@ -4,8 +4,8 @@ study_model: TE
 title: "O Medo — Compreendendo suas origens, manifestações e consequências à luz das Escrituras"
 version: 1.0.0
 date: 2026-12-31
-status: PRONTO_PARA_APROVACAO
-approval: PENDENTE
+status: APROVADO
+approval: APROVADO_PELO_RESPONSAVEL_EM_2026-12-31
 scope: estudo temático independente
 research_record: docs/estudos/TEMATICOS/O_MEDO/TE_O_MEDO_CADERNO_DE_PESQUISA_v0.2.0.md
 branch: estudos/o-medo-te-pesquisa
@@ -16,8 +16,8 @@ branch: estudos/o-medo-te-pesquisa
 
 **Modelo:** TE — Teológico-Espiritual  
 **Versão:** 1.0.0  
-**Status:** PRONTO PARA APROVAÇÃO EDITORIAL  
-**Aprovação:** PENDENTE
+**Status:** APROVADO  
+**Aprovação:** APROVADO PELO RESPONSÁVEL — 31/12/2026
 
 ## 1. Propósito, pergunta central e método
 
@@ -262,10 +262,10 @@ A bibliografia detalhada, com URLs, contribuições e limitações individuais, 
 
 ## 9. Controle editorial e aprovação
 
-**Status:** PRONTO_PARA_APROVACAO — candidato consolidado submetido à leitura e aprovação do responsável.
+**Status:** APROVADO — aprovação explícita do responsável registrada em 31/12/2026 (comando “AS”).
 
-**Aprovação:** PENDENTE.
+**Aprovação:** APROVADO.
 
-Este documento é o TE matriz. Não autoriza automaticamente a produção de TD, FE oficial ou FE-NA. Após aprovação explícita do TE, o TD poderá ser desenvolvido conforme o protocolo; o FE oficial dependerá também da aprovação do TD. O FE-NA seguirá seu fluxo próprio, mantendo distinção entre texto bíblico, literatura de NA e aplicação contextual.
+Este documento é o TE matriz aprovado. Sua aprovação autoriza a produção do TD. O FE oficial dependerá também da aprovação do TD. O FE-NA seguirá seu fluxo próprio, mantendo distinção entre texto bíblico, literatura de NA e aplicação contextual.
 
 Nenhum texto bíblico canônico foi alterado por este estudo.
