@@ -464,3 +464,93 @@ A consulta ao Cambridge Greek Testament Commentary e ao verbete de ἀδημον
 - A auditoria lexical deve incluir a revisão da transliteração siríaca e a confirmação por gramática/dicionário siríaco antes da versão final.
 
 **Status mantido:** EM_ELABORACAO. A etapa amplia a base comparativa, mas não conclui nem submete o TE à aprovação. TD e FE permanecem não iniciados.
+
+
+## 20. Quinta etapa — comparação da Septuaginta (LXX)
+
+### 20.1. Critério textual
+
+A comparação abaixo distingue três níveis: (a) o texto hebraico massorético (MT); (b) a forma grega transmitida pela Septuaginta; e (c) a hipótese sobre o texto hebraico subjacente (*Vorlage*). Uma diferença entre MT e LXX não demonstra, por si só, que o tradutor possuía outro manuscrito hebraico. Pode refletir tradução interpretativa, equivalência idiomática, expansão, redução, reorganização ou uma Vorlage diferente. A classificação exige evidência específica.
+
+### 20.2. Êxodo 14:10–14
+
+Em 14:10, a LXX lê **ἐφοβήθησαν σφόδρα** (*ephobḗthēsan sphódra*), “ficaram com muito medo/ficaram aterrorizados”. O verbo é forma de **φοβέομαι** (*phobéomai*), acompanhado pelo advérbio **σφόδρα** (*sphódra*, “muito, intensamente”). O texto grego preserva o encadeamento: os israelitas veem os egípcios atrás deles, sentem medo intenso e clamam ao Senhor.
+
+Em 14:13, porém, a LXX apresenta **θαρσεῖτε** (*tharseîte*), “tende coragem / sede confiantes”, seguido de “permanecei e vede a salvação de Deus”. O hebraico massorético tem a proibição **אַל־תִּירָאוּ** (*ʾal-tîrāʾû*, “não temais”). A tradução grega formula a resposta positivamente como exortação à coragem, em vez de reproduzir com o mesmo verbo a negação de ירא.
+
+**Avaliação:** trata-se de uma diferença tradutória relevante para a forma da exortação. Não há, apenas por essa diferença, base suficiente para postular uma Vorlage hebraica distinta. A LXX destaca a passagem do medo intenso à postura de coragem e atenção à libertação divina.
+
+### 20.3. Deuteronômio 31:6–8
+
+A LXX de 31:6 apresenta a sequência **ἀνδρίζου καὶ ἴσχυε, μὴ φοβοῦ μηδὲ δειλιάσης μηδὲ πτοηθῇς** (*and rízou kaì íschye, mē phoboû mēdé deiliásēs mēdé ptoēthês*): “sê corajoso e forte; não temas, não sejas covarde, nem te apavores”. A forma grega emprega três expressões negativas relacionadas, em vez de uma correspondência palavra por palavra com as duas expressões hebraicas de 31:6.
+
+- **φοβοῦ** (*phoboû*): imperativo presente médio de φοβέομαι, “temer”.
+- **δειλιάσης** (*deiliásēs*): forma de δειλιάω, “agir com covardia / acovardar-se”.
+- **πτοηθῇς** (*ptoēthês*): forma de πτοέω, “ser aterrorizado, ficar alarmado”.
+- **ἀνδρίζου** (*and rízou*): “sê corajoso / comporta-te com coragem”.
+- **ἴσχυε** (*íschye*): “sê forte / mantém-te forte”.
+
+A LXX também repete em 31:8 a exortação **μὴ φοβοῦ μηδὲ δειλία** (“não temas nem te acovardes”, em formulação nominal/verb al conforme a leitura da edição consultada). A forma grega reforça retoricamente a coragem, sem alterar o fundamento declarado: o Senhor acompanha e não abandona.
+
+**Avaliação:** a pluralidade de expressões gregas é uma explicitação tradutória/interpretativa. Não deve ser retrovertida como se fossem três lexemas comprovadamente presentes no hebraico. O contexto continua sendo a transição de Moisés para Josué e a missão coletiva de Israel, não uma promessa irrestrita de êxito individual.
+
+### 20.4. Provérbios 29:25 — diferença substancial da LXX
+
+O MT apresenta o provérbio: “O medo/terror do ser humano torna-se uma armadilha; mas quem confia no Senhor será colocado em segurança/exaltado” (a primeira expressão hebraica, חֶרְדַּת אָדָם, admite discussão quanto à relação entre medo sentido por alguém e medo de outras pessoas).
+
+A LXX de Provérbios, conforme a edição Rahlfs seguida pela tradução NETS, não oferece nesse ponto uma sentença grega independente que corresponda diretamente ao provérbio massorético “o medo do ser humano é uma armadilha”. Em sua sequência de Provérbios 29:24–26, a tradução grega incorpora a ideia de pessoas que “ficaram com medo e sentiram vergonha diante de pessoas” à descrição de quem, tendo ouvido a proposta de um juramento, não revela o que sabe; em seguida, fala daquele que confia no Senhor e será alegrado/salvo. O versículo seguinte trata de pessoas que buscam o favor dos governantes.
+
+Johann Cook caracteriza a tradução grega de Provérbios como frequentemente muito livre, com acréscimos, omissões, alterações de ordem e atividade exegética do tradutor. O próprio NETS observa reorganizações significativas na parte final do livro. Portanto, a diferença aqui não pode ser tratada como simples equivalência lexical nem como prova automática de uma Vorlage hebraica diferente.
+
+**Resultado:** a LXX parece interpretar o medo/vergonha no contexto de ocultar informação diante de pessoas, aproximando-o da situação descrita no provérbio anterior. O MT preserva a formulação proverbial concisa sobre o medo humano como armadilha e a confiança no Senhor como segurança. A divergência deve permanecer visível na análise, sem harmonização artificial.
+
+### 20.5. Isaías 41:8–13
+
+A LXX mantém a identificação de Israel/Jacó como servo escolhido e descendência de Abraão em 41:8–9. Em 41:10, lê **μὴ φοβοῦ, μετὰ σοῦ γάρ εἰμι** (*mē phoboû, metà soû gár eimi*), “não temas, pois estou contigo”. A ordem de não temer corresponde de modo claro ao hebraico **אַל־תִּירָא** (*ʾal-tîrāʾ*).
+
+Na sequência, contudo, a LXX traduz a expressão hebraica **אַל־תִּשְׁתָּע** por **μὴ πλανῶ** (*mē planō*), expressão relacionada a não se desviar/errar, em vez de reproduzir literalmente a ideia usualmente traduzida como “não te assombres / não te inquietes”. A tradução grega prossegue com a afirmação de que Deus fortaleceu, ajudou e sustentou o destinatário com sua mão direita justa. Em 41:13, retoma **μὴ φοβοῦ** (“não temas”), agora fundamentado na imagem de Deus segurando a mão direita de Israel/Jacó.
+
+**Avaliação:** a LXX confirma o eixo da presença e do auxílio divinos e preserva o destinatário coletivo. A diferença em 41:10 é uma escolha tradutória significativa, mas não constitui, isoladamente, prova de outra Vorlage. A aplicação deve respeitar o contexto de Israel/Jacó, servo escolhido, no discurso profético.
+
+### 20.6. Síntese comparativa da LXX
+
+| Passagem | Observação na LXX | Classificação prudente |
+|---|---|---|
+| Êxodo 14:10, 13 | Medo intenso em 14:10; em 14:13, “tende coragem” em lugar da formulação hebraica “não temais”. | Escolha tradutória/interpretativa provável; Vorlage distinta não demonstrada. |
+| Deuteronômio 31:6–8 | Expande a exortação com φοβέομαι, δειλιάω e πτοέω. | Reforço retórico/interpretativo; não retroverter como três palavras hebraicas. |
+| Provérbios 29:24–26 | A LXX integra medo e vergonha diante de pessoas ao contexto de testemunho/ocultação e não preserva o provérbio massorético como unidade independente equivalente. | Reorganização e interpretação livres; não há base para harmonizar ou reconstruir Vorlage apenas com esses dados. |
+| Isaías 41:8–13 | Preserva “não temas”, presença, fortalecimento e auxílio; traduz de modo interpretativo a expressão seguinte em 41:10. | Equivalência principal preservada, com liberdade tradutória local. |
+
+## 21. Atualização da investigação sobre Provérbios 29:25 e a Peshitta
+
+A comparação ampliada confirma que Provérbios 29:25 é o caso textual mais delicado do corpus do Antigo Testamento. O MT, a LXX e a apresentação siríaca consultada não devem ser alinhados como se transmitissem a mesma frase com simples diferenças estilísticas.
+
+1. **MT:** חֶרְדַּת אָדָם (*ḥerdaṯ ʾāḏām*) — expressão associada a medo/terror humano, seguida da imagem da armadilha.
+2. **LXX:** não conserva o provérbio massorético como sentença independente equivalente; desloca a referência ao medo e à vergonha para o contexto do homem que não testemunha/revela o que sabe por receio diante de pessoas.
+3. **Peshitta na página peshitta.eu:** a forma anteriormente transcrita foi apresentada como “iniquidade do homem faz-lhe um tropeço”, seguida de confiança/apoio no Senhor e fortalecimento. Essa leitura difere lexicalmente de חֶרְדַּת (*ḥerdaṯ*).
+4. **Limite atual:** ainda não foi feita colação de manuscritos siríacos nem consulta a uma edição crítica com aparato para esse versículo. Assim, “variante de Vorlage”, “interpretação do tradutor” e “tradição textual” permanecem hipóteses em investigação, não conclusões.
+
+A consulta paralela a outra apresentação digital da Peshitta exibiu uma redação diferente no entorno de Provérbios 29:25. Como a correspondência de edição, manuscrito-base, vocalização e numeração não foi demonstrada, essa divergência entre plataformas não será usada para escolher uma forma nem para inferir uma história textual. Ela reforça a necessidade de identificar a edição e os testemunhos antes de formular conclusão.
+
+**Decisão metodológica provisória:** manter a leitura do MT como base para a exegese do texto hebraico massorético; apresentar a LXX e a Peshitta em notas de comparação independentes; não importar a redação de uma versão antiga para dentro do texto massorético; não afirmar que a divergência siríaca prova corrupção ou superioridade de qualquer tradição.
+
+## 22. Fontes acrescentadas na quinta etapa
+
+42. **Septuaginta — Exodus 14**, texto grego e tradução de John Barach. URL: https://greekdoc.com/DOCUMENTS/lxx-eng/ex14.html. Consultado em 2026-12-31. Contribuição: conferência de 14:10, com ἐφοβήθησαν σφόδρα, e de 14:13, com θαρσεῖτε; fonte digital de texto grego, não edição crítica autônoma.
+43. **Septuaginta — Deuteronomy 31**, texto grego. URL: https://www.septuagint.bible/-/deuteronomion-kephalaio-31. Consultado em 2026-12-31. Contribuição: conferência de 31:6–8 e das expressões φοβοῦ, δειλιάσης e πτοηθῇς.
+44. **GreekLab.** Deuteronômio 31:6, interlinear e análise morfológica. URL: https://www.greeklab.org/interlinear.php?book=Deuteronomy&cap=31&verse=6. Consultado em 2026-12-31. Contribuição: apoio para a identificação das formas gregas; ferramenta didática secundária, não substitui gramática ou edição crítica.
+45. **NETS — Johann Cook.** *A New English Translation of the Septuagint: Proverbs*. URL: https://septuaginta.uni-goettingen.de/static/ioscs/pdf/nets/25-proverbs-nets.pdf. Consultado em 2026-12-31. Contribuição: tradução da sequência de Provérbios 29:24–26 e introdução metodológica sobre liberdade tradutória, acréscimos, omissões e reorganizações na LXX de Provérbios.
+46. **Septuaginta — Isaiah 41**, texto grego. URL: https://septuagint.bible/-/hesaias-kephalaio-41. Consultado em 2026-12-31. Contribuição: conferência de 41:8–14, especialmente μὴ φοβοῦ e μὴ πλανῶ.
+47. **BiblIndex — Septuaginta, Isaías 41:10–11**, texto grego e transliteração. URL: https://www.biblindex.org/en/bible/septuaginta/is-41%3A11. Consultado em 2026-12-31. Contribuição: conferência paralela do texto grego e apoio à transliteração de 41:10.
+48. **Apostolic Codex — Peshitta, Proverbs**, apresentação digital do texto siríaco. URL: https://apostoliccodex.com/scripture/peshitta/prov. Consultado em 2026-12-31. Contribuição: comparação exploratória que revelou redação diferente da página peshitta.eu no entorno de 29:25; não utilizada para estabelecer texto preferido, pois a edição e a relação entre testemunhos ainda não foram verificadas.
+
+## 23. Pendências após a quinta etapa
+
+- Obter e examinar uma edição crítica da Septuaginta, registrando a edição e eventuais variantes gregas em Êxodo 14, Deuteronômio 31, Provérbios 29 e Isaías 41.
+- Investigar com bibliografia especializada a história textual e o método de tradução da LXX de Provérbios, com atenção à reorganização de 29:24–26.
+- Identificar a edição siríaca usada por peshitta.eu e comparar Provérbios 29:25 com edições acadêmicas da Peshitta e estudos específicos do livro.
+- Confirmar, por gramática e léxico siríacos, a morfologia e o sentido das formas anteriormente transcritas em Provérbios 29:25.
+- Conferir se as diferenças entre plataformas siríacas decorrem de tradição textual, edição, numeração, vocalização ou apresentação digital.
+- Prosseguir para síntese teológica global e auditoria final somente após a conclusão dessas verificações e das demais pendências lexicais.
+
+**Status mantido:** EM_ELABORACAO. A comparação da LXX foi acrescentada ao caderno; o TE não está concluído nem submetido à aprovação. TD e FE permanecem não iniciados.
