@@ -2,7 +2,7 @@
 content_id: HNK-MAV-TE-TEMATICO-FE-LOTE-A-001
 study_model: TE
 title: "A Fé — Lote A: inventário de fontes e conferência dos textos-base"
-version: 0.4.0
+version: 0.6.0
 date: 2026-12-31
 status: EM_ELABORACAO
 approval: NAO_APROVADO
@@ -14,10 +14,10 @@ scope: "Inventário verificável de edições e recursos textuais; distinção e
 # A FÉ
 ## Lote A — inventário de fontes e conferência dos textos-base
 
-**Atualização 0.4.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
+**Atualização 0.6.0:** ampliação da conferência textual em recursos online identificados, sem confundir transcrições digitais com aparatos críticos.
 
 **Status:** caderno de pesquisa; não é o TE final e não possui aprovação editorial.  
-**Versão interna:** 0.4.0.  
+**Versão interna:** 0.6.0.  
 **Data da atualização:** 31/12/2026.  
 **Branch:** `estudos/a-fe-te`.
 
@@ -600,3 +600,96 @@ https://www.die-bibel.de/en/en/bible-society-and-biblical-studies/greek-new-test
 4. O Lote A continua aberto. As pendências de acesso e conferência crítica permanecem substantivas.
 
 **Controle editorial:** caderno de inventário em elaboração; atualização 0.5.0; NÃO APROVADO. Não é TE final e não autoriza TD, FE ou FE-NA.
+
+
+## 14. Atualização da conferência — 0.6.0
+
+**Data:** 31/12/2026.  
+**Status:** pesquisa em andamento; não aprovado editorialmente.  
+**Novo caderno:** `TE_A_FE_LOTE_A_CONFERENCIA_BHS_NUMEROS_HABACUQUE_v0.1.0.md`.
+
+### 14.1. BHS — Números 14
+
+Foi conferido o texto de leitura da BHS em Números 14, na página institucional da Deutsche Bibelgesellschaft:
+https://www.die-bibel.de/en/bible/BHS/NUM.14
+
+Em Nm 14:11, a leitura apresenta וְעַד־אָ֨נָה֙ לֹא־יַאֲמִ֣ינוּ בִ֔י (*weʿaḏ-ʾānāh lōʾ-yaʾămînû bî*), “até quando não confiarão/crerão em mim?”. יַאֲמִינוּ (*yaʾămînû*) é Hifil imperfeito, terceira pessoa masculina plural, da raiz אמן (*ʾ-m-n*). A pergunta divina está ligada ao conjunto de sinais já realizados e à recusa persistente do povo em confiar.
+
+O v. 9, no discurso de Josué e Calebe, contém a exortação a não se rebelar contra YHWH e a não temer o povo da terra. O contexto narrativo inclui medo, murmuração, proposta de retorno ao Egito, rejeição da palavra dos dois espias e ameaça contra eles. A censura de Nm 14:11 não permite concluir que todo medo ou toda experiência de dúvida seja incredulidade culpável; o foco é a recusa persistente da palavra divina neste episódio.
+
+**Limite:** texto de leitura BHS conferido; aparato crítico não consultado.
+
+### 14.2. BHS — Habacuque 2:4
+
+Foi confirmada diretamente na página BHS:
+https://www.die-bibel.de/en/bible/BHS/HAB.2
+
+A leitura de 2:4 é וְצַדִּיק בֶּאֱמוּנָתוֹ יִחְיֶה (*weṣaddîq beʾĕmûnātô yiḥyeh*). A forma בֶּאֱמוּנָתוֹ contém אֱמוּנָה (*ʾĕmûnāh*) com sufixo de terceira pessoa masculina singular (“sua”). O campo semântico comporta firmeza, confiabilidade e fidelidade, além de “fé” conforme contexto. A frase deve ser lida no contraste entre o arrogante e o justo, no contexto da visão cujo cumprimento exige espera (2:1–5).
+
+O cotejo da LXX já documentado permanece: Rahlfs–Hanhart apresenta ἐκ πίστεώς μου em Hc 2:4, com μου (“minha”), em contraste com o sufixo “sua” do MT. Nenhum aparato crítico foi consultado para resolver a história textual dessa diferença.
+
+### 14.3. BHS — Habacuque 3:16–19
+
+Foi conferido o texto de leitura BHS:
+https://www.die-bibel.de/en/bible/BHS/HAB.3
+
+O texto registra em 3:16 a reação corporal do profeta: “meu ventre tremeu” e “tremo sob mim” (formas da raiz רגז, *r-g-z*). Em 3:17, a ausência de figos, uvas, azeitonas, alimento nos campos e rebanhos descreve privação material abrangente. Em 3:18, o profeta declara que se alegrará em YHWH e exultará no Deus de sua salvação; em 3:19, declara YHWH como sua força.
+
+**Observação lexical importante:** Hc 3:16–19 não contém o substantivo אֱמוּנָה (*ʾĕmûnāh*) nem o verbo אָמַן (*ʾāman*) como termos explícitos para fé. Sua contribuição para o estudo é contextual e teológica: o profeta reconhece tremor e perda, mas expressa esperança e alegria em Deus. Não se deve converter o texto em promessa de reversão imediata das perdas nem em negação do sofrimento.
+
+### 14.4. LXX — Números 14:11 e a expressão da incredulidade
+
+Foi conferido o texto de leitura da LXX Rahlfs–Hanhart em Números 14:
+https://www.die-bibel.de/bibel/LXX/NUM.14
+
+Em Nm 14:11, a LXX lê: ἕως τίνος οὐ πιστεύουσίν μοι (*héōs tínos ou pisteúousín moi*), “até quando não crerão/confiarão em mim?”, em correspondência com a pergunta hebraica que contém יַאֲמִינוּ בִי. O verbo πιστεύω (*pisteúō*) verte aqui a construção hebraica da raiz אמן, com Deus como objeto da confiança.
+
+O cotejo confirma que, nesta passagem, a LXX escolhe o verbo πιστεύω para expressar a recusa de confiar em Deus. O dado lexical não autoriza equiparar automaticamente todos os usos de אמן e πιστεύω, nem retirar a frase do contexto narrativo.
+
+**Limite:** texto de leitura Rahlfs–Hanhart consultado; aparato crítico da LXX não consultado.
+
+### 14.5. Matriz de conferência BHS atualizada
+
+| Passagem | Texto de leitura BHS conferido | Aparato BHS |
+|---|---|---|
+| Gn 15:1–6 | Sim | Não consultado |
+| Êx 14:10–14 | Sim | Não consultado |
+| Nm 14:1–45 | Sim, com foco em 14:9–11 | Não consultado |
+| Dt 1:19–33 | Sim | Não consultado |
+| Sl 27 | Sim | Não consultado |
+| Sl 37 | Sim | Não consultado |
+| Sl 62 | Sim | Não consultado |
+| Is 7:1–9 | Sim | Não consultado |
+| Hc 2:1–5 | Sim, com foco em 2:4 | Não consultado |
+| Hc 3:16–19 | Sim | Não consultado |
+| Pv 3:5–8 | Não acessado nesta etapa | Não consultado |
+
+**Nota:** “Sim” significa conferência do texto de leitura em página identificada como BHS; não significa consulta ao aparato ou cotejo exaustivo de todos os manuscritos.
+
+### 14.6. Peshitta Leiden — acesso ainda não confirmado para as passagens
+
+A página institucional da Brill confirma que Peshitta Online é a primeira edição acadêmica do texto siríaco do Antigo Testamento, publicada pelo Peshitta Institute em Amsterdam em nome da International Organization for the Study of the Old Testament, apresentando evidência dos manuscritos antigos conhecidos e introduções aos livros:
+https://scholarlyeditions.brill.com/peso/
+
+O índice eletrônico da coleção lista obras para Gênesis, Êxodo, Levítico, Números e Deuteronômio, entre outros livros:
+https://scholarlyeditions.brill.com/library/urn:cts:syrLit:SyrBible/
+
+Entretanto, nesta sessão o visualizador não expôs o texto crítico de Êxodo 14 em forma legível. Assim, não houve cotejo direto com o texto crítico nem com o aparato. A transcrição de Peshitta.eu continua classificada apenas como testemunho eletrônico preliminar, sem identificação suficiente da edição-base e dos manuscritos.
+
+### 14.7. Situação consolidada após 0.6.0
+
+- **BHS:** texto de leitura diretamente conferido em dez unidades relevantes (Gn 15; Êx 14; Nm 14; Dt 1; Sl 27; Sl 37; Sl 62; Is 7; Hc 2; Hc 3). Pv 3:5–8 permanece sem conferência BHS nesta etapa. Aparato BHS não consultado.
+- **LXX Rahlfs–Hanhart:** texto de leitura conferido em Gn 15:6; Êx 14; Nm 14; Sl 27, Sl 37, Sl 62; Is 7; Hc 2. Hc 3 foi identificado na busca, mas o cotejo completo ainda não foi registrado. Aparato crítico não consultado.
+- **NA28:** textos de leitura consultados nos loci já documentados; aparatos não consultados.
+- **UBS5:** edição identificada; aparatos não consultados.
+- **Peshitta AT:** transcrições digitais preliminares consultadas em Hc 2:4 e Êx 14; edição crítica Leiden/Brill identificada, mas texto crítico específico não acessado.
+- **Peshitta NT:** Rm 3:3 em transcrição digital preliminar; edição crítica e aparato não conferidos.
+
+**Próximas pendências do Lote A:**
+1. conferir BHS de Provérbios 3:5–8;
+2. conferir LXX em Habacuque 3 e, conforme relevância, outras unidades ainda não cotejadas;
+3. obter acesso efetivo aos aparatos NA28/UBS5 ou registrar formalmente a impossibilidade e manter a classificação das fontes secundárias;
+4. obter acesso efetivo ao texto crítico Peshitta Leiden nas passagens pertinentes e identificar com precisão a tradição/edição do NT siríaco;
+5. consolidar a bibliografia com dados completos e proveniência uniforme.
+
+**Controle editorial:** atualização 0.6.0; pesquisa em andamento; EM_ELABORACAO; NAO_APROVADO. O Lote A permanece aberto. Este documento não é TE final e não autoriza TD, FE ou FE-NA.
