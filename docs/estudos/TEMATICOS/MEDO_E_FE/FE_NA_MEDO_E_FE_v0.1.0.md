@@ -171,7 +171,7 @@ Quando o medo aparecer, lembra-nos de que podemos buscar a Ti e também procurar
 
 ### B. Diálogo com literatura de NA
 
-- O IP nº 12 apresenta ressentimento, raiva e medo como parte de seu esquema sobre a auto-obssessão; associa o medo ao futuro e apresenta a fé como resposta positiva dentro da linguagem do próprio folheto.
+- O IP nº 12 apresenta ressentimento, raiva e medo como parte de seu esquema sobre a auto-obsessão; associa o medo ao futuro e apresenta a fé como resposta positiva dentro da linguagem do próprio folheto.
 - O guia introdutório de NA apresenta os Doze Passos e descreve a possibilidade de desenvolver confiança em um Poder maior que si mesmo, conforme a compreensão do participante.
 - *Just for Today* incentiva o foco na recuperação e nas escolhas do dia presente.
 - Esses conteúdos são referências da literatura de NA. Não são versículos bíblicos e não devem ser apresentados como doutrina cristã.
