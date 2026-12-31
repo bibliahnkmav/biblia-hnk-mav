@@ -6,7 +6,7 @@ version: 1.1.0
 date: 2026-12-31
 status: EM_REVISAO
 approval: PENDENTE_DE_NOVA_APROVACAO
-scope: apoio ao pregador; exposição devocional-profético-pastoral para público geral
+scope: roteiro de apoio ao pregador para mensagem bíblica, pastoral e de encorajamento ao público geral
 duration_minutes: 15-20
 foundation_te: docs/estudos/TEMATICOS/O_MEDO/TE_O_MEDO_v1.0.0.md
 foundation_te_version: 1.0.0
@@ -25,7 +25,7 @@ branch: revisao/linguagem-simples-fe-medo
 **Público:** geral  
 **Fundamento:** TE — O Medo v1.0.0 e TD — O Medo v1.0.0, ambos aprovados. A versão 1.0.0 deste FE permanece aprovada; esta versão 1.1.0 está em revisão de linguagem.
 
-> **Orientação ao pregador:** leia as passagens na redação canônica HNK-MAV aprovada. Este roteiro é apoio para exposição oral; não substitui o texto bíblico. Preserve o contexto das passagens e não transforme experiências particulares em promessas universais.
+> **Orientação ao pregador:** leia as passagens na redação canônica HNK-MAV aprovada. Este roteiro ajuda o pregador a apresentar a mensagem; não substitui a leitura da Bíblia. Preserve o contexto das passagens e não transforme experiências particulares em promessas universais.
 
 ## 1. Propósito da mensagem
 
@@ -90,7 +90,7 @@ Na expressão original traduzida como “quando eu temer”, o salmista reconhec
 
 Não precisamos esperar que toda emoção difícil desapareça para orar. Podemos chegar diante do Senhor com sinceridade, sem máscaras e sem fingimento espiritual.
 
-**Aplicação:** em vez de esconder o medo ou tentar controlá-lo sozinho, apresente a Deus o que está acontecendo. Peça sabedoria para discernir o próximo passo.
+**Aplicação:** em vez de esconder o medo ou tentar controlá-lo sozinho, apresente a Deus o que está acontecendo. Peça sabedoria para entender qual é o próximo passo.
 
 **Frase para enfatizar:** “A fé não precisa negar o medo; ela pode permanecer voltada para Deus enquanto atravessamos aquilo que nos assusta.”
 
@@ -145,7 +145,7 @@ Retome a ideia central:
 
 **O medo pode estar presente sem que a confiança em Deus tenha desaparecido.**
 
-Êxodo 14 nos lembra que o perigo pode ser real. O Salmo 56 nos ensina a reconhecer o medo e confiar. Mateus 26 nos mostra Jesus expressando profunda angústia diante do Pai. Mateus 6 e 2 Timóteo 1 nos chamam a responder com prioridades corretas, fidelidade e coragem.
+Êxodo 14 nos lembra que o perigo pode ser real. O Salmo 56 nos ensina a reconhecer o medo e confiar. Mateus 26 nos mostra Jesus expressando profunda tristeza e sofrimento diante do Pai. Mateus 6 e 2 Timóteo 1 nos chamam a responder com prioridades corretas, fidelidade e coragem.
 
 Não condene quem sente medo. Não prometa que a fé eliminará toda ameaça. Não transforme prudência em covardia nem sofrimento em prova de abandono divino.
 
@@ -156,7 +156,7 @@ Convide cada pessoa a refletir:
 3. O que preciso apresentar a Deus com sinceridade?
 4. Qual é o próximo passo sábio e responsável que posso dar?
 
-**Declaração final:** “Eu não preciso fingir que não sinto medo. Posso apresentar minha realidade a Deus, buscar sua sabedoria e escolher caminhar com confiança, prudência e fidelidade.”
+**Declaração final:** “Eu não preciso fingir que não sinto medo. Posso apresentar minha realidade a Deus, buscar sua sabedoria e escolher seguir em frente com confiança, cuidado e fidelidade a Deus.”
 
 ## 10. Oração de encerramento
 
@@ -186,7 +186,7 @@ Em nome de Jesus. Amém.
 - [TE — O Medo v1.0.0](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/estudos/o-medo-te-pesquisa/docs/estudos/TEMATICOS/O_MEDO/TE_O_MEDO_v1.0.0.md)
 - [TD — O Medo v1.0.0](https://github.com/bibliahnkmav/biblia-hnk-mav/blob/estudos/o-medo-te-pesquisa/docs/estudos/TEMATICOS/O_MEDO/TD_O_MEDO_v1.0.0.md)
 
-**Limites:** este roteiro é apoio de exposição bíblica para até 20 minutos. Não é previsão particular, diagnóstico, tratamento ou promessa de eliminação do medo. Não presume dependência química, recuperação ou participação em NA. Não utiliza os 12 Passos nem fala em nome de qualquer irmandade.
+**Limites:** este roteiro é apoio para apresentar uma mensagem bíblica de até 20 minutos. Não é previsão particular, diagnóstico, tratamento ou promessa de eliminação do medo. Não presume dependência química, recuperação ou participação em NA. Não utiliza os 12 Passos nem fala em nome de Narcóticos Anônimos ou de qualquer grupo.
 
 **Status:** EM_REVISAO — proposta de atualização da linguagem simples.  
 **Versão anterior:** 1.0.0 — APROVADA em 31/12/2026.  
