@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.40  
+**Versão:** 0.1.41  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -2052,7 +2052,7 @@ A varredura automatizada das ocorrências hebraicas e transliterações no arqui
 - *bəḵol-də-rāḵeḵā* → *bəḵol-dərāḵeḵā*;
 - *yəṣawweh* → *yəṣawwēh*;
 - *p̄eṯen* → *peṯen*, coerente com a consoante פּ com dagesh;
-- as formas de פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*) devem ser citadas com a conjunção וְ quando ela estiver efetivamente presente na sequência do versículo; ao tratar do vocábulo isoladamente, usar o lema sem conjunção. Não confundir forma contextual com lema.
+- no v. 13, as formas contextuais do Texto Massorético são וָפֶתֶן (*wāpeṯen*) e וְתַנִּין (*wətannîn*); ao tratar dos vocábulos isoladamente, usar os lemas פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*). Não confundir forma contextual com lema.
 
 **Limite da varredura:** o documento contém centenas de ocorrências hebraicas, incluindo citações, transliterações, variantes históricas e registros de correção. Uma busca automatizada localiza padrões e inconsistências formais, mas não comprova sozinha a exatidão de cada transliteração ou análise morfológica. Por isso, esta versão registra correções objetivas e mantém pendente a leitura humana comparativa de todas as ocorrências com o texto hebraico-base. Registros históricos de formas anteriores não devem ser interpretados como formas vigentes.
 
@@ -2155,3 +2155,28 @@ As notas antigas não foram apagadas. Para impedir que sejam confundidas com a a
 Esta reconciliação resolve a prevalência editorial e corrige a descrição de conflitos identificados. Não equivale a uma colação crítica independente de todas as 792 linhas com manuscritos e edições acadêmicas. Permanecem pendentes: confirmar a vocalização da forma do v. 4 diretamente na edição-base que será declarada oficial; conferir todas as formas com conjunções no v. 13; e concluir a revisão bibliográfica das análises raras.
 
 **Status:** TE Salmo 91 v0.1.40 — EM_REVISAO. Reconciliação editorial dirigida registrada; pendentes conferência da vocalização de יָסֶךְ, formas contextuais do v. 13 e revisão bibliográfica final. Texto canônico HNK-MAV inalterado.
+
+
+## 54. Conferência da vocalização de יָסֵךְ e reconciliação definitiva das formas do v. 13 — v0.1.41
+
+### 54.1 Salmo 91:4 — יָסֵךְ
+A apresentação da BHS consultada em die-bibel.de registra יָ֣סֵךְ, com ṣere sob ס, confirmando a transliteração editorial *yāsēḵ* (não *yāsəḵ* nem *yāsōḵ*). A forma está vocalizada no texto-base massorético consultado. A identificação semântica “cobrir/proteger” é sustentada pelo contexto e pela tradição lexical, mas a análise da raiz e da forma verbal deve continuar acompanhada de nota de cautela. O léxico eletrônico associado ao interlinear identifica a raiz 5526, “to overshadow, screen, cover”; essa consulta auxilia, mas não substitui BDB/HALOT diretamente.
+
+### 54.2 Salmo 91:13 — formas contextuais completas
+A conferência da BHS e de testemunhos digitais do texto massorético confirma que o versículo contém as formas com conjunção:
+- עַל־שַׁחַל וָפֶתֶן — *‘al-šaḥal wāpeṯen*;
+- תִּדְרֹךְ תִּרְמֹס כְּפִיר וְתַנִּין — *tidrōḵ tirmōs kəp̄îr wətannîn*.
+
+Portanto, a forma contextual não deve ser reduzida a *peṯen* e *tannîn* quando o estudo transcrever a sequência integral do versículo. Os lemas continuam sendo פֶּתֶן (*peṯen*) e תַּנִּין (*tannîn*). A forma וָפֶתֶן apresenta a conjunção waw com vocalização condicionada pelo contexto fonético; não deve ser normalizada mecanicamente para וְפֶתֶן. A forma וְתַנִּין conserva a conjunção *wə-*.
+
+A versão 0.1.37 havia descrito incorretamente essas formas com conjunção como se não pertencessem ao versículo. Essa afirmação fica expressamente corrigida por esta versão. O registro anterior permanece no histórico de desenvolvimento, mas não é orientação vigente.
+
+### 54.3 Fontes de conferência
+- Biblia Hebraica Stuttgartensia (BHS), Salmo 91, transcrição digital apresentada por die-bibel.de: https://www.die-bibel.de/en/bible/BHS/PSA.91.
+- Sefaria, Miqra according to the Masorah, Salmo 91:13: https://www.sefaria.org/Psalms.91.13/.
+- Interlinear Study Bible, Salmo 91:13, com comparação de BHS, Aleppo Codex e Westminster Leningrad Codex: https://www.studylight.org/interlinear-study-bible/hebrew/psalms/91-13.html.
+- BibleHub Lexicon, Salmo 91:4: https://biblehub.com/lexicon/psalms/91-4.htm.
+
+**Limite bibliográfico:** a BHS foi consultada em apresentação digital do texto, sem aparato crítico completo. A consulta confirma a vocalização e a forma massorética exibidas, mas não constitui colação manuscrita independente. A identificação da raiz de יָסֵךְ ainda deve ser conferida diretamente em léxicos acadêmicos impressos ou digitais licenciados.
+
+**Status:** TE Salmo 91 v0.1.41 — EM_REVISAO. Vocalização de יָסֵךְ conferida na apresentação digital da BHS; formas contextuais com conjunção do v. 13 corrigidas. A correção de v0.1.37 fica superada. Texto canônico HNK-MAV inalterado.
