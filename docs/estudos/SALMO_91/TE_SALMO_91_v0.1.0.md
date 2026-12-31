@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.1  
-**Status:** EM_REVISAO — minuta revisada após primeira auditoria textual e bibliográfica  
+**Versão:** 0.1.10  
+**Status:** EM_REVISAO — revisão global de consistência das transliterações  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -44,17 +44,30 @@ Texto principal de análise: Texto Massorético hebraico. A transliteração aba
 - **צֵל — *ṣēl* (tsel):** sombra; imagem de abrigo e proteção.
 - **מַחְסֶה — *maḥseh* (machseh):** refúgio, abrigo.
 - **מְצוּדָה — *məṣûḏāh* (metsudah):** fortaleza, lugar fortificado.
-- **בָּטַח — *bāṭaḥ* (batach):** confiar, estar seguro. A confiança é relação de dependência, não mecanismo para controlar Deus.
+- **יִתְלוֹנָן — *yit·lōnān* (yitlonan):** forma verbal reflexiva/intensiva da raiz לון (*lûn*), “passar a noite”, “pernoitar”, “permanecer hospedado”. A imagem é de permanecer sob a sombra do Todo-Poderoso.
+- **אֹמַר — *’ōmar* (omar):** “direi” ou “digo”, forma verbal de אמר (*’āmar*). Introduz a confissão pessoal do v. 2.
+- **מַחְסִי — *maḥsî* (machsi):** “meu refúgio”, substantivo מַחְסֶה (*maḥseh*) com sufixo de primeira pessoa.
+- **וּמְצוּדָתִי — *ûməṣûḏāṯî* (umetsudati):** “e minha fortaleza”, da palavra מְצוּדָה (*məṣûḏāh*), com sufixo “minha”.
+- **אֶבְטַח־בּוֹ — *’eḇṭaḥ-bô* (evtach-bo):** “confiarei nele”, da raiz בטח (*bāṭaḥ*). A confiança é relação de dependência, não mecanismo para controlar Deus.
 
 ### 5.2 Versículos 3–8: livramento e perigos
+- **יַצִּילְךָ — *yaṣṣîləḵā* (yatsilkha):** “ele te livrará”, forma do hifil da raiz נצל (*nāṣal*), com sufixo de segunda pessoa masculina singular.
+- **מִפַּח — *mippaḥ* (mipach):** “da armadilha/laço”; a preposição מִן (*min*, “de”) aparece assimilada à consoante seguinte.
 - **פַּח — *paḥ* (pach):** armadilha ou laço; imagem de perigo oculto.
 - **יָקוּשׁ — *yāqûš* (yaqush):** caçador/passarinheiro, aquele que arma a cilada.
 - **דֶּבֶר — *deḇer* (dever):** peste ou epidemia; no contexto, perigo devastador.
 - **הַוּוֹת — *hawwōṯ* (havot):** ruína, destruição ou calamidade; a combinação do v. 3 é expressão poética cuja nuance exata requer cotejo lexical.
-- **אֶבְרָה — *’eḇrāh* (evrah):** asa ou pena de ave; no v. 4, imagem de cobertura protetora.
-- **כָּנָף — *kānāp̄* (kanáf):** asa, extremidade ou aba; “debaixo das Suas asas” é metáfora de abrigo.
-- **אֱמֶת — *’ĕmeṯ* (emet):** firmeza, fidelidade, confiabilidade, verdade. No v. 4, a fidelidade de Deus é comparada a escudo e proteção.
-- **פַּחַד — *paḥaḏ* (pachad):** terror ou medo; **חֵץ — *ḥēṣ* (chets):** flecha; **דֶּבֶר — *deḇer*:** peste; **קֶטֶב — *qeṭeḇ* (qetev):** devastação ou pestilência, termo raro cujo sentido preciso é discutido.
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô* (be'evrato):** “com sua asa/pena”, imagem de cobertura protetora.
+- **יָסֶךְ — *yāsēḵ* (yasokh):** “cobrirá/protegerá”, da raiz סכך (*sāḵaḵ*).
+- **וְתַחַת־כְּנָפָיו — *wətaḥaṯ-kənāp̄āw* (vetachat-kenafav):** “e debaixo de suas asas”; כָּנָף (*kānāp̄*) significa asa, extremidade ou aba. É metáfora de abrigo.
+- **צִנָּה — *ṣinnāh* (tsinnah):** escudo grande, proteção defensiva.
+- **וְסֹחֵרָה — *wəsōḥērāh* (vesocherah):** termo raro associado a escudo ou proteção envolvente; a interpretação lexical é discutida.
+- **אֲמִתּוֹ — *’ămittô* (amito):** “sua fidelidade/firmeza”, de אֱמֶת (*’ĕmeṯ*). No v. 4, a fidelidade de Deus é comparada a escudo e proteção.
+- **לֹא־תִירָא — *lō-tîrā’* (lo-tira):** “não temerás”, da raiz ירא (*yārē’*).
+- **מִפַּחַד לָיְלָה — *mippaḥaḏ lāylāh* (mipachad laylah):** “do terror da noite”; פַּחַד (*paḥaḏ*) é terror/pavor e לַיְלָה (*lāylāh*) é noite.
+- **מֵחֵץ יָעוּף יוֹמָם — *mēḥēṣ yā‘ûp̄ yômām* (mechets ya'uf yomam):** “da flecha que voa de dia”; חֵץ (*ḥēṣ*) é flecha, יָעוּף (*yā‘ûp̄*) “voa” e יוֹמָם (*yômām*) “de dia”.
+- **בָּאֹפֶל יַהֲלֹךְ — *bā’ōp̄el yahălōḵ* (ba'ofel yahalokh):** “que anda na escuridão”; אֹפֶל (*’ōp̄el*) é escuridão e הָלַךְ (*hālaḵ*) é andar/caminhar.
+- **מִקֶּטֶב יָשׁוּד צָהֳרָיִם — *miqqeṭeḇ yāšûḏ ṣohŏrāyim* (miqetev yashud tsohorayim):** “da devastação que assola ao meio-dia”. קֶטֶב (*qeṭeḇ*) é termo raro ligado a devastação/pestilência; יָשׁוּד (*yāšûḏ*) relaciona-se a שדד (*šāḏaḏ*), devastar; צָהֳרָיִם (*ṣohŏrāyim*) significa meio-dia.
 - **מִצִּדְּךָ — *miṣṣiddəḵā* (mitsiddekha):** “ao teu lado”; **מִימִינֶךָ — *mîmînəḵā* (miminékha):** “à tua direita”. A forma do versículo não é *ṣiddāh* nem contém aqui o substantivo isolado *yāḏ*. Mil e dez mil funcionam como números poéticos de grande escala; não como cálculo estatístico.
 - O v. 8 apresenta a observação do destino dos ímpios. Não deve ser convertido em incentivo à vingança nem em autorização para celebrar o sofrimento alheio.
 
@@ -217,3 +230,482 @@ A transliteração apresentada nesta minuta é uma convenção de trabalho simpl
 - A pesquisa sobre uso apotropaico e amuletos pertence principalmente à história da recepção; não deve ser retroprojetada automaticamente como sentido original do salmo.
 
 **Registro da revisão:** v0.1.1 corrige a identificação morfológica do v. 7, aprofunda a discussão do v. 9, explicita os quatro termos animais do v. 13, preserva a nuance verbal do v. 16 e qualifica as propostas de estrutura, autoria e proveniência. O TE permanece EM_REVISAO e aguarda novas etapas de auditoria e aprovação.
+
+
+## 15. Auditoria lexical e textual ampliada — revisão v0.1.2
+
+### 15.1 Versículo 3 — livramento, armadilha e calamidade
+- **יַצִּילְךָ — *yaṣṣîləḵā*:** forma verbal de נצל (*nāṣal*), no hifil, “livrar”, “resgatar”, “retirar de perigo”, com sufixo “te”. A ação é atribuída a Deus.
+- **פַּח — *paḥ*:** laço, armadilha ou cilada. **יָקוּשׁ — *yāqûš*:** caçador de aves/passarinheiro, aquele que arma a cilada. A imagem enfatiza perigo oculto.
+- **דֶּבֶר — *deḇer*:** peste, epidemia ou praga devastadora. Não se deve limitar o termo a uma doença moderna específica.
+- **הַוּוֹת — *hawwōṯ*:** forma plural ligada a ruína, calamidade ou destruição. A expressão completa é difícil e recebe traduções distintas; evitar atribuir precisão clínica ou histórica não demonstrada.
+A leitura do verso é promessa poética de livramento, não identificação de um evento epidemiológico específico.
+
+### 15.2 Versículo 4 — imagem da ave, escudo e fidelidade
+- **בְּאֶבְרָתוֹ — *bə’eḇrāṯô*:** “com sua asa/pena” ou “com suas penas”, imagem de cobertura protetora.
+- **יָסֶךְ — *yāsēḵ*:** forma verbal de סכך (*sāḵaḵ*), “cobrir”, “proteger”, “resguardar”. A imagem é de abrigo sob a proteção divina.
+- **כְּנָפָיו — *kənāp̄āw*:** “suas asas”. A metáfora de abrigo sob as asas aparece também em outros salmos e textos bíblicos; não implica que Deus seja literalmente uma ave.
+- **צִנָּה — *ṣinnāh*:** escudo grande, associado à proteção do corpo.
+- **וְסֹחֵרָה — *wəsōḥērāh*:** termo raro, tradicionalmente entendido como escudo/arma defensiva ou proteção envolvente; sua forma e relação lexical são debatidas. Não afirmar etimologia segura.
+- **אֲמִתּוֹ — *’ămittô*:** “sua fidelidade”, “sua firmeza/confiabilidade”. O sufixo remete a Deus. A fidelidade divina é comparada a equipamento de defesa; não é mera ideia abstrata de veracidade.
+O paralelismo associa cobertura sob as asas e proteção de escudo: imagens diferentes que convergem na segurança oferecida por Deus.
+
+### 15.3 Versículos 5–6 — medo, noite, dia e pestilência
+- **תִירָא — *tîrā’*:** “temerás/ter medo”; a negação abre uma sequência de perigos diante dos quais o fiel é exortado a não viver dominado pelo terror.
+- **פַּחַד — *paḥaḏ*:** terror, pavor ou ameaça aterradora; **לָיְלָה — *lāylāh*:** noite.
+- **חֵץ — *ḥēṣ*:** flecha; **יָעוּף — *yā‘ûp̄*:** “voa”, forma verbal que dá movimento à imagem da flecha; **יוֹמָם — *yômām*:** de dia/durante o dia.
+- **בָּאֹפֶל — *bā’ōp̄el*:** na escuridão ou trevas; **יַהֲלֹךְ — *yahălōḵ*:** anda, percorre ou se move. A peste é personificada como algo que percorre a escuridão.
+- **קֶטֶב — *qeṭeḇ*:** termo raro associado a destruição, pestilência ou força devastadora. **יָשׁוּד — *yāšûḏ*:** forma ligada à raiz שדד (*šāḏaḏ*), “devastar”, “destruir”. **צָהֳרָיִם — *ṣohŏrāyim*:** meio-dia.
+A Septuaginta verte a expressão final do v. 6 como “demônio do meio-dia” (*daimonion mesēmbrinon*), interpretação que personifica a ameaça. Isso é uma opção da tradição grega; não deve ser apresentada como tradução lexical obrigatória do hebraico nem como prova de que o Texto Massorético nomeia um demônio. A pesquisa de recepção mostra que essa leitura influenciou interpretações posteriores.
+
+### 15.4 Versículo 10 — mal e praga não se aproximarão
+- **תְאֻנֶּה — *tə’unnēh*:** forma verbal rara, geralmente entendida no sentido de “atingir”, “sobrevir” ou “acontecer a”. A construção é idiomática e não deve ser traduzida por uma equivalência mecânica isolada.
+- **רָעָה — *rā‘āh*:** mal, calamidade, dano ou adversidade, conforme o contexto.
+- **נֶגַע — *nega‘*:** golpe, aflição, praga ou doença; campo semântico amplo.
+- **יִקְרַב — *yiqrāḇ*:** aproximar-se, chegar perto.
+- **אֹהֶל — *’ōhel*:** tenda ou habitação.
+A força da promessa deve ser preservada. Entretanto, a leitura canônica não autoriza concluir que toda pessoa fiel estará imune a doença, violência ou morte. O v. 15 explicita que Deus estará com a pessoa na angústia. A expansão editorial do texto HNK-MAV no v. 10 deve permanecer identificada como explicação pastoral, não como conteúdo lexical adicional do hebraico.
+
+### 15.5 Versículos 11–12 — ordem divina e serviço dos anjos
+- **מַלְאָכָיו — *mal’āḵāw*:** “seus mensageiros/seus anjos”; o contexto favorece “anjos”.
+- **יְצַוֶּה — *yəṣawwēh*:** “ordenará”, “dará ordem”, da raiz צוה (*ṣāwāh*). A proteção decorre da ordem de Deus.
+- **לִשְׁמָרְךָ — *lišmārəḵā*:** “para guardar-te/proteger-te”, da raiz שמר (*šāmar*), guardar, vigiar, preservar.
+- **בְּכָל־דְּרָכֶיךָ — *bəḵol-dərāḵeḵā*:** “em todos os teus caminhos”. *Dereḵ* pode indicar caminho físico, percurso ou modo de proceder. O contexto não transforma a frase em autorização para imprudência.
+- **כַּפַּיִם — *kappayim*:** mãos/palmas, forma dual de כף (*kap̄*). **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*:** “eles te carregarão/sustentarão”, da raiz נשׂא (*nāśā’*).
+- **תִּגֹּף — *tiggōp̄*:** “batas/choques”, da raiz נגף (*nāgap̄*); **אֶבֶן — *’eḇen*:** pedra; **רֶגֶל — *regel*:** pé.
+O texto apresenta os anjos como agentes subordinados à ordem divina. A citação de Sl 91:11–12 na tentação de Jesus (Mt 4:6–7; Lc 4:9–12) estabelece um limite canônico decisivo: não se deve usar a promessa para testar Deus ou exigir intervenção enquanto se age presunçosamente.
+
+### 15.6 Versículo 14 — apego, livramento e conhecimento do nome
+- **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*:** “porque se apegou a mim/porque pôs em mim seu amor”. A preposição בִּי (*ḇî*, “em mim”) é parte importante da expressão e não deve ser omitida na exposição.
+- **חָשַׁק — *ḥāšaq*:** apegar-se, ligar-se, ter afeição intensa ou dedicar-se. A forma verbal descreve vínculo, não simples curiosidade intelectual.
+- **וַאֲפַלְּטֵהוּ — *wa’ăpalləṭēhû*:** “e eu o livrarei”, forma causativa da raiz פלט (*pālaṭ*), livrar ou fazer escapar.
+- **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*:** “eu o colocarei em lugar alto/seguro”, da raiz שגב (*śāgaḇ*), elevar, tornar inacessível ou proteger.
+- **יָדַע — *yāḏa‘*:** conhecer. No contexto relacional bíblico, pode incluir reconhecimento, vínculo e lealdade; não significa que pronunciar ou saber uma fórmula nominal obrigue Deus a agir.
+- **שְׁמִי — *šəmî*:** “meu nome”. “Conhecer o nome” está ligado ao reconhecimento de quem Deus é e à relação com Ele.
+A promessa está ligada à relação descrita pelo próprio oráculo. Não é uma fórmula mágica nem um mecanismo de controle da ação divina.
+
+### 15.7 Versículo 15 — invocação, resposta e presença na angústia
+- **יִקְרָאֵנִי — *yiqrā’ēnî*:** “ele me chamará/invocará”, da raiz קרא (*qārā’*).
+- **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû*:** “e eu lhe responderei”, da raiz ענה (*‘ānāh*).
+- **עִמּוֹ־אָנֹכִי — *‘immô ’ānōḵî*:** “com ele [estarei] eu”; a construção enfatiza a presença pessoal de Deus.
+- **בְּצָרָה — *bəṣārāh*:** em angústia, aflição, aperto ou tribulação.
+- **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*:** “eu o livrarei/retirarei do perigo”, da raiz חלץ (*ḥālaṣ*).
+- **וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû*:** “e eu o honrarei”, da raiz כבד (*kāḇaḏ*), conferir honra ou peso/valor.
+A ordem do versículo é teologicamente importante: Deus declara primeiro “estarei com ele na angústia” e também promete livramento e honra. A presença não deve ser apagada por uma leitura que só reconheça proteção quando o sofrimento desaparece.
+
+### 15.8 Versículo 16 — plenitude de dias e salvação
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*:** literalmente “longura de dias”, expressão idiomática para vida longa.
+- **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*:** “eu o satisfarei/saciarei”, forma causativa da raiz שבע (*śāḇa‘*), estar satisfeito, saciar-se, ter plenitude.
+- **וְאַרְאֵהוּ — *wə’ar’ēhû*:** “e lhe mostrarei/farei ver”, da raiz ראה (*rā’āh*), ver.
+- **בִּישׁוּעָתִי — *bîšû‘āṯî*:** “minha salvação/meu livramento”, de ישועה (*yəšû‘āh*), com sufixo de primeira pessoa.
+A promessa completa é: Deus satisfará a pessoa com longura de dias e lhe mostrará Sua salvação. “Vida longa” não deve ser isolada da satisfação/plenitude expressa pelo verbo, nem transformada em garantia cronológica individual que ignore o restante das Escrituras.
+
+### 15.9 Relação literária com o Salmo 90
+A ligação entre Sl 90 e 91 é especialmente relevante no v. 16. Sl 90:14 pede que Deus satisfaça (*śāḇa‘*) o povo com Sua bondade leal; Sl 91:16 responde com a promessa divina de satisfazer com longura de dias. A repetição da raiz cria conexão literária entre a súplica comunitária do Salmo 90 e a resposta do oráculo no Salmo 91. A tese de Regina Cecilia Kok-Pretorius (2023) trata os Salmos 90–92 como unidade introdutória do Livro IV e discute essa relação; é uma proposta acadêmica útil, não consenso obrigatório.
+
+### 15.10 Qumran e a forma textual do Salmo 91
+O estudo de Karol Miroslav Švarc, publicado em *Studia Theologica* 27/4 e disponibilizado em 2026, examina especialmente a sintaxe de Sl 91:1–2 e 9 e a relação com a forma preservada em 11Q11. O artigo propõe uma leitura/emenda para produzir maior fluidez, mas uma proposta de reconstrução não substitui automaticamente o Texto Massorético nem deve ser incorporada ao texto HNK-MAV sem decisão editorial específica. A existência de uma forma textual qumrânica relacionada ao salmo é evidência de recepção e transmissão antigas; cada variante precisa ser avaliada individualmente, com atenção ao estado material do manuscrito e à edição crítica usada.
+
+### 15.11 Bibliografia adicional efetivamente consultada
+- Regina Cecilia Kok-Pretorius, *Remembered Space: Memory and Imagination in Psalms 90–92 and Psalms 105–106*, tese de doutorado, University of Pretoria, outubro de 2023, especialmente cap. 5, pp. 89–108. https://repository.up.ac.za/server/api/core/bitstreams/257861ae-6254-4a13-87d1-f7e2f3443cb2/content
+- Karol Miroslav Švarc, “Translation and Interpretation of Selected Verses of Psalm 91 with Regard to Its Qumran Variant in Scroll 11Q11”, *Studia Theologica* 27/4 (2025), pp. 1–21; publicado online em abril de 2026. https://doi.org/10.5507/sth.2025.015
+- Texto hebraico digital baseado no Westminster Leningrad Codex, conferido como recurso de leitura para as formas do MT; não substitui a BHS/BHQ. https://biblehub.com/bhb/psalms/91.htm
+
+### 15.12 Limites desta etapa
+A auditoria ampliou a conferência do texto hebraico e de estudos especializados, mas ainda não equivale a uma colação integral dos manuscritos de Qumran, a consulta direta de todos os léxicos acadêmicos nem à comparação completa da Peshitta. As transliterações permanecem em padrão de trabalho e devem passar por uniformização final. O estudo de Švarc e a tese de Kok-Pretorius foram consultados como fontes acadêmicas; suas propostas são identificadas como interpretações, não como fatos incontroversos.
+
+**Registro da revisão:** v0.1.2 amplia a análise lexical dos vv. 3–6, 10–12 e 14–16, aprofunda a relação entre os Salmos 90 e 91 e registra pesquisa recente sobre 11Q11. O TE continua EM_REVISAO e aguarda revisão global antes da aprovação.
+
+
+## 16. Revisão global de cobertura lexical e consistência — v0.1.3
+
+### 16.1 Conferência do texto-base hebraico
+Foi feita nova conferência das formas do Texto Massorético com o Westminster Leningrad Codex em apresentação digital. Essa conferência confirma a sequência hebraica geral e permite corrigir a cobertura lexical dos vv. 1–8. O recurso digital é instrumento de consulta; não deve ser descrito como colação independente do códice físico nem como substituto da BHS/BHQ.
+
+Referência de conferência: Berean Hebrew Bible, baseada no Westminster Leningrad Codex, Salmo 91. https://biblehub.com/bhb/psalms/91.htm
+
+### 16.2 Cobertura lexical complementada
+A seção 5 foi ampliada para não deixar de fora verbos e expressões centrais dos vv. 1–8: permanecer/pernoitar (*yitlonan*), dizer (*’omar*), refúgio e fortaleza pessoais (*maḥsî*, *ûməṣûḏāṯî*), confiar (*’eḇṭaḥ-bô*), livrar (*yaṣṣîləḵā*), cobrir (*yāsēḵ*), asas, escudo, fidelidade, terror noturno, flecha diurna, escuridão e devastação ao meio-dia.
+
+A seção 5.6 foi complementada com a expressão integral **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** (“porque se apegou a mim/pôs em mim seu amor”), para preservar a preposição “em mim” que estrutura a fala divina.
+
+### 16.3 Ajustes de transliteração e tipografia
+- Corrigido o espaço indevido em *bəḵol-dərāḵeḵā*.
+- Ajustada a transliteração de יַצִּילְךָ para *yaṣṣîləḵā*, evitando inserir uma vogal não representada na forma consonantal/vocalizada.
+- Separadas as formas hebraicas completas das raízes lexicais, para não confundir forma flexionada no versículo com lema de dicionário.
+- Pronúncias aproximadas em português continuam auxiliares e não representam transcrição fonética acadêmica.
+- A transliteração ainda não está fechada como padrão definitivo; recomenda-se adotar um sistema uniforme e registrar suas convenções antes da aprovação final.
+
+### 16.4 Revisão crítica da interpretação
+A proteção do Salmo 91 é proclamada em linguagem abrangente e vigorosa. A interpretação não deve enfraquecer as promessas por constrangimento moderno, mas também não pode isolá-las do próprio v. 15, que afirma a presença de Deus na angústia, nem do uso que Jesus faz dos vv. 11–12, recusando testar Deus. O salmo deve ser lido como poema de confiança e promessa, não como contrato mecânico que permita controlar a ação divina.
+
+O v. 6 merece cuidado especial: a Septuaginta interpreta a ameaça do meio-dia como *daimonion mesēmbrinon* (“demônio do meio-dia”). Essa recepção antiga é historicamente relevante, mas não autoriza afirmar que o substantivo hebraico קֶטֶב (*qeṭeḇ*) signifique lexicalmente “demônio”. O hebraico apresenta termo raro ligado a devastação/pestilência; a personificação demoníaca pertence à interpretação grega e à história da recepção.
+
+### 16.5 Limites da revisão global
+Esta revisão não equivale a uma auditoria completa de cada palavra dos 16 versículos, nem a uma comparação crítica integral entre MT, LXX, Peshitta e testemunhos de Qumran. As seções 5 e 15 registram os termos selecionados por relevância exegética, mas o TE final ainda deverá incluir uma tabela de variantes textuais relevantes e uma revisão de consistência entre cada afirmação e sua fonte.
+
+**Registro da revisão:** v0.1.3 amplia a cobertura lexical dos vv. 1–8, corrige transliterações e reforça a distinção entre texto hebraico, interpretação da Septuaginta e história da recepção. O estudo permanece EM_REVISAO.
+
+
+## 17. Auditoria de formas verbais, concordância e cobertura — v0.1.4
+
+### 17.1 Correção de transliteração no v. 14
+A forma **חָשַׁק** deve ser transliterada *ḥāšaq*, com consoante final *q* (ק), e não *ḥāšaq*. A expressão **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** significa “porque se apegou a mim / porque pôs em mim seu afeto”. A grafia foi corrigida nesta versão. O lema e a forma flexionada devem permanecer distinguíveis.
+
+### 17.2 Formas verbais que precisam ser lidas em sua frase
+A análise lexical deve evitar listar apenas raízes quando a forma concreta no versículo altera pessoa, aspecto, voz ou relação sintática. Para a revisão final, ficam destacados:
+- v. 1 **יִתְלוֹנָן — *yit·lōnān***: forma verbal que descreve pernoitar/permanecer; a análise deve considerar sua construção e não reduzi-la a “morar” sem explicar a imagem noturna.
+- v. 2 **אֹמַר — *’ōmar*** e **אֶבְטַח — *’eḇṭaḥ***: primeira pessoa, “direi” e “confiarei”.
+- v. 3 **יַצִּילְךָ — *yaṣṣîləḵā***: forma causativa, “ele te livrará”; **מִדֶּבֶר — *middéḇer*** e a expressão **מִקֶּטֶב הַוּוֹת — *miqqeṭeḇ hawwōṯ*** requerem atenção à construção completa, não apenas ao significado isolado dos substantivos.
+- v. 4 **יָסֶךְ — *yāsēḵ***: forma verbal da imagem de cobrir/proteger; **תַּחַת — *taḥaṯ*** introduz “debaixo de”.
+- vv. 5–6 **תִירָא — *tîrā’***, **יָעוּף — *yā‘ûp̄***, **יַהֲלֹךְ — *yahălōḵ*** e **יָשׁוּד — *yāšûḏ*** devem ser analisados em suas orações poéticas, inclusive com a repetição de “não temerás”.
+- v. 7 **יִפֹּל — *yippōl***: “cairá”; **יִגָּשׁ — *yiggāš***: “chegará/aproximar-se-á”. A imagem numérica não descreve uma estatística.
+- v. 8 **תַּבִּיט — *tabbîṭ*** e **תִּרְאֶה — *tir’eh***: formas de olhar/ver, dirigidas ao interlocutor; a frase expressa contemplação do destino dos ímpios, não convocação à vingança.
+- v. 9 **שַׂמְתָּ — *śamtā***: “puseste/estabeleceste”, segunda pessoa masculina singular; sua relação com *maḥsî* é a dificuldade sintática central.
+- v. 10 **תְאֻנֶּה — *tə’unnēh*** e **יִקְרַב — *yiqrāḇ***: não devem ser tratados como equivalentes simples; a primeira forma é rara e a frase tem construção idiomática.
+- vv. 11–12 **יְצַוֶּה — *yəṣawwēh***, **לִשְׁמָרְךָ — *lišmārəḵā***, **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** e **תִּגֹּף — *tiggōp̄***: registrar Deus como sujeito de “ordenará” e os anjos como sujeitos de “carregarão/sustentarão”.
+- v. 13 **תִּדְרֹךְ — *tidrōḵ*** e **תִּרְמֹס — *tirmōs***: “pisarás/esmagarás” e “calcarás”; são imagens de domínio sobre ameaças.
+- v. 14 **חָשַׁק — *ḥāšaq***, **אֲפַלְּטֵהוּ — *’ăpalləṭēhû***, **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*** e **יָדַע — *yāḏa‘***: vínculo, livramento, proteção em lugar elevado e conhecimento relacional.
+- v. 15 **יִקְרָאֵנִי — *yiqrā’ēnî***, **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû***, **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*** e **וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû***: invocar, responder, livrar e honrar.
+- v. 16 **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*** e **וְאַרְאֵהוּ — *wə’ar’ēhû***: satisfazer/saciar e fazer ver/mostrar.
+
+Esta lista é uma matriz de verificação das formas relevantes, não uma análise morfológica exaustiva de cada partícula, preposição, sufixo e acento poético.
+
+### 17.3 Auditoria de concordância e sujeito
+Na revisão final, conferir explicitamente quem pratica cada ação. O salmo alterna declarações sobre o fiel, fala dirigida ao fiel e fala de Deus. Em especial:
+- vv. 3–6: o sujeito das ações protetoras é Deus, ainda que o sujeito gramatical de algumas orações poéticas seja a ameaça personificada.
+- vv. 11–12: Deus ordena; os anjos executam o serviço de guardar e sustentar.
+- vv. 14–16: Deus fala em primeira pessoa e promete agir em favor daquele que se apega a Ele, conhece Seu nome e O invoca.
+Não transferir para o ser humano a agência que o texto atribui a Deus, nem atribuir autonomia aos anjos.
+
+### 17.4 Controle de completude por versículo
+A revisão lexical passa a usar a seguinte matriz de controle:
+- v. 1: יֹשֵׁב, סֵתֶר, עֶלְיוֹן, צֵל, שַׁדַּי, יִתְלוֹנָן.
+- v. 2: אֹמַר, יְהוָה, מַחְסִי, מְצוּדָתִי, אֱלֹהַי, אֶבְטַח.
+- v. 3: יַצִּילְךָ, פַּח, יָקוּשׁ, דֶּבֶר, הַוּוֹת.
+- v. 4: אֶבְרָתוֹ, יָסֶךְ, כְּנָפָיו, צִנָּה, סֹחֵרָה, אֲמִתּוֹ.
+- v. 5: תִירָא, פַּחַד, לָיְלָה, חֵץ, יָעוּף, יוֹמָם.
+- v. 6: אֹפֶל, יַהֲלֹךְ, קֶטֶב, יָשׁוּד, צָהֳרָיִם.
+- v. 7: יִפֹּל, אֶלֶף, רְבָבָה, מִצִּדְּךָ, מִימִינֶךָ.
+- v. 8: רַק, בְּעֵינֶיךָ, תַּבִּיט, שִׁלֻּמַת, רְשָׁעִים, תִּרְאֶה.
+- v. 9: מַחְסִי, עֶלְיוֹן, שַׂמְתָּ, מָעוֹן.
+- v. 10: לֹא־תְאֻנֶּה, רָעָה, נֶגַע, יִקְרַב, אֹהֶל.
+- v. 11: מַלְאָכָיו, יְצַוֶּה, לִשְׁמָרְךָ, דְּרָכֶיךָ.
+- v. 12: כַּפַּיִם, יִשָּׂאוּנְךָ, תִּגֹּף, אֶבֶן, רֶגֶל.
+- v. 13: שַׁחַל, פֶּתֶן, כְּפִיר, תַּנִּין, תִּדְרֹךְ, תִּרְמֹס.
+- v. 14: חָשַׁק, פָּלַט, שָׂגַב, יָדַע, שְׁמִי.
+- v. 15: קָרָא, עָנָה, צָרָה, חָלַץ, כָּבֵד.
+- v. 16: אֹרֶךְ יָמִים, שָׂבַע, רָאָה, יְשׁוּעָה.
+
+A matriz identifica itens a conferir e não afirma que todos já receberam análise individual completa. Ela servirá para a auditoria final contra o texto hebraico vocalizado e as versões antigas.
+
+### 17.5 Limite e próxima revisão
+A revisão v0.1.4 corrige a transliteração de *ḥāšaq* e estabelece um controle explícito das formas verbais, sujeitos e vocabulário relevante por versículo. Permanecem necessárias: (a) conferência palavra por palavra da matriz; (b) padronização definitiva da transliteração; (c) comparação documentada de variantes relevantes MT/LXX/Peshitta/11Q11; (d) cotejo das expansões HNK-MAV com o texto-base; (e) revisão bibliográfica final.
+
+**Status:** EM_REVISAO. Esta atualização não aprova o TE, não inicia TD/FE e não altera o texto canônico.
+
+
+## 18. Comparação textual inicial — Texto Massorético e Septuaginta (v0.1.5)
+
+### 18.1 Identificação e numeração
+O Salmo 91 no Texto Massorético corresponde ao Salmo 90 na numeração da Septuaginta. A LXX possui uma superscrição davídica (“louvor/cântico de Davi”) que não aparece no Texto Massorético deste salmo. A superscrição deve ser registrada como dado da tradição grega, não como prova conclusiva de autoria histórica.
+
+Fontes de conferência:
+- Texto grego de Salmo 90 (LXX = MT 91), com numeração paralela: https://greekdoc.com/DOCUMENTS/lxx/ps90.html
+- NETS, *A New English Translation of the Septuagint*, Salmo 90(91): https://ccat.sas.upenn.edu/nets/edition/24-ps-nets.pdf
+- Texto de Swete, LXX, Salmo 90: https://biblehub.com/sepd/psalms/91.htm
+
+### 18.2 Diferenças de tradução e interpretação observáveis
+| Unidade | Texto Massorético — sentido básico | Septuaginta — solução grega | Observação exegética |
+|---|---|---|---|
+| Superscrição | Sem título | Atribui o salmo a Davi | Dado da tradição grega; não estabelece autoria histórica. |
+| v. 1 | Habitar no esconderijo do Altíssimo; pernoitar à sombra de Shaddai | Habitar no auxílio do Altíssimo e alojar-se sob a proteção do Deus do céu | A LXX substitui a imagem lexical do “esconderijo” por “auxílio” e traduz Shaddai como “Deus do céu”. |
+| v. 2 | “Direi ao Senhor: meu refúgio e fortaleza… nele confiarei” | “Dirá ao Senhor… meu amparo e refúgio… nele esperarei” | A LXX altera a pessoa verbal em relação à leitura massorética tradicional e escolhe “esperar” para בטח/esperança contextual. |
+| v. 3 | Armadilha do caçador e peste/calamidade destruidora | Armadilha dos caçadores e “palavra perturbadora” (*logos tarachōdous*) | Diferença semântica importante. Não se deve harmonizar a LXX com o MT como se ambos dissessem literalmente “peste”. |
+| v. 4 | Cobertura com as penas/asas; fidelidade como escudo e proteção | Deus cobre com suas costas/ombros; sob as asas haverá esperança; a verdade o cercará como arma/escudo | A LXX oferece imagens distintas e uma interpretação mais explícita da proteção. |
+| vv. 5–6 | Terror noturno, flecha diurna, peste que anda na escuridão e devastação ao meio-dia | Medo noturno, flecha diurna, acontecimento que percorre a escuridão, acidente e “demônio do meio-dia” | “Demônio do meio-dia” é leitura grega de recepção; não é tradução lexical obrigatória de קֶטֶב. |
+| v. 7 | Mil cairão ao teu lado e dez mil à tua direita | Formulação equivalente, com escolha grega para “lado” | A imagem numérica permanece poética e hiperbólica. |
+| v. 8 | Ver o castigo/retribuição dos ímpios | Ver a retribuição dos pecadores | A LXX interpreta “ímpios” com termo grego comum para pecadores; não muda o eixo da afirmação. |
+| v. 9 | Construção difícil: “tu, YHWH, meu refúgio; fizeste do Altíssimo tua morada” (leitura massorética) | “Tu, Senhor, és minha esperança; fizeste do Altíssimo teu refúgio” | A LXX resolve a frase de modo diferente e usa “esperança”; a redação HNK-MAV explicita uma leitura interpretativa possível. |
+| v. 10 | Nenhum mal te sucederá; nenhuma praga se aproximará da tua tenda | Nenhum mal virá a ti; nenhum flagelo se aproximará da tua habitação | Correspondência geral próxima, com escolhas lexicais distintas. |
+| vv. 11–12 | Deus ordena aos seus anjos que te guardem em todos os teus caminhos; eles te sustentarão | Correspondência próxima; a LXX traz “em todos os caminhos” em sua forma grega | A aplicação de Jesus em Mt 4 e Lc 4 é decisiva para a interpretação canônica; não legitima testar Deus. |
+| v. 13 | Leão/serpente e leão jovem/monstro-serpente, conforme os quatro termos hebraicos | Áspide, basilisco, leão e dragão | A LXX preserva quatro animais, mas suas identificações não correspondem de modo simples a quatro espécies zoológicas certas. |
+| v. 14 | “Porque a mim se apegou, eu o livrarei; eu o colocarei em lugar seguro, pois conhece meu nome” | “Porque esperou em mim, eu o livrarei; eu o protegerei, pois conheceu meu nome” | A LXX interpreta חָשַׁק com o campo de esperar/confiar e שָׂגַב com o de proteger/cobrir. Não é equivalência lexical exata. |
+| v. 15 | Chamará; responderei; estarei com ele na angústia; livrarei e honrarei | Chamará; ouvirei; estarei com ele na tribulação; retirarei e glorificarei | A LXX usa “ouvirei” e “glorificarei”, interpretando a resposta divina em termos próprios. |
+| v. 16 | Com longura de dias o satisfarei e lhe mostrarei minha salvação | Com extensão de dias o encherei/saciarei e lhe mostrarei meu salvamento | Forte correspondência semântica; confirma que a ideia de satisfação/plenitude não deve ser omitida. |
+
+### 18.3 Como classificar essas diferenças
+As diferenças acima são, em primeiro lugar, diferenças entre o texto hebraico massorético e a tradução grega antiga. Algumas podem refletir interpretação do tradutor, outras podem apontar para uma Vorlage hebraica distinta; sem evidência manuscrita específica, não se deve afirmar que toda divergência prova uma variante hebraica. O estudo deve usar três categorias:
+1. **Correspondência próxima:** a LXX traduz de modo equivalente, embora com escolhas lexicais próprias.
+2. **Interpretação/tradução divergente:** a LXX explicita ou interpreta uma expressão hebraica difícil.
+3. **Possível variante de Vorlage:** somente quando houver apoio manuscrito ou argumento textual específico; deve ser indicada como hipótese, não como certeza.
+
+### 18.4 Qumran — 11Q11
+O manuscrito 11Q11 contém uma versão relacionada do Salmo 91, mas a condição fragmentária do rolo e as diferenças entre testemunhos exigem cautela. O estudo de Mika S. Pajunen, “Qumranic Psalm 91: A Structural Analysis”, compara a versão qumrânica com o Texto Massorético e observa diversas pequenas diferenças. O artigo de Karol Miroslav Švarc também examina a relação de 11Q11 com a sintaxe dos vv. 1–2 e 9. Nesta fase, não se atribuirá a 11Q11 nenhuma leitura específica sem conferir a edição/transcrição crítica do manuscrito e o aparato correspondente.
+
+Referência: Mika S. Pajunen, “Qumranic Psalm 91: A Structural Analysis”, em *The Dead Sea Scrolls and the Developmental Composition of the Psalms*, Brill. https://brill.com/previewpdf/book/edcoll/9789047442479/Bej.9789004165823.i-756_040.xml#page=1
+
+### 18.5 Peshitta — status
+A Peshitta ainda não foi colacionada diretamente nesta etapa. Não será descrita como confirmação do MT ou da LXX até que a versão siríaca seja conferida em fonte identificável, com numeração e texto registrados. A simples disponibilidade de uma transcrição digital não equivale à consulta de uma edição crítica impressa.
+
+### 18.6 Fontes e limites
+A comparação acima usa o texto grego acessível em transcrições digitais de Swete/NETS e uma apresentação paralela MT/LXX. É uma comparação inicial de tradução, não uma colação crítica completa. Para a consolidação final, verificar a edição crítica da Septuaginta (Rahlfs-Hanhart ou Göttingen, conforme disponibilidade), a Peshitta e o aparato de 11Q11. As escolhas da LXX devem ser explicadas sem reescrever o texto HNK-MAV aprovado.
+
+**Registro da revisão:** v0.1.5 acrescenta comparação sistemática inicial entre MT e LXX, distingue tradução divergente de possível variante textual e registra o status real da Peshitta e de Qumran. O TE permanece EM_REVISAO.
+
+
+## 19. Peshitta e testemunho de Qumran — revisão v0.1.6
+
+### 19.1 Fonte siríaca efetivamente consultada
+Foi consultado o texto siríaco integral do Salmo 91 disponibilizado em *Syriac Orthodox Church — Bible*, com o texto em escrita siríaca e numeração dos versículos. A mesma sequência foi conferida em *Syriac Peshitta Bible*, que identifica o salmo como Salmo 91. A consulta é digital; não equivale à colação direta de manuscrito nem à consulta presencial de edição crítica impressa.
+
+Fontes:
+- Syriac Orthodox Church, *Psalms 91*: https://syriacorthodox.church/bible/psalms/91/
+- *Syriac Peshitta Bible*, *Psalms 91*: https://www.peshitta.eu/ot/psalms/91.html
+- Peshitta Holy Bible Translated, Salmo 91 (tradução inglesa de apoio, não texto crítico): https://biblehub.com/hpbt/psalms/91.htm
+
+### 19.2 Diferenças relevantes da Peshitta
+A Peshitta é uma testemunha siríaca antiga e importante, mas sua tradução deve ser analisada como tradução, não automaticamente como reflexo de uma Vorlage hebraica diferente.
+
+| Unidade | Peshitta — sentido apresentado nas traduções consultadas | Comparação e cautela |
+|---|---|---|
+| v. 1 | “Habita no esconderijo do Altíssimo” e “à sombra de Deus” | Conserva a imagem de esconderijo e sombra, com formulação própria para o segundo hemistíquio. |
+| v. 2 | “Minha confiança” e “casa/refúgio”; “Deus em quem confio” | A confissão mantém o eixo da confiança, com ordem e vocabulário siríacos próprios. |
+| v. 3 | Livramento da armadilha e de “fala/palavra de vazio” ou “discurso inútil” | Aproxima-se da interpretação não literal também encontrada na LXX, diferindo do sentido mais provável do MT, “peste/cal amidade destruidora”. Não prova por si só Vorlage hebraica divergente. |
+| v. 4 | Livramento pelas penas, abrigo sob as asas e verdade/fidelidade como armadura que envolve | Mantém a imagem das asas, mas formula a proteção final como armadura/verdade que envolve; há afinidade interpretativa com a LXX. |
+| v. 5 | Medo noturno e flecha que voa de dia | Correspondência próxima ao MT. |
+| v. 6 | “Palavra” que caminha na escuridão e “espírito” que devasta ao meio-dia | A Peshitta interpreta as ameaças com vocabulário próprio; não se deve retroverter “espírito” como se fosse o significado lexical obrigatório do hebraico קֶטֶב. |
+| vv. 7–8 | Milhares caem; o fiel vê a retribuição dos ímpios | Correspondência geral próxima. |
+| v. 9 | “Tu és, Senhor, minha confiança”; o interlocutor estabeleceu sua habitação nas alturas | A construção é interpretativa e aproxima a leitura da LXX em alguns aspectos, sem coincidir palavra por palavra com o MT. |
+| vv. 10–12 | Mal e aflição não se aproximam; Deus ordena aos anjos que guardem e sustentem | Correspondência geral próxima, com diferenças idiomáticas. |
+| v. 13 | Animais perigosos, leão e dragão; a identificação de algumas espécies varia | Não impor equivalências zoológicas exatas entre hebraico, grego e siríaco. |
+| v. 14 | “Porque me buscou/procurou, eu o livrarei e o fortalecerei, pois conheceu meu nome” | O verbo siríaco é traduzido como “buscar/procurar”; a LXX apresenta “esperar/confiar”; o MT tem חָשַׁק (*ḥāšaq*), “apegar-se/ligar-se”. As três soluções não são equivalentes lexicais exatas. |
+| v. 15 | Chamará, responderei; estarei com ele na tribulação; fortalecerei e honrarei | Correspondência geral, com a Peshitta usando “fortalecer” onde o MT tem “livrar” em uma das ações. |
+| v. 16 | Longura de dias, satisfação e demonstração do livramento/salvação | Correspondência semântica próxima. |
+
+### 19.3 Síntese comparativa provisória
+Os testemunhos consultados mostram que:
+1. O MT conserva imagens e expressões que as versões antigas por vezes interpretam de modo mais explícito.
+2. A LXX e a Peshitta compartilham algumas soluções interpretativas, especialmente nos vv. 3–4 e 9, mas isso não basta para demonstrar que traduziram uma mesma Vorlage hebraica diferente.
+3. No v. 14, MT (*ḥāšaq*, apegar-se), LXX (esperar/confiar) e Peshitta (buscar/procurar) apresentam interpretações distintas da relação com Deus.
+4. No v. 6, os termos gregos e siríacos para a ameaça do meio-dia não autorizam inserir “demônio” ou “espírito” como significado obrigatório do termo hebraico.
+5. As diferenças devem permanecer no aparato do TE, sem alterar automaticamente o texto HNK-MAV, que segue sua base editorial aprovada.
+
+### 19.4 11Q11 — testemunho qumrânico
+A versão do Salmo 91 preservada em 11Q11 (11QApocryphal Psalms), especialmente na unidade 6:3–34, apresenta uma composição relacionada ao Salmo 91 e inclui uma superscrição davídica ausente do MT. A publicação e os estudos acadêmicos descrevem pequenas diferenças e adições em relação ao texto massorético. A reconstrução do texto é parcial em pontos específicos e deve ser controlada pela edição crítica dos Manuscritos do Mar Morto.
+
+O trecho preservado em 11Q11 6:5 inclui a sequência correspondente a “ele te livrará da armadilha do caçador e da peste destruidora” e o início da imagem “com suas penas ele te cobrirá”. Isso confirma que, nesse ponto, o testemunho qumrânico se aproxima do MT contra a interpretação “palavra perturbadora” da LXX. A leitura é evidência manuscrita real, não apenas uma tradução moderna.
+
+O testemunho também é relevante para a história de uso do salmo em contexto de proteção contra ameaças e, no conjunto de 11Q11, em uma coleção de cânticos/orações com função apotropaica ou exorcística. Essa função contextual não deve ser transferida automaticamente para a intenção original de todo o Salmo 91 nem transformada em prescrição litúrgica HNK-MAV.
+
+Fontes acadêmicas consultadas:
+- Mika S. Pajunen, “Qumranic Psalm 91: A Structural Analysis”, em *Scripture in Transition: Essays on the Septuagint, Hebrew Bible, and Dead Sea Scrolls in Honour of Raija Sollamo* (Brill, 2008), pp. 591–605. https://brill.com/previewpdf/book/edcoll/9789047442479/Bej.9789004165823.i-756_040.xml#page=1
+- A identificação bibliográfica completa da edição de 11Q11 ainda precisa ser recuperada e conferida em *Discoveries in the Judaean Desert* (DJD 23); por isso, nenhuma referência incompleta é mantida como citação bibliográfica válida.
+- Estudo acadêmico de apoio sobre 11Q11 e o Salmo 91, com transcrição do trecho 6:5 e discussão das reconstruções: https://etheses.bham.ac.uk/id/eprint/7877/4/Guerra17PhD.pdf
+- Brennan Breed, “Reception of the Psalms: The Example of Psalm 91”, em *The Oxford Handbook of the Psalms* (Oxford University Press, 2014), citado em pesquisa acadêmica sobre a recepção do salmo em 11Q11.
+
+### 19.5 Limites documentais e tarefas restantes
+- A Peshitta foi conferida em texto siríaco digital integral; não foi realizada colação com manuscrito ou edição crítica impressa.
+- A tradução inglesa de apoio não substitui a análise direta do siríaco. A leitura lexical siríaca deverá ser revisada por especialista ou por léxico siríaco apropriado antes de afirmações morfológicas mais finas.
+- 11Q11 foi consultado por meio de estudos acadêmicos e transcrições/reconstruções publicadas; não foi feita inspeção paleográfica do manuscrito nem colação integral com DJD 23.
+- Não se deve declarar que a Peshitta confirma a LXX ou o MT sem qualificar cada unidade textual.
+- A comparação permanece provisória até a auditoria final do aparato e da bibliografia.
+
+**Registro da revisão:** v0.1.6 acrescenta a comparação com o texto siríaco da Peshitta, identifica convergências e divergências específicas e qualifica documentalmente o testemunho 11Q11. O TE continua EM_REVISAO.
+
+
+## 20. Auditoria das expansões editoriais HNK-MAV — v0.1.7
+
+### 20.1 Critério
+Esta auditoria não reabre nem altera o texto canônico aprovado. Seu objetivo é distinguir:
+1. equivalência de tradução sustentada pelo texto hebraico;
+2. explicitação idiomática necessária à leitura em português;
+3. interpretação contextual acrescentada à redação;
+4. extensão teológica/devocional que deve ficar separada do texto bíblico.
+
+Uma formulação pode ser editorialmente válida e pastoralmente útil sem ser tradução lexical direta. O TE deve tornar essa diferença transparente.
+
+### 20.2 Avaliação por versículo
+
+| Versículo | Redação HNK-MAV | Avaliação textual e editorial |
+|---|---|---|
+| 1 | “Aquele que habita no esconderijo do Altíssimo permanece debaixo da sombra do Todo-Poderoso.” | Correspondência poética próxima ao MT. “Permanece” explicita a ideia durativa associada ao verbo de pernoitar/habitar; é uma explicitação idiomática, não palavra adicional independente. |
+| 2 | “O Senhor é o meu Deus, meu abrigo e minha fortaleza. É nele que deposito minha confiança.” | “Meu abrigo e minha fortaleza” corresponde ao campo lexical de refúgio e fortaleza. “Meu Deus” explicita אֱלֹהַי (*’ĕlōhay*, “meu Deus”). “Deposito minha confiança” comunica בטח (*bāṭaḥ*) em português natural. A mudança de “direi” para declaração direta é uma opção de fluidez, não reprodução formal do verbo introdutório. |
+| 3 | “Ele livrará você da armadilha do caçador e da doença devastadora.” | “Livrará”, “armadilha” e “caçador” correspondem ao hebraico. “Doença devastadora” interpreta דֶּבֶר (*deḇer*) e הַוּוֹת (*hawwōṯ*) como ameaça de peste/calamidade; é tradução contextual defensável, embora “doença” seja mais específica que “calamidade destruidora”. A comparação com LXX e Peshitta deve permanecer na nota, não forçar harmonização. |
+| 4 | “Ele cobrirá você com Suas penas, e debaixo de Suas asas você encontrará abrigo. Sua fidelidade será seu escudo e sua proteção.” | Asas/penas, cobertura e fidelidade como escudo/proteção estão no campo imagético do MT. “Você encontrará abrigo” explicita o resultado da metáfora. “Proteção” é explicação do termo raro וְסֹחֵרָה (*wəsōḥērāh*), não certeza lexical independente. |
+| 5 | “Você não terá medo do terror que vem durante a noite, nem da flecha que voa durante o dia.” | Tradução próxima. “Que vem” é explicitação natural da relação nominal; não altera a imagem. |
+| 6 | “Você não terá medo da peste que avança na escuridão, nem da destruição que devasta ao meio-dia.” | “Peste” e “destruição” são escolhas contextuais para termos hebraicos raros. “Avança” interpreta a personificação do verbo “andar”; “que devasta” explicita a raiz verbal. Preservar a observação de que a LXX usa “demônio do meio-dia” e a Peshitta tem sua própria interpretação; nenhuma delas deve ser inserida como sentido lexical obrigatório do MT. |
+| 7 | “Mil cairão ao seu lado, e dez mil à sua direita, mas você permanecerá fora do alcance.” | A primeira parte corresponde à imagem numérica poética. “Permanecerá fora do alcance” é explicitação interpretativa do contraste e do resultado protetivo; não corresponde a uma expressão hebraica literal separada. Deve ser explicada como conclusão poética, não como promessa matemática de que nenhum dano físico alcançará o fiel. |
+| 8 | “Você verá com os próprios olhos o que acontece com aqueles que praticam o mal.” | “Ver” e “com os próprios olhos” correspondem à ênfase do hebraico. “O que acontece” interpreta a expressão de retribuição/recompensa dos ímpios; a frase deve ser explicada sem incentivar vingança ou satisfação com o sofrimento alheio. |
+| 9 | “Pois você declara: ‘O Senhor é meu refúgio’ e faz do Altíssimo a sua morada.” | O hebraico tem construção sintática difícil e mudança de pessoa. “Você declara” é inserção editorial para tornar explícita a leitura adotada; não há verbo hebraico separado equivalente a “declara” nessa forma. O TE deve apresentar a dificuldade e as opções de leitura, sem fazer parecer que a sintaxe é incontroversa. |
+| 10 | “Nenhum mal acontecerá a você, e nenhuma praga se aproximará da sua morada.” | Tradução interpretativa próxima do MT. A extensão aprovada — “nenhum mal terá a palavra final sobre sua vida...” — é explicação teológica complementar e não deve ser fundida ao versículo. A diretriz aprovada rejeita imunidade absoluta e precisa acompanhar a exposição. |
+| 11 | “Ele dará ordens aos Seus anjos a seu respeito, para que protejam você em todos os caminhos por onde andar.” | Correspondência próxima. “Por onde andar” explicita o idiomatismo “em todos os teus caminhos”. A iniciativa permanece de Deus; os anjos são agentes subordinados. |
+| 12 | “Eles sustentarão você com as mãos, para que seu pé não bata contra uma pedra.” | Correspondência próxima à imagem de carregar/sustentar com as mãos e evitar tropeço. “Bata” é idiomático em português contemporâneo; a imagem não deve ser usada para legitimar imprudência, conforme Mt 4:6–7 e Lc 4:9–12. |
+| 13 | “Você pisará sobre o leão e a cobra; vencerá a força que tenta intimidar você e o engano que procura destruir sua vida.” | A primeira oração preserva parte das imagens animais, mas o MT contém quatro termos: שַׁחַל (*šaḥal*), פֶּתֶן (*peṯen*), כְּפִיר (*kəp̄îr*) e תַּנִּין (*tannîn*). A redação HNK-MAV reúne/condensa essas imagens em “leão e cobra”. A segunda oração (“força que tenta intimidar... engano...”) é interpretação/aplicação incorporada ao versículo, não tradução lexical dos animais. A decisão aprovada deve ser preservada, mas o TE deve declarar explicitamente a condensação e a expansão. |
+| 14 | “Porque se apegou a Mim com amor, Eu o livrarei; Eu o colocarei em um lugar seguro, acima do alcance do perigo, porque conhece o Meu nome.” | “Apegou-se a Mim” corresponde ao verbo חָשַׁק (*ḥāšaq*), cujo campo inclui apegar-se/ligar-se afetivamente; “com amor” explicita a nuance relacional, mas não é palavra independente no hebraico. “Acima do alcance do perigo” desenvolve a imagem de colocar em lugar elevado/seguro (שָׂגַב, *śāgaḇ*); não deve ser apresentado como imunidade absoluta. “Conhece o Meu nome” corresponde ao hebraico, com sentido relacional no contexto. |
+| 15 | “Ele Me invocará, Eu Ouvirei e darei uma resposta; estarei com ele na angústia; Eu irei livrar e honrar aquele que Me chamar.” | O hebraico diz “ele me chamará/invocará” e “eu lhe responderei”. “Ouvirei e darei uma resposta” explicita o processo de resposta; “aquele que Me chamar” retoma a referência. A repetição é estilística e deve preservar a sequência: invocação, resposta, presença na angústia, livramento e honra. |
+| 16 | “Eu lhe darei uma vida longa e farei com que veja a Minha salvação.” | “Vida longa” é equivalente idiomático de אֹרֶךְ יָמִים (*’ōreḵ yāmîm*, “longura de dias”). “Farei com que veja” comunica o causativo “mostrarei/farei ver”. O verbo אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) acrescenta a nuance de satisfazer/saciar; a redação portuguesa atual não a explicita. O TE deve desenvolver essa nuance em nota, sem inserir uma expressão artificial no texto aprovado. |
+
+### 20.3 Síntese da auditoria
+- **Explicitações idiomáticas bem sustentadas:** vv. 1, 2, 5, 8, 11, 12 e 16.
+- **Escolhas interpretativas que exigem nota:** vv. 3, 4, 6, 7, 9, 10 e 15.
+- **Condensação/expansão interpretativa incorporada ao versículo:** v. 13.
+- **Expansão semântica relacional:** v. 14.
+- **Material complementar separado do texto:** extensão explicativa aprovada do v. 10.
+
+### 20.4 Decisões editoriais preservadas e limites exegéticos
+1. Nenhuma redação canônica é alterada nesta auditoria.
+2. As formulações aprovadas dos vv. 9, 13 e 14 permanecem no texto HNK-MAV, acompanhadas das notas que esclarecem sua natureza interpretativa.
+3. A extensão do v. 10 permanece separada do texto bíblico.
+4. A nuance de “satisfazer/saciar” no v. 16 será desenvolvida no estudo, não acrescentada automaticamente ao texto.
+5. A proteção prometida não será convertida em imunidade absoluta, pois o v. 15 inclui explicitamente a presença de Deus na angústia.
+6. A redação HNK-MAV é uma tradução editorial com explicitações interpretativas pontuais; não deve ser apresentada como tradução estritamente literal em todos os versículos.
+
+**Registro da revisão:** v0.1.7 documenta como o texto HNK-MAV aprovado se relaciona com o hebraico, identifica expansões e explicitações e preserva todas as decisões canônicas. O TE continua EM_REVISAO.
+
+
+## 21. Revisão de coerência literária, teológica e canônica — v0.1.8
+
+### 21.1 Unidade literária e progressão
+O Salmo 91 progride de uma declaração de confiança e abrigo (vv. 1–2) para a descrição poética de ameaças e proteção (vv. 3–8), retoma a confiança como fundamento da segurança (v. 9), apresenta promessas de proteção (vv. 10–13) e conclui com a fala divina em primeira pessoa (vv. 14–16).
+
+A mudança de voz no final é decisiva: os vv. 1–13 falam predominantemente sobre Deus e sobre o fiel; nos vv. 14–16, Deus mesmo declara o que fará em favor daquele que se apega a Ele, conhece Seu nome e O invoca. A conclusão não é uma fórmula humana para controlar Deus, mas uma declaração poética da fidelidade divina.
+
+### 21.2 Tensão interpretativa entre promessa e angústia
+O salmo reúne afirmações vigorosas de livramento com a declaração explícita: “estarei com ele na angústia” (v. 15). A angústia não é negada nem apagada pela promessa. Portanto:
+- vv. 3–13 não devem ser isolados do v. 15;
+- a proteção divina não deve ser reduzida a imunidade física absoluta em toda circunstância;
+- a presença de Deus na angústia é parte expressa da promessa, não uma explicação inventada para neutralizar o texto;
+- o salmo não autoriza culpar quem sofre, adoece ou enfrenta perigo, como se a adversidade provasse falta de fé;
+- a linguagem de livramento deve conservar sua força, sem ser transformada em garantia mecânica de que toda ameaça será removida imediatamente.
+
+### 21.3 O v. 10 e o alcance da promessa
+“Não acontecerá mal a você, nem praga se aproximará da sua morada” é linguagem poética de proteção abrangente. O TE deve apresentar a força real dessa declaração e, ao mesmo tempo, explicar sua leitura dentro do próprio salmo, sobretudo à luz do v. 15. A interpretação não deve apagar a promessa nem absolutizá-la como contrato individual de invulnerabilidade. O texto proclama a segurança daquele que habita em Deus, mas não fornece uma fórmula para determinar antecipadamente como, quando ou por qual meio Deus livrará cada pessoa.
+
+### 21.4 O v. 13 e as imagens animais
+Os quatro termos hebraicos do v. 13 evocam ameaças perigosas e forças que podem ser representadas por animais. A tradição grega os identifica com nomes de serpentes e animais ferozes, mas não se deve fixar equivalências zoológicas modernas sem evidência. A redação HNK-MAV aprovada condensa os animais e acrescenta uma aplicação sobre intimidação e engano. Essa aplicação pode ser desenvolvida no estudo como leitura espiritual da imagem, mas não deve ser apresentada como tradução direta dos quatro substantivos.
+
+### 21.5 O v. 14 e a relação com Deus
+A fala divina apresenta três características do fiel: apegar-se a Deus (*ḥāšaq*), conhecer Seu nome (*yāda‘ šəmî*) e invocá-Lo. Essas expressões descrevem vínculo, reconhecimento relacional e busca de Deus. Não constituem mérito humano que obrigue Deus a agir; o próprio texto apresenta o livramento como ação e promessa do Senhor. O apego não deve ser reduzido a emoção momentânea, nem “conhecer o nome” a pronunciar uma fórmula.
+
+### 21.6 O v. 16: vida, satisfação e salvação
+A promessa final reúne “longura de dias”, satisfação e visão da salvação divina. O verbo de “satisfazer” comunica plenitude/saciedade, não apenas duração cronológica. “Vida longa” é uma tradução idiomática possível para “longura de dias”, mas o TE deve explicar que a imagem de vida plena está associada à satisfação concedida por Deus. “Salvação” traduz יְשׁוּעָה (*yəšû‘āh*) e deve ser interpretada em seu contexto imediato de livramento, sem limitar toda a riqueza bíblica do termo nem importar automaticamente uma definição sistemática posterior.
+
+### 21.7 Leitura cristológica e uso do salmo nos Evangelhos
+Mateus 4:5–7 e Lucas 4:9–12 citam os vv. 11–12 no episódio da tentação de Jesus. O tentador utiliza a promessa de proteção para propor um ato de presunção; Jesus responde que não se deve pôr Deus à prova (Dt 6:16). Essa recepção canônica impede que os vv. 11–12 sejam usados para justificar imprudência, exposição deliberada ao perigo ou exigência de intervenção divina como demonstração.
+
+A leitura cristã pode relacionar o cuidado prometido no salmo à confiança em Deus e à missão de Jesus, mas deve distinguir:
+- sentido poético e contexto do Salmo 91;
+- uso do texto no relato evangélico;
+- síntese teológica cristã posterior.
+Não se deve afirmar que o salmo, em seu contexto histórico imediato, foi originalmente escrito como previsão detalhada da tentação de Jesus, sem evidência que sustente tal alegação.
+
+### 21.8 Síntese teológica controlada
+O Salmo 91 proclama que o Altíssimo é refúgio confiável, que o fiel pode habitar sob Seu cuidado e que Deus tem poder para livrar, guardar, responder, acompanhar na angústia, honrar e mostrar Sua salvação. A confiança é relacional e perseverante. A proteção não é técnica, fórmula verbal ou mecanismo de controle; tampouco é licença para imprudência. O salmo sustenta esperança real em Deus sem transformar a experiência do sofrimento em prova de abandono ou culpa.
+
+### 21.9 Auditoria de afirmações e pendências
+**Afirmações que o TE pode sustentar:**
+- Deus é apresentado como refúgio, fortaleza e protetor.
+- A confiança se expressa em habitar, apegar-se, conhecer o nome e invocar.
+- O salmo descreve ameaças concretas e simbólicas em linguagem poética intensa.
+- O texto promete proteção e livramento, e também promete presença divina na angústia.
+- O uso de Mt 4/Lc 4 rejeita a leitura presunçosa da proteção angelical.
+
+**Afirmações que o TE não deve fazer:**
+- Que o fiel nunca adoecerá, sofrerá violência ou morrerá.
+- Que uma tragédia prova ausência de fé ou pecado oculto.
+- Que recitar o salmo obriga Deus a proteger de qualquer consequência.
+- Que “demônio do meio-dia” é o significado lexical inequívoco do hebraico.
+- Que os quatro animais do v. 13 correspondem com certeza a quatro espécies zoológicas modernas.
+- Que 11Q11 prova a intenção original do salmo como fórmula exorcística.
+- Que o salmo garante vida biologicamente longa a todo indivíduo sem exceção.
+
+**Pendências para a consolidação final:**
+1. Conferir cada forma hebraica da matriz lexical diretamente no texto vocalizado e revisar morfologia e sintaxe.
+2. Estabelecer um único padrão de transliteração e aplicá-lo ao documento inteiro.
+3. Verificar com aparato crítico as diferenças MT/LXX e identificar quais são tradução e quais têm apoio textual.
+4. Revisar o texto siríaco com léxico/gramática apropriados e completar a bibliografia da Peshitta.
+5. Conferir 11Q11 em DJD 23 e corrigir a referência bibliográfica completa; não usar a nota “Javier?” ou qualquer dado incompleto.
+6. Conferir as relações canônicas e as referências cruzadas.
+7. Fazer leitura integral do TE para eliminar duplicações, inconsistências e afirmações mais fortes do que suas fontes.
+
+**Registro da revisão:** v0.1.8 conclui a revisão de coerência literária, teológica e canônica em nível interpretativo. Não representa auditoria final de todas as formas hebraicas nem aprovação editorial. O texto HNK-MAV permanece inalterado; o TE continua EM_REVISAO.
+
+
+## 22. Auditoria morfológica e padronização de transliteração — v0.1.9
+
+### 22.1 Convenção adotada
+Para esta revisão, adota-se transliteração acadêmica simplificada, mantendo sinais distintivos quando relevantes: ḥ (ח), ṭ (ט), ṣ (צ), š (שׁ), ś (שׂ), ḵ (ך/כ), ḇ (ב), ḏ (ד), ṯ (ת), q (ק), ‘ (ע) e ’ (א). A pronúncia aproximada em português, quando incluída, é apenas auxílio didático e não substitui a transliteração.
+
+As formas verbais devem ser apresentadas como aparecem no versículo, seguidas do lema/raiz e da análise morfológica. Não confundir forma flexionada com raiz lexical.
+
+### 22.2 Correções morfológicas confirmadas
+1. **יִתְלוֹנָן — *yit·lōnān*** (v. 1): forma Hitpolel, imperfeito yiqtol, 3ª pessoa masculina singular, da raiz לון (*lûn*), “pernoitar, hospedar-se, passar a noite”. A descrição anterior “reflexiva/intensiva” era ampla demais; a identificação do padrão verbal deve ser específica. No contexto, “permanecerá/pernoitará” sob a sombra do Todo-Poderoso.
+2. **יַצִּילְךָ — *yaṣṣîləḵā*** (v. 3): Hifil imperfeito, 3ª pessoa masculina singular, com sufixo de objeto 2ª pessoa masculina singular: “ele te livrará”. A transliteração anterior *yaṣṣîləḵā* omitia a vogal reduzida representada pelo shewa na sílaba antes do sufixo; adota-se *yaṣṣîləḵā*.
+3. **יָסֶךְ — *yāsēḵ*** (v. 4): forma Hifil imperfeito/jussivo, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), “dar cobertura, cobrir, proteger”. Corrige-se a transliteração anterior *yāsēḵ*, que indicava vogal incorreta. A tradução deve conservar a imagem de cobertura.
+4. **תֶּחְסֶה — *teḥseh*** (v. 4): Qal imperfeito, 2ª pessoa masculina singular, da raiz חסה (*ḥāsāh*), “buscar refúgio, abrigar-se”. O sujeito é o interlocutor: “você encontrará abrigo/refúgio”.
+5. **יַע֥וּף — *yā‘ûp̄*** (v. 5): Qal imperfeito, 3ª pessoa masculina singular, da raiz עוף (*‘ûp̄*), “voar”. Refere-se à flecha que voa durante o dia.
+6. **יַהֲלֹךְ — *yahălōḵ*** (v. 6): Qal imperfeito, 3ª pessoa masculina singular, da raiz הלך (*hālaḵ*), “andar/caminhar”. A peste é poeticamente descrita como algo que caminha na escuridão.
+7. **יָשׁוּד — *yāšûḏ*** (v. 6): Qal imperfeito, 3ª pessoa masculina singular, da raiz שדד (*šāḏaḏ*), “devastar/destruir”. O sujeito é a ameaça descrita como devastação que assola ao meio-dia.
+8. **יִגָּשׁ — *yiggāš*** (v. 7): Qal imperfeito, 3ª pessoa masculina singular, da raiz נגשׁ (*nāgaš*), “aproximar-se/chegar perto”. A oração completa é “a ti não se aproximará”.
+9. **תַּבִּיט — *tabbîṭ*** (v. 8): Hifil imperfeito, 2ª pessoa masculina singular, da raiz נבט (*nāḇaṭ*), “olhar/observar”. A forma não deve ser confundida com o verbo ראה do mesmo versículo.
+10. **תִּרְאֶה — *tir’eh*** (v. 8): Qal imperfeito, 2ª pessoa masculina singular, da raiz ראה (*rā’āh*), “ver”. O paralelismo reúne olhar e ver o resultado/retribuição dos ímpios.
+11. **שַׂמְתָּ — *śamtā*** (v. 9): Qal perfeito, 2ª pessoa masculina singular, da raiz שׂים (*śîm*), “pôr/estabelecer”. A forma é “puseste/estabeleceste”; sua relação sintática com as palavras anteriores permanece discutida.
+12. **יְצַוֶּה — *yəṣawwēh*** (v. 11): Piel imperfeito, 3ª pessoa masculina singular, da raiz צוה (*ṣāwāh*), “ordenar/dar ordem”. Deus é o sujeito da ação.
+13. **לִשְׁמָרְךָ — *lišmārəḵā*** (v. 11): preposição לְ (*lə*, “para”) + Qal infinitivo construto de שמר (*šāmar*, “guardar”) + sufixo de objeto 2ª pessoa masculina singular: “para guardar você”.
+14. **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā*** (v. 12): Qal imperfeito, 3ª pessoa comum plural, da raiz נשׂא (*nāśā’*), com sufixo objeto 2ª pessoa masculina singular: “eles o carregarão/sustentarão”. O sujeito contextual são os anjos do v. 11.
+15. **תִּגֹּף — *tiggōp̄*** (v. 12): Qal imperfeito, 2ª pessoa masculina singular, da raiz נגף (*nāgap̄*), “bater, ferir, tropeçar contra”. A construção com פֶּן (*pen*) expressa finalidade/precaução: “para que você não bata o pé numa pedra”.
+16. **תִּדְרֹךְ — *tidrōḵ*** e **תִּרְמֹס — *tirmōs*** (v. 13): formas de 2ª pessoa masculina singular, respectivamente Qal imperfeito de דרך (*dāraḵ*, “pisar”) e Qal imperfeito de רמס (*rāmas*, “calcar/esmagar”). O sujeito é o interlocutor.
+17. **חָשַׁק — *ḥāšaq*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz חשׁק (*ḥāšaq*), “apegar-se, ligar-se, afeiçoar-se”. A transliteração deve terminar em *q*, pois a última consoante é ק; corrige-se qualquer ocorrência anterior de *ḥāšaq* para *ḥāšaq*.
+18. **אֲפַלְּטֵהוּ — *’ăpalləṭēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz פלט (*pālaṭ*): “eu o livrarei”.
+19. **אֲשַׂגְּבֵהוּ — *’ăśaggəḇēhû*** (v. 14): Piel imperfeito, 1ª pessoa comum singular, com sufixo objeto 3ª pessoa masculina singular, da raiz שׂגב (*śāgaḇ*): “eu o colocarei em segurança/alto refúgio”.
+20. **יָדַע — *yāḏa‘*** (v. 14): Qal perfeito, 3ª pessoa masculina singular, da raiz ידע (*yāḏa‘*), “conhecer”. O complemento “meu nome” é objeto do conhecimento.
+21. **יִקְרָאֵנִי — *yiqrā’ēnî*** (v. 15): Qal imperfeito, 3ª pessoa masculina singular, da raiz קרא (*qārā’*), com sufixo objeto 1ª pessoa singular: “ele me invocará”.
+22. **וְאֶעֱנֵהוּ — *wə’e‘ĕnēhû*** (v. 15): conjunção + Qal imperfeito, 1ª pessoa comum singular, da raiz ענה (*‘ānāh*), com sufixo objeto 3ª pessoa masculina singular: “e eu lhe responderei”.
+23. **אֲחַלְּצֵהוּ — *’ăḥalləṣēhû*** (v. 15): Piel imperfeito, 1ª pessoa comum singular, da raiz חלץ (*ḥālaṣ*), com sufixo objeto 3ª pessoa masculina singular: “eu o livrarei/resgatarei”.
+24. **וַאֲכַבְּדֵהוּ — *wa’ăḵabbədēhû*** (v. 15): conjunção + Piel imperfeito, 1ª pessoa comum singular, da raiz כבד (*kāḇaḏ*), com sufixo objeto 3ª pessoa masculina singular: “e eu o honrarei”.
+25. **אַשְׂבִּיעֵהוּ — *’aśbî‘ēhû*** (v. 16): Hifil imperfeito, 1ª pessoa comum singular, da raiz שבע (*śāḇa‘*), com sufixo objeto 3ª pessoa masculina singular: “eu o satisfarei/saciarei”. Não é apenas a forma simples do lema “estar satisfeito”; o causativo atribui a Deus a ação de saciar.
+26. **וְאַרְאֵהוּ — *wə’ar’ēhû*** (v. 16): conjunção + Hifil imperfeito, 1ª pessoa comum singular, da raiz ראה (*rā’āh*), com sufixo objeto 3ª pessoa masculina singular: “e eu lhe mostrarei/farei ver”.
+
+### 22.3 Itens que exigem conferência adicional
+- **וְסֹחֵרָה — *wəsōḥērāh*** (v. 4): substantivo raro; traduções como “escudo”, “broquel” ou “muralha protetora” devem ser avaliadas com léxicos e versões, sem apresentar uma equivalência única como certa.
+- **הַוּוֹת — *hawwōṯ*** (v. 3): substantivo plural de sentido destrutivo; a relação sintática com דֶּבֶר deve ser explicada sem reduzir a expressão a uma doença moderna.
+- **קֶטֶב — *qeṭeḇ*** (v. 6): termo raro de ameaça/aniquilação; “peste”, “devastação” ou “destruição” são escolhas contextuais, e a expressão grega “demônio do meio-dia” pertence à história de tradução/recepção.
+- **שִׁלֻּמַת — *šillumaṯ*** (v. 8): forma nominal ligada a pagamento/retribuição; a expressão deve ser lida como “retribuição dos ímpios”, não apenas “o que acontece”.
+- **תְּאֻנֶּה — *tə’unnēh*** (v. 10): forma rara em construção negativa; requer análise específica, sem traduzi-la como se fosse verbo comum.
+- **שַׁחַל — *šaḥal***, **פֶּתֶן — *peṯen***, **כְּפִיר — *kəp̄îr*** e **תַּנִּין — *tannîn*** (v. 13): os referentes zoológicos e poéticos não devem ser fixados além da evidência lexical.
+- **אֹרֶךְ יָמִים — *’ōreḵ yāmîm*** (v. 16): construção nominal “longura de dias”; não é forma verbal.
+
+### 22.4 Ajustes de consistência no documento
+As seguintes formas devem substituir as grafias anteriores em todas as ocorrências:
+- *yaṣṣîləḵā* → *yaṣṣîləḵā*.
+- *yāsēḵ* → *yāsēḵ*.
+- *ḥāšaq* → *ḥāšaq* quando representar חָשַׁק.
+- *’aśbî‘ēhû* deve ser explicado como Hifil causativo “eu o satisfarei”, e não apenas associado ao lema “estar satisfeito”.
+- *yit·lōnān* deve ser identificado especificamente como Hitpolel, não apenas “reflexivo/intensivo”.
+
+### 22.5 Fontes de conferência morfológica
+- Westminster Leningrad Codex (WLC), texto hebraico vocalizado, consultado em interlinear digital com morfologia: https://www.scripture4all.org/OnlineInterlinear/OTpdf/psa91.pdf
+- Interlinear Hebrew Bible, Psalm 91, com análise de formas e sufixos: https://biblehub.com/interlinear/psalms/91.htm
+- Tiqvah, *Psalms 91 Interlinear*, com parsing verbal e nominal por versículo: https://tiqvah.app/interlinear/psalms/91/
+- Open Scriptures Hebrew Bible / OSHB, morfologia e lemas de יִתְלוֹנָן: https://freely-given.org/OBD/ref/HebWrd/PSAc91v1w6.htm
+
+Esses recursos são ferramentas digitais de conferência e não substituem BDB, HALOT, DCH nem uma edição crítica impressa. A morfologia deve ser confirmada pela convergência entre o texto vocalizado e mais de uma análise interlinear; leituras raras continuam assinaladas como pendentes.
+
+### 22.6 Resultado e limites
+Esta auditoria corrige formas que estavam transliteradas ou descritas de modo impreciso e identifica a morfologia de verbos relevantes nos vv. 1–16. Não equivale ainda à análise exaustiva de cada palavra, partícula, acento massorético e variante textual. A próxima leitura deve verificar se as correções foram aplicadas uniformemente em todas as seções anteriores e se cada tradução HNK-MAV corresponde à análise registrada.
+
+**Registro da revisão:** v0.1.9 acrescenta auditoria morfológica, corrige transliterações específicas e distingue forma flexionada, lema e sentido contextual. O TE permanece EM_REVISAO e não está submetido à aprovação final.
+
+
+## 23. Revisão global de consistência das transliterações — v0.1.10
+
+A busca integral no documento identificou ocorrências antigas que não haviam sido atualizadas nas seções anteriores, embora as formas corretas já estivessem indicadas na seção 22. Foram aplicadas substituições globais para uniformizar as grafias:
+
+- *yaṣṣîlḵā* → *yaṣṣîləḵā* (יַצִּילְךָ).
+- *yāsōḵ* → *yāsēḵ* (יָסֶךְ).
+- *ḥāšaḵ* → *ḥāšaq* (חָשַׁק).
+
+A seção 22.4 passa a funcionar como registro histórico das correções; a grafia corrigida é usada no restante do documento. A revisão foi feita por busca textual integral, não por reanálise independente de todas as formas hebraicas. Permanecem pendentes a conferência palavra por palavra, partículas, acentos massoréticos, sintaxe completa e validação por léxicos/gramáticas especializados.
+
+**Controle automatizado de ocorrências após substituição:** as grafias antigas acima foram eliminadas do corpo atual do documento. O TE permanece EM_REVISAO.
