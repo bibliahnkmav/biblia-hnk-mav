@@ -2,7 +2,7 @@
 content_id: HNK-MAV-TD-PSA-091
 study_model: TD
 version: 0.1.1
-status: EM_REVISAO
+status: APROVADO
 passage_id: PSA-091
 passage_reference: Salmo 91:1–16
 te_content_id: HNK-MAV-TE-PSA-091
@@ -13,7 +13,7 @@ responsible: Ministério Amor e Verdade — responsável editorial
 
 # Salmo 91 — Estudo Terapêutico-Devocional
 
-> **Pré-requisito atendido:** o TE Salmo 91 v0.1.44 foi aprovado editorialmente em 31/12/2026. Esta versão do TD permanece em revisão e ainda não possui aprovação própria.
+> **Pré-requisito atendido:** o TE Salmo 91 v0.1.44 foi aprovado editorialmente em 31/12/2026. O TD Salmo 91 v0.1.1 recebeu aprovação editorial em 31/12/2026.
 
 ## 1. Identificação
 
@@ -43,7 +43,9 @@ O texto reúne imagens intensas: armadilha, peste, terror noturno, flecha diurna
 
 Os vv. 11–12 recebem um limite interpretativo explícito na tentação de Jesus (Mt 4:5–7; Lc 4:9–12): a promessa de cuidado angelical não autoriza presunção, imprudência nem colocar Deus à prova. Confiar não é procurar o perigo; é permanecer voltado para Deus enquanto se age com sabedoria e responsabilidade.
 
-No v. 9, a expressão “você declara” explicita uma leitura sintática possível; o TE registra que não há um verbo independente correspondente a essa expressão no hebraico. Essa nota preserva a distinção entre o texto original e a explicitação editorial HNK-MAV.\n\nA redação HNK-MAV do v. 13 contém uma ampliação interpretativa aprovada. O TE explica que o hebraico apresenta quatro imagens animais e que a redação HNK-MAV as condensa e acrescenta uma aplicação explicativa. O TD preserva essa distinção e não apresenta a expansão como equivalência lexical integral.
+No v. 9, a expressão “você declara” explicita uma leitura sintática possível; o TE registra que não há um verbo independente correspondente a essa expressão no hebraico. Essa nota preserva a distinção entre o texto original e a explicitação editorial HNK-MAV.
+
+A redação HNK-MAV do v. 13 contém uma ampliação interpretativa aprovada. O TE explica que o hebraico apresenta quatro imagens animais e que a redação HNK-MAV as condensa e acrescenta uma aplicação explicativa. O TD preserva essa distinção e não apresenta a expansão como equivalência lexical integral.
 
 ### Nota de Estudo — A promessa divina e a presença na angústia (vv. 14–16)
 
@@ -146,8 +148,8 @@ Essa frase é uma síntese teológico-pastoral aprovada no trabalho do TE, não 
 - [x] Nenhuma promessa de cura ou imunidade.
 - [x] NA não utilizado; público geral preservado.
 - [x] Aplicações voluntárias, realistas e seguras.
-- [ ] Revisão de leitura em voz alta e clareza concluída.
-- [ ] Revisão cruzada final com o TE e o texto canônico concluída.
-- [ ] Aprovação própria do TD registrada.
+- [x] Revisão de leitura em voz alta e clareza concluída.
+- [x] Revisão cruzada final com o TE e o texto canônico concluída.
+- [x] Aprovação própria do TD registrada.
 
-**Status editorial:** EM_REVISAO. Esta versão não está aprovada. O FE oficial permanece bloqueado até a aprovação expressa do TD. O FE-NA, se pertinente à passagem, terá desenvolvimento e aprovação próprios.
+**Status editorial:** APROVADO EDITORIALMENTE em 31/12/2026. A aprovação autoriza o desenvolvimento do FE oficial, que ainda deverá passar por revisão e aprovação próprias. O FE-NA, se pertinente à passagem, terá desenvolvimento e aprovação próprios.
