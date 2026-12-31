@@ -2,7 +2,7 @@
 
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Identificador do registro:** HNK-MAV-PT-[LIVRO]-[PASSAGEM]-[AAAA-MM-DD]  
-**Versão da ficha:** 1.0.0  
+**Versão da ficha:** 1.1.0  
 **Status:** RASCUNHO / EM PESQUISA / EM REVISÃO / APROVADO / ENCERRADO COM LIMITAÇÕES  
 **Responsável pela pesquisa:** [preencher]  
 **Data de abertura:** [AAAA-MM-DD]  
@@ -14,6 +14,28 @@
 ---
 
 ## 1. Identificação da unidade
+
+**Tipo de questão (marcar uma ou mais):**
+- [ ] Variante entre manuscritos/edições
+- [ ] Questão lexical
+- [ ] Questão morfológica/sintática
+- [ ] Questão de tradução
+- [ ] Expansão explicativa/editorial
+- [ ] Diferença de numeração/delimitação
+- [ ] Questão de contexto/recepção
+- [ ] Divergência documental entre arquivos do projeto
+- [ ] Outro: [descrever]
+
+**Estado de acesso da evidência (registrar por fonte):**
+- **Consulta direta da edição primária:** acesso ao exemplar/edição identificada e ao trecho/aparato pertinente.
+- **Consulta direta de reprodução digital identificada:** reprodução digital identificada com edição, localização e URL estável, quando disponível.
+- **Citação secundária:** leitura conhecida por comentário ou estudo; não equivale à consulta da fonte primária.
+- **Não consultado:** recurso não acessado.
+- **Não aplicável:** recurso sem pertinência demonstrável para a questão.
+
+Não utilizar “consultado” sem indicar qual desses estados se aplica. Uma citação secundária não autoriza registrar como diretamente consultada a edição ou o manuscrito citado.
+
+
 
 | Campo | Registro |
 |---|---|
@@ -168,7 +190,15 @@ Listar referências completas, incluindo autor/editor, título, edição, editor
 |---|---|---|---|---|
 | F-01 | [preencher] | [primária/secundária/edição/tradução] | [preencher] | [preencher] |
 
-## 11. Revisão, aprovação e histórico
+## 11. Divergências documentais internas
+
+Registrar divergências entre arquivos do projeto sobre texto, status, versão, aprovação ou proveniência. Não resolver a divergência por presunção nem substituir o histórico. Identificar os arquivos, datas/versões, afirmações divergentes, impacto e autoridade necessária para reconciliação.
+
+| Arquivo/registro A | Arquivo/registro B | Divergência observada | Impacto | Encaminhamento/decisão |
+|---|---|---|---|---|
+| [preencher] | [preencher] | [preencher] | [preencher] | [preencher] |
+
+## 12. Revisão, aprovação e histórico
 
 | Etapa | Responsável | Data | Resultado/status | Registro/decisão |
 |---|---|---|---|---|
@@ -182,10 +212,11 @@ Listar referências completas, incluindo autor/editor, título, edição, editor
 | Versão | Data | Alteração | Responsável |
 |---|---|---|---|
 | 1.0.0 | 2026-12-31 | Criação do modelo de ficha de proveniência textual por livro/passagem. | Projeto HNK-MAV |
+| 1.1.0 | 2026-12-31 | Inclusão de categorias de questão, estados explícitos de acesso e campo para divergências documentais internas, após piloto em Salmos 23 e 91. | Projeto HNK-MAV |
 
 ---
 
-## 12. Checklist de integridade
+## 13. Checklist de integridade
 
 - [ ] A passagem e a questão textual estão delimitadas.
 - [ ] A edição-base efetivamente consultada foi identificada.

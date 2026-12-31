@@ -1,3 +1,9 @@
+# [1.7.9] — 2026-12-31
+- Aplicação-piloto da ficha de proveniência textual em Salmos 23 e 91, com registros individuais e relatório. Os pilotos são documentais e permanecem com limitações: não houve consulta direta a BHS/BHQ, aparatos da LXX/Peshitta ou comparação direta AMP/ACF/KJV-PT.
+- O piloto identificou necessidade de registrar tipo de questão, estado de acesso por fonte e divergências documentais internas. Template atualizado para versão 1.1.0.
+- No Salmo 91, foi identificada divergência entre nota histórica que registra TE não iniciado e arquivo TE existente com versão interna 0.1.15/status EM_REVISAO. A divergência foi documentada sem resolução presumida.
+- Nenhum texto canônico alterado; nenhuma ficha recebeu aprovação de proveniência textual completa; nenhum TD/FE/FE-NA foi aprovado.
+
 # [1.7.8] — 2026-12-31
 - Criado o modelo oficial `00_GOVERNANCA/TEMPLATES/FICHA_PROVENIENCIA_TEXTUAL_LIVRO_PASSAGEM.md` (v1.0.0), com campos para edição-base, testemunhos antigos, variantes, numeração, traduções comparadas, avaliação, impacto tradutório, status e aprovações.
 - Protocolo de Produção dos Estudos atualizado para exigir o uso da ficha nas passagens com questão textual relevante.
