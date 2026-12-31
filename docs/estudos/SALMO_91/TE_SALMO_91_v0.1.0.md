@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.12  
-**Status:** EM_REVISAO — revisão crítica de termos raros e pontos morfológicos controversos  
+**Versão:** 0.1.13  
+**Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
@@ -350,7 +350,7 @@ Esta revisão não equivale a uma auditoria completa de cada palavra dos 16 vers
 ## 17. Auditoria de formas verbais, concordância e cobertura — v0.1.4
 
 ### 17.1 Correção de transliteração no v. 14
-A forma **חָשַׁק** deve ser transliterada *ḥāšaq*, com consoante final *q* (ק), e não *ḥāšaq*. A expressão **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** significa “porque se apegou a mim / porque pôs em mim seu afeto”. A grafia foi corrigida nesta versão. O lema e a forma flexionada devem permanecer distinguíveis.
+A forma **חָשַׁק** deve ser transliterada *ḥāšaq*, com consoante final *q* (ק), e não *ḥāšaḵ*. A expressão **כִּי בִי חָשַׁק — *kî ḇî ḥāšaq*** significa “porque se apegou a mim / porque pôs em mim seu afeto”. A grafia foi corrigida nesta versão. O lema e a forma flexionada devem permanecer distinguíveis.
 
 ### 17.2 Formas verbais que precisam ser lidas em sua frase
 A análise lexical deve evitar listar apenas raízes quando a forma concreta no versículo altera pessoa, aspecto, voz ou relação sintática. Para a revisão final, ficam destacados:
@@ -640,9 +640,9 @@ Para esta revisão, adota-se transliteração acadêmica simplificada, mantendo 
 As formas verbais devem ser apresentadas como aparecem no versículo, seguidas do lema/raiz e da análise morfológica. Não confundir forma flexionada com raiz lexical.
 
 ### 22.2 Correções morfológicas confirmadas
-1. **יִתְלוֹנָן — *yit·lōnān*** (v. 1): forma Hitpolel, imperfeito yiqtol, 3ª pessoa masculina singular, da raiz לון (*lûn*), “pernoitar, hospedar-se, passar a noite”. A descrição anterior “reflexiva/intensiva” era ampla demais; a identificação do padrão verbal deve ser específica. No contexto, “permanecerá/pernoitará” sob a sombra do Todo-Poderoso.
+1. **יִתְלוֹנָן — *yit·lōnān*** (v. 1): forma verbal da raiz לון/לין (*lûn/lîn*), “pernoitar, hospedar-se, passar a noite”. No contexto, “permanecerá/pernoitará” sob a sombra do Todo-Poderoso. A classificação específica do padrão verbal permanece em aberto, pois os recursos digitais consultados não são uniformes.
 2. **יַצִּילְךָ — *yaṣṣîləḵā*** (v. 3): Hifil imperfeito, 3ª pessoa masculina singular, com sufixo de objeto 2ª pessoa masculina singular: “ele te livrará”. A transliteração anterior *yaṣṣîləḵā* omitia a vogal reduzida representada pelo shewa na sílaba antes do sufixo; adota-se *yaṣṣîləḵā*.
-3. **יָסֶךְ — *yāsēḵ*** (v. 4): forma Hifil imperfeito/jussivo, 3ª pessoa masculina singular, da raiz סכך (*sāḵaḵ*), “dar cobertura, cobrir, proteger”. Corrige-se a transliteração anterior *yāsēḵ*, que indicava vogal incorreta. A tradução deve conservar a imagem de cobertura.
+3. **יָסֶךְ — *yāsēḵ*** (v. 4): forma verbal da raiz סכך (*sāḵaḵ*), no campo semântico de cobrir/proteger. O padrão verbal e a análise da forma curta permanecem provisórios até confirmação em gramática e aparato morfológico especializado.
 4. **תֶּחְסֶה — *teḥseh*** (v. 4): Qal imperfeito, 2ª pessoa masculina singular, da raiz חסה (*ḥāsāh*), “buscar refúgio, abrigar-se”. O sujeito é o interlocutor: “você encontrará abrigo/refúgio”.
 5. **יַע֥וּף — *yā‘ûp̄*** (v. 5): Qal imperfeito, 3ª pessoa masculina singular, da raiz עוף (*‘ûp̄*), “voar”. Refere-se à flecha que voa durante o dia.
 6. **יַהֲלֹךְ — *yahălōḵ*** (v. 6): Qal imperfeito, 3ª pessoa masculina singular, da raiz הלך (*hālaḵ*), “andar/caminhar”. A peste é poeticamente descrita como algo que caminha na escuridão.
@@ -682,7 +682,7 @@ As seguintes formas devem substituir as grafias anteriores em todas as ocorrênc
 - *yāsēḵ* → *yāsēḵ*.
 - *ḥāšaq* → *ḥāšaq* quando representar חָשַׁק.
 - *’aśbî‘ēhû* deve ser explicado como Hifil causativo “eu o satisfarei”, e não apenas associado ao lema “estar satisfeito”.
-- *yit·lōnān* deve ser identificado especificamente como Hitpolel, não apenas “reflexivo/intensivo”.
+- *yit·lōnān* deve ser identificado como forma verbal da raiz לון/לין, com padrão verbal ainda a confirmar; não rotular como Hitpolel sem apoio morfológico especializado.
 
 ### 22.5 Fontes de conferência morfológica
 - Westminster Leningrad Codex (WLC), texto hebraico vocalizado, consultado em interlinear digital com morfologia: https://www.scripture4all.org/OnlineInterlinear/OTpdf/psa91.pdf
@@ -815,7 +815,7 @@ Partículas e afixos devem ser analisados mesmo quando não recebem nota individ
 
 **v. 10**
 - לֹא — *lō’*: negação.
-- תְאֻנֶּה — *tə’unnēh*: forma verbal rara, tradicionalmente analisada como forma de פגע (*pāga‘*) em construção impessoal/passiva ou como forma lexical discutida; não simplificar como “acontecerá” sem registrar a dificuldade.
+- תְּאֻנֶּה — *tə’unnēh* (v. 10): forma rara e de análise discutida. O sentido contextual é “suceder/sobrevir”; raiz e padrão não são fechados nesta versão.
 - אֵלֶיךָ — *’ēleḵā*: “a você/perto de você”.
 - רָעָה — *rā‘āh*: substantivo “mal/desgraça”.
 - וְנֶגַע — *wə-nega‘*: conjunção + substantivo “golpe/aflição/praga”.
@@ -965,3 +965,32 @@ A revisão resolve parte das afirmações excessivamente categóricas e melhora 
 - uniformização final de todas as seções do documento, retirando afirmações antigas contraditórias e não apenas acrescentando ressalvas posteriores.
 
 **Registro:** v0.1.12 acrescenta revisão crítica de termos raros, documenta fontes adicionais efetivamente consultadas e corrige hipóteses morfológicas insuficientemente sustentadas. O TE permanece EM_REVISAO.
+
+
+## 26. Reconciliação editorial das análises lexicais e morfológicas — v0.1.13
+
+Esta seção consolida as decisões vigentes e prevalece sobre formulações anteriores incompatíveis. As seções históricas permanecem para preservar a trilha de revisão, mas não devem ser usadas isoladamente como orientação atual quando contradisserem este quadro.
+
+| Forma | Decisão editorial vigente |
+|---|---|
+| יִתְלוֹנָן — *yit·lōnān* (v. 1) | Raiz לון/לין, sentido “pernoitar/hospedar-se”; padrão verbal não fechado. Não afirmar Hitpolel como certeza. |
+| יָסֵךְ — *yāsēḵ* (v. 4) | Raiz סכך, sentido “cobrir/proteger”; padrão e análise da forma curta ainda provisórios. Não afirmar Hifil como certeza. |
+| יָקוּשׁ — *yāqûš* (v. 3) | Designação nominal do passarinheiro/caçador de aves no contexto de “armadilha do passarinheiro”; não tratar como verbo finito. |
+| הַוּוֹת — *hawwōṯ* (v. 3) | Campo de ruína/calamidade/destruição. “Doença devastadora” é uma opção de tradução mais estreita, não definição lexical exaustiva. |
+| וְסֹחֵרָה — *wəsōḥērāh* (v. 4) | Termo raro; provavelmente reforça imagem de proteção defensiva/abrangente. “Escudo”, “broquel” e “muralha” não são equivalências certas. |
+| קֶטֶב — *qeṭeḇ* (v. 6) | Termo raro associado a devastação/destruição e, em contextos interpretativos, pestilência. “Demônio do meio-dia” é leitura da LXX/recepção antiga, não significado lexical obrigatório do hebraico. |
+| שִׁלֻּמַת — *šillumaṯ* (v. 8) | Campo de pagamento/retribuição; “retribuição dos ímpios” é opção contextual adequada. |
+| תְּאֻנֶּה — *tə’unnēh* (v. 10) | Forma rara; sentido contextual “suceder/sobrevir”. Não atribuir com certeza à raiz פגע nem fixar binyan sem fonte especializada. |
+| חָשַׁק — *ḥāšaq* (v. 14) | Raiz חשׁק, “apegar-se/ligar-se/ter afeição intensa”; a consoante final é ק (*q*), nunca כ (*ḵ*). |
+
+### 26.1 Regras para a leitura do histórico
+1. As seções 22–25 documentam etapas e hipóteses anteriores. Quando houver divergência, prevalece o quadro da seção 26.
+2. Uma correção registrada como hipótese não se torna conclusão apenas por ter sido repetida em uma seção posterior.
+3. “Sentido contextual” não equivale automaticamente a “significado lexical único”.
+4. As decisões de tradução HNK-MAV devem ser avaliadas separadamente da classificação morfológica; uma incerteza morfológica não autoriza alterar automaticamente o texto canônico.
+5. A transliteração *ḥāšaq* é a forma correta de חָשַׁק; qualquer ocorrência histórica de *ḥāšaḵ* deve ser lida como erro já corrigido.
+
+### 26.2 Estado após reconciliação
+As principais contradições explícitas sobre יִתְלוֹנָן, יָסֵךְ e תְּאֻנֶּה foram removidas das formulações de análise corrente e subordinadas a decisões provisórias claras. O registro histórico é preservado, com precedência editorial definida. A auditoria ainda não está concluída: faltam consulta direta a léxicos/gramáticas acadêmicos identificados, colação textual documentada e revisão integral das ocorrências de cada forma no corpo do TE.
+
+**Registro:** v0.1.13 reconcilia as decisões linguísticas vigentes, corrige a nota tipográfica de חָשַׁק e estabelece precedência explícita para resolver divergências entre seções históricas. O TE permanece EM_REVISAO.
