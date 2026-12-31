@@ -2396,15 +2396,4 @@ Com a aprovação editorial do TE registrada, o TD — Terapêutico-Devocional e
 **Autoridade:** responsável editorial do projeto Bíblia HNK-MAV.  
 **Escopo da aprovação:** aprovação do conteúdo do estudo matriz Teológico-Espiritual e autorização para iniciar o desenvolvimento do TD correspondente, derivado desta versão aprovada.  
 **Limites:** esta aprovação não altera o texto canônico HNK-MAV, não aprova automaticamente o TD, o FE oficial ou o FE-NA e não equivale ao merge técnico da PR #172. Cada estudo derivado deverá passar por sua própria revisão e aprovação.  
-**Registro:** aprovação expressa recebida na conversa do projeto em 31/12/2026 (“AS”).  
-
-
-### 58.7 Registro de aprovação editorial
-
-**Decisão:** APROVADO (AS).  
-**Data:** 31/12/2026.  
-**Objeto:** TE — Salmo 91:1–16, versão 0.1.44.  
-**Autoridade:** responsável editorial do projeto Bíblia HNK-MAV.  
-**Escopo:** aprovação do conteúdo do estudo matriz Teológico-Espiritual e autorização para iniciar o TD correspondente, derivado desta versão.  
-**Limites:** esta aprovação não altera o texto canônico HNK-MAV, não aprova automaticamente o TD, o FE oficial ou o FE-NA e não substitui a aprovação individual de cada modelo.  
-**Evidência:** aprovação expressa recebida na conversa do projeto em 31/12/2026 (“AS”).  
+**Registro:** aprovação expressa recebida na conversa do projeto em 31/12/2026 (“AS”).
