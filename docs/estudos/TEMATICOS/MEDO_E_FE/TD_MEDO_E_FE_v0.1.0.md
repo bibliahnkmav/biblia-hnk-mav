@@ -269,4 +269,4 @@ Quando o medo aparecer, você não precisa enfrentá-lo com fingimento ou culpa.
 - **Status deste TD:** aprovado pelo responsável em 31/12/2026.
 - **Fidelidade:** este TD deriva do TE aprovado e não altera o texto bíblico canônico.
 - **Linguagem:** português brasileiro, natural e acessível; termos originais incluídos seletivamente com transliteração e sentido contextual.
-- **Próxima etapa:** revisão e aprovação específica do TD. A aprovação do TE não aprova automaticamente este documento nem os modelos FE e FE-NA.
+- **Próxima etapa:** TD aprovado; o FE oficial e o FE-NA seguem seus próprios processos de elaboração, revisão e aprovação.
