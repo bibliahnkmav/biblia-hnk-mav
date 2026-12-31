@@ -86,12 +86,7 @@ A narrativa não nos autoriza a dizer que toda pessoa amedrontada está em falta
 
 O salmista não diz que nunca sente medo. Ele expressa uma decisão: quando o medo aparece, confia em Deus.
 
-No hebraico, o salmo coloca lado a lado duas expressões importantes:
-
-- **אִירָא — *ʾîrāʾ*:** “temerei” ou “tenho medo”, conforme a forma e o contexto.
-- **אֶבְטָח — *ʾeḇṭāḥ*:** “confiarei”, “apoiarei minha confiança”.
-
-A força devocional está nessa relação: o medo é reconhecido, mas não recebe a palavra final. O salmista dirige sua confiança a Deus em meio à aflição.
+Na expressão original traduzida como “quando eu temer”, o salmista reconhece a experiência do medo; na declaração seguinte, expressa sua decisão de confiar em Deus. A força devocional está nessa relação: o medo é reconhecido, mas não recebe a palavra final. O salmista dirige sua confiança a Deus em meio à aflição.
 
 Não precisamos esperar que toda emoção difícil desapareça para orar. Podemos chegar diante do Senhor com sinceridade, sem máscaras e sem fingimento espiritual.
 
@@ -103,12 +98,7 @@ Não precisamos esperar que toda emoção difícil desapareça para orar. Podemo
 
 **Leitura: Mateus 26:36–46.**
 
-No Getsêmani, Jesus expressa profunda tristeza e angústia diante do sofrimento que está por vir. Mateus descreve sua aflição com palavras gregas como:
-
-- **ἀδημονεῖν — *adēmoneîn*:** estar profundamente aflito ou angustiado.
-- **περίλυπος — *perílypos*:** profundamente triste.
-
-É importante respeitar o texto: Mateus não usa ali o substantivo **φόβος — *phóbos*** para nomear a experiência de Jesus. Ainda assim, o relato mostra com clareza a intensidade de sua angústia.
+No Getsêmani, Jesus expressa profunda tristeza e angústia diante do sofrimento que está por vir. As palavras usadas no texto original comunicam uma aflição intensa e uma tristeza profunda. É importante respeitar o texto: Mateus não emprega ali o termo comum para “medo” como designação direta da experiência de Jesus. Ainda assim, o relato mostra com clareza a intensidade de sua angústia.
 
 Jesus ora, expressa sua dor e se submete à vontade do Pai. Sua oração não é fingimento nem negação do sofrimento.
 
@@ -122,11 +112,11 @@ Não use essa passagem para exigir que alguém esconda sua dor ou se envergonhe 
 
 **Leituras: Mateus 6:25–34 e 2 Timóteo 1:6–8.**
 
-Em Mateus 6, Jesus ensina sobre a preocupação com as necessidades da vida e chama seus discípulos a buscar primeiro o Reino de Deus e sua justiça. O termo grego **μεριμνάω — *merimnáō*** expressa preocupação ou inquietação. Não é o mesmo vocábulo usado em todas as passagens sobre medo.
+Em Mateus 6, Jesus ensina sobre a preocupação com as necessidades da vida e chama seus discípulos a buscar primeiro o Reino de Deus e sua justiça. A palavra usada no texto original comunica a ideia de preocupação ou inquietação. Ela não é o mesmo termo empregado em todas as passagens que falam de medo.
 
 Jesus não ensina irresponsabilidade, abandono do planejamento ou desprezo pelas necessidades materiais. Ele chama seus discípulos a não viverem dominados pela preocupação, mas a orientarem a vida pela confiança no Pai e pela prioridade do Reino.
 
-Em 2 Timóteo 1:6–8, Paulo encoraja Timóteo a não recuar do testemunho cristão por causa da oposição e do sofrimento. A palavra **δειλία — *deilía*** aponta para covardia ou disposição medrosa de recuar naquele contexto. Não significa que toda sensação de medo seja pecado.
+Em 2 Timóteo 1:6–8, Paulo encoraja Timóteo a não recuar do testemunho cristão por causa da oposição e do sofrimento. A palavra usada no texto original aponta, naquele contexto, para covardia ou disposição de recuar diante da oposição. Não significa que toda sensação de medo seja pecado.
 
 Essas passagens nos ajudam a distinguir prudência de paralisia e coragem de imprudência. A fé não nos chama a procurar perigos desnecessários, mas a permanecer fiéis ao que é correto e a agir com sabedoria.
 
@@ -143,7 +133,7 @@ Se o medo for persistente, intenso ou estiver prejudicando a vida, buscar cuidad
 
 ## 8. Uma distinção necessária — Medo humano e temor do Senhor
 
-A Bíblia também fala sobre o **temor do Senhor**. A expressão hebraica **יִרְאַת יְהוָה — *yirʾat YHWH*** aparece em textos como Provérbios 1:7 e 9:10 e Salmo 111:10, associada à reverência diante de Deus e ao princípio da sabedoria.
+A Bíblia também fala sobre o **temor do Senhor**. A expressão usada no texto original, em passagens como Provérbios 1:7 e 9:10 e Salmo 111:10, está associada à reverência diante de Deus e ao princípio da sabedoria.
 
 Esse temor não é pânico diante de um Deus imprevisível. É reconhecer sua santidade e autoridade, acolher sua instrução e orientar a vida em obediência a Ele.
 
@@ -198,7 +188,7 @@ Em nome de Jesus. Amém.
 
 **Limites:** este roteiro é apoio de exposição bíblica para até 20 minutos. Não é previsão particular, diagnóstico, tratamento ou promessa de eliminação do medo. Não presume dependência química, recuperação ou participação em NA. Não utiliza os 12 Passos nem fala em nome de qualquer irmandade.
 
-**Status:** EM ELABORACAO — minuta para revisão do responsável.  
+**Status:** EM ELABORACAO — minuta revisada para revisão do responsável.  
 **Aprovação do FE:** PENDENTE.  
 **Texto canônico:** não alterado.
 
