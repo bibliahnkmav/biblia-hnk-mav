@@ -1,214 +1,153 @@
-# TD — SALMO 91
-**Content ID:** HNK-MAV-TD-PSA-091  
-**Versão:** 0.1.0  
-**Status:** MINUTA EM DESENVOLVIMENTO — derivada do TE aprovado; aguarda revisão e aprovação próprias  
-**Passagem:** Salmo 91:1–16  
-**Texto bíblico:** HNK-MAV aprovado em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
-**Matriz exegética:** TE Salmo 91 v0.1.44 — APROVADO EDITORIALMENTE em 31/12/2026  
-**Modelo:** Terapêutico-Devocional  
-**Público:** leitura individual, reflexão, oração e aplicação espiritual  
-**Natureza:** material devocional fundamentado na exegese; não é diagnóstico, psicoterapia, prescrição clínica nem substituto de acompanhamento profissional.
-
+---
+content_id: HNK-MAV-TD-PSA-091
+study_model: TD
+version: 0.1.1
+status: EM_REVISAO
+passage_id: PSA-091
+passage_reference: Salmo 91:1–16
+te_content_id: HNK-MAV-TE-PSA-091
+te_version: 0.1.44
+date: 2026-12-31
+responsible: Ministério Amor e Verdade — responsável editorial
 ---
 
-## 1. Propósito do estudo
+# Salmo 91 — Estudo Terapêutico-Devocional
 
-Este estudo conduz o leitor a contemplar o Senhor como morada, refúgio e proteção, reconhecendo que a confiança bíblica não significa negar os perigos nem exigir uma vida sem sofrimento. O Salmo 91 convida a desenvolver uma relação de permanência e confiança em Deus. Seu ponto culminante não é a promessa de que a angústia jamais chegará, mas a declaração divina: **“estarei com ele na angústia”** (v. 15).
+> **Pré-requisito atendido:** o TE Salmo 91 v0.1.44 foi aprovado editorialmente em 31/12/2026. Esta versão do TD permanece em revisão e ainda não possui aprovação própria.
 
-O objetivo não é usar o salmo como fórmula para controlar acontecimentos, afastar toda adversidade ou provar a própria fé. É aprender a voltar-se para Deus em meio à vulnerabilidade, buscar Nele abrigo e caminhar com confiança, prudência e esperança.
+## 1. Identificação
 
-## 2. Orientação para a leitura
+- **Passagem:** Salmo 91:1–16.
+- **TE matriz aprovado:** HNK-MAV-TE-PSA-091, v0.1.44.
+- **Público e finalidade:** público geral; leitura individual, compreensão espiritual, reflexão e aplicação responsável.
+- **Mensagem central:** o Senhor é apresentado como morada, refúgio e proteção; a confiança nele não elimina a realidade da angústia, mas encontra seu fundamento na presença e no livramento de Deus.
+- **Natureza:** estudo devocional fundamentado na exegese. Não constitui diagnóstico, psicoterapia, prescrição clínica ou substituto de acompanhamento profissional.
 
-Leia o texto HNK-MAV completo, de preferência em voz alta e sem pressa. Observe as imagens que se repetem: esconderijo, sombra, abrigo, fortaleza, asas, escudo, morada e lugar seguro. Depois, leia novamente os vv. 14–16, percebendo que a voz divina encerra o salmo.
+## 2. Texto bíblico HNK-MAV aprovado
 
-Não leia as promessas como uma cobrança contra quem enfrenta sofrimento. O texto não ensina que a pessoa adoecida, ferida ou enlutada falhou na fé. Também não autoriza a exposição voluntária ao perigo. A confiança bíblica pode coexistir com prudência, busca de ajuda, tratamento e apoio de outras pessoas.
+Texto integral: [Salmo 91 — Texto HNK-MAV aprovado](../../../../01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md).
 
-## 3. Palavra e sentido — termos importantes do texto original
+A referência acima aponta para o texto canônico integral, vv. 1–16, incluindo a extensão explicativa aprovada do v. 10, que permanece separada do texto bíblico. O TD não reproduz uma versão alternativa nem altera a redação canônica.
 
-Os termos abaixo foram selecionados porque ajudam a perceber a profundidade espiritual do salmo. A forma hebraica, a transliteração e o significado contextual são apresentados a partir do TE aprovado. As explicações não substituem a leitura do versículo.
+## 3. Compreensão da passagem
 
-### 3.1 Habitar — יֹשֵׁב (*yōšēḇ*)
+### Nota de Estudo — A confiança como morada (vv. 1–2)
 
-No v. 1, a forma *yōšēḇ*, relacionada à raiz ישׁב (*yāšaḇ*), descreve quem se assenta, permanece ou habita. A imagem vai além de uma visita ocasional: aponta para permanência. Fazer do Altíssimo a morada é orientar a vida para Deus, não procurá-Lo somente nos momentos de emergência.
+O salmo começa com a imagem de quem habita no esconderijo do Altíssimo e permanece sob a sombra do Todo-Poderoso. Em seguida, a confiança é expressa em primeira pessoa: o Senhor é o meu Deus, meu abrigo e minha fortaleza. O movimento do poema apresenta mais do que uma procura ocasional por socorro: descreve uma relação de permanência e confiança.
 
-**Para refletir:** Minha relação com Deus tem sido construída também nos dias comuns, ou só me lembro de buscá-Lo quando tudo parece desabar?
+Fazer do Senhor a morada não significa viver sem medo ou nunca precisar de ajuda. Significa orientar a vida para Deus e reconhecer nele o fundamento da confiança. A fé não é uma técnica para controlar acontecimentos nem uma fórmula que obrigue Deus a agir.
 
-### 3.2 Esconderijo — סֵתֶר (*sēṯer*)
+### Nota de Estudo — Perigos reconhecidos, confiança preservada (vv. 3–13)
 
-O termo *sēṯer* indica esconderijo, lugar oculto ou abrigo. No salmo, não descreve fuga covarde da realidade, mas a imagem de encontrar em Deus um lugar de proteção e confiança.
+O texto reúne imagens intensas: armadilha, peste, terror noturno, flecha diurna, calamidade, queda de muitos, proteção sob as asas, escudo, anjos e animais perigosos. A força poética dessas imagens deve ser preservada. O salmo proclama a proteção de Deus diante de ameaças, sem transformar essa proclamação em garantia de imunidade individual contra toda doença, violência, sofrimento ou morte.
 
-**Para refletir:** Quando me sinto exposto, ameaçado ou inseguro, onde procuro abrigo? O que significa voltar meu coração para Deus sem negar a realidade do que estou vivendo?
+Os vv. 11–12 recebem um limite interpretativo explícito na tentação de Jesus (Mt 4:5–7; Lc 4:9–12): a promessa de cuidado angelical não autoriza presunção, imprudência nem colocar Deus à prova. Confiar não é procurar o perigo; é permanecer voltado para Deus enquanto se age com sabedoria e responsabilidade.
 
-### 3.3 Refúgio — מַחְסֶה (*maḥseh*)
+A redação HNK-MAV do v. 13 contém uma ampliação interpretativa aprovada. O TE explica que o hebraico apresenta quatro imagens animais e que a redação HNK-MAV as condensa e acrescenta uma aplicação explicativa. O TD preserva essa distinção e não apresenta a expansão como equivalência lexical integral.
 
-*Maḥseh* significa refúgio ou abrigo. No v. 2, a forma מַחְסִי (*maḥsî*) significa “meu refúgio”. A confissão “O Senhor é o meu Deus, meu abrigo e minha fortaleza” expressa confiança pessoal. O salmista não declara que controla Deus; declara que depende Dele.
+### Nota de Estudo — A promessa divina e a presença na angústia (vv. 14–16)
 
-**Para refletir:** Consigo falar com sinceridade sobre meus medos e, ao mesmo tempo, confessar que Deus é meu refúgio?
+Nos versículos finais, a voz divina assume a primeira pessoa. Deus declara que livrará, colocará em lugar seguro, responderá, estará com a pessoa na angústia, honrará e mostrará sua salvação. O centro pastoral da conclusão está na declaração: **“estarei com ele na angústia”** (v. 15).
 
-### 3.4 Sombra — צֵל (*ṣēl*)
+A angústia não é apresentada como prova automática de fracasso espiritual. A promessa inclui a presença de Deus justamente no sofrimento. O texto não autoriza culpar quem atravessa enfermidade, violência, luto ou crise, nem afirmar que a pessoa sofreu por não ter fé suficiente.
 
-*Ṣēl* significa “sombra”. Em ambiente de calor intenso, a sombra comunica alívio e proteção. A imagem do v. 1 apresenta o Todo-Poderoso como aquele sob cuja proteção a pessoa encontra abrigo.
+O v. 16 fala de longura de dias e de ver a salvação de Deus. Essa conclusão não deve ser reduzida a uma garantia cronológica individual ou a uma promessa de prosperidade material. O TE destaca também a nuance de satisfação/saciedade no verbo hebraico do versículo. O alcance da salvação deve ser considerado em diálogo com o conjunto das Escrituras, sem impor ao salmo uma promessa que ele não formula.
 
-**Para refletir:** Que espaço tenho reservado para descansar em Deus, em vez de viver continuamente tentando resolver tudo sozinho?
+### Nota Temática — Palavras que aprofundam a leitura
 
-### 3.5 Asas — כָּנָף (*kānāp̄*)
+As observações abaixo foram selecionadas do inventário linguístico do TE aprovado. Elas esclarecem o texto e não funcionam como fórmulas espirituais.
 
-*Kānāp̄* pode significar asa, extremidade ou aba. No v. 4, a imagem das asas comunica cuidado protetor. É uma figura poética: Deus é apresentado como aquele que acolhe e protege, não como alguém distante da fragilidade humana.
+- **Habitar — יֹשֵׁב (*yōšēḇ*):** forma relacionada à raiz ישׁב (*yāšaḇ*), com sentidos de sentar-se, permanecer ou habitar. No v. 1, reforça a imagem de permanência no abrigo do Altíssimo.
+- **Refúgio — מַחְסֶה (*maḥseh*):** abrigo ou refúgio. No v. 2, a forma מַחְסִי (*maḥsî*) significa “meu refúgio”, expressando confiança pessoal.
+- **Apegar-se — חָשַׁק (*ḥāšaq*):** ligar-se, apegar-se ou afeição intensa. No v. 14, descreve o vínculo daquele que se volta para Deus com amor.
+- **Angústia — צָרָה (*ṣārāh*):** aflição ou situação de aperto. No v. 15, aparece na declaração divina de presença: עִמּוֹ אָנֹכִי בְצָרָה (*‘immô ’ānōḵî ḇəṣārāh*) — “com ele estou Eu na angústia”.
+- **Satisfazer/saciar — אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*):** forma verbal do v. 16 relacionada à raiz שבע (*śāḇa‘*), com a ideia de satisfazer ou saciar. A nuance deve ser preservada na explicação, sem forçar uma redação pouco natural no texto canônico.
 
-**Para refletir:** Como posso receber o cuidado de Deus sem me fechar às pessoas e aos recursos de ajuda que podem ser instrumentos desse cuidado?
+## 4. Reflexão espiritual
 
-### 3.6 Fidelidade — אֱמֶת (*’ĕmeṯ*)
+O Salmo 91 convida a reconhecer Deus como refúgio sem negar o que acontece ao redor ou dentro de nós. A confiança bíblica não exige fingir que tudo está bem. O poema nomeia ameaças e, ao final, apresenta a própria declaração de Deus: Ele estará com a pessoa na angústia.
 
-*’Ĕmeṯ* pode expressar verdade, firmeza e fidelidade. No v. 4, a fidelidade de Deus aparece como escudo e proteção. A segurança do salmo está ligada ao caráter confiável de Deus, e não à capacidade humana de prever ou controlar o futuro.
+Essa verdade muda o modo de atravessar dificuldades. Em vez de interpretar toda dor como abandono ou fracasso, o leitor pode levar sua realidade a Deus, buscar sabedoria e permanecer aberto ao cuidado que também pode chegar por meio de pessoas e recursos responsáveis.
 
-**Para refletir:** Em quais momentos preciso recordar que minha esperança está no caráter de Deus, mesmo quando ainda não compreendo o que está acontecendo?
+A passagem também chama a examinar a natureza da confiança. Fazer de Deus a morada não é repetir palavras para garantir um resultado, mas reconhecer Seu caráter, apegar-se a Ele e invocá-Lo. A oração é relacionamento, não mecanismo de controle.
 
-### 3.7 Morada — מָעוֹן (*mā‘ōn*)
+## 5. Relação com a experiência humana
 
-*Mā‘ōn* significa morada ou habitação. O v. 9 retoma o tema central do início: fazer do Altíssimo a própria morada. A fé é apresentada como vínculo e direção de vida, não como repetição mecânica de palavras.
+O salmo dialoga com experiências como medo, insegurança, vulnerabilidade, sofrimento e necessidade de abrigo. Essas experiências não devem ser tratadas com vergonha. Sentir medo não prova, por si só, ausência de fé; atravessar uma crise não demonstra que Deus rejeitou alguém.
 
-**Para refletir:** Que escolhas concretas podem expressar que desejo fazer de Deus minha morada?
+A imagem da morada pode ajudar o leitor a refletir sobre onde deposita sua confiança. A imagem do escudo pode recordar que a fidelidade de Deus é o fundamento da esperança. E a declaração de presença na angústia pode oferecer consolo sem negar a necessidade de cuidado, proteção, tratamento ou apoio.
 
-### 3.8 Apegar-se — חָשַׁק (*ḥāšaq*)
+Não se deve exigir que o leitor exponha experiências íntimas, relate traumas ou revele situações pessoais para demonstrar que aplicou a passagem.
 
-A raiz *ḥāšaq* comunica apegar-se, ligar-se ou afeição intensa. No v. 14, Deus declara: “Porque se apegou a Mim com amor...”. A relação descrita não é superficial: envolve vínculo, confiança e orientação do coração para Deus.
+## 6. Contribuição terapêutica
 
-**Para refletir:** O que tem ocupado o centro da minha lealdade e confiança? Como posso fortalecer meu vínculo com Deus de maneira sincera?
+**Não foi incluída intervenção terapêutica técnica nesta versão.** Não foram utilizados protocolos clínicos, conceitos diagnósticos ou técnicas de tratamento. A dimensão de cuidado permanece pastoral e devocional: acolher a experiência humana, evitar culpabilização, incentivar prudência e reconhecer a legitimidade de buscar apoio.
 
-### 3.9 Conhecer — יָדַע (*yāḏa‘*)
+A oração, a reflexão bíblica e a comunidade de fé podem acompanhar o cuidado pessoal, mas não substituem avaliação ou acompanhamento profissional quando necessários.
 
-*Yāḏa‘* significa conhecer. No v. 14, conhecer o nome de Deus não é apenas saber uma informação; no contexto, relaciona-se ao reconhecimento de quem Ele é e à confiança em Seu caráter. Não se trata de uma senha espiritual.
+## 7. Recuperação e NA
 
-**Para refletir:** O que conheço sobre o caráter de Deus por meio das Escrituras? Como esse conhecimento influencia minhas decisões?
+**Não incluído nesta passagem/modelo.** Este TD destina-se ao público geral e não presume participação em Narcóticos Anônimos, dependência química ou processo de recuperação. Não foram utilizadas citações ou formulações atribuídas à literatura oficial de NA.
 
-### 3.10 Invocar — קָרָא (*qārā’*)
+## 8. Aplicação pessoal possível
 
-A raiz *qārā’* significa chamar ou invocar. No v. 15, o protegido invoca a Deus, e Deus promete responder. A oração é apresentada como relacionamento: a pessoa chama e Deus ouve. O texto não determina que toda resposta ocorrerá no tempo ou no formato desejado por nós.
+- Escolha um momento realista para ler o salmo e recordar as imagens de morada, refúgio e presença.
+- Ao reconhecer um medo, apresente-o a Deus com honestidade, sem se acusar por senti-lo.
+- Identifique uma atitude prudente que esteja ao seu alcance: pedir ajuda, estabelecer um limite, procurar orientação ou cuidar da própria segurança.
+- Se alguém próximo estiver sofrendo, evite julgamentos sobre sua fé. Ofereça escuta, presença e apoio responsável.
+- Quando orar, procure relacionar-se com Deus com sinceridade, sem transformar a oração em fórmula para exigir determinado resultado.
 
-**Para refletir:** O que preciso apresentar a Deus com honestidade, sem tentar controlar antecipadamente a resposta?
+Essas possibilidades não são tarefas obrigatórias nem garantias de resultado. O leitor pode escolher a que for pertinente à sua situação.
 
-### 3.11 Angústia — צָרָה (*ṣārāh*)
+## 9. Perguntas para reflexão
 
-*Ṣārāh* significa angústia, aflição ou situação apertada. A declaração central do v. 15 é: עִמּוֹ אָנֹכִי בְצָרָה (*‘immô ’ānōḵî ḇəṣārāh*) — “com ele estou Eu na angústia”. O texto não diz que a pessoa fiel nunca atravessará a angústia. Deus afirma Sua presença nela.
+1. O que significa, na prática, fazer do Senhor minha morada e não procurá-Lo apenas nos momentos de emergência?
+2. Em que situações tenho confundido confiança em Deus com a expectativa de que nada difícil acontecerá?
+3. Qual imagem do salmo — abrigo, fortaleza, asas, escudo ou presença na angústia — mais ilumina minha leitura neste momento? Por quê?
+4. Há alguma atitude prudente ou algum apoio que preciso buscar, em vez de tentar enfrentar tudo sozinho?
+5. Como posso evitar julgar a fé de alguém a partir do sofrimento que essa pessoa enfrenta?
+6. O que muda em minha oração quando entendo que posso invocar a Deus sem tentar controlar antecipadamente Sua resposta?
+7. Como a declaração “estarei com ele na angústia” sustenta minha esperança sem negar a realidade da dor?
 
-**Para refletir:** Como muda minha maneira de atravessar uma dificuldade quando lembro que Deus não me abandona nela? Que ajuda segura e concreta também posso buscar neste momento?
+## 10. Exercício/atitude prática
 
-### 3.12 Salvação — יְשׁוּעָה (*yəšû‘āh*)
+Leia novamente os vv. 14–16. Em silêncio, identifique uma preocupação que deseja apresentar a Deus. Se for útil, escreva uma frase simples começando por: “Senhor, esta é a angústia que estou vivendo...”.
 
-*Yəšû‘āh* significa salvação ou livramento. No v. 16, Deus promete fazer a pessoa ver Sua salvação. No contexto imediato, a ideia de livramento está presente; a amplitude teológica da salvação deve ser percebida em diálogo com o restante das Escrituras, sem reduzir a promessa a sucesso material ou a uma expectativa cronológica individual.
+Depois, reflita: **qual é o próximo passo prudente e possível que posso dar?** Esse passo pode envolver oração, conversa com alguém confiável, busca de orientação ou cuidado profissional. Não é necessário compartilhar o que escreveu com outras pessoas.
 
-**Para refletir:** Quando penso na salvação de Deus, consigo enxergar mais do que uma solução imediata para meus problemas?
+O exercício é opcional. Não é uma técnica para garantir livramento nem uma medida da fé do leitor.
 
-## 4. Meditação guiada por movimentos do salmo
+## 11. Oração
 
-### Movimento 1 — Fazer de Deus minha morada (vv. 1–2)
+Senhor, Tu és meu refúgio e minha fortaleza. Ensina-me a fazer de Ti minha morada nos dias comuns e nos dias difíceis. Ajuda-me a reconhecer meus medos sem ser governado por eles. Dá-me sabedoria para agir com prudência, humildade para pedir ajuda e discernimento para não confundir fé com imprudência.
 
-O salmo começa com alguém que habita no esconderijo do Altíssimo e permanece sob a sombra do Todo-Poderoso. Em seguida, essa confiança se transforma em confissão pessoal: o Senhor é meu Deus, meu abrigo e minha fortaleza.
+Quando eu atravessar a angústia, lembra-me de que Tu estás comigo. Fortalece minha confiança em Teu caráter e sustenta minha esperança. Que eu não use Tuas promessas para julgar quem sofre, mas para encontrar em Ti abrigo e aprender a oferecer cuidado ao próximo. Conduz meus passos e mantém minha vida orientada por Tua presença e por Tua salvação. Amém.
 
-A imagem de habitar nos convida a uma fé que se desenvolve no cotidiano. Não significa que nunca sentiremos medo, cansaço ou insegurança. Significa que podemos voltar a Deus, falar com Ele e orientar nossa vida por Sua presença.
-
-**Exercício de reflexão**
-- Tenho buscado a presença de Deus apenas quando preciso de uma solução?
-- Que hábito simples e possível pode me ajudar a cultivar comunhão com Ele?
-- Existe alguma preocupação que preciso apresentar a Deus com sinceridade?
-
-**Aplicação:** Separe um momento realista do dia para ler a passagem, orar e recordar o caráter de Deus. Não transforme esse momento em obrigação mecânica nem em tentativa de garantir resultados.
-
-### Movimento 2 — Confiar sem negar os perigos (vv. 3–13)
-
-O salmo nomeia armadilhas, peste, terror, flechas, calamidades e animais perigosos. A fé bíblica não exige fingir que o perigo não existe. O texto apresenta Deus como protetor diante de ameaças reais e imaginadas pelo poema em linguagem intensa.
-
-A promessa não deve ser usada para culpar quem sofre ou para desencorajar cuidados responsáveis. A própria Escritura impede uma leitura de presunção: quando Jesus é tentado a lançar-Se do templo com base na promessa dos anjos, Ele rejeita a ideia de colocar Deus à prova (Mt 4:5–7; Lc 4:9–12).
-
-Confiar em Deus não é agir de modo imprudente. É buscar Sua direção, agir com responsabilidade e não permitir que o medo seja o único orientador das decisões.
-
-**Exercício de reflexão**
-- Que perigos ou preocupações têm ocupado excessivamente meus pensamentos?
-- Há alguma atitude prudente que preciso tomar, algum limite que devo respeitar ou alguma ajuda que preciso procurar?
-- Tenho usado a fé para enfrentar a realidade ou para evitar reconhecer aquilo que necessita de cuidado?
-
-**Aplicação:** Identifique uma atitude responsável que esteja ao seu alcance. Pode ser conversar com alguém confiável, procurar orientação adequada, seguir um cuidado necessário ou interromper uma situação de risco. A oração e a responsabilidade não são inimigas.
-
-### Movimento 3 — Descansar na presença de Deus na angústia (vv. 14–16)
-
-Nos versículos finais, a voz divina assume a primeira pessoa. Deus declara que livrará, colocará em lugar seguro, responderá, estará com a pessoa na angústia, honrará e mostrará Sua salvação.
-
-O centro da promessa é precioso: “estarei com ele na angústia”. Deus não trata a angústia como prova automática de fracasso espiritual. Sua presença é afirmada justamente no lugar de aflição. O livramento pode não corresponder ao tempo, à forma ou à expectativa que imaginamos, mas o salmo nos ensina a não separar a esperança da presença de Deus.
-
-O v. 16 fala de vida longa e satisfação. A expressão hebraica אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) carrega a ideia de satisfazer ou saciar. A promessa não deve ser reduzida a uma contagem de anos nem transformada em garantia individual de longevidade biológica. O texto aponta para a generosidade do livramento e da salvação de Deus.
-
-**Exercício de reflexão**
-- O que significa para mim saber que Deus está comigo na angústia?
-- Tenho confundido a presença de Deus com a ausência de problemas?
-- Que esperança posso conservar mesmo sem conhecer ainda o desfecho da situação?
-
-**Aplicação:** Em vez de exigir que toda dificuldade desapareça imediatamente, apresente a Deus o que está vivendo e dê o próximo passo responsável. Procure apoio quando necessário. A presença de Deus não precisa ser usada para negar a necessidade de cuidado.
-
-## 5. Perguntas para aprofundamento pessoal
-
-1. Qual imagem do Salmo 91 mais fala comigo hoje: morada, sombra, refúgio, fortaleza, asas, escudo ou presença na angústia? Por quê?
-2. O que muda quando entendo que confiança é relacionamento com Deus, e não uma fórmula para controlar acontecimentos?
-3. Existe algum medo que tenho dificuldade de expressar diante de Deus?
-4. Tenho julgado a fé de alguém a partir do sofrimento que essa pessoa enfrenta? O que o próprio salmo me ensina a corrigir?
-5. Como posso unir oração, prudência e busca de ajuda?
-6. O que significa conhecer o nome de Deus e confiar em Seu caráter?
-7. Como posso permanecer esperançoso sem exigir que Deus responda exatamente como eu imagino?
-8. Que atitude concreta pode expressar minha confiança em Deus nesta semana?
-
-## 6. Verdades para guardar no coração
-
-- Deus é apresentado como morada, abrigo e fortaleza.
-- A confiança bíblica é relacionamento e permanência, não fórmula de controle.
-- Reconhecer o perigo não é falta de fé.
-- A promessa de proteção não autoriza imprudência nem permite culpar quem sofre.
-- A presença de Deus na angústia está no centro da declaração divina do salmo.
-- É legítimo orar, agir com prudência e buscar ajuda.
-- A esperança cristã não se limita à solução imediata de cada circunstância.
-- A salvação de Deus é maior do que prosperidade material ou ausência de dificuldades.
-
-## 7. Prática devocional
-
-Durante os próximos dias, retome a leitura do Salmo 91 sem pressa. Escolha uma das imagens do salmo por dia e reflita sobre ela. Não procure produzir uma emoção específica nem medir sua fé pela intensidade do que sente.
-
-Sugestão de percurso:
-- **Dia 1 — Morada:** medite nos vv. 1–2 e converse com Deus sobre o lugar que Ele ocupa em sua rotina.
-- **Dia 2 — Proteção:** medite nos vv. 3–4 e agradeça pelo cuidado de Deus, sem transformar a passagem em promessa de imunidade.
-- **Dia 3 — Medo e prudência:** medite nos vv. 5–8 e identifique uma preocupação que precisa ser entregue a Deus e enfrentada com responsabilidade.
-- **Dia 4 — Confiança:** medite nos vv. 9–13, incluindo o limite estabelecido pela tentação de Jesus. Reflita sobre a diferença entre confiar e testar Deus.
-- **Dia 5 — Vínculo:** medite no v. 14 e pense no que significa apegar-se a Deus e conhecer Seu nome.
-- **Dia 6 — Presença:** medite no v. 15 e permaneça um tempo em oração, apresentando a Deus suas angústias.
-- **Dia 7 — Salvação:** medite no v. 16 e agradeça pela esperança que vem de Deus, sem reduzir Sua salvação a resultados imediatos.
-
-Ao longo desse percurso, registre uma frase, uma oração ou uma atitude concreta que tenha surgido da leitura. Se um dia não for possível cumprir o roteiro, retome quando puder, sem culpa.
-
-## 8. Oração orientativa
-
-Senhor, Tu és meu refúgio e minha fortaleza. Ensina-me a fazer de Ti minha morada, não apenas nos momentos difíceis, mas também nos dias comuns. Ajuda-me a reconhecer meus medos sem ser governado por eles. Dá-me sabedoria para agir com prudência, humildade para pedir ajuda e discernimento para não confundir fé com imprudência.
-
-Quando eu atravessar a angústia, lembra-me de que Tu estás comigo. Fortalece minha confiança em Teu caráter, sustenta minha esperança e conduz meus passos. Que eu não use Tuas promessas para julgar quem sofre, mas para encontrar em Ti abrigo e aprender a oferecer cuidado ao próximo. Que minha vida permaneça orientada por Tua presença e por Tua salvação. Amém.
-
-## 9. Cuidado pastoral e limites de aplicação
-
-Este estudo oferece reflexão espiritual e não substitui acompanhamento médico, psicológico, terapêutico, social ou pastoral quando necessário. Buscar ajuda, receber tratamento, estabelecer limites e proteger a própria segurança não representa falta de fé.
-
-Não se deve afirmar que uma pessoa sofreu porque não confiou o suficiente, porque não orou corretamente ou porque não permaneceu no “esconderijo”. O Salmo 91 não autoriza esse tipo de acusação. Também não se deve prometer que a leitura, a oração ou a repetição de palavras impedirá toda doença, tragédia ou morte.
-
-A comunidade de fé pode expressar o cuidado de Deus por meio da escuta, da presença, do apoio responsável e do encaminhamento adequado. A aplicação deste salmo deve produzir confiança, compaixão e prudência — nunca vergonha, culpa ou pressão para esconder o sofrimento.
-
-## 10. Síntese devocional
-
-O Salmo 91 nos chama a fazer do Senhor nossa morada e a confiar em Seu cuidado. Ele não promete que nunca atravessaremos perigos ou angústias; ensina-nos que Deus é refúgio e que Sua presença permanece conosco. Podemos reconhecer nossos medos, agir com prudência, buscar ajuda e continuar esperando Nele.
+## 12. Mensagem para guardar
 
 **A proteção de Deus não é a promessa de uma vida sem tempestades, mas a segurança de que a tempestade não terá a palavra final.**
 
-## 11. Rastreabilidade e controle editorial
+Essa frase é uma síntese teológico-pastoral aprovada no trabalho do TE, não uma tradução literal de um versículo. O Salmo 91 sustenta a esperança ao apresentar Deus como refúgio e ao declarar Sua presença na angústia.
 
-- **Matriz obrigatória:** TE Salmo 91 v0.1.44, aprovado editorialmente em 31/12/2026.
-- **Texto canônico:** arquivo HNK-MAV aprovado do Salmo 91; reproduções neste estudo limitam-se a citações curtas.
-- **Termos hebraicos:** selecionados do inventário lexical do TE; não foram acrescentados significados independentes da matriz.
-- **Interpretação central:** presença de Deus na angústia (v. 15), limites de uma leitura de imunidade e rejeição da presunção a partir de Mt 4:5–7 e Lc 4:9–12.
-- **Status desta versão:** minuta para revisão; não aprovada.
-- **Próximas verificações:** revisão cruzada versículo a versículo com o TE e o texto canônico; auditoria de transliterações; revisão pastoral da linguagem; aprovação editorial própria do TD.
-- **Dependências:** o FE oficial somente poderá ser desenvolvido após a aprovação deste TD. O FE-NA exige elaboração contextual própria e aprovação independente.
+## 13. Fontes e rastreabilidade
 
-**Regra de integridade:** este TD não altera o texto canônico, não modifica decisões aprovadas do TE e não antecipa aprovação do FE ou FE-NA.
+- **Fonte matriz:** TE Salmo 91, HNK-MAV-TE-PSA-091, versão 0.1.44, aprovado editorialmente em 31/12/2026.
+- **Texto bíblico:** Salmo 91 — Texto HNK-MAV aprovado, vv. 1–16, arquivo canônico do repositório.
+- **Relações canônicas utilizadas:** Mt 4:5–7 e Lc 4:9–12, conforme a análise do TE, para estabelecer o limite contra a presunção e o ato de colocar Deus à prova.
+- **Fontes complementares:** não foram introduzidas fontes terapêuticas, clínicas ou de NA nesta versão.
+- **Proveniência linguística:** termos hebraicos selecionados do inventário do TE aprovado; não foi realizada nova pesquisa lexical independente durante a redação do TD.
+
+## 14. Salvaguardas e checklist
+
+- [x] TE matriz aprovado e identificado.
+- [x] Texto bíblico canônico preservado e apontado sem reescrita.
+- [x] Exegese, interpretação e aplicação distinguidas.
+- [x] Nenhum diagnóstico ou prescrição.
+- [x] Nenhuma promessa de cura ou imunidade.
+- [x] NA não utilizado; público geral preservado.
+- [x] Aplicações voluntárias, realistas e seguras.
+- [ ] Revisão de leitura em voz alta e clareza concluída.
+- [ ] Revisão cruzada final com o TE e o texto canônico concluída.
+- [ ] Aprovação própria do TD registrada.
+
+**Status editorial:** EM_REVISAO. Esta versão não está aprovada. O FE oficial permanece bloqueado até a aprovação expressa do TD. O FE-NA, se pertinente à passagem, terá desenvolvimento e aprovação próprios.
