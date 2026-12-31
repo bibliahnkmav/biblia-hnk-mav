@@ -1,7 +1,7 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.43  
-**Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
+**Versão:** 0.1.44  
+**Status:** CONCLUÍDA PARA APROVAÇÃO EDITORIAL — elaboração e auditoria exegética encerradas; limitações documentais explicitadas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
 **Modelo:** Teológico-Espiritual  
