@@ -285,7 +285,7 @@ AMP, ACF e KJV-PT são recursos de comparação. Suas escolhas e expansões não
 
 ### 10.5. Registro e decisão
 
-Para cada passagem com questão textual relevante, registrar: leitura e idioma; edição e testemunhos efetivamente consultados; evidência externa e interna; variantes; implicação para a tradução; alternativas e grau de certeza; numeração adotada; proposta HNK-MAV e status. Declarar lacunas de acesso.
+Utilizar o modelo `00_GOVERNANCA/TEMPLATES/FICHA_PROVENIENCIA_TEXTUAL_LIVRO_PASSAGEM.md` para cada livro/passagem com questão textual relevante. Registrar: leitura e idioma; edição e testemunhos efetivamente consultados; evidência externa e interna; variantes; implicação para a tradução; alternativas e grau de certeza; numeração adotada; proposta HNK-MAV e status. Declarar lacunas de acesso.
 
 Nenhuma variante ou divergência de numeração autoriza alteração automática de texto canônico. Toda revisão de texto aprovado exige proposta fundamentada e aprovação editorial específica.
 
