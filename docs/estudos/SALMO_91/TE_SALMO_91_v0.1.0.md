@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.32  
+**Versão:** 0.1.33  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -10,7 +10,7 @@
 ## 1. Objetivo e delimitação
 Investigar como o Salmo 91 apresenta a confiança no Senhor como abrigo, proteção, presença e livramento, examinando suas imagens, mudanças de voz, promessas e limites. A pesquisa deve preservar a força das afirmações do salmo sem convertê-las em garantia de imunidade a sofrimento, doença, violência ou crise.
 
-A redação HNK-MAV aprovada é a base editorial. As expansões interpretativas já aprovadas — especialmente nos vv. 10, 13 e 14 — devem ser identificadas como tais e avaliadas à luz do texto hebraico, sem reabrir o texto canônico nesta etapa.
+A redação HNK-MAV aprovada é a base editorial. As expansões interpretativas já aprovadas — especialmente nos vv. 9, 10, 13 e 14 — devem ser identificadas como tais e avaliadas à luz do texto hebraico, sem reabrir o texto canônico nesta etapa.
 
 ## 2. Texto bíblico de referência
 Utilizar integralmente o texto HNK-MAV aprovado no arquivo canônico indicado acima. Para evitar duplicação divergente, esta minuta não reproduz uma segunda cópia do texto. A versão aprovada contém 16 versículos e uma extensão explicativa complementar do v. 10, claramente separada do texto bíblico.
@@ -101,7 +101,7 @@ Texto principal: Texto Massorético hebraico. As entradas distinguem forma efeti
 - **וְאַרְאֵהוּ — *wə’ar’ēhû*:** Hifil yiqtol 1cs de ראה (*rā’āh*), ver, com sufixo 3ms: eu lhe mostrarei/farei ver.
 - **בִּישׁוּעָתִי — *bîšû‘āṯî*:** em/com + יְשׁוּעָה (*yəšû‘āh*, salvação/livramento) + sufixo 1cs: minha salvação/meu livramento. No contexto imediato, “livramento” é possível; a amplitude teológica depende do contexto canônico.
 
-## 6. Exposição inicial por unidade
+## 6. Exposição exegética por unidade
 ### 6.1 vv. 1–2 — A morada da confiança
 O salmo começa com a imagem de permanência no esconderijo do Altíssimo e sob a sombra do Todo-Poderoso. A confiança não é apresentada como técnica ou fórmula, mas como habitação e relação com Deus. O v. 2 verbaliza essa confiança: o Senhor é refúgio, fortaleza e Deus em quem se confia.
 
@@ -114,7 +114,7 @@ O v. 9 retoma a imagem da morada, mas sua sintaxe e a mudança de pessoa são de
 ### 6.4 vv. 14–16 — A palavra do próprio Deus
 A voz divina confirma a relação descrita: apego amoroso, conhecimento do nome, invocação e resposta. O centro pastoral é particularmente claro no v. 15: Deus declara estar com a pessoa na angústia, além de livrar e honrar. O v. 16 conclui com vida longa e visão da salvação divina. O alcance da promessa deve ser lido no gênero poético e no cânon, sem transformar “vida longa” em garantia cronológica individual ou negar a experiência de sofrimento dos fiéis.
 
-## 7. Síntese teológica provisória
+## 7. Síntese teológica
 O Salmo 91 proclama a confiança no Senhor como morada, refúgio e proteção diante de perigos reais e ameaças extremas. A segurança nasce do relacionamento com Deus, expresso em habitar, confiar, apegar-se, conhecer Seu nome e invocá-Lo. A promessa não apaga a realidade da angústia: Deus afirma Sua presença nela. A proteção divina é forte e abrangente na linguagem do poema, mas não pode ser transformada em fórmula de imunidade, incentivo à imprudência ou condenação de quem sofre.
 
 A diretriz editorial aprovada para esta passagem permanece: **“A proteção de Deus não é a promessa de uma vida sem tempestades, mas a segurança de que a tempestade não terá a palavra final.”** Trata-se de síntese teológico-pastoral, não de tradução lexical.
@@ -188,7 +188,7 @@ Esta versão ainda não documenta consulta direta a BDB, HALOT, DCH, léxicos de
 - Auditar se as expansões editoriais do texto aprovado estão corretamente identificadas e se não foram tratadas como tradução literal.
 - Revisar a bibliografia e acrescentar referências completas de edição, páginas e datas de acesso.
 
-## 13. Conclusão provisória
+## 13. Conclusão
 O Salmo 91 não ensina uma vida sem perigo; proclama que o Altíssimo é morada e refúgio e que a pessoa que Nele confia não está abandonada na angústia. A proteção é afirmada com linguagem poética forte, mas a própria passagem culmina não apenas no livramento, e sim na presença de Deus durante a aflição. A leitura fiel deve sustentar simultaneamente a força da promessa, a realidade do sofrimento e os limites que o próprio cânon estabelece contra a presunção.
 
 **Status editorial:** EM_REVISAO. Esta minuta não está aprovada e não autoriza o início do TD, FE ou FE-NA. O texto bíblico canônico permanece inalterado.
@@ -1868,3 +1868,53 @@ A consolidação distingue formas flexionadas de lemas/raízes, explicita morfol
 **Limite:** esta etapa harmoniza o documento internamente. Não equivale a nova colação independente de cada forma com uma edição crítica impressa nem a consulta direta a BDB/HALOT. A auditoria final ainda deve verificar a exposição, as conclusões, as fontes e a correspondência integral com o texto hebraico adotado.
 
 **Status:** TE Salmo 91 v0.1.32 — EM_REVISAO. Seção lexical principal consolidada; próxima etapa: auditoria final de coerência do documento inteiro. Texto canônico HNK-MAV inalterado.
+
+
+## 46. Auditoria final de coerência exegética, teológica e editorial — v0.1.33
+
+### 46.1 Coerência estrutural e literária
+A exposição dos vv. 1–16 acompanha adequadamente os quatro movimentos identificados na seção 4: confissão inicial (vv. 1–2), discurso de proteção (vv. 3–8), retomada da morada e proteção angelical (vv. 9–13) e resposta divina (vv. 14–16). A divisão é uma proposta literária plausível, não uma estrutura formal explicitamente marcada no poema.
+
+A seção 6 foi renomeada de “Exposição inicial” para “Exposição exegética”, pois já incorpora a análise consolidada. As seções 7 e 13 também tiveram removido o adjetivo “provisória” no título, sem que isso signifique aprovação editorial do estudo.
+
+### 46.2 Coerência exegética e lexical
+1. A seção 5 apresenta o inventário lexical consolidado e distingue formas flexionadas, lemas, raízes e sentidos contextuais. Deve continuar sendo a referência principal para o vocabulário hebraico.
+2. As seções 41–44 permanecem como histórico de auditoria. Em caso de divergência de redação entre o histórico e a seção 5, prevalece a seção 5, desde que a forma tenha sido incorporada com justificativa e sem ocultar uma incerteza real.
+3. As análises de יָסֶךְ (*yāsēḵ*), תְּאֻנֶּה (*tə’unnēh*) e de termos raros como וְסֹחֵרָה (*wəsōḥērāh*) continuam explicitamente provisórias. Não se declara encerrada sua análise lexical.
+4. A transliteração de מִדֶּבֶר foi normalizada no inventário para *middeḇer*. O histórico mantém a forma antiga apenas como registro de correção; ela não é variante editorial vigente.
+5. O v. 13 preserva a distinção entre os quatro substantivos hebraicos e a condensação interpretativa da redação HNK-MAV. Não se deve apresentar “leão e cobra” como tradução individual e exaustiva dos quatro termos.
+6. O v. 14 distingue o sentido lexical de חָשַׁק (*ḥāšaq*) da explicitação “pôs em mim seu amor”. O texto HNK-MAV é mantido, mas a expansão não deve ser apresentada como tradução palavra por palavra.
+7. O v. 16 preserva a nuance causativa de אַשְׂבִּיעֵהוּ (*’aśbî‘ēhû*) e não transforma “longura de dias” em garantia de longevidade biológica ilimitada.
+
+### 46.3 Coerência teológica e canônica
+A tese central está consistente com o movimento do salmo: Deus é refúgio e proteção; o poema proclama segurança com linguagem forte; a promessa inclui a presença divina na angústia (v. 15). A leitura não deve converter o poema em imunidade física universal, prosperidade automática ou técnica de manipulação espiritual.
+
+A utilização de Mt 4:5–7 e Lc 4:9–12 como limite canônico para a leitura dos vv. 11–12 é pertinente: a própria narrativa da tentação rejeita o uso presunçoso da promessa para testar Deus. As relações com Rm 8:35–39, 2Co 1:8–10 e 2Tm 4:16–18 são diálogos canônicos e não equivalências lexicais do salmo; a seção 9 já faz essa distinção.
+
+A frase “A proteção de Deus não é a promessa de uma vida sem tempestades, mas a segurança de que a tempestade não terá a palavra final” permanece identificada como síntese teológico-pastoral, não como tradução nem citação literal.
+
+### 46.4 Auditoria das expansões editoriais HNK-MAV
+As expansões devem ser sempre distinguidas do texto hebraico:
+- v. 9: “você declara” explicita uma leitura sintática/interlocutória; não corresponde a verbo independente expresso no hebraico.
+- v. 10: a extensão explicativa do texto aprovado deve permanecer identificada como expansão editorial e não como palavra adicional do Texto Massorético.
+- v. 13: a condensação das imagens animais e a explicação sobre intimidação/engano são interpretativas.
+- v. 14: “pôs em mim seu amor” comunica a força relacional de חָשַׁק (*ḥāšaq*), mas não é uma equivalência lexical exclusiva.
+Nenhuma alteração foi feita no texto canônico.
+
+### 46.5 Rastreabilidade e limites bibliográficos
+O próprio documento reconhece que ainda não houve consulta direta a BDB, HALOT ou DCH, nem colação integral com uma edição crítica impressa do Texto Massorético, da Septuaginta ou da Peshitta. A comparação textual e as análises linguísticas permanecem limitadas às fontes digitais e secundárias descritas no histórico. Portanto, esta auditoria verifica coerência interna e adequação do argumento; não certifica uma auditoria filológica independente completa.
+
+As referências bíblicas e bibliográficas listadas na seção 11 ainda precisam de conferência editorial final de dados de edição, páginas e correspondência exata entre cada afirmação e sua fonte. Nenhuma fonte não consultada foi promovida à condição de fonte utilizada.
+
+### 46.6 Pendências remanescentes antes da aprovação do TE
+1. Conferência final do texto hebraico versículo a versículo com edição-base explicitamente identificada.
+2. Conferência das formas mais discutidas e dos termos raros com gramática e léxicos especializados acessíveis.
+3. Revisão da transliteração integral, inclusive diacríticos, segmentação de partículas e sufixos.
+4. Conferência documental das variantes da Septuaginta e Peshitta citadas nas seções históricas do documento.
+5. Verificação das referências bibliográficas, páginas e links.
+6. Revisão tipográfica final para remover duplicações residuais e garantir que os registros históricos não contradigam o inventário vigente.
+
+### 46.7 Resultado da auditoria
+A exposição e a síntese teológica estão coerentes com a tese central e com os limites interpretativos estabelecidos. Não foi identificado motivo para reabrir o texto canônico HNK-MAV nesta etapa. Entretanto, as pendências filológicas e bibliográficas acima impedem declarar o TE como tecnicamente encerrado ou pronto para aprovação final.
+
+**Status:** TE Salmo 91 v0.1.33 — EM_REVISAO. Auditoria final de coerência interna concluída; pendente conferência documental e filológica final. Texto canônico HNK-MAV inalterado. TD, FE e FE-NA não iniciados.
