@@ -12,7 +12,7 @@ foundation_te: docs/estudos/TEMATICOS/O_MEDO/TE_O_MEDO_v1.0.0.md
 foundation_te_version: 1.0.0
 dialogue_td: docs/estudos/TEMATICOS/O_MEDO/TD_O_MEDO_v1.0.0.md
 dialogue_td_version: 1.0.0
-dialogue_fe: docs/estudos/TEMATICOS/O_MEDO/FE_O_MEDO_v1.0.0.md
+dialogue_fe: docs/estudos/TEMATICOS/O_MEDO/FE_O_MEDO_v1.1.0.md
 na_reference: "Narcóticos Anônimos, Guia Introdutório para NA, versão em português brasileiro publicada por NA World Services; especialmente as seções de acolhimento, Passo Dez e Só por hoje."
 branch: revisao/linguagem-simples-fe-medo
 ---
@@ -182,7 +182,7 @@ As perguntas, exemplos e orientações de acolhimento são aplicações deste ro
 
 **Fundamento matriz:** TE — O Medo v1.0.0, aprovado em 31/12/2026.  
 **Diálogo devocional:** TD — O Medo v1.0.0, aprovado em 31/12/2026.  
-**Diálogo com o FE oficial:** FE — O Medo v1.0.0, aprovado em 31/12/2026; proposta de linguagem simples em FE — O Medo v1.1.0, ainda em revisão.  
+**Diálogo com o FE oficial:** FE — O Medo v1.1.0, em revisão de linguagem simples; sua versão anterior, v1.0.0, foi aprovada em 31/12/2026.  
 **Literatura contextual:** Guia Introdutório para NA, fonte oficial de NA World Services, versão em português brasileiro consultada em 31/12/2026.
 
 **Status:** EM_REVISAO — proposta de atualização da linguagem simples.  
