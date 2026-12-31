@@ -999,3 +999,34 @@ Arquivo normativo: `00_GOVERNANCA/DECISOES/DEC-2026-12-20-005-SEGMENTACAO-FE-FE-
 
 ### Atualização do histórico — versão 1.0.3
 - 20/12/2026: inclusão da DEC-2026-12-20-005 e distinção operacional entre FE oficial e FE-NA.
+
+---
+
+## Atualização de governança — política de base textual e numeração (31/12/2026)
+
+**Decisão vigente:** HNK-MAV-DEC-2026-12-31-BASE-TEXTUAL-001. A política foi aprovada em 31/12/2026 e está registrada em:
+
+- Política: `00_GOVERNANCA/PROPOSTA_BASE_TEXTUAL_NUMERACAO_E_COTEJO_HNK_MAV_v0.1.0.md` (versão interna 1.0.0; APROVADO).
+- Decisão: `00_GOVERNANCA/DECISAO_EDITORIAL_BASE_TEXTUAL_NUMERACAO_E_COTEJO_2026-12-31.md`.
+
+### Síntese obrigatória
+
+1. **Antigo Testamento:** Texto Massorético como texto-base hebraico principal de trabalho. Usar BHS quando não houver fascículo BHQ publicado para o livro; usar BHQ quando disponível. Registrar a edição efetivamente consultada.
+2. **Novo Testamento:** NA28 como edição grega principal de trabalho; UBS5 como recurso complementar para variantes relevantes à tradução.
+3. **Numeração:** padrão hebraico/masorético para exibição do Antigo Testamento, com correspondência documentada para sistemas grego/latino quando houver divergência. Para o Novo Testamento, seguir a numeração da edição grega de referência.
+4. **Peshitta:** testemunho antigo prioritário de consulta quando pertinente, sem adoção automática como texto-base exclusivo.
+5. **AMP, ACF e KJV-PT:** traduções de comparação; não substituem a análise dos idiomas originais nem funcionam como autoridade textual independente.
+
+### Salvaguardas
+
+- A política orienta trabalhos futuros; não altera retroativamente textos canônicos aprovados.
+- Variantes relevantes exigem análise de evidência externa e interna, contexto, gramática, vocabulário, estilo e história de transmissão.
+- LXX, DSS, Peshitta, Targumim, Vulgata e demais testemunhos devem ser registrados somente quando efetivamente consultados e pertinentes.
+- Toda pesquisa deve declarar edição, testemunhos realmente acessados, limitações, sistema de numeração e proveniência.
+- Nenhuma alteração de texto canônico decorre automaticamente da escolha de uma edição-base; continua necessária proposta e aprovação editorial específica.
+- A aprovação da política não inicia nem aprova TE, TD, FE ou FE-NA.
+
+### Histórico
+
+- **Versão interna 1.0.3:** histórico anterior, com decisões até 20/12/2026.
+- **Atualização 31/12/2026:** incorporação da política aprovada de base textual, numeração e cotejo. O histórico anterior é preservado; esta atualização não altera o status de textos canônicos nem de estudos.

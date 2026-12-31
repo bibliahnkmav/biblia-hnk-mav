@@ -1,3 +1,29 @@
+# [1.7.9] — 2026-12-31
+- Aplicação-piloto da ficha de proveniência textual em Salmos 23 e 91, com registros individuais e relatório. Os pilotos são documentais e permanecem com limitações: não houve consulta direta a BHS/BHQ, aparatos da LXX/Peshitta ou comparação direta AMP/ACF/KJV-PT.
+- O piloto identificou necessidade de registrar tipo de questão, estado de acesso por fonte e divergências documentais internas. Template atualizado para versão 1.1.0.
+- No Salmo 91, foi identificada divergência entre nota histórica que registra TE não iniciado e arquivo TE existente com versão interna 0.1.15/status EM_REVISAO. A divergência foi documentada sem resolução presumida.
+- Nenhum texto canônico alterado; nenhuma ficha recebeu aprovação de proveniência textual completa; nenhum TD/FE/FE-NA foi aprovado.
+
+# [1.7.8] — 2026-12-31
+- Criado o modelo oficial `00_GOVERNANCA/TEMPLATES/FICHA_PROVENIENCIA_TEXTUAL_LIVRO_PASSAGEM.md` (v1.0.0), com campos para edição-base, testemunhos antigos, variantes, numeração, traduções comparadas, avaliação, impacto tradutório, status e aprovações.
+- Protocolo de Produção dos Estudos atualizado para exigir o uso da ficha nas passagens com questão textual relevante.
+- A ficha não altera nem aprova texto canônico e não inicia automaticamente TE, TD, FE ou FE-NA.
+
+# [1.7.7] — 2026-12-31
+- Integrada a política aprovada de base textual, numeração e cotejo ao Guia Mestre, aos Princípios Editoriais Consolidados e ao Protocolo de Produção dos Estudos.
+- Protocolo atualizado para versão 1.1.0, com requisitos de proveniência textual e salvaguarda de revisão de TE diante de nova evidência.
+- Preservados os status e decisões anteriores; esta atualização não inicia estudos nem altera textos canônicos.
+
+# [1.7.6] — 2026-12-31
+- Aprovada a política HNK-MAV de base textual, numeração e cotejo: MT com BHS/BHQ conforme disponibilidade para AT; NA28 com UBS5 como apoio para NT; numeração hebraica/masorética como padrão do AT; Peshitta como testemunho prioritário de consulta quando pertinente; AMP, ACF e KJV-PT como traduções de comparação.
+- Criado o registro formal `00_GOVERNANCA/DECISAO_EDITORIAL_BASE_TEXTUAL_NUMERACAO_E_COTEJO_2026-12-31.md`; documento de política atualizado para versão interna 1.0.0 e status APROVADO.
+- A política orienta trabalhos futuros e não altera retroativamente textos canônicos. Cotejo e qualquer revisão de texto aprovado continuam sujeitos ao fluxo e à aprovação editorial específicos.
+
+# [1.7.5] — 2026-12-31
+- Criada proposta de política para bases textuais do AT e NT, testemunhos antigos, numeração, traduções de comparação e ficha de proveniência. Status: proposta aguardando decisão editorial; não aplicada aos textos canônicos.
+- Recomendada para deliberação: MT/BHS com BHQ quando disponível para AT; NA28 com UBS5 como apoio para NT; numeração hebraica/masorética para exibição do AT com correspondência; Peshitta e LXX como testemunhos a avaliar, não como substitutos automáticos do texto-base.
+- Nenhum texto canônico alterado, nenhuma numeração do índice alterada e nenhum estudo oficial iniciado.
+
 # [1.7.4] — 2026-12-31
 - Refinada a extração automatizada para separar intervalos e versículos múltiplos dentro de cada referência, respeitando referências cruzadas a outros livros. Foram conferidos 363 segmentos de referência nas 248 linhas do índice, abrangendo os 150 Salmos, contra a tabela de contagem BSB; nenhum segmento ultrapassa o limite BSB informado.
 - Corrigida a contagem preliminar de 335 para 363 segmentos; o resultado permanece sem intervalos fora dos limites BSB. A BSB é apenas controle de versificação, não texto-base canônico HNK-MAV.

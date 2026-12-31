@@ -1,7 +1,7 @@
 ---
 id: PROT-ESTUDOS-HNK-001
 tipo: protocolo-de-producao-de-estudos-biblicos
-versao: 1.0.1
+versao: 1.1.0
 data: 2026-12-20
 status: APROVADO_PELO_RESPONSAVEL — PUBLICADO TECNICAMENTE
 aplica-se-a: todas as passagens bíblicas da Bíblia HNK-MAV
@@ -256,3 +256,47 @@ Se esses documentos ainda estiverem em revisão ou tiverem status diferente, res
 |---|---|---|
 | 1.0.0 | 2026-12-20 | Primeira versão do protocolo, aprovada pelo responsável no contexto do projeto. |
 | 1.0.1 | 2026-12-20 | Alinhamento da dependência FE oficial → TD aprovado, com linhagem explícita do TE, revisão cruzada e atualização do estado de publicação técnica; sem alteração da autoridade ou do status EM_REVISAO da especificação operacional. |
+
+
+## 10. Política de base textual, numeração e cotejo
+
+A produção de estudos, pesquisas textuais, traduções e revisões deve observar a política editorial aprovada em 31/12/2026 (decisão HNK-MAV-DEC-2026-12-31-BASE-TEXTUAL-001).
+
+### 10.1. Edições-base de trabalho
+
+- **Antigo Testamento:** MT como texto-base hebraico principal; BHS como edição de referência quando não houver fascículo BHQ publicado para o livro; BHQ quando disponível.
+- **Novo Testamento:** NA28 como edição grega principal; UBS5 como recurso complementar para variantes relevantes à tradução.
+- Registrar sempre a edição, revisão e recurso efetivamente consultados. Não declarar consulta a aparato, manuscrito ou edição que não foi efetivamente acessado.
+
+### 10.2. Testemunhos antigos
+
+A Septuaginta, a Peshitta, os Manuscritos do Mar Morto, Targumim, Vulgata e outros testemunhos devem ser examinados quando forem pertinentes à passagem e estiverem acessíveis. A Peshitta é testemunho antigo prioritário de consulta, mas não substitui automaticamente o texto-base hebraico ou grego. A relação textual deve ser avaliada por livro e passagem.
+
+### 10.3. Numeração
+
+- No Antigo Testamento, utilizar a numeração hebraica/masorética como padrão de exibição, inclusive em Salmos.
+- Documentar correspondências com a numeração grega/latina quando houver divergência, distinguindo capítulos, versículos e superscrições.
+- No Novo Testamento, seguir a numeração da edição grega de referência e registrar diferenças relevantes.
+- Não transferir silenciosamente a numeração de uma tradução de comparação para o texto HNK-MAV.
+
+### 10.4. Traduções de comparação
+
+AMP, ACF e KJV-PT são recursos de comparação. Suas escolhas e expansões não substituem a análise dos idiomas originais nem devem ser importadas automaticamente para o texto HNK-MAV.
+
+### 10.5. Registro e decisão
+
+Utilizar o modelo `00_GOVERNANCA/TEMPLATES/FICHA_PROVENIENCIA_TEXTUAL_LIVRO_PASSAGEM.md` para cada livro/passagem com questão textual relevante. Registrar: leitura e idioma; edição e testemunhos efetivamente consultados; evidência externa e interna; variantes; implicação para a tradução; alternativas e grau de certeza; numeração adotada; proposta HNK-MAV e status. Declarar lacunas de acesso.
+
+Nenhuma variante ou divergência de numeração autoriza alteração automática de texto canônico. Toda revisão de texto aprovado exige proposta fundamentada e aprovação editorial específica.
+
+### 10.6. Relação com o fluxo TE/TD/FE
+
+O TE deve apresentar a base textual e a proveniência pertinentes antes da interpretação teológica. O TD e o FE devem derivar do TE aprovado e preservar as conclusões textuais relevantes, sem reabrir ou simplificar variantes de modo enganoso. Quando surgir evidência textual nova com potencial de alterar uma conclusão, registrar a questão e submetê-la à revisão do TE, sem alterar silenciosamente os modelos derivados.
+
+Esta seção não inicia estudos nem altera o status de qualquer passagem.
+
+## 11. Histórico de versão
+
+| Versão | Data | Alteração |
+|---|---|---|
+| 1.1.0 | 2026-12-31 | Incorporação da política aprovada de base textual, numeração, testemunhos e proveniência textual; sem alteração do fluxo de aprovação TE/TD/FE. |
