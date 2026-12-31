@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.15  
+**Versão:** 0.1.16  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1113,3 +1113,71 @@ Os vv. 5–6 organizam ameaças em pares temporais e imagéticos: noite/dia, ter
 6. Não se propõe alteração ao texto HNK-MAV nesta etapa. Toda diferença entre tradução e explicação será identificada como explicitação ou aplicação editorial.
 
 **Resultado:** os vv. 5–8 receberam análise lexical e morfossintática ampliada. O TE permanece EM_REVISAO; a auditoria detalhada dos vv. 9–16 e a colação documentada dos testemunhos antigos continuam pendentes.
+
+
+## 29. Auditoria lexical e morfossintática dos vv. 9–12 — v0.1.16
+
+### 29.1 v. 9 — כִּי־אַתָּה יְהוָה מַחְסִי...
+**Texto hebraico (MT):** כִּי־אַתָּה יְהוָה מַחְסִי עֶלְיוֹן שַׂמְתָּ מְעוֹנֶךָ
+
+- **כִּי — *kî***: conjunção que pode introduzir “pois/porque” ou, conforme a construção, reforçar a declaração. Aqui conecta o versículo ao argumento anterior.
+- **אַתָּה — *’attāh***: pronome independente, 2ª pessoa masculina singular, “tu/você”. A presença do pronome dá destaque ao interlocutor.
+- **יְהוָה — *YHWH***: nome próprio divino, tradicionalmente representado em português por “SENHOR”. A vocalização massorética lida em conjunto com as consoantes יהוה não deve ser confundida com uma reconstrução segura da pronúncia antiga.
+- **מַחְסִי — *maḥsî***: substantivo מַחְסֶה (*maḥseh*, “refúgio”) com sufixo de 1ª pessoa comum singular: “meu refúgio”.
+- **עֶלְיוֹן — *‘elyōn***: adjetivo “altíssimo/elevado”, aqui usado como título divino substantivado: “Altíssimo”.
+- **שַׂמְתָּ — *śamtā***: Qal perfeito, 2ª pessoa masculina singular, da raiz שׂים (*śîm*), “pôr, colocar, estabelecer”. “Tu puseste/estabeleceste”.
+- **מְעוֹנֶךָ — *mə‘ōneḵā***: substantivo מָעוֹן (*mā‘ōn*, “morada, habitação, abrigo”) com sufixo 2ª pessoa masculina singular: “tua morada”.
+
+**Sintaxe e variante de leitura:** o Texto Massorético apresenta uma construção difícil: “Pois tu, YHWH, [és] meu refúgio; o Altíssimo fizeste tua morada”, ou, conforme a segmentação e a pontuação interpretativa, uma declaração em que o destinatário fez do Altíssimo sua morada. O hebraico não contém um verbo equivalente a “declarar”. A Septuaginta apresenta uma leitura distinta, “tu, Senhor, és minha esperança; fizeste do Altíssimo teu refúgio”, com diferenças de vocabulário e de pessoa gramatical. Essa diferença deve ser apresentada como testemunho de interpretação/tradição textual, sem concluir automaticamente que a LXX preserva uma Vorlage hebraica diferente. A explicitação “você declara” na redação HNK-MAV é editorial e interpretativa; não corresponde a uma palavra hebraica expressa.
+
+### 29.2 v. 10 — לֹא־תְאֻנֶּה אֵלֶיךָ רָעָה...
+**Texto hebraico (MT):** לֹא־תְאֻנֶּה אֵלֶיךָ רָעָה וְנֶגַע לֹא־יִקְרַב בְּאָהֳלֶךָ
+
+- **לֹא — *lō’***: partícula de negação.
+- **תְּאֻנֶּה — *tə’unnēh***: forma verbal rara e de análise morfológica discutida. No contexto, expressa “acontecer/suceder/sobrevir”. Não atribuir com certeza uma raiz ou binyan sem confirmação em léxico e gramática especializados. A tradução contextual “não sobrevirá” comunica o sentido geral, mas não resolve a análise da forma.
+- **אֵלֶיךָ — *’ēleḵā***: preposição אֶל (*’el*, “a/para/em direção a”) com sufixo 2ª pessoa masculina singular: “a ti/contra ti”.
+- **רָעָה — *rā‘āh***: substantivo feminino singular de רַע (*ra‘*, “mal, dano, calamidade”), aqui “mal/calamidade”. Não reduzir automaticamente a “pecado moral”; o contexto trata de ameaça e dano.
+- **וְנֶגַע — *wə-nega‘***: conjunção וְ (*wə*, “e”) + נֶגַע (*nega‘*), substantivo masculino singular, “praga, golpe, aflição, flagelo”. O termo pode designar uma afecção ou calamidade; o contexto e a tradução adotada determinam a nuance.
+- **לֹא־יִקְרַב — *lō’-yiqraḇ***: לֹא, negação + Qal imperfeito yiqtol, 3ª pessoa masculina singular, da raiz קרב (*qāraḇ*, “aproximar-se”): “não se aproximará”.
+- **בְּאָהֳלֶךָ — *bə-’ohŏleḵā***: preposição בְּ (*bə*, “em”) + אֹהֶל (*’ōhel*, “tenda”) com sufixo 2ª pessoa masculina singular: “em tua tenda”. A “tenda” pode funcionar como imagem da habitação e do espaço de proteção; não se deve convertê-la sem evidência em referência automática ao tabernáculo.
+
+**Sintaxe e alcance:** duas orações paralelas apresentam “mal/calamidade” e “praga/flagelo” que não sobrevirão nem se aproximarão da tenda. A formulação é forte e deve ser preservada. Ao mesmo tempo, não pode ser isolada do v. 15, no qual Deus promete estar com a pessoa na angústia, nem transformada em garantia de que nenhum fiel adoecerá ou sofrerá.
+
+### 29.3 v. 11 — כִּי מַלְאָכָיו יְצַוֶּה־לָּךְ...
+**Texto hebraico (MT):** כִּי מַלְאָכָיו יְצַוֶּה־לָּךְ לִשְׁמָרְךָ בְּכָל־דְּרָכֶיךָ
+
+- **כִּי — *kî***: conjunção causal/explicativa, “pois/porque”.
+- **מַלְאָכָיו — *mal’āḵāw***: plural de מַלְאָךְ (*mal’āḵ*, “mensageiro/anjo”) com sufixo 3ª pessoa masculina singular: “seus anjos/mensageiros”. O substantivo, por si só, designa mensageiro; neste contexto, a referência é aos agentes celestiais de Deus.
+- **יְצַוֶּה — *yəṣawweh***: Piel imperfeito yiqtol, 3ª pessoa masculina singular, da raiz צוה (*ṣāwāh*), “ordenar, encarregar, dar uma ordem”. O sujeito é Deus, implícito no contexto: Ele dará ordem aos seus anjos.
+- **לָּךְ — *lāḵ***: preposição לְ (*lə*, “a/para”) com sufixo 2ª pessoa masculina singular: “a teu respeito/por ti”. A construção indica que a ordem é dada em favor do destinatário.
+- **לִשְׁמָרְךָ — *lišmārəḵā***: לְ (*lə*) + infinitivo construto Qal da raiz שמר (*šāmar*, “guardar, vigiar, proteger”) + sufixo objeto 2ª pessoa masculina singular: “para te guardar”.
+- **בְּכָל — *bəḵol***: preposição בְּ (*bə*, “em/por”) + כֹּל (*kōl*, “todo/cada”): “em todos”.
+- **דְּרָכֶיךָ — *də-rāḵeḵā***: plural construto/forma plural de דֶּרֶךְ (*déreḵ*, “caminho, percurso, modo de proceder”) com sufixo 2ª pessoa masculina singular: “teus caminhos”.
+
+**Sintaxe e teologia:** o versículo apresenta os anjos como agentes subordinados à ordem divina. Não são fontes autônomas de proteção nem podem ser convocados ou comandados pelo ser humano com base no texto. “Teus caminhos” pode abranger os percursos da vida; não significa que a pessoa esteja autorizada a entrar deliberadamente em perigo. A citação deste versículo na tentação de Jesus (Mt 4:6; Lc 4:10) deve ser lida com a resposta de Jesus, que rejeita pôr Deus à prova (Mt 4:7; Lc 4:12).
+
+### 29.4 v. 12 — עַל־כַּפַּיִם יִשָּׂאוּנְךָ...
+**Texto hebraico (MT):** עַל־כַּפַּיִם יִשָּׂאוּנְךָ פֶּן־תִּגֹּף בָּאֶבֶן רַגְלֶךָ
+
+- **עַל — *‘al***: preposição “sobre/em cima de”.
+- **כַּפַּיִם — *kappayim***: forma dual de כַּף (*kap̄*, “palma da mão, mão aberta”), “palmas/mãos”. A imagem é de carregar sobre as mãos/palmas; não se deve apagar a concretude da figura.
+- **יִשָּׂאוּנְךָ — *yiśśā’ûnəḵā***: Qal imperfeito yiqtol, 3ª pessoa comum plural, da raiz נשׂא (*nāśā’*, “erguer, carregar, levar”), com sufixo objeto 2ª pessoa masculina singular: “eles te carregarão”. O sujeito retoma os anjos do v. 11.
+- **פֶּן — *pen***: conjunção que introduz finalidade negativa ou prevenção: “para que não/para que não aconteça que”.
+- **תִּגֹּף — *tiggōp̄***: Qal imperfeito yiqtol, 2ª pessoa masculina singular, da raiz נגף (*nāgap̄*), “bater, tropeçar, ferir-se”; no contexto, “batas/tropece”.
+- **בָּאֶבֶן — *bā-’eḇen***: בְּ (*bə*, “em/contra”) + artigo הַ assimilado + אֶבֶן (*’eḇen*, “pedra”), “na/contra a pedra”.
+- **רַגְלֶךָ — *ragləḵā***: רֶגֶל (*regel*, “pé”) com sufixo 2ª pessoa masculina singular: “teu pé”.
+
+**Imagem e recepção:** a figura dos anjos carregando o fiel para que o pé não bata numa pedra expressa cuidado providencial. No relato da tentação, Satanás cita os vv. 11–12 para incentivar Jesus a lançar-se do alto; Jesus responde que não se deve pôr o Senhor à prova. Assim, a própria recepção canônica impede transformar a imagem em convite à imprudência, teste de Deus ou reivindicação presunçosa de intervenção milagrosa.
+
+### 29.5 Síntese exegética dos vv. 9–12
+Os vv. 9–10 retomam a imagem de Deus como refúgio e morada, seguidos pela afirmação de que calamidade e flagelo não se aproximarão da tenda. Os vv. 11–12 apresentam os anjos como servidores sob ordem divina, encarregados de guardar o destinatário em seus caminhos. A imagem das mãos que carregam é concreta e poética. A interpretação cristã deve considerar a citação na tentação de Jesus: a promessa não legitima imprudência, manipulação de Deus ou exigência de proteção fora da confiança obediente.
+
+### 29.6 Pontos textuais e linguísticos que permanecem abertos
+1. **v. 9:** a construção do Texto Massorético é sintaticamente difícil; a LXX oferece leitura distinta. Não declarar uma solução como consensual nem tratar a tradução grega como prova automática de outro texto hebraico.
+2. **v. 10:** תְּאֻנֶּה (*tə’unnēh*) permanece forma rara; raiz e padrão morfológico exigem confirmação em léxicos e gramáticas especializados.
+3. **v. 10:** נֶגַע (*nega‘*) pode ser “praga”, “flagelo”, “golpe” ou “aflição”, conforme contexto. A explicação não deve impor uma categoria médica moderna.
+4. **vv. 11–12:** a referência a anjos é explícita, mas sua função permanece subordinada à ordem de Deus. O texto não fornece instrução para invocação ou comando humano de anjos.
+5. **vv. 11–12:** a leitura de Mateus 4 e Lucas 4 é indispensável para delimitar a aplicação da promessa contra a presunção.
+6. A presente seção não propõe mudança ao texto canônico HNK-MAV; identifica análise lexical, sintaxe e explicitação editorial.
+
+**Resultado:** os vv. 9–12 receberam análise lexical e morfossintática ampliada. Permanecem pendentes a auditoria dos vv. 13–16, a revisão global de transliteração e morfologia e a colação documentada dos testemunhos antigos. O TE continua EM_REVISAO.
