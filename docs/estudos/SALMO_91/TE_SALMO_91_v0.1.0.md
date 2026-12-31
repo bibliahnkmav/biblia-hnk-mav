@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.41  
+**Versão:** 0.1.42  
 **Status:** EM_REVISAO — conferência textual digital e auditoria final em andamento  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -2180,3 +2180,45 @@ A versão 0.1.37 havia descrito incorretamente essas formas com conjunção como
 **Limite bibliográfico:** a BHS foi consultada em apresentação digital do texto, sem aparato crítico completo. A consulta confirma a vocalização e a forma massorética exibidas, mas não constitui colação manuscrita independente. A identificação da raiz de יָסֵךְ ainda deve ser conferida diretamente em léxicos acadêmicos impressos ou digitais licenciados.
 
 **Status:** TE Salmo 91 v0.1.41 — EM_REVISAO. Vocalização de יָסֵךְ conferida na apresentação digital da BHS; formas contextuais com conjunção do v. 13 corrigidas. A correção de v0.1.37 fica superada. Texto canônico HNK-MAV inalterado.
+
+
+## 55. Auditoria bibliográfica especializada — fontes lexicais e gramaticais — v0.1.42
+
+### 55.1 Fontes primárias de conferência textual
+- Mechon-Mamre disponibiliza o texto hebraico do Salmo 91 com vocalização massorética e tradução inglesa. É útil para conferência do texto exibido, mas não substitui uma edição crítica com aparato.
+- Sefaria disponibiliza o texto massorético e a tradução JPS revisada (2023), útil como cotejo de tradução e forma textual.
+- A apresentação digital da BHS em die-bibel.de foi usada anteriormente para conferir a vocalização de יָסֵךְ; não houve consulta ao aparato crítico impresso.
+
+### 55.2 Fontes gramaticais e lexicais auxiliares
+- O interlinear de Concordy apresenta יֹשֵׁב como particípio Qal masculino singular de ישׁב e יִתְלוֹנָן como forma Hitpael imperfeita 3ms da raiz לון. Isso confirma o sentido de permanecer/pernoitar, mas a nomenclatura do padrão verbal deve ser harmonizada com gramáticas que descrevem verbos geminados/duplicados.
+- O material de exercícios de gramática hebraica de Ross (Supplementary Exercises Key, seção 34.6) classifica יִתְלוֹנָן como Hithpolel imperfect 3ms, forma de verbo cuja terceira radical é reduplicada. Assim, não se deve apresentar “Hitpael” e “Hithpolel” como se fossem duas formas textuais distintas: são análises/terminologias gramaticais que precisam ser explicadas conforme o sistema adotado. Para a edição HNK-MAV, manter provisoriamente “forma imperfeita 3ms do padrão reflexivo/iterativo de לון/לין”, registrando a nomenclatura específica em nota técnica.
+- Para יָסֵךְ, o interlinear NTIB registra o lema/raiz H5526 e o sentido “cover”; a apresentação massorética de Mechon-Mamre e Sefaria confirma a forma יָסֵךְ. Essa convergência sustenta a tradução contextual “cobrir”, mas não resolve por si só toda a discussão morfológica.
+- Para וְסֹחֵרָה, fontes de tradução e estudos apresentam “buckler”, “rampart”, “encircling shield” e “wall”. A JPS 2023 escolhe “encircling shield”; o interlinear NTIB escolhe “wall”. A entrada deve conservar a incerteza lexical e explicar a função protetora no paralelismo com צִנָּה, sem fixar uma equivalência única.
+- Para יִתְלוֹנָן, a tradução “abide” ou “spend the night/lodge” é sustentada por fontes interlineares e pela tradição de tradução; “habitará” é aceitável como equivalência contextual, mas perde a nuance noturna.
+
+### 55.3 Fontes acadêmicas de contexto e interpretação
+- Matthias Henze, “God Shelters the Faithful: The Prayer of Psalm 91”, TheTorah.com, para história interpretativa, imagens protetoras e leituras antigas.
+- Michael G. McKelvey, *Moses, David and the High Kingship of Yahweh: A Canonical Study of Book IV of the Psalter* (tese, University of Aberdeen, 2008), para a discussão de סֹחֵרָה e bibliografia lexical secundária.
+- Pieter Botha, “Psalm 91 and Wisdom”, *Old Testament Essays* 25/2 (2012), para estrutura, vozes e relações sapienciais.
+- Estudo acadêmico de Reuben M. Katz, “A Suggested Translation of Psalm 91:1–2”, para a dificuldade sintática dos vv. 1–2 e o fato de que as traduções envolvem decisões interpretativas.
+
+### 55.4 Limites de consulta e transparência bibliográfica
+Nesta etapa foram consultadas apresentações digitais do texto hebraico, ferramentas interlineares, estudos acadêmicos e materiais gramaticais auxiliares. Não foram consultadas diretamente, em suas edições integrais, as entradas impressas de BDB, HALOT, DCH ou os volumes críticos da BHS. Quando McKelvey cita BDB/HALOT ou outros léxicos, isso permanece consulta indireta através do autor secundário. Portanto, não registrar “BDB consultado” ou “HALOT consultado” como fonte diretamente examinada.
+
+### 55.5 Ajustes técnicos necessários antes da aprovação
+1. Rever a descrição morfológica de יִתְלוֹנָן e adotar uma formulação que não confunda nomenclaturas de padrões reflexivos/iterativos.
+2. Rever יָסֵךְ e não inferir toda a morfologia apenas do número Strong ou da tradução interlinear.
+3. Manter וְסֹחֵרָה como termo raro de tradução discutida, com apresentação de alternativas.
+4. Confirmar se as referências de gramática e estudos acadêmicos estão completas na bibliografia final (autor, título, instituição/periódico, ano e páginas quando disponíveis).
+5. Fazer uma leitura final de cada nota para distinguir sentido lexical, função poética e aplicação teológica.
+
+**Fontes digitais examinadas nesta etapa:**
+- Mechon-Mamre, Psalm 91: https://www.mechon-mamre.org/p/pt/pt2691.htm.
+- Sefaria, Psalms 91, Hebrew/Masorah e JPS 2023: https://www.sefaria.org/Psalms.91.
+- Concordy, Psalm 91:1: https://concordy.org/psa/91/1.
+- NTIB, Psalms 91 interlinear: https://ntib.org/OT/Psalms_91.html.
+- Ross, *Supplementary Exercises Key*, seção 34.6, Psalm 91:1–4: https://www.regent-college.edu/media/regent/content-assets/documents/pdfdocument/archive/Ross-SupplementaryExercises-Key.pdf.
+- Botha, “Psalm 91 and Wisdom”, *Old Testament Essays* 25/2 (2012): https://scielo.org.za/pdf/ote/v25n2/02.pdf.
+- Katz, “A Suggested Translation of Psalm 91:1–2”, *Jewish Bible Quarterly*: https://jbqnew.jewishbible.org/assets/Uploads/291/291_Jbqkatz1.pdf.
+
+**Status:** TE Salmo 91 v0.1.42 — EM_REVISAO. Auditoria bibliográfica especializada registrada com transparência sobre fontes diretas e indiretas. Pendentes ajustes morfológicos, bibliografia completa e revisão final de exposição. Texto canônico HNK-MAV inalterado.
