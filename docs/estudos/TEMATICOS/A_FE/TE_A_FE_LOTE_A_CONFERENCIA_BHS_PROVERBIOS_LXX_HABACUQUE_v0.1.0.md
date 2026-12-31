@@ -138,3 +138,18 @@ Não se apresenta transliteração siríaca completa nem análise morfológica d
 ## 7. Controle editorial
 
 Caderno de pesquisa, EM_ELABORACAO, NAO_APROVADO. Não é TE final, não altera texto bíblico canônico e não autoriza TD, FE ou FE-NA.
+
+
+## Nota de atualização posterior — proveniência da Peshitta de Habacuque 3
+
+A observação preliminar da seção 4 foi complementada por pesquisa posterior. O texto de Habacuque 3 está disponível no *Comprehensive Aramaic Lexicon* (CAL), com identificação como Peshitta Habacuque e proveniência ligada à edição de Leiden. O CAL informa que seu texto principal segue a edição de Leiden, com algumas correções baseadas no manuscrito 7a1, e que marcas específicas remetem aos aparatos dessa edição.
+
+Portanto, a afirmação anterior de que a transcrição siríaca consultada era a única base eletrônica disponível deve ser entendida como registro histórico da etapa, não como estado final da pesquisa. O CAL é agora a fonte eletrônica preferencial para a conferência de Hc 3, sem dispensar a análise das variantes e da introdução do volume impresso.
+
+Ver:
+- `TE_A_FE_LOTE_A_PESHITTA_HABACUQUE_3_NA28_UBS5_v0.1.0.md`
+- CAL, texto siríaco: https://cal.huc.edu/get_a_chapter.php?cset=U&file=62022&sub=03
+- CAL, romanização: https://cal.huc.edu/get_a_chapter.php?cset=R&file=62022&sub=03
+- CAL, informação sobre aparato: https://cal.huc.edu/get_file_info.php?coord=6202202
+
+Esta nota não altera o status de pesquisa nem aprova o caderno.
