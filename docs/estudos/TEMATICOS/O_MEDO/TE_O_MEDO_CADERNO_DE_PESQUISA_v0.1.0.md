@@ -714,3 +714,36 @@ Esta síntese é provisória. Ainda precisa passar por auditoria de referências
 61. **Brill.** *Jesus and Suffering*, capítulo sobre Mateus 26:36–46. URL: https://brill.com/downloadpdf/display/book/9789004361096/BP000013.pdf. Contribuição: comparação narrativa entre Mateus e Marcos, com observação de que Mateus apresenta a aflição de Jesus com escolhas vocabulares distintas das de Marcos.
 
 **Status mantido:** EM_ELABORACAO. A síntese teológica foi redigida como proposta de trabalho, ainda sujeita à auditoria final. Não constitui TE aprovado.
+
+
+## 27. Nona etapa — auditoria interpretativa de 1 João 4:17–19 e do campo lexical hebraico
+
+### 27.1. Ajuste necessário em 1 João 4:18
+
+A síntese anterior afirmou corretamente que o contexto imediato relaciona o medo à punição e ao dia do juízo, mas precisa registrar que há uma discussão interpretativa sobre a extensão da afirmação “o perfeito amor lança fora o medo”.
+
+- **Leitura contextual mais restrita:** a conexão entre 4:17 (“confiança no dia do juízo”), 4:18 (“medo” e κόλασις, *kólasis*, punição) e 4:19–21 (amor a Deus demonstrado no amor ao irmão) favorece entender o medo em foco como medo relacionado à punição/juízo. A nota do NET Bible argumenta que o referente mais provável é a punição escatológica, em razão do contexto imediato e do uso de κόλασις.
+- **Leitura mais ampla:** o Cambridge Greek Testament Commentary interpreta a oposição entre amor e medo de modo mais geral, como princípios que se contrapõem nas relações humanas, mas reconhece que a eliminação absoluta de todo medo é um ideal não plenamente realizado na experiência dos crentes. O mesmo comentário observa que a ausência de medo, isoladamente, não prova maturidade ou fidelidade.
+- **Ponto de convergência:** nenhuma dessas leituras autoriza usar 1 João 4:18 como promessa simplista de que o cristão jamais sentirá medo diante de perigo, dor, ameaça, perda ou sofrimento. A leitura contextual ligada ao juízo deve ocupar o primeiro plano exegético, enquanto a interpretação mais ampla deve ser registrada como proposta exegética existente, sem ser confundida com o único sentido possível.
+
+**Formulação revisada para a síntese:** “Em 1 João 4:17–19, o medo é tratado no contexto da confiança diante do dia do juízo e da punição. O texto contrasta a segurança que nasce do amor aperfeiçoado com o medo associado ao castigo. Há comentaristas que também compreendem a oposição entre amor e medo em sentido mais amplo; essa leitura, porém, não deve apagar o contexto imediato nem ser transformada em afirmação de que toda emoção de medo desaparece da vida cristã.”
+
+### 27.2. Campo lexical hebraico: não reduzir o vocabulário a três raízes
+
+A pesquisa especializada de Phillip Michael Lasater, *Facets of Fear: The Fear of God in Exilic and Post-exilic Contexts* (Mohr Siebeck, 2019), confirma a centralidade de ירא (*yrʾ*) e פחד (*pḥd*) no campo semântico do medo na Bíblia Hebraica, mas também demonstra que o estudo de ירא exige considerar construções, relações interpessoais, autoridade, comportamento e contexto teológico. O vocábulo não designa apenas um sentimento interior isolado; seu uso pode envolver uma resposta comportamental e uma posição diante de alguém ou algo percebido como poderoso/autoridade.
+
+A raiz דאג (*dʾg*) e seus derivados podem expressar preocupação/ansiedade, mas não devem ser apresentados como se constituíssem uma categoria moderna de diagnóstico psicológico. A análise de cada ocorrência precisa distinguir forma verbal/nominal, construção sintática e contexto.
+
+**Correção de método:** as três raízes hebraicas inicialmente selecionadas são amostras relevantes, não inventário completo do vocabulário bíblico do medo. O TE deverá declarar que o campo lexical é mais amplo e que a seleção foi orientada pelo corpus, não por pretensão de exaustividade.
+
+### 27.3. Fontes acrescentadas
+
+62. **Lasater, Phillip Michael.** *Facets of Fear: The Fear of God in Exilic and Post-exilic Contexts*. Forschungen zum Alten Testament 2. Reihe 104. Tübingen: Mohr Siebeck, 2019. DOI: 10.1628/978-3-16-156677-6. Prévia editorial: https://api.pageplace.de/preview/DT0400.9783161566776_A37911192/preview-9783161566776_A37911192.pdf. Contribuição: estudo acadêmico especializado sobre ירא, campo semântico, dimensões filológicas, interpessoais e teológicas do temor de Deus; utilizado aqui para corrigir a simplificação do campo lexical.
+63. **Cambridge Greek Testament Commentary.** 1 John 4:18. URL: https://www.bibliaplus.org/en/commentaries/236/cambridge-greek-testament-for-schools-and-colleges-commentary/1-john/4/18. Contribuição: apresenta leitura ampla da oposição entre amor e medo e reconhece a distância entre o ideal de ausência de medo e a experiência real dos crentes.
+64. **NET Bible.** 1 John 4:17–21, notas de tradução e estudo. URL: https://classic.net.bible.org/passage.php?passage=1Jo+4%3A17%2C18. Contribuição: sustenta a leitura contextual de κόλασις (*kólasis*) em relação ao juízo e à punição escatológica; fonte de tradução com notas exegéticas, não consenso obrigatório.
+
+### 27.4. Resultado da auditoria desta etapa
+
+A síntese teológica deve preservar a leitura contextual de 1 João 4:17–19, mas mencionar a existência de uma leitura mais abrangente. O campo lexical hebraico deve ser apresentado como plural e contextual, sem reduzir o vocabulário bíblico a ירא, פחד e דאג. A conclusão central do TE permanece válida: medo, preocupação, reverência e angústia não são categorias automaticamente equivalentes.
+
+**Status mantido:** EM_ELABORACAO. Esta etapa corrige uma simplificação interpretativa e amplia a fundamentação lexical. Ainda falta a auditoria integral das afirmações, do corpus e das referências antes de submeter o TE à aprovação.
