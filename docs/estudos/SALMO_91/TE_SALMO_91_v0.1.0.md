@@ -1,6 +1,6 @@
 # TE — SALMO 91
 **Content ID:** HNK-MAV-TE-PSA-091  
-**Versão:** 0.1.14  
+**Versão:** 0.1.15  
 **Status:** EM_REVISAO — reconciliação editorial das análises lexicais e morfológicas  
 **Passagem:** Salmo 91:1–16  
 **Texto-base:** HNK-MAV aprovado, versão canônica em `01_BANCO_MESTRE/passagens/SALMOS/SALMO_91/TEXTO_HNK_MAV_APROVADO.md`  
@@ -1046,3 +1046,70 @@ As principais contradições explícitas sobre יִתְלוֹנָן, יָסֵך�
 - NTIB, Salmo 91:1–4: https://ntib.org/OT/Psalms_91.html — interlinear para conferência de formas e opções de tradução.
 
 **Resultado:** os vv. 1–4 receberam uma análise lexical/morfossintática ampliada, palavra por palavra nas unidades relevantes. A auditoria dos vv. 5–16 ainda deverá ser feita com o mesmo nível de detalhe. O TE permanece EM_REVISAO.
+
+
+## 28. Auditoria lexical e morfossintática dos vv. 5–8 — v0.1.15
+
+### 28.1 v. 5 — לֹא־תִירָא מִפַּחַד לָיְלָה...
+**Texto hebraico (MT):** לֹא־תִירָא מִפַּחַד לָיְלָה מֵחֵץ יָעוּף יוֹמָם
+
+- **לֹא — *lō’***: partícula de negação. Com a forma verbal seguinte, produz a declaração “não temerás”.
+- **תִירָא — *tîrā’***: Qal imperfeito yiqtol, 2ª pessoa masculina singular, da raiz ירא (*yārē’*), “temer, sentir medo”. O sujeito é a pessoa interpelada; a forma não é imperativo, mas declaração na segunda pessoa.
+- **מִפַּחַד — *mippaḥaḏ***: מִן (*min*, “de/por causa de”) assimilado à פ de פַּחַד (*paḥaḏ*), substantivo masculino singular, “terror, pavor”. A expressão significa “por causa do terror”.
+- **לָיְלָה — *lāylāh***: substantivo “noite”, usado adverbialmente: “à noite”. A expressão completa não precisa ser entendida como uma entidade espiritual noturna; descreve a ameaça/terror associado à noite.
+- **מֵחֵץ — *mēḥēṣ***: מִן (*min*) + חֵץ (*ḥēṣ*), “flecha”. A preposição expressa origem ou causa: “da/por causa da flecha”.
+- **יָעוּף — *yā‘ûp̄***: Qal imperfeito yiqtol, 3ª pessoa masculina singular, da raiz עוף (*‘ûp̄*), “voar”. O sujeito é חֵץ (*ḥēṣ*, “flecha”): “que voa”.
+- **יוֹמָם — *yômām***: advérbio “de dia/durante o dia”, em paralelo com לָיְלָה (*lāylāh*).
+
+**Sintaxe e imagem:** o versículo forma paralelismo entre terror noturno e flecha que voa de dia. São imagens poéticas de ameaças em diferentes períodos, não uma lista técnica de categorias sobrenaturais. A HNK-MAV pode explicar “flecha” como ameaça ou ataque, desde que essa seja identificada como aplicação contextual e não como substituição do sentido concreto da imagem.
+
+### 28.2 v. 6 — מִדֶּבֶר בָּאֹפֶל יַהֲלֹךְ...
+**Texto hebraico (MT):** מִדֶּבֶר בָּאֹפֶל יַהֲלֹךְ מִקֶּטֶב יָשׁוּד צָהֳרָיִם
+
+- **מִדֶּבֶר — *mid-deḇer***: מִן (*min*, “de/por causa de”) assimilado + דֶּבֶר (*deḇer*), substantivo masculino singular, “peste/pestilência”. A expressão introduz a ameaça que atua na escuridão.
+- **בָּאֹפֶל — *bā-’ōp̄el***: בְּ (*bə*, “em”) + artigo הַ assimilado na vocalização + אֹפֶל (*’ōp̄el*, “escuridão, trevas”). “Na escuridão”.
+- **יַהֲלֹךְ — *yahălōḵ***: Qal imperfeito yiqtol, 3ª pessoa masculina singular, da raiz הלך (*hālaḵ*), “andar, caminhar”. O sujeito pode ser entendido a partir da imagem da peste que avança/anda na escuridão; a personificação é poética.
+- **מִקֶּטֶב — *mi-qeṭeḇ***: מִן + קֶטֶב (*qeṭeḇ*), substantivo raro relacionado a devastação/destruição e, em tradições interpretativas, pestilência. O termo não deve ser reduzido a uma entidade demoníaca como significado lexical certo.
+- **יָשׁוּד — *yāšûḏ***: Qal imperfeito yiqtol, 3ª pessoa masculina singular, da raiz שדד (*šāḏaḏ*), “devastar, assolar, destruir”. A forma concorda com o sujeito singular entendido: “que devasta/assola”.
+- **צָהֳרָיִם — *ṣohŏrāyim***: substantivo de forma dual, “meio-dia”. Funciona adverbialmente: “ao meio-dia”.
+
+**Sintaxe e imagem:** há paralelismo entre a peste que avança na escuridão e a força destruidora que assola ao meio-dia. O poema cobre noite e dia, reforçando a abrangência da confiança. A personificação das ameaças não autoriza afirmar que o texto ensina uma taxonomia de demônios ou seres espirituais.
+
+### 28.3 v. 7 — יִפֹּל מִצִּדְּךָ אֶלֶף...
+**Texto hebraico (MT):** יִפֹּל מִצִּדְּךָ אֶלֶף וּרְבָבָה מִימִינֶךָ אֵלֶיךָ לֹא יִגָּשׁ
+
+- **יִפֹּל — *yippōl***: Qal imperfeito yiqtol, 3ª pessoa masculina singular, da raiz נפל (*nāpal*), “cair”. O sujeito é אֶלֶף (*’elep̄*, “mil”): “cairá”.
+- **מִצִּדְּךָ — *miṣṣiddəḵā***: מִן (*min*, “de/ao lado de”) assimilado + צַד (*ṣaḏ*, “lado”) + sufixo 2ª pessoa masculina singular: “ao teu lado/de teu lado”. Não contém o substantivo “mão”.
+- **אֶלֶף — *’elep̄***: numeral masculino, “mil”. No paralelismo poético, pode expressar grande quantidade, não necessariamente estatística literal.
+- **וּרְבָבָה — *û-rəḇāḇāh***: וְ (*wə*, “e”) + רְבָבָה (*rəḇāḇāh*), numeral/substantivo de grande quantidade, “dez mil/miríade”. A forma feminina é usada como numeral coletivo.
+- **מִימִינֶךָ — *mîmînəḵā***: מִן assimilado + יָמִין (*yāmîn*, “direita/lado direito”) + sufixo 2ª pessoa masculina singular: “à tua direita”. Não acrescentar “mão” como se estivesse expressa.
+- **אֵלֶיךָ — *’ēleḵā***: preposição אֶל (*’el*, “a/para/em direção a”) + sufixo 2ª pessoa masculina singular. “A ti/para perto de ti”.
+- **לֹא — *lō’***: partícula negativa.
+- **יִגָּשׁ — *yiggāš***: Qal imperfeito yiqtol, 3ª pessoa masculina singular, da raiz נגשׁ (*nāgaš*), “aproximar-se/chegar perto”. Com לֹא, “não se aproximará”.
+
+**Sintaxe e imagem:** a primeira oração descreve a queda de muitos ao redor; a segunda afirma que a ameaça não se aproximará do destinatário. A tensão entre a escala coletiva da calamidade e a segurança do indivíduo é parte da força poética. “Mil” e “dez mil” são números retóricos no paralelismo; não devem ser convertidos em cálculo de vítimas nem em garantia empírica de que nenhum fiel será atingido.
+
+### 28.4 v. 8 — רַק בְּעֵינֶיךָ תַבִּיט...
+**Texto hebraico (MT):** רַק בְּעֵינֶיךָ תַבִּיט וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה
+
+- **רַק — *raq***: advérbio restritivo, “somente, apenas”. Marca a forma como o destinatário observará o resultado descrito.
+- **בְּעֵינֶיךָ — *bə-‘ênêḵā***: בְּ (*bə*, “com/por meio de”) + עַיִן (*‘ayin*, “olho”) na forma dual עֵינַיִם, aqui em construção com sufixo 2ª pessoa masculina singular: “com teus olhos”.
+- **תַבִּיט — *tabbîṭ***: Hifil imperfeito yiqtol, 2ª pessoa masculina singular, da raiz נבט (*nāḇaṭ*), “olhar atentamente, observar”. A forma pode carregar a nuance de contemplar/olhar para algo.
+- **וְשִׁלֻּמַת — *wə-šillumaṯ***: וְ (*wə*, “e”) + שִׁלֻּמַת, forma construta de substantivo ligado a pagamento, retribuição ou recompensa. A terminação ת é parte da forma feminina construta, ligada ao substantivo seguinte.
+- **רְשָׁעִים — *rəšā‘îm***: plural de רָשָׁע (*rāšā‘*), “ímpio, culpado, malfeitor”. Aqui funciona como genitivo: “dos ímpios”.
+- **תִּרְאֶה — *tir’eh***: Qal imperfeito yiqtol, 2ª pessoa masculina singular, da raiz ראה (*rā’āh*), “ver”. “Verás”.
+
+**Sintaxe e imagem:** a expressão שִׁלֻּמַת רְשָׁעִים (*šillumaṯ rəšā‘îm*) significa “a retribuição dos ímpios” ou “o que lhes é devido como retribuição”. O versículo afirma que o destinatário verá o resultado da justiça/retribuição; não ordena que deseje, provoque ou celebre cruelmente o sofrimento de outras pessoas. A aplicação pastoral deve preservar a confiança na justiça divina sem alimentar vingança pessoal.
+
+### 28.5 Síntese exegética dos vv. 5–8
+Os vv. 5–6 organizam ameaças em pares temporais e imagéticos: noite/dia, terror/flecha, peste na escuridão/força destruidora ao meio-dia. Os vv. 7–8 contrastam a queda de muitos ao redor com a observação do desfecho pelo destinatário. O conjunto intensifica a linguagem de proteção, mas, por ser poesia de confiança, não deve ser transformado em promessa mecânica de imunidade individual. Essa cautela é necessária também à luz da própria afirmação do v. 15 — Deus está com a pessoa na angústia — e da leitura de Salmo 91:11–12 feita na tentação de Jesus (Mt 4:5–7; Lc 4:9–12).
+
+### 28.6 Notas de controle e pendências
+1. A classificação verbal acima segue a análise morfológica tradicional do Texto Massorético; para formas raras, a auditoria final ainda deverá comparar os dados OSHB/WLC com gramáticas e léxicos identificados.
+2. A forma יָשׁוּד (*yāšûḏ*) é tratada como Qal yiqtol 3ms de שדד; não confundir com a forma nominal קֶטֶב (*qeṭeḇ*).
+3. מִצִּדְּךָ e מִימִינֶךָ devem ser traduzidos sem inserir “mão” como elemento hebraico expresso.
+4. “Mil” e “dez mil” são preservados como números do poema; sua força retórica não deve ser substituída por estimativas ou promessas estatísticas.
+5. שִׁלֻּמַת (*šillumaṯ*) está ligado a retribuição/pagamento; a interpretação teológica do juízo deve ser desenvolvida a partir do contexto canônico, não apenas do substantivo.
+6. Não se propõe alteração ao texto HNK-MAV nesta etapa. Toda diferença entre tradução e explicação será identificada como explicitação ou aplicação editorial.
+
+**Resultado:** os vv. 5–8 receberam análise lexical e morfossintática ampliada. O TE permanece EM_REVISAO; a auditoria detalhada dos vv. 9–16 e a colação documentada dos testemunhos antigos continuam pendentes.
