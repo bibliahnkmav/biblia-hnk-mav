@@ -188,7 +188,8 @@ Em nome de Jesus. Amém.
 
 **Limites:** este roteiro é apoio para apresentar uma mensagem bíblica de até 20 minutos. Não é previsão particular, diagnóstico, tratamento ou promessa de eliminação do medo. Não presume dependência química, recuperação ou participação em NA. Não utiliza os 12 Passos nem fala em nome de qualquer irmandade.
 
-**Status da versão 1.0.0:** APROVADO — preservado.  \n**Status da versão 1.1.0:** EM REVISÃO — nova aprovação pendente.  
+**Status da versão 1.0.0:** APROVADO — preservado.  
+**Status da versão 1.1.0:** EM REVISÃO — nova aprovação pendente.  
 **Aprovação anterior:** registrada para a versão 1.0.0 em 31/12/2026.  
 **Texto canônico:** não alterado.
 
