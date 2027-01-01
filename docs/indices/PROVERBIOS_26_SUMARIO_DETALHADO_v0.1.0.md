@@ -92,7 +92,7 @@ As relações abaixo são indicações temáticas para investigação posterior,
 - **Provérbios 1:7; 9:7–12** — Sabedoria, temor do Senhor e acolhimento da correção.
 - **Provérbios 10:18–19; 12:18; 15:1–2** — Responsabilidade e efeitos das palavras.
 - **Provérbios 18:6–8; 20:19** — Contendas, fofoca e disseminação de informações.
-- **Provérbios  Tw 29:11** — Domínio próprio diante da ira.
+- **Provérbios 29:11** — Domínio próprio diante da ira.
 - **Tiago 1:19–20; 3:1–12** — Ouvir, falar, ira e responsabilidade da língua.
 - **Efésios 4:25–32** — Verdade, comunicação que edifica e abandono da malícia.
 - **Colossenses 4:5–6** — Sabedoria e responsabilidade na fala.
