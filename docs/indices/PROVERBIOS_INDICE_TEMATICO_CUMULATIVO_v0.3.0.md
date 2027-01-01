@@ -3,7 +3,7 @@
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento:** Índice temático cumulativo de Provérbios  
 **Versão:** 0.3.0  
-**Status:** PROPOSTA DE ATUALIZAÇÃO — aguardando aprovação editorial  
+**Status:** APROVADO EDITORIALMENTE — integrado à main em 01/01/2027  
 **Base de elaboração:** Versão 0.2.0 aprovada; sumários detalhados dos capítulos 1–31; mapa estrutural; auditorias contextuais de palavras, verdade, mentira e testemunho (PR #218) e de trabalho, riqueza e pobreza (PR #220).  
 **Escopo:** Instrumento de localização temática. Não substitui a leitura do contexto, não constitui comentário exegético, TE, TD, FE ou FE-NA e não altera texto canônico.
 
@@ -383,7 +383,7 @@ Esta visão permite localizar rapidamente capítulos que concentram determinados
 
 ## 6. Status e próxima etapa
 
-**Status desta versão:** PROPOSTA v0.3.0 — aguardando aprovação editorial. A versão 0.2.0 permanece aprovada e integrada à branch main pela PR #219 (merge squash `670587d858e47837a41900f5bce2bec5e33d0b07`). A versão 0.1.0 também permanece preservada como registro histórico.
+**Status desta versão:** APROVADO EDITORIALMENTE em 01/01/2027; integrado à branch main pela PR #221 (merge squash `0fe44fd09378a3e024b2c3a6e80268680212fca0`). A versão 0.2.0 permanece preservada como registro da versão anteriormente aprovada; a versão 0.1.0 também permanece preservada como registro histórico.
 
 Esta proposta preserva as alterações aprovadas na versão 0.2.0 e incorpora a diferenciação contextual recomendada pela auditoria de trabalho, riqueza e pobreza (PR #220). As mudanças concentram-se nas entradas “Diligência, trabalho e responsabilidade”, “Dinheiro, riqueza, pobreza e administração”, “Preguiça e negligência”, “Riqueza, pobreza e contentamento” e “Trabalho, vocação e competência”. Também explicitam referências de vulnerabilidade, exploração, gestão, dívidas, honestidade comercial e generosidade.
 
