@@ -371,6 +371,8 @@ Esta visão permite localizar rapidamente capítulos que concentram determinados
 
 ## 6. Status e próxima etapa
 
-**Status deste documento:** aprovado editorialmente em 01/01/2027; revisão técnica das referências pendente.
+**Status desta versão:** proposta editorial 0.2.0; aguarda aprovação específica. A versão 0.1.0 permanece preservada como registro da versão anteriormente aprovada.
 
-A próxima etapa é a verificação técnica das referências conforme a política editorial vigente. Esta etapa não altera o conteúdo temático aprovado sem nova justificativa e aprovação específica. A aprovação do índice não autoriza o merge automático da PR nem inicia estudos TE, TD, FE ou FE-NA.
+Esta proposta incorpora a diferenciação contextual recomendada pela auditoria de palavras, verdade, mentira e testemunho (PR #218). As alterações concentram-se nas entradas “Boca, língua e palavras” e “Verdade, justiça e testemunho”; não representam concordância lexical exaustiva. As referências devem continuar sendo lidas em seu contexto imediato.
+
+A aprovação desta proposta não autoriza merge automático nem inicia estudos TE, TD, FE ou FE-NA. A PR deverá ser revisada e mesclada somente após aprovação explícita.
