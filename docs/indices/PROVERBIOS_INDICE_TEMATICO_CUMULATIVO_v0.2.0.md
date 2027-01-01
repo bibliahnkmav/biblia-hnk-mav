@@ -3,7 +3,7 @@
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento:** Índice temático cumulativo de Provérbios  
 **Versão:** 0.2.0  
-**Status:** PROPOSTA DE REVISÃO — aguardando aprovação editorial  
+**Status:** APROVADO EDITORIALMENTE — integrado à main em 01/01/2027  
 **Base de elaboração:** Sumários detalhados aprovados dos capítulos 1–31, mapa estrutural de Provérbios e auditoria contextual de palavras, verdade, mentira e testemunho (PR #218).  
 **Escopo:** Instrumento de localização temática. Não substitui a leitura do contexto, não constitui comentário exegético, TE, TD, FE ou FE-NA e não altera texto canônico.
 
@@ -371,8 +371,8 @@ Esta visão permite localizar rapidamente capítulos que concentram determinados
 
 ## 6. Status e próxima etapa
 
-**Status desta versão:** proposta editorial 0.2.0; aguarda aprovação específica. A versão 0.1.0 permanece preservada como registro da versão anteriormente aprovada.
+**Status desta versão:** APROVADO EDITORIALMENTE em 01/01/2027; integrado à branch main pela PR #219 (merge squash `670587d858e47837a41900f5bce2bec5e33d0b07`). A versão 0.1.0 permanece preservada como registro da versão anteriormente aprovada.
 
 Esta proposta incorpora a diferenciação contextual recomendada pela auditoria de palavras, verdade, mentira e testemunho (PR #218). As alterações concentram-se nas entradas “Boca, língua e palavras” e “Verdade, justiça e testemunho”; não representam concordância lexical exaustiva. As referências devem continuar sendo lidas em seu contexto imediato.
 
-A aprovação desta proposta não autoriza merge automático nem inicia estudos TE, TD, FE ou FE-NA. A PR deverá ser revisada e mesclada somente após aprovação explícita.
+A aprovação editorial desta versão e sua integração técnica não iniciam estudos TE, TD, FE ou FE-NA. Esses estudos continuam sujeitos ao protocolo próprio e à aprovação explícita de cada etapa.
