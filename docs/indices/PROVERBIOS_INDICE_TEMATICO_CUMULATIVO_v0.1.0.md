@@ -3,7 +3,7 @@
 **Projeto:** Bíblia de Estudos HNK-MAV — Ministério Amor e Verdade  
 **Documento:** Índice temático cumulativo de Provérbios  
 **Versão:** 0.1.0  
-**Status:** Minuta submetida à avaliação editorial  
+**Status:** APROVADO EDITORIALMENTE — revisão técnica das referências pendente  
 **Base de elaboração:** Sumários detalhados aprovados dos capítulos 1–31 e mapa estrutural de Provérbios.  
 **Escopo:** Instrumento de localização temática. Não substitui a leitura do contexto, não constitui comentário exegético, TE, TD, FE ou FE-NA e não altera texto canônico.
 
@@ -19,7 +19,7 @@ Este índice reúne temas recorrentes em Provérbios e indica passagens nas quai
 - Uma mesma passagem pode aparecer em mais de um tema, pois os assuntos se inter-relacionam.
 - As referências foram organizadas por assunto, com subtemas quando isso ajuda a distinguir dimensões diferentes.
 - O índice é temático e editorial; não substitui concordância lexical baseada em uma edição bíblica definida.
-- A seleção e a delimitação das referências deverão ser revistas em cotejo com o texto-base e o padrão de numeração que vierem a ser aprovados para a HNK-MAV.
+- A seleção e a delimitação das referências deverão ser verificadas tecnicamente à luz da política de base textual e numeração já aprovada para a HNK-MAV em 31/12/2026. Essa verificação não autoriza presumir consulta a edições ou testemunhos que não tenham sido efetivamente acessados.
 - A presença de uma passagem no índice não significa que ela prometa resultado automático ou universal. Provérbios contém máximas sapienciais que exigem leitura contextual.
 
 ## 2. Índice temático
@@ -363,12 +363,12 @@ Esta visão permite localizar rapidamente capítulos que concentram determinados
 - Este índice deriva dos sumários detalhados aprovados dos 31 capítulos e do mapa estrutural.
 - Sua função é facilitar consulta e planejamento de estudos.
 - A apresentação geral, o mapa estrutural e este índice são instrumentos de navegação, não textos bíblicos nem estudos oficiais.
-- A definição do texto-base e do padrão de numeração permanece uma decisão editorial independente.
-- A revisão final das referências deverá considerar o texto-base adotado, a numeração e os critérios de indexação aprovados.
+- A base textual e o padrão de numeração foram definidos pela decisão editorial HNK-MAV-DEC-2026-12-31-BASE-TEXTUAL-001.
+- A revisão técnica das referências deverá observar o Texto Massorético como base hebraica principal de trabalho e a numeração hebraica/masorética, registrando divergências quando identificadas. Fontes só poderão ser declaradas consultadas quando houver acesso efetivo.
 - Nenhum TE, TD, FE ou FE-NA é iniciado por este documento.
 
 ## 6. Status e próxima etapa
 
-**Status deste documento:** minuta submetida à avaliação editorial; ainda não aprovada.
+**Status deste documento:** aprovado editorialmente em 01/01/2027; revisão técnica das referências pendente.
 
-Após aprovação, o índice poderá ser consolidado conforme as decisões de texto-base e numeração. A definição dessas decisões permanece pendente e não é presumida por este documento.
+A próxima etapa é a verificação técnica das referências conforme a política editorial vigente. Esta etapa não altera o conteúdo temático aprovado sem nova justificativa e aprovação específica. A aprovação do índice não autoriza o merge automático da PR nem inicia estudos TE, TD, FE ou FE-NA.
